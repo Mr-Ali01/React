@@ -151,7 +151,7 @@ class CollegeRegistrationIntegrationTest extends AbstractMySqlIntegrationTest {
         // Verify College Admin User
         User adminUser = userRepository.findByEmailAndEmailReleasedFalse("admin@horizon.edu").orElse(null);
         assertThat(adminUser).isNotNull();
-        assertThat(adminUser.getRole()).isEqualTo(Role.COLLEGE_ADMIN);
+        assertThat(adminUser.getRole()).isEqualTo(Role.COLLEGE_OWNER);
         assertThat(adminUser.getStatus()).isEqualTo(UserStatus.ACTIVE);
         assertThat(adminUser.getEmailVerifiedAt()).isNull();
 

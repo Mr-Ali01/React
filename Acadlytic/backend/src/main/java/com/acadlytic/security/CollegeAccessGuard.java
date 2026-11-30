@@ -45,7 +45,8 @@ public class CollegeAccessGuard {
         if (principal.getRole() == Role.SUPER_ADMIN) {
             return;
         }
-        if (principal.getRole() != Role.COLLEGE_ADMIN || !targetCollegeId.equals(principal.getCollegeId())) {
+        if ((principal.getRole() != Role.COLLEGE_OWNER && principal.getRole() != Role.COLLEGE_ADMIN)
+                || !targetCollegeId.equals(principal.getCollegeId())) {
             throw new AppException(
                     "ACCESS_DENIED",
                     "Cross-tenant access is prohibited.",
@@ -105,12 +106,23 @@ public class CollegeAccessGuard {
         return requireApprovedAndActiveCollege(collegeId);
     }
 
-    public College requireRestrictedOnboardingAccess() {
+    public College requireApprovedAndActiveOwnerCollege() {
         AcadlyticUserPrincipal principal = securityContextService.requireCurrentPrincipal();
-        if (principal.getRole() != Role.COLLEGE_ADMIN || principal.getCollegeId() == null) {
+        if (principal.getRole() != Role.COLLEGE_OWNER || principal.getCollegeId() == null) {
             throw new AppException(
                     "ACCESS_DENIED",
-                    "College Admin context is required.",
+                    "College Owner privileges are required for this operation.",
+                    HttpStatus.FORBIDDEN);
+        }
+        return requireApprovedAndActiveCollege(principal.getCollegeId());
+    }
+
+    public College requireRestrictedOnboardingAccess() {
+        AcadlyticUserPrincipal principal = securityContextService.requireCurrentPrincipal();
+        if (principal.getRole() != Role.COLLEGE_OWNER || principal.getCollegeId() == null) {
+            throw new AppException(
+                    "ACCESS_DENIED",
+                    "College Owner context is required.",
                     HttpStatus.FORBIDDEN);
         }
         College college = collegeRepository.findById(principal.getCollegeId())

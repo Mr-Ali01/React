@@ -8,12 +8,13 @@ package com.acadlytic.modules.auth.entity;
  */
 public enum Role {
     SUPER_ADMIN,
+    COLLEGE_OWNER,
     COLLEGE_ADMIN,
     ACADEMIC_STAFF,
     STUDENT;
 
     public boolean isActiveInMvp() {
-        return this == SUPER_ADMIN || this == COLLEGE_ADMIN;
+        return this == SUPER_ADMIN || this == COLLEGE_OWNER || this == COLLEGE_ADMIN;
     }
 
     public String asAuthority() {

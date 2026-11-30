@@ -10,6 +10,7 @@ import {
   VerifyEmailChangeRequest,
   VerifyEmailRequest,
   VerifyEmailResponse,
+  AcceptInvitationRequest,
 } from '@/types';
 
 /**
@@ -114,5 +115,18 @@ export const authService = {
    */
   resendVerification: async (): Promise<void> => {
     await apiClient.post<ApiResponse<void>>('/auth/resend-verification');
+  },
+
+  /**
+   * Redeems a 72-hour single-use College Admin invitation token, sets password,
+   * verifies email, and activates the COLLEGE_ADMIN account.
+   */
+  acceptInvitation: async (
+    payload: AcceptInvitationRequest
+  ): Promise<void> => {
+    await apiClient.post<ApiResponse<void>>(
+      '/auth/accept-invitation',
+      payload
+    );
   },
 };

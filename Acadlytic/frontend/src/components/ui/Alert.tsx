@@ -26,30 +26,30 @@ export const Alert: React.FC<AlertProps> = ({
 }) => {
   const variantStyles = {
     info: {
-      container: 'bg-sky-50 border-sky-200 text-sky-800',
-      icon: <Info className="h-5 w-5 text-sky-600 flex-shrink-0 mt-0.5" />,
-      titleColor: 'text-sky-900',
+      container: 'bg-info/10 border-info/30 text-content-primary',
+      icon: <Info className="h-5 w-5 text-info flex-shrink-0 mt-0.5" />,
+      titleColor: 'text-info',
     },
     success: {
-      container: 'bg-emerald-50 border-emerald-200 text-emerald-800',
+      container: 'bg-success/10 border-success/30 text-content-primary',
       icon: (
-        <CheckCircle2 className="h-5 w-5 text-emerald-600 flex-shrink-0 mt-0.5" />
+        <CheckCircle2 className="h-5 w-5 text-success flex-shrink-0 mt-0.5" />
       ),
-      titleColor: 'text-emerald-900',
+      titleColor: 'text-success',
     },
     warning: {
-      container: 'bg-amber-50 border-amber-200 text-amber-800',
+      container: 'bg-warning/10 border-warning/30 text-content-primary',
       icon: (
-        <AlertTriangle className="h-5 w-5 text-amber-600 flex-shrink-0 mt-0.5" />
+        <AlertTriangle className="h-5 w-5 text-warning flex-shrink-0 mt-0.5" />
       ),
-      titleColor: 'text-amber-900',
+      titleColor: 'text-warning',
     },
     error: {
-      container: 'bg-red-50 border-red-200 text-red-800',
+      container: 'bg-error/10 border-error/30 text-content-primary',
       icon: (
-        <AlertCircle className="h-5 w-5 text-red-600 flex-shrink-0 mt-0.5" />
+        <AlertCircle className="h-5 w-5 text-error flex-shrink-0 mt-0.5" />
       ),
-      titleColor: 'text-red-900',
+      titleColor: 'text-error',
     },
   };
 
@@ -67,7 +67,7 @@ export const Alert: React.FC<AlertProps> = ({
       )}
     >
       {current.icon}
-      <div className="flex-1">
+      <div className="flex-1 min-w-0">
         {title && (
           <h4
             className={clsx('font-semibold text-sm mb-1', current.titleColor)}
@@ -82,7 +82,7 @@ export const Alert: React.FC<AlertProps> = ({
           type="button"
           onClick={onClose}
           aria-label="Dismiss alert"
-          className="text-slate-400 hover:text-slate-600 p-1 -mr-1 -mt-1 rounded-md transition-colors"
+          className="text-content-secondary hover:text-content-primary p-1 -mr-1 -mt-1 rounded-md transition-colors"
         >
           <X className="h-4 w-4" />
         </button>

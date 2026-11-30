@@ -1,37 +1,46 @@
 import React from 'react';
 import { Check, AlertCircle, Info } from 'lucide-react';
+import {
+  PASSWORD_MAX_LENGTH,
+  PASSWORD_MIN_LENGTH,
+  containsNormalizedEmail,
+} from '@/schemas/passwordPolicy';
 
 interface PasswordStrengthMeterProps {
   password?: string;
   adminEmail?: string;
+  showEmailRule?: boolean;
 }
 
 export const PasswordStrengthMeter: React.FC<PasswordStrengthMeterProps> = ({
   password = '',
   adminEmail = '',
+  showEmailRule = true,
 }) => {
+  const hasEmailContext = showEmailRule && adminEmail.trim().length >= 3;
+
   if (!password) {
     return (
-      <div className="mt-2 text-xs text-slate-500 flex items-center gap-1.5">
-        <Info className="h-3.5 w-3.5 text-slate-400 flex-shrink-0" />
+      <div className="mt-2 text-xs text-content-secondary flex items-start gap-1.5">
+        <Info className="h-3.5 w-3.5 text-content-secondary flex-shrink-0 mt-0.5" />
         <span>
-          Must be 12 to 128 characters and must not contain your email address.
+          Must be {PASSWORD_MIN_LENGTH} to {PASSWORD_MAX_LENGTH} characters
+          {hasEmailContext ? ' and must not contain your email address' : ''}.
         </span>
       </div>
     );
   }
 
-  // Exact structural backend rules
-  const hasMinLength = password.length >= 12;
-  const hasMaxLength = password.length <= 128;
-  const isLengthValid = hasMinLength && hasMaxLength;
+  const isLengthValid =
+    password.trim().length > 0 &&
+    password.length >= PASSWORD_MIN_LENGTH &&
+    password.length <= PASSWORD_MAX_LENGTH;
 
-  const normalizedEmail = adminEmail.trim().toLowerCase();
-  const containsEmail =
-    normalizedEmail.length >= 3 &&
-    password.toLowerCase().includes(normalizedEmail);
+  const containsEmail = hasEmailContext
+    ? containsNormalizedEmail(password, adminEmail)
+    : false;
 
-  // Advisory complexity indicators (recommended for entropy, but non-blocking)
+  // Advisory complexity indicators (recommended for entropy, non-blocking)
   const hasLetters = /[a-zA-Z]/.test(password);
   const hasDigits = /[0-9]/.test(password);
   const hasSymbols = /[^a-zA-Z0-9]/.test(password);
@@ -40,77 +49,78 @@ export const PasswordStrengthMeter: React.FC<PasswordStrengthMeterProps> = ({
     (hasLetters ? 1 : 0) + (hasDigits ? 1 : 0) + (hasSymbols ? 1 : 0);
 
   return (
-    <div className="mt-2.5 p-3 bg-slate-50 border border-slate-200 rounded-lg space-y-2 text-xs">
-      <div className="font-medium text-slate-700">Password Policy</div>
+    <div className="mt-2.5 p-3 bg-subtle/60 border border-line rounded-lg space-y-2 text-xs">
+      <div className="font-medium text-content-primary">Password Policy</div>
 
       <div className="space-y-1">
-        {/* Required Structural Rule: Length */}
         <div className="flex items-center gap-2">
           {isLengthValid ? (
             <Check
-              className="h-3.5 w-3.5 text-emerald-600 flex-shrink-0"
+              className="h-3.5 w-3.5 text-success flex-shrink-0"
               data-testid="length-rule-passed"
             />
           ) : (
             <AlertCircle
-              className="h-3.5 w-3.5 text-slate-400 flex-shrink-0"
+              className="h-3.5 w-3.5 text-content-secondary flex-shrink-0"
               data-testid="length-rule-pending"
             />
           )}
           <span
-            className={isLengthValid ? 'text-emerald-700 font-medium' : 'text-slate-600'}
+            className={
+              isLengthValid
+                ? 'text-success font-medium'
+                : 'text-content-secondary'
+            }
           >
-            Between 12 and 128 characters (current: {password.length})
+            Between {PASSWORD_MIN_LENGTH} and {PASSWORD_MAX_LENGTH} characters
+            (current: {password.length})
           </span>
         </div>
 
-        {/* Required Structural Rule: Email exclusion */}
-        <div className="flex items-center gap-2">
-          {!containsEmail ? (
-            <Check
-              className="h-3.5 w-3.5 text-emerald-600 flex-shrink-0"
-              data-testid="email-rule-passed"
-            />
-          ) : (
-            <AlertCircle
-              className="h-3.5 w-3.5 text-red-500 flex-shrink-0"
-              data-testid="email-rule-failed"
-            />
-          )}
-          <span
-            className={
-              containsEmail
-                ? 'text-red-700 font-medium'
-                : 'text-slate-600'
-            }
-          >
-            Must not contain your administrator email address
-          </span>
-        </div>
+        {hasEmailContext && (
+          <div className="flex items-center gap-2">
+            {!containsEmail ? (
+              <Check
+                className="h-3.5 w-3.5 text-success flex-shrink-0"
+                data-testid="email-rule-passed"
+              />
+            ) : (
+              <AlertCircle
+                className="h-3.5 w-3.5 text-error flex-shrink-0"
+                data-testid="email-rule-failed"
+              />
+            )}
+            <span
+              className={
+                containsEmail
+                  ? 'text-error font-medium'
+                  : 'text-content-secondary'
+              }
+            >
+              Must not contain your email address
+            </span>
+          </div>
+        )}
       </div>
 
       {/* Advisory Entropy Guidance (Non-blocking) */}
-      <div className="pt-2 border-t border-slate-200/60 flex items-center justify-between text-[11px] text-slate-500">
-        <span>Recommended complexity:</span>
+      <div className="pt-2 border-t border-line/60 flex items-center justify-between text-[11px] text-content-secondary">
+        <span>Recommended complexity (advisory):</span>
         <span
           className={
             advisoryScore >= 3
-              ? 'text-emerald-600 font-medium'
+              ? 'text-success font-medium'
               : advisoryScore === 2
-                ? 'text-amber-600 font-medium'
-                : 'text-slate-500'
+                ? 'text-warning font-medium'
+                : 'text-content-secondary font-medium'
           }
         >
           {advisoryScore >= 3
-            ? 'Strong (Letters + Numbers + Symbols)'
+            ? 'Strong diversity'
             : advisoryScore === 2
-              ? 'Moderate'
-              : 'Basic passphrase (acceptable)'}
+              ? 'Good diversity'
+              : 'Simple passphrase'}
         </span>
-      </div>
-
-      <div className="text-[10px] text-slate-400 italic">
-        * Common breached passwords are automatically verified against the platform security denylist upon submission.
       </div>
     </div>
   );

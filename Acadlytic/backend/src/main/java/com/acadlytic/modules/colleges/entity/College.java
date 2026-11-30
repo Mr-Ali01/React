@@ -97,6 +97,9 @@ public class College {
     @Column(name = "logo_storage_key", length = 255)
     private String logoStorageKey;
 
+    @Column(name = "pending_admin_user_id")
+    private Long pendingAdminUserId;
+
     @Version
     @Column(name = "version", nullable = false)
     private Long version = 0L;
@@ -334,5 +337,13 @@ public class College {
 
     public void setLogoStorageKey(String logoStorageKey) {
         this.logoStorageKey = logoStorageKey;
+    }
+
+    public Long getPendingAdminUserId() {
+        return pendingAdminUserId;
+    }
+
+    public void setPendingAdminUserId(Long pendingAdminUserId) {
+        this.pendingAdminUserId = pendingAdminUserId;
     }
 }

@@ -1,4 +1,8 @@
 import { z } from 'zod';
+import {
+  containsNormalizedEmail,
+  createPasswordFieldSchema,
+} from '@/schemas/passwordPolicy';
 
 /**
  * Frontend-only form state interface (16 controls).
@@ -45,6 +49,39 @@ export interface RegisterCollegeRequest {
   password: string;
 }
 
+export const STEP_1_FIELDS: (keyof RegisterCollegeFormValues)[] = [
+  'legalName',
+  'code',
+  'contactPhone',
+  'affiliatedUniversityName',
+  'websiteUrl',
+];
+
+export const STEP_2_FIELDS: (keyof RegisterCollegeFormValues)[] = [
+  'addressLine1',
+  'addressLine2',
+  'city',
+  'state',
+  'country',
+  'postalCode',
+];
+
+export const STEP_3_FIELDS: (keyof RegisterCollegeFormValues)[] = [
+  'adminFirstName',
+  'adminLastName',
+  'adminEmail',
+  'password',
+  'confirmPassword',
+];
+
+export function getStepForField(
+  field: keyof RegisterCollegeFormValues
+): 1 | 2 | 3 {
+  if (STEP_1_FIELDS.includes(field)) return 1;
+  if (STEP_2_FIELDS.includes(field)) return 2;
+  return 3;
+}
+
 /**
  * Transforms client form values into the exact 15-field backend payload.
  * - Trims required string fields.
@@ -87,11 +124,11 @@ export function toRegisterCollegeRequest(
 
 /**
  * Zod validation schema for the 16-control college registration form.
- * Ensures trimming before length evaluation so whitespace-only entries fail validation.
+ * Reuses shared passwordPolicy.ts rules (12-128 chars, email-substring exclusion).
  */
 export const registerCollegeSchema = z
   .object({
-    // Section 1: Institution Details
+    // Step 1: Institution Details
     legalName: z
       .string()
       .trim()
@@ -123,7 +160,7 @@ export const registerCollegeSchema = z
       .min(1, 'Contact phone is required')
       .max(50, 'Contact phone must not exceed 50 characters'),
 
-    // Section 2: Campus Address & Location
+    // Step 2: Campus Address
     addressLine1: z
       .string()
       .trim()
@@ -156,7 +193,7 @@ export const registerCollegeSchema = z
       .min(1, 'Postal code is required')
       .max(30, 'Postal code must not exceed 30 characters'),
 
-    // Section 3: Primary Administrator Account
+    // Step 3: Administrator Account
     adminFirstName: z
       .string()
       .trim()
@@ -173,21 +210,11 @@ export const registerCollegeSchema = z
       .min(1, 'Administrator email is required')
       .email('A valid administrator email address is required')
       .max(255, 'Administrator email must not exceed 255 characters'),
-    password: z
-      .string()
-      .min(12, 'Password must be between 12 and 128 characters')
-      .max(128, 'Password must be between 12 and 128 characters'),
-    confirmPassword: z
-      .string()
-      .min(1, 'Please confirm your password'),
+    password: createPasswordFieldSchema('Password'),
+    confirmPassword: z.string().min(1, 'Please confirm your password'),
   })
   .refine(
-    (data) => {
-      if (!data.adminEmail || data.adminEmail.trim().length < 3) return true;
-      const normalizedEmail = data.adminEmail.trim().toLowerCase();
-      const normalizedPassword = data.password.toLowerCase();
-      return !normalizedPassword.includes(normalizedEmail);
-    },
+    (data) => !containsNormalizedEmail(data.password, data.adminEmail),
     {
       message: 'Password must not contain your email address',
       path: ['password'],

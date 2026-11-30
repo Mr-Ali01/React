@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -8,43 +8,55 @@ import { useQueryClient } from '@tanstack/react-query';
 import { authService } from '@/services/authService';
 import { queryKeys } from '@/services/queryKeys';
 import { isApiError } from '@/services/api';
+import { useAuthStore } from '@/stores/authStore';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { Card } from '@/components/ui/Card';
-import { Input } from '@/components/ui/Input';
+import { PasswordInput } from '@/components/ui/PasswordInput';
 import { Button } from '@/components/ui/Button';
 import { Alert } from '@/components/ui/Alert';
+import {
+  containsNormalizedEmail,
+  createPasswordFieldSchema,
+} from '@/schemas/passwordPolicy';
 
-const changePasswordSchema = z
-  .object({
-    currentPassword: z.string().min(1, 'Current password is required'),
-    newPassword: z
-      .string()
-      .min(12, 'New password must be at least 12 characters')
-      .max(128, 'New password must not exceed 128 characters')
-      .regex(/[A-Z]/, 'New password must contain at least one uppercase letter')
-      .regex(/[a-z]/, 'New password must contain at least one lowercase letter')
-      .regex(/[0-9]/, 'New password must contain at least one digit')
-      .regex(
-        /[!@#$%^&*()_+\-=[\]{};':"\\|,.<>/?]/,
-        'New password must contain at least one special character'
-      ),
-    confirmPassword: z.string().min(1, 'Please confirm your new password'),
-  })
-  .refine((data) => data.newPassword !== data.currentPassword, {
-    message: 'New password must be different from current password',
-    path: ['newPassword'],
-  })
-  .refine((data) => data.newPassword === data.confirmPassword, {
-    message: 'Passwords do not match',
-    path: ['confirmPassword'],
-  });
+function buildChangePasswordSchema(userEmail?: string | null) {
+  return z
+    .object({
+      currentPassword: z.string().min(1, 'Current password is required'),
+      newPassword: createPasswordFieldSchema('New password'),
+      confirmPassword: z.string().min(1, 'Please confirm your new password'),
+    })
+    .refine((data) => data.newPassword !== data.currentPassword, {
+      message: 'New password must be different from current password',
+      path: ['newPassword'],
+    })
+    .refine(
+      (data) => !containsNormalizedEmail(data.newPassword, userEmail),
+      {
+        message: 'New password must not contain your email address',
+        path: ['newPassword'],
+      }
+    )
+    .refine((data) => data.newPassword === data.confirmPassword, {
+      message: 'Passwords do not match',
+      path: ['confirmPassword'],
+    });
+}
 
-type ChangePasswordFormValues = z.infer<typeof changePasswordSchema>;
+type ChangePasswordFormValues = z.infer<
+  ReturnType<typeof buildChangePasswordSchema>
+>;
 
 export const ChangePasswordPage: React.FC = () => {
   const queryClient = useQueryClient();
+  const { user } = useAuthStore();
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
+
+  const schema = useMemo(
+    () => buildChangePasswordSchema(user?.email),
+    [user?.email]
+  );
 
   const {
     register,
@@ -52,7 +64,7 @@ export const ChangePasswordPage: React.FC = () => {
     reset,
     formState: { errors, isSubmitting },
   } = useForm<ChangePasswordFormValues>({
-    resolver: zodResolver(changePasswordSchema),
+    resolver: zodResolver(schema),
     defaultValues: {
       currentPassword: '',
       newPassword: '',
@@ -62,6 +74,7 @@ export const ChangePasswordPage: React.FC = () => {
   });
 
   const onSubmit = async (values: ChangePasswordFormValues) => {
+    if (isSubmitting) return;
     setErrorMessage(null);
     setSuccessMessage(null);
 
@@ -76,7 +89,6 @@ export const ChangePasswordPage: React.FC = () => {
       );
       reset();
 
-      // Refresh authoritative /auth/me state
       await queryClient.invalidateQueries({
         queryKey: queryKeys.auth.currentUser(),
       });
@@ -123,8 +135,8 @@ export const ChangePasswordPage: React.FC = () => {
             </Alert>
           )}
 
-          <div className="p-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-600 flex items-start gap-2">
-            <ShieldCheck className="h-4 w-4 text-sky-600 flex-shrink-0 mt-0.5" />
+          <div className="p-3 bg-subtle/60 border border-line rounded-lg text-xs text-content-secondary flex items-start gap-2">
+            <ShieldCheck className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
             <p>
               Changing your password immediately revokes all other active
               sessions and securely rotates your current session ID.
@@ -136,9 +148,8 @@ export const ChangePasswordPage: React.FC = () => {
             className="space-y-4"
             noValidate
           >
-            <Input
+            <PasswordInput
               label="Current Password"
-              type="password"
               placeholder="••••••••••••"
               autoComplete="current-password"
               error={errors.currentPassword?.message}
@@ -147,21 +158,19 @@ export const ChangePasswordPage: React.FC = () => {
               {...register('currentPassword')}
             />
 
-            <Input
+            <PasswordInput
               label="New Password"
-              type="password"
               placeholder="Minimum 12 characters"
               autoComplete="new-password"
-              helperText="12-128 characters, upper, lower, digit, and special character"
+              helperText="12 to 128 characters; must not contain your email address or match common breached passwords."
               error={errors.newPassword?.message}
               disabled={isSubmitting}
               required
               {...register('newPassword')}
             />
 
-            <Input
+            <PasswordInput
               label="Confirm New Password"
-              type="password"
               placeholder="Re-enter new password"
               autoComplete="new-password"
               error={errors.confirmPassword?.message}

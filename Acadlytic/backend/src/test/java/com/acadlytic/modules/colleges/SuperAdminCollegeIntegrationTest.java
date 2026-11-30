@@ -964,25 +964,16 @@ class SuperAdminCollegeIntegrationTest extends AbstractMySqlIntegrationTest {
                         .header("X-XSRF-TOKEN", superAdminCookies.xsrfCookie().getValue())
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(req)))
-                .andExpect(status().isOk())
-                .andExpect(jsonPath("$.data.name", is("Updated Legal Name")))
-                .andExpect(jsonPath("$.data.addressLine1", is("New Street 456")))
-                .andExpect(jsonPath("$.data.addressLine2").doesNotExist())
-                .andExpect(jsonPath("$.data.contactPhone").doesNotExist())
-                .andExpect(jsonPath("$.data.contactEmail", is("contact@new.edu")))
-                .andExpect(jsonPath("$.data.establishedYear", is(2021)));
+                .andExpect(status().isForbidden());
 
-        College updated = collegeRepository.findById(c.getId()).orElseThrow();
-        assertThat(updated.getName()).isEqualTo("Updated Legal Name");
-        assertThat(updated.getAddressLine2()).isNull();
-        assertThat(updated.getContactPhone()).isNull();
-        assertThat(updated.getVersion()).isGreaterThan(c.getVersion());
+        College unchanged = collegeRepository.findById(c.getId()).orElseThrow();
+        assertThat(unchanged.getName()).isEqualTo("Initial Name");
+        assertThat(unchanged.getAddressLine1()).isEqualTo("Initial Street");
+        assertThat(unchanged.getContactPhone()).isEqualTo("111-222-3333");
+        assertThat(unchanged.getVersion()).isEqualTo(c.getVersion());
 
-        // Verify COLLEGE_PROFILE_UPDATED Audit Event contains previousName and newName
         List<AuditEvent> audits = auditEventRepository.findByCollegeId(c.getId());
-        assertThat(audits).anyMatch(a -> a.getEventType() == AuditEventType.COLLEGE_PROFILE_UPDATED
-                && a.getMetadataJson().contains("Initial Name")
-                && a.getMetadataJson().contains("Updated Legal Name"));
+        assertThat(audits).noneMatch(a -> a.getEventType() == AuditEventType.COLLEGE_PROFILE_UPDATED);
     }
 
     @Test
@@ -1022,8 +1013,7 @@ class SuperAdminCollegeIntegrationTest extends AbstractMySqlIntegrationTest {
                         .header("X-XSRF-TOKEN", superAdminCookies.xsrfCookie().getValue())
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(identicalReq)))
-                .andExpect(status().isOk())
-                .andExpect(jsonPath("$.data.name", is("Static College")));
+                .andExpect(status().isForbidden());
 
         College reloaded = collegeRepository.findById(c.getId()).orElseThrow();
         assertThat(reloaded.getVersion()).isEqualTo(originalVersion);
@@ -1066,8 +1056,10 @@ class SuperAdminCollegeIntegrationTest extends AbstractMySqlIntegrationTest {
                         .header("X-XSRF-TOKEN", superAdminCookies.xsrfCookie().getValue())
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(req)))
-                .andExpect(status().isBadRequest())
-                .andExpect(jsonPath("$.errorCode", is("FIELD_IMMUTABLE")));
+                .andExpect(status().isForbidden());
+
+        College unchanged = collegeRepository.findById(c.getId()).orElseThrow();
+        assertThat(unchanged.getCode()).isEqualTo("PERMANENT_CODE");
     }
 
     @Test

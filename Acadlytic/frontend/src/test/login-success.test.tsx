@@ -44,7 +44,7 @@ describe('1. Login Success Flow', () => {
     );
 
     const emailInput = screen.getByLabelText(/email address/i);
-    const passwordInput = screen.getByLabelText(/password/i);
+    const passwordInput = screen.getByLabelText(/password/i, { selector: 'input' });
     const submitBtn = screen.getByRole('button', { name: /sign in/i });
 
     await user.type(emailInput, 'owner@acadlytic.com');

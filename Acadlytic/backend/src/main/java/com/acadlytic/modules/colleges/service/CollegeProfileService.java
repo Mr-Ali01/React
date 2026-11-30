@@ -169,7 +169,7 @@ public class CollegeProfileService {
         auditEventService.record(
                 AuditEventType.COLLEGE_PROFILE_UPDATED,
                 actorId,
-                Role.COLLEGE_ADMIN,
+                securityContextService.requireCurrentPrincipal().getRole(),
                 null,
                 college.getId(),
                 AuditOutcome.SUCCESS,

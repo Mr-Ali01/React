@@ -16,6 +16,7 @@ import com.acadlytic.modules.auth.entity.Role;
 import com.acadlytic.modules.auth.entity.User;
 import com.acadlytic.modules.auth.entity.UserStatus;
 import com.acadlytic.modules.auth.mapper.CurrentUserMapper;
+import com.acadlytic.modules.auth.repository.AuthTokenRepository;
 import com.acadlytic.modules.auth.repository.UserRepository;
 import com.acadlytic.modules.colleges.entity.College;
 import com.acadlytic.modules.colleges.entity.CollegeApprovalStatus;
@@ -62,6 +63,8 @@ class AuthServiceUnitTest {
     @Mock
     private AuthTokenService authTokenService;
     @Mock
+    private AuthTokenRepository authTokenRepository;
+    @Mock
     private AuditEventService auditEventService;
     @Mock
     private OutboxEmailService outboxEmailService;
@@ -90,6 +93,7 @@ class AuthServiceUnitTest {
                 new PasswordPolicyValidator(),
                 loginAttemptService,
                 authTokenService,
+                authTokenRepository,
                 auditEventService,
                 outboxEmailService,
                 sessionRevocationService,
@@ -342,8 +346,8 @@ class AuthServiceUnitTest {
     }
 
     @Test
-    void resendVerificationSucceedsForUnverifiedCollegeAdmin() {
-        User admin = buildUser(7L, "admin@college.edu", Role.COLLEGE_ADMIN, 10L, UserStatus.ACTIVE, "OldStrongPass!2026");
+    void resendVerificationSucceedsForUnverifiedCollegeOwner() {
+        User admin = buildUser(7L, "admin@college.edu", Role.COLLEGE_OWNER, 10L, UserStatus.ACTIVE, "OldStrongPass!2026");
         admin.setEmailVerifiedAt(null);
 
         when(securityContextService.requireCurrentUserId()).thenReturn(7L);
@@ -364,7 +368,7 @@ class AuthServiceUnitTest {
         verify(auditEventService).record(
                 eq(AuditEventType.EMAIL_VERIFICATION_RESENT),
                 eq(7L),
-                eq(Role.COLLEGE_ADMIN),
+                eq(Role.COLLEGE_OWNER),
                 eq(7L),
                 eq(10L),
                 any(),
@@ -374,7 +378,7 @@ class AuthServiceUnitTest {
 
     @Test
     void resendVerificationRejectsAlreadyVerifiedAccount() {
-        User admin = buildUser(7L, "admin@college.edu", Role.COLLEGE_ADMIN, 10L, UserStatus.ACTIVE, "OldStrongPass!2026");
+        User admin = buildUser(7L, "admin@college.edu", Role.COLLEGE_OWNER, 10L, UserStatus.ACTIVE, "OldStrongPass!2026");
         admin.setEmailVerifiedAt(Instant.now());
 
         when(securityContextService.requireCurrentUserId()).thenReturn(7L);
@@ -389,7 +393,7 @@ class AuthServiceUnitTest {
     }
 
     @Test
-    void resendVerificationRejectsNonCollegeAdmin() {
+    void resendVerificationRejectsNonCollegeOwner() {
         User superAdmin = buildUser(1L, "owner@acadlytic.com", Role.SUPER_ADMIN, null, UserStatus.ACTIVE, "Pass!2026");
 
         when(securityContextService.requireCurrentUserId()).thenReturn(1L);
@@ -397,14 +401,14 @@ class AuthServiceUnitTest {
 
         assertThatThrownBy(() -> authService.resendVerification(new MockHttpServletRequest()))
                 .isInstanceOf(AppException.class)
-                .hasMessageContaining("Only college administrators can request verification resend.");
+                .hasMessageContaining("Only college owners can request registration verification resend.");
 
         verify(authTokenService, never()).issueToken(any(), any(), any(), any());
     }
 
     @Test
     void resendVerificationRejectsInactiveAccount() {
-        User admin = buildUser(7L, "admin@college.edu", Role.COLLEGE_ADMIN, 10L, UserStatus.INACTIVE, "OldStrongPass!2026");
+        User admin = buildUser(7L, "admin@college.edu", Role.COLLEGE_OWNER, 10L, UserStatus.INACTIVE, "OldStrongPass!2026");
 
         when(securityContextService.requireCurrentUserId()).thenReturn(7L);
         when(userRepository.findById(7L)).thenReturn(Optional.of(admin));

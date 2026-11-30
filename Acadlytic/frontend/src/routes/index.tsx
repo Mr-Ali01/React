@@ -20,11 +20,19 @@ import { ForgotPasswordPage } from '@/pages/auth/ForgotPasswordPage';
 import { ResetPasswordPage } from '@/pages/auth/ResetPasswordPage';
 import { RegisterCollegePage } from '@/pages/auth/RegisterCollegePage';
 import { VerifyEmailPage } from '@/pages/auth/VerifyEmailPage';
+import { VerifyEmailChangePage } from '@/pages/auth/VerifyEmailChangePage';
+import { AcceptInvitationPage } from '@/pages/auth/AcceptInvitationPage';
 import { ChangePasswordPage } from '@/pages/auth/ChangePasswordPage';
 import { SuperAdminDashboardPage } from '@/pages/dashboard/SuperAdminDashboardPage';
 import { CollegeAdminDashboardPage } from '@/pages/dashboard/CollegeAdminDashboardPage';
 import { SuperAdminReviewQueuePage } from '@/pages/admin/SuperAdminReviewQueuePage';
 import { CollegeReviewDetailPage } from '@/pages/admin/CollegeReviewDetailPage';
+import { CollegeDirectoryPage } from '@/pages/admin/CollegeDirectoryPage';
+import { SuperAdminCollegeDetailPage } from '@/pages/admin/SuperAdminCollegeDetailPage';
+import { SuperAdminProfilePage } from '@/pages/admin/SuperAdminProfilePage';
+import { CollegeProfilePage } from '@/pages/college/CollegeProfilePage';
+import { CollegeAccountProfilePage } from '@/pages/college/CollegeAccountProfilePage';
+import { CollegeAdministratorsPage } from '@/pages/college/CollegeAdministratorsPage';
 
 export const router = createBrowserRouter([
   {
@@ -50,7 +58,7 @@ export const router = createBrowserRouter([
         ],
       },
 
-      // Email Verification Routes (Dual-Mounted, accessible to BOTH Guest and Authenticated users)
+      // Email Verification, Email-Change & Invitation Token Routes (accessible to BOTH Guest and Authenticated users)
       // Placed outside PublicOnlyRoute and ProtectedRoute, wrapped in AuthLayout
       {
         element: <AuthLayout />,
@@ -62,6 +70,18 @@ export const router = createBrowserRouter([
           {
             path: 'auth/verify-email',
             element: <VerifyEmailPage />,
+          },
+          {
+            path: 'verify-email-change',
+            element: <VerifyEmailChangePage />,
+          },
+          {
+            path: 'auth/verify-email-change',
+            element: <VerifyEmailChangePage />,
+          },
+          {
+            path: 'auth/accept-invitation',
+            element: <AcceptInvitationPage />,
           },
         ],
       },
@@ -145,7 +165,15 @@ export const router = createBrowserRouter([
                   },
                   {
                     path: 'colleges',
-                    element: <SuperAdminDashboardPage />,
+                    element: <CollegeDirectoryPage />,
+                  },
+                  {
+                    path: 'colleges/:collegeId',
+                    element: <SuperAdminCollegeDetailPage />,
+                  },
+                  {
+                    path: 'profile',
+                    element: <SuperAdminProfilePage />,
                   },
                 ],
               },
@@ -154,12 +182,12 @@ export const router = createBrowserRouter([
         ],
       },
 
-      // Protected College Admin Onboarding Status Route (Must be strictly outside CollegeApprovalGuard)
+      // Protected College Owner Onboarding Status Route (Must be strictly outside CollegeApprovalGuard)
       {
         element: <ProtectedRoute />,
         children: [
           {
-            element: <RoleGuard allowedRoles={['COLLEGE_ADMIN']} />,
+            element: <RoleGuard allowedRoles={['COLLEGE_OWNER']} />,
             children: [
               {
                 element: <AppLayout />,
@@ -175,13 +203,34 @@ export const router = createBrowserRouter([
         ],
       },
 
-      // Protected College Admin Portal Routes
+      // Shared College Personal Account Profile Route
+      {
+        element: <ProtectedRoute />,
+        children: [
+          {
+            element: <RoleGuard allowedRoles={['COLLEGE_OWNER', 'COLLEGE_ADMIN']} />,
+            children: [
+              {
+                element: <AppLayout />,
+                children: [
+                  {
+                    path: 'college/settings/profile',
+                    element: <CollegeAccountProfilePage />,
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+
+      // Protected Shared College Portal Routes
       {
         path: 'college',
         element: <ProtectedRoute />,
         children: [
           {
-            element: <RoleGuard allowedRoles={['COLLEGE_ADMIN']} />,
+            element: <RoleGuard allowedRoles={['COLLEGE_OWNER', 'COLLEGE_ADMIN']} />,
             children: [
               {
                 element: <CollegeApprovalGuard />,
@@ -192,6 +241,29 @@ export const router = createBrowserRouter([
                       {
                         path: 'dashboard',
                         element: <CollegeAdminDashboardPage />,
+                      },
+                      {
+                        path: 'profile',
+                        element: <CollegeProfilePage />,
+                      },
+                    ],
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            element: <RoleGuard allowedRoles={['COLLEGE_OWNER']} />,
+            children: [
+              {
+                element: <CollegeApprovalGuard />,
+                children: [
+                  {
+                    element: <AppLayout />,
+                    children: [
+                      {
+                        path: 'administrators',
+                        element: <CollegeAdministratorsPage />,
                       },
                     ],
                   },

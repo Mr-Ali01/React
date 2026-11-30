@@ -1,20 +1,45 @@
 import React, { useState, useEffect } from 'react';
-import { useForm } from 'react-hook-form';
+import { useForm, FieldErrors } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { Link } from 'react-router-dom';
-import { Building2, MapPin, UserCheck, ArrowRight } from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Building2,
+  ClipboardCheck,
+  Globe,
+  GraduationCap,
+  Hash,
+  Link2,
+  Lock,
+  Mail,
+  MapPin,
+  Phone,
+  Send,
+  User,
+  UserCheck,
+} from 'lucide-react';
 import { Input } from '@/components/ui/Input';
+import { PasswordInput } from '@/components/ui/PasswordInput';
 import { Button } from '@/components/ui/Button';
 import { Alert } from '@/components/ui/Alert';
 import {
   RegisterCollegeFormValues,
+  STEP_1_FIELDS,
+  STEP_2_FIELDS,
+  STEP_3_FIELDS,
+  getStepForField,
   registerCollegeSchema,
 } from '@/schemas/registrationSchema';
 import {
   useCollegeRegistration,
   extractRetryAfter,
 } from '@/hooks/useCollegeRegistration';
-import { RegistrationSectionHeader } from './RegistrationSectionHeader';
+import {
+  RegistrationStepNumber,
+  RegistrationStepper,
+} from './RegistrationStepper';
+import { RegistrationReviewSection } from './RegistrationReviewSection';
 import { PasswordStrengthMeter } from './PasswordStrengthMeter';
 import { CollegeRegistrationResponse } from '@/types';
 import { isApiError } from '@/services/api';
@@ -26,21 +51,23 @@ interface RegistrationFormProps {
 export const RegistrationForm: React.FC<RegistrationFormProps> = ({
   onSuccess,
 }) => {
+  const [currentStep, setCurrentStep] = useState<RegistrationStepNumber>(1);
   const [generalError, setGeneralError] = useState<{
     variant: 'error' | 'warning';
     title?: string;
     message: string;
     action?: React.ReactNode;
   } | null>(null);
-
-  // Rate-limiting countdown state
   const [retryCountdown, setRetryCountdown] = useState<number | null>(null);
 
   const {
     register,
     handleSubmit,
     watch,
+    trigger,
     setError,
+    setFocus,
+    reset,
     formState: { errors, isSubmitting },
   } = useForm<RegisterCollegeFormValues>({
     resolver: zodResolver(registerCollegeSchema),
@@ -67,11 +94,10 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
 
   const registrationMutation = useCollegeRegistration();
 
-  // Watch fields for interactive password policy validation
   const watchedPassword = watch('password');
   const watchedEmail = watch('adminEmail');
+  const allValues = watch();
 
-  // Handle active rate limit countdown timer with cleanup
   useEffect(() => {
     if (retryCountdown === null || retryCountdown <= 0) return;
 
@@ -88,25 +114,98 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
     return () => clearInterval(timer);
   }, [retryCountdown]);
 
+  const navigateAndFocusField = (
+    step: 1 | 2 | 3,
+    field: keyof RegisterCollegeFormValues
+  ) => {
+    setCurrentStep(step);
+    requestAnimationFrame(() => {
+      setFocus(field);
+    });
+  };
+
+  const handleNextStep = async () => {
+    setGeneralError(null);
+
+    if (currentStep === 1) {
+      const valid = await trigger(STEP_1_FIELDS);
+      if (valid) setCurrentStep(2);
+      return;
+    }
+
+    if (currentStep === 2) {
+      const valid = await trigger(STEP_2_FIELDS);
+      if (valid) setCurrentStep(3);
+      return;
+    }
+
+    if (currentStep === 3) {
+      const valid = await trigger(STEP_3_FIELDS);
+      if (valid) setCurrentStep(4);
+    }
+  };
+
+  const handleBackStep = () => {
+    setGeneralError(null);
+    if (currentStep > 1) {
+      setCurrentStep((prev) => (prev - 1) as RegistrationStepNumber);
+    }
+  };
+
+  const handleEditSection = (step: 1 | 2 | 3) => {
+    setGeneralError(null);
+    setCurrentStep(step);
+  };
+
+  const onInvalidSubmit = (formErrors: FieldErrors<RegisterCollegeFormValues>) => {
+    const firstKey = Object.keys(formErrors)[0] as
+      | keyof RegisterCollegeFormValues
+      | undefined;
+    if (firstKey) {
+      const targetStep = getStepForField(firstKey);
+      navigateAndFocusField(targetStep, firstKey);
+    }
+  };
+
   const onSubmit = async (values: RegisterCollegeFormValues) => {
+    if (isSubmitting || registrationMutation.isPending) return;
     setGeneralError(null);
 
     try {
       const response = await registrationMutation.mutateAsync(values);
+      reset();
       onSuccess(response);
     } catch (err: unknown) {
       if (isApiError(err)) {
         const errorCode = err.errorCode;
 
-        // 1. Validation Error mapping to specific fields
-        if (errorCode === 'VALIDATION_ERROR' && typeof err.errors === 'object' && err.errors !== null) {
+        if (
+          errorCode === 'VALIDATION_ERROR' &&
+          typeof err.errors === 'object' &&
+          err.errors !== null
+        ) {
           const fieldMap = err.errors as Record<string, string>;
-          Object.entries(fieldMap).forEach(([field, msg]) => {
-            setError(field as keyof RegisterCollegeFormValues, {
+          const entries = Object.entries(fieldMap);
+          let earliestStep: 1 | 2 | 3 = 3;
+          let focusField: keyof RegisterCollegeFormValues | null = null;
+
+          entries.forEach(([field, msg]) => {
+            const typedField = field as keyof RegisterCollegeFormValues;
+            setError(typedField, {
               type: 'server',
               message: msg,
             });
+            const stepForField = getStepForField(typedField);
+            if (!focusField || stepForField < earliestStep) {
+              earliestStep = stepForField;
+              focusField = typedField;
+            }
           });
+
+          if (focusField) {
+            navigateAndFocusField(earliestStep, focusField);
+          }
+
           setGeneralError({
             variant: 'error',
             title: 'Validation Failed',
@@ -115,12 +214,12 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
           return;
         }
 
-        // 2. Password Policy Violation
         if (errorCode === 'PASSWORD_POLICY_VIOLATION') {
           setError('password', {
             type: 'server',
             message: err.message,
           });
+          navigateAndFocusField(3, 'password');
           setGeneralError({
             variant: 'error',
             title: 'Password Rejected',
@@ -129,12 +228,12 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
           return;
         }
 
-        // 3. Duplicate College Code Conflict
         if (errorCode === 'COLLEGE_CODE_ALREADY_EXISTS') {
           setError('code', {
             type: 'server',
             message: 'This college code is already registered.',
           });
+          navigateAndFocusField(1, 'code');
           setGeneralError({
             variant: 'error',
             title: 'College Code Unavailable',
@@ -144,12 +243,13 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
           return;
         }
 
-        // 4. Duplicate Admin Email Conflict
         if (errorCode === 'EMAIL_ALREADY_EXISTS') {
           setError('adminEmail', {
             type: 'server',
-            message: 'An active account with this email address already exists.',
+            message:
+              'An active account with this email address already exists.',
           });
+          navigateAndFocusField(3, 'adminEmail');
           setGeneralError({
             variant: 'error',
             title: 'Email Already Registered',
@@ -158,7 +258,7 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
             action: (
               <Link
                 to="/auth/login"
-                className="font-semibold underline hover:text-red-950 ml-1"
+                className="font-semibold underline text-primary ml-1"
               >
                 Sign in to your account
               </Link>
@@ -167,13 +267,11 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
           return;
         }
 
-        // 5. Rate Limit Exceeded
         if (errorCode === 'RATE_LIMIT_EXCEEDED' || err.status === 429) {
           const retryAfter = extractRetryAfter(err);
           if (retryAfter !== null && retryAfter > 0) {
             setRetryCountdown(retryAfter);
           } else {
-            // Absent/invalid Retry-After: persistent warning, no invented countdown
             setGeneralError({
               variant: 'warning',
               title: 'Rate Limit Exceeded',
@@ -183,7 +281,7 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
                 <button
                   type="button"
                   onClick={() => setGeneralError(null)}
-                  className="font-semibold underline hover:text-amber-950 ml-2"
+                  className="font-semibold underline ml-2"
                 >
                   Dismiss
                 </button>
@@ -193,7 +291,6 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
           return;
         }
 
-        // 6. CSRF Handshake Failure after retry
         if (errorCode === 'CSRF_TOKEN_INVALID') {
           setGeneralError({
             variant: 'error',
@@ -204,16 +301,16 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
           return;
         }
 
-        // Default API error
         setGeneralError({
           variant: 'error',
           title: 'Registration Error',
-          message: err.message || 'An error occurred while submitting your application.',
+          message:
+            err.message ||
+            'An error occurred while submitting your application.',
         });
         return;
       }
 
-      // Unexpected Network or System Error
       setGeneralError({
         variant: 'error',
         title: 'Connection Error',
@@ -227,8 +324,21 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
   const isPending = isSubmitting || registrationMutation.isPending;
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="space-y-8" noValidate>
-      {/* Rate Limit Active Countdown Alert */}
+    <form
+      onSubmit={handleSubmit(onSubmit, onInvalidSubmit)}
+      className="space-y-6"
+      noValidate
+    >
+      <RegistrationStepper
+        currentStep={currentStep}
+        onSelectStep={(step) => {
+          if (step < currentStep) {
+            setGeneralError(null);
+            setCurrentStep(step);
+          }
+        }}
+      />
+
       {isRateLimited && (
         <Alert variant="warning" title="Rate Limit Exceeded">
           Too many registration requests from this IP address. Please wait{' '}
@@ -236,278 +346,439 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
         </Alert>
       )}
 
-      {/* General Alert Banner */}
       {generalError && (
         <Alert variant={generalError.variant} title={generalError.title}>
-          <span>{generalError.message}</span>
-          {generalError.action}
+          <div className="flex flex-wrap items-center gap-1">
+            <span>{generalError.message}</span>
+            {generalError.action}
+          </div>
         </Alert>
       )}
 
-      {/* =========================================================================
-          SECTION 1: INSTITUTION DETAILS (5 Controls)
-          ========================================================================= */}
-      <section className="space-y-4">
-        <RegistrationSectionHeader
-          stepNumber={1}
-          icon={<Building2 className="h-4 w-4" />}
-          title="Institution Details"
-          description="Legal identification, university affiliation, and institutional web presence."
-        />
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div className="sm:col-span-2">
-            <Input
-              label="College Legal Name"
-              placeholder="e.g. Horizon Institute of Science & Technology"
-              error={errors.legalName?.message}
-              disabled={isPending || isRateLimited}
-              required
-              autoComplete="organization"
-              {...register('legalName')}
-            />
+      {/* Step 1: Institution Details */}
+      {currentStep === 1 && (
+        <div className="rounded-xl border border-line bg-surface p-4 sm:p-5 space-y-4">
+          <div className="flex items-start gap-3 pb-2 border-b border-line/60">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-nav-active text-nav-active-text">
+              <Building2 className="h-4 w-4" aria-hidden="true" />
+            </div>
+            <div>
+              <h3 className="text-base font-semibold text-content-primary">
+                Institution Details
+              </h3>
+              <p className="text-xs text-content-secondary">
+                Provide the basic information about your college or institution.
+              </p>
+            </div>
           </div>
 
-          <div>
+          <Input
+            label="College Legal Name"
+            placeholder="e.g. Horizon Institute of Science & Technology"
+            leadingIcon={<Building2 className="h-4 w-4" />}
+            error={errors.legalName?.message}
+            disabled={isPending}
+            required
+            {...register('legalName')}
+          />
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Input
               label="College Code"
               placeholder="e.g. HORIZON-TECH"
+              leadingIcon={<Hash className="h-4 w-4" />}
               helperText="Letters, numbers, underscores, and hyphens (normalized to uppercase)."
               error={errors.code?.message}
-              disabled={isPending || isRateLimited}
+              disabled={isPending}
               required
               {...register('code')}
             />
-          </div>
-
-          <div>
             <Input
               label="Contact Phone"
               type="tel"
               placeholder="+1-555-0199"
+              leadingIcon={<Phone className="h-4 w-4" />}
               error={errors.contactPhone?.message}
-              disabled={isPending || isRateLimited}
+              disabled={isPending}
               required
-              autoComplete="tel"
               {...register('contactPhone')}
             />
           </div>
 
-          <div className="sm:col-span-2">
-            <Input
-              label="Affiliated University Name"
-              placeholder="e.g. State Technological University"
-              error={errors.affiliatedUniversityName?.message}
-              disabled={isPending || isRateLimited}
-              required
-              {...register('affiliatedUniversityName')}
-            />
-          </div>
+          <Input
+            label="Affiliated University Name"
+            placeholder="e.g. State Technological University"
+            leadingIcon={<GraduationCap className="h-4 w-4" />}
+            error={errors.affiliatedUniversityName?.message}
+            disabled={isPending}
+            required
+            {...register('affiliatedUniversityName')}
+          />
 
-          <div className="sm:col-span-2">
-            <Input
-              label="Official Website URL"
-              type="url"
-              placeholder="https://www.horizon.edu (Optional)"
-              error={errors.websiteUrl?.message}
-              disabled={isPending || isRateLimited}
-              autoComplete="url"
-              {...register('websiteUrl')}
-            />
+          <Input
+            label="Official Website URL"
+            type="url"
+            placeholder="https://www.horizon.edu (Optional)"
+            leadingIcon={<Link2 className="h-4 w-4" />}
+            error={errors.websiteUrl?.message}
+            disabled={isPending}
+            {...register('websiteUrl')}
+          />
+
+          <div className="pt-3 flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-3 border-t border-line/60">
+            <Link
+              to="/auth/login"
+              className="inline-flex items-center justify-center gap-1.5 text-xs font-medium text-primary hover:underline"
+            >
+              <ArrowLeft className="h-3.5 w-3.5" />
+              Already registered? Sign in
+            </Link>
+            <Button
+              type="button"
+              onClick={handleNextStep}
+              disabled={isPending}
+              className="gap-2 w-full sm:w-auto"
+            >
+              Continue to Address
+              <ArrowRight className="h-4 w-4" />
+            </Button>
           </div>
         </div>
-      </section>
+      )}
 
-      {/* =========================================================================
-          SECTION 2: CAMPUS ADDRESS & LOCATION (6 Controls)
-          ========================================================================= */}
-      <section className="space-y-4">
-        <RegistrationSectionHeader
-          stepNumber={2}
-          icon={<MapPin className="h-4 w-4" />}
-          title="Campus Address & Location"
-          description="Physical campus address for accreditation and jurisdiction verification."
-        />
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div className="sm:col-span-2">
-            <Input
-              label="Address Line 1"
-              placeholder="Street Address, Campus Building"
-              error={errors.addressLine1?.message}
-              disabled={isPending || isRateLimited}
-              required
-              autoComplete="address-line1"
-              {...register('addressLine1')}
-            />
+      {/* Step 2: Campus Address */}
+      {currentStep === 2 && (
+        <div className="rounded-xl border border-line bg-surface p-4 sm:p-5 space-y-4">
+          <div className="flex items-start gap-3 pb-2 border-b border-line/60">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-nav-active text-nav-active-text">
+              <MapPin className="h-4 w-4" aria-hidden="true" />
+            </div>
+            <div>
+              <h3 className="text-base font-semibold text-content-primary">
+                Campus Address
+              </h3>
+              <p className="text-xs text-content-secondary">
+                Provide the physical address and location of your college campus.
+              </p>
+            </div>
           </div>
 
-          <div className="sm:col-span-2">
-            <Input
-              label="Address Line 2"
-              placeholder="Suite, Wing, Landmark (Optional)"
-              error={errors.addressLine2?.message}
-              disabled={isPending || isRateLimited}
-              autoComplete="address-line2"
-              {...register('addressLine2')}
-            />
-          </div>
+          <Input
+            label="Address Line 1"
+            placeholder="e.g. Street Address, Campus Building"
+            leadingIcon={<MapPin className="h-4 w-4" />}
+            error={errors.addressLine1?.message}
+            disabled={isPending}
+            required
+            {...register('addressLine1')}
+          />
 
-          <div>
+          <Input
+            label="Address Line 2"
+            placeholder="e.g. Suite, Wing, Landmark (Optional)"
+            leadingIcon={<MapPin className="h-4 w-4" />}
+            error={errors.addressLine2?.message}
+            disabled={isPending}
+            {...register('addressLine2')}
+          />
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Input
               label="City"
-              placeholder="City"
+              placeholder="e.g. Bengaluru"
               error={errors.city?.message}
-              disabled={isPending || isRateLimited}
+              disabled={isPending}
               required
-              autoComplete="address-level2"
               {...register('city')}
             />
-          </div>
-
-          <div>
             <Input
               label="State / Province"
-              placeholder="State"
+              placeholder="e.g. Karnataka"
               error={errors.state?.message}
-              disabled={isPending || isRateLimited}
+              disabled={isPending}
               required
-              autoComplete="address-level1"
               {...register('state')}
             />
           </div>
 
-          <div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Input
               label="Country"
-              placeholder="Country"
+              placeholder="e.g. India"
+              leadingIcon={<Globe className="h-4 w-4" />}
               error={errors.country?.message}
-              disabled={isPending || isRateLimited}
+              disabled={isPending}
               required
-              autoComplete="country-name"
               {...register('country')}
             />
-          </div>
-
-          <div>
             <Input
               label="Postal / PIN Code"
-              placeholder="Postal Code"
+              placeholder="e.g. 560001"
               error={errors.postalCode?.message}
-              disabled={isPending || isRateLimited}
+              disabled={isPending}
               required
-              autoComplete="postal-code"
               {...register('postalCode')}
             />
           </div>
+
+          <div className="pt-3 flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-3 border-t border-line/60">
+            <Button
+              type="button"
+              variant="outline"
+              onClick={handleBackStep}
+              disabled={isPending}
+              className="gap-2 w-full sm:w-auto"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              Back to Institution Details
+            </Button>
+            <Button
+              type="button"
+              onClick={handleNextStep}
+              disabled={isPending}
+              className="gap-2 w-full sm:w-auto"
+            >
+              Continue to College Owner Account
+              <ArrowRight className="h-4 w-4" />
+            </Button>
+          </div>
         </div>
-      </section>
+      )}
 
-      {/* =========================================================================
-          SECTION 3: PRIMARY ADMINISTRATOR ACCOUNT (5 Controls)
-          ========================================================================= */}
-      <section className="space-y-4">
-        <RegistrationSectionHeader
-          stepNumber={3}
-          icon={<UserCheck className="h-4 w-4" />}
-          title="Primary Administrator Account"
-          description="Institutional administrator credentials. Used to log in after email verification."
-        />
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <Input
-              label="Administrator First Name"
-              placeholder="First Name"
-              error={errors.adminFirstName?.message}
-              disabled={isPending || isRateLimited}
-              required
-              autoComplete="given-name"
-              {...register('adminFirstName')}
-            />
+      {/* Step 3: Administrator Account */}
+      {currentStep === 3 && (
+        <div className="rounded-xl border border-line bg-surface p-4 sm:p-5 space-y-4">
+          <div className="flex items-start gap-3 pb-2 border-b border-line/60">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-nav-active text-nav-active-text">
+              <UserCheck className="h-4 w-4" aria-hidden="true" />
+            </div>
+            <div>
+              <h3 className="text-base font-semibold text-content-primary">
+                College Owner Account
+              </h3>
+              <p className="text-xs text-content-secondary">
+                Create the primary administrator account for your institution.
+              </p>
+            </div>
           </div>
 
-          <div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <Input
+              label="Administrator First Name"
+              placeholder="e.g. John"
+              leadingIcon={<User className="h-4 w-4" />}
+              autoComplete="given-name"
+              error={errors.adminFirstName?.message}
+              disabled={isPending}
+              required
+              {...register('adminFirstName')}
+            />
             <Input
               label="Administrator Last Name"
-              placeholder="Last Name"
-              error={errors.adminLastName?.message}
-              disabled={isPending || isRateLimited}
-              required
+              placeholder="e.g. Doe"
+              leadingIcon={<User className="h-4 w-4" />}
               autoComplete="family-name"
+              error={errors.adminLastName?.message}
+              disabled={isPending}
+              required
               {...register('adminLastName')}
             />
           </div>
 
-          <div className="sm:col-span-2">
-            <Input
-              label="Administrator Official Email"
-              type="email"
-              placeholder="admin@horizon.edu"
-              helperText="This email will be used for account verification and platform sign in."
-              error={errors.adminEmail?.message}
-              disabled={isPending || isRateLimited}
-              required
-              autoComplete="email"
-              {...register('adminEmail')}
-            />
-          </div>
+          <Input
+            label="Administrator Official Email"
+            type="email"
+            placeholder="e.g. admin@college.edu"
+            leadingIcon={<Mail className="h-4 w-4" />}
+            autoComplete="email"
+            helperText="This will be your login email for Acadlytic."
+            error={errors.adminEmail?.message}
+            disabled={isPending}
+            required
+            {...register('adminEmail')}
+          />
 
-          <div>
-            <Input
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <PasswordInput
               label="Password"
-              type="password"
-              placeholder="••••••••••••"
-              error={errors.password?.message}
-              disabled={isPending || isRateLimited}
-              required
+              placeholder="Minimum 12 characters"
+              leadingIcon={<Lock className="h-4 w-4" />}
               autoComplete="new-password"
+              error={errors.password?.message}
+              disabled={isPending}
+              required
               {...register('password')}
             />
-          </div>
-
-          <div>
-            <Input
+            <PasswordInput
               label="Confirm Password"
-              type="password"
-              placeholder="••••••••••••"
-              error={errors.confirmPassword?.message}
-              disabled={isPending || isRateLimited}
-              required
+              placeholder="Re-enter the password"
+              leadingIcon={<Lock className="h-4 w-4" />}
               autoComplete="new-password"
+              error={errors.confirmPassword?.message}
+              disabled={isPending}
+              required
               {...register('confirmPassword')}
             />
           </div>
 
-          <div className="sm:col-span-2">
-            <PasswordStrengthMeter
-              password={watchedPassword}
-              adminEmail={watchedEmail}
-            />
+          <PasswordStrengthMeter
+            password={watchedPassword}
+            adminEmail={watchedEmail}
+          />
+
+          <div className="pt-3 flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-3 border-t border-line/60">
+            <Button
+              type="button"
+              variant="outline"
+              onClick={handleBackStep}
+              disabled={isPending}
+              className="gap-2 w-full sm:w-auto"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              Back to Campus Address
+            </Button>
+            <Button
+              type="button"
+              onClick={handleNextStep}
+              disabled={isPending}
+              className="gap-2 w-full sm:w-auto"
+            >
+              Continue to Review &amp; Submit
+              <ArrowRight className="h-4 w-4" />
+            </Button>
           </div>
         </div>
-      </section>
+      )}
 
-      {/* Form Submit & Navigation */}
-      <div className="pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <Link
-          to="/auth/login"
-          className="text-xs font-medium text-slate-500 hover:text-slate-800 transition-colors order-2 sm:order-1"
-        >
-          Already registered? Sign in here
-        </Link>
+      {/* Step 4: Review & Submit */}
+      {currentStep === 4 && (
+        <div className="rounded-xl border border-line bg-surface p-4 sm:p-5 space-y-4">
+          <div className="flex items-start gap-3 pb-2 border-b border-line/60">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-nav-active text-nav-active-text">
+              <ClipboardCheck className="h-4 w-4" aria-hidden="true" />
+            </div>
+            <div>
+              <h3 className="text-base font-semibold text-content-primary">
+                Review &amp; Submit
+              </h3>
+              <p className="text-xs text-content-secondary">
+                Please verify all details below. You can edit any section before
+                submitting.
+              </p>
+            </div>
+          </div>
 
-        <Button
-          type="submit"
-          variant="primary"
-          isLoading={isPending}
-          disabled={isPending || isRateLimited}
-          className="w-full sm:w-auto px-6 py-2.5 gap-2 order-1 sm:order-2"
-        >
-          Submit Registration Application
-          <ArrowRight className="h-4 w-4" />
-        </Button>
-      </div>
+          <div className="space-y-3">
+            <RegistrationReviewSection
+              title="Institution Details"
+              icon={Building2}
+              onEdit={() => handleEditSection(1)}
+              items={[
+                {
+                  label: 'College Legal Name',
+                  value: allValues.legalName.trim() || 'Not provided',
+                },
+                {
+                  label: 'College Code',
+                  value: allValues.code.trim().toUpperCase() || 'Not provided',
+                  isMono: true,
+                },
+                {
+                  label: 'Contact Phone',
+                  value: allValues.contactPhone.trim() || 'Not provided',
+                },
+                {
+                  label: 'Affiliated University',
+                  value:
+                    allValues.affiliatedUniversityName.trim() || 'Not provided',
+                },
+                {
+                  label: 'Official Website',
+                  value: allValues.websiteUrl?.trim() || 'Not provided',
+                },
+              ]}
+            />
+
+            <RegistrationReviewSection
+              title="Campus Address"
+              icon={MapPin}
+              onEdit={() => handleEditSection(2)}
+              items={[
+                {
+                  label: 'Address Line 1',
+                  value: allValues.addressLine1.trim() || 'Not provided',
+                },
+                {
+                  label: 'Address Line 2',
+                  value: allValues.addressLine2?.trim() || 'Not provided',
+                },
+                {
+                  label: 'City',
+                  value: allValues.city.trim() || 'Not provided',
+                },
+                {
+                  label: 'State / Province',
+                  value: allValues.state.trim() || 'Not provided',
+                },
+                {
+                  label: 'Country',
+                  value: allValues.country.trim() || 'Not provided',
+                },
+                {
+                  label: 'Postal / PIN Code',
+                  value: allValues.postalCode.trim() || 'Not provided',
+                  isMono: true,
+                },
+              ]}
+            />
+
+            <RegistrationReviewSection
+              title="College Owner Account"
+              icon={UserCheck}
+              onEdit={() => handleEditSection(3)}
+              items={[
+                {
+                  label: 'Administrator Name',
+                  value:
+                    `${allValues.adminFirstName.trim()} ${allValues.adminLastName.trim()}`.trim() ||
+                    'Not provided',
+                },
+                {
+                  label: 'Official Email',
+                  value:
+                    allValues.adminEmail.trim().toLowerCase() || 'Not provided',
+                },
+                {
+                  label: 'Password',
+                  value: 'Password configured',
+                },
+              ]}
+            />
+          </div>
+
+          <div className="pt-3 flex flex-col-reverse sm:flex-row sm:items-center sm:justify-between gap-3 border-t border-line/60">
+            <Button
+              type="button"
+              variant="outline"
+              onClick={handleBackStep}
+              disabled={isPending}
+              className="gap-2 w-full sm:w-auto"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              Back to College Owner Account
+            </Button>
+            <Button
+              type="submit"
+              disabled={isPending || isRateLimited}
+              isLoading={isPending}
+              className="gap-2 w-full sm:w-auto"
+            >
+              <Send className="h-4 w-4" />
+              Submit Registration
+            </Button>
+          </div>
+        </div>
+      )}
     </form>
   );
 };

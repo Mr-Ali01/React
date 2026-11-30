@@ -1,4 +1,4 @@
-import type { ReviewQueueParams } from '@/types';
+import type { CollegeListParams, ReviewQueueParams } from '@/types';
 
 /**
  * Centralized TanStack Query Keys Factory.
@@ -8,6 +8,8 @@ export const queryKeys = {
   auth: {
     all: ['auth'] as const,
     currentUser: () => [...queryKeys.auth.all, 'currentUser'] as const,
+    superAdminProfile: () => [...queryKeys.auth.all, 'superAdminProfile'] as const,
+    collegeAccountProfile: () => [...queryKeys.auth.all, 'collegeAccountProfile'] as const,
     verifyEmail: () => [...queryKeys.auth.all, 'verifyEmail'] as const,
     resendVerification: () =>
       [...queryKeys.auth.all, 'resendVerification'] as const,
@@ -18,7 +20,12 @@ export const queryKeys = {
   },
   colleges: {
     all: ['colleges'] as const,
+    listRoot: () => [...queryKeys.colleges.all, 'list'] as const,
+    list: (params?: CollegeListParams) =>
+      [...queryKeys.colleges.listRoot(), params] as const,
     detail: (id: number) => [...queryKeys.colleges.all, id] as const,
+    ownProfile: () => [...queryKeys.colleges.all, 'ownProfile'] as const,
+    dashboardSummary: () => [...queryKeys.colleges.all, 'dashboardSummary'] as const,
     registration: () => [...queryKeys.colleges.all, 'registration'] as const,
   },
   onboarding: {

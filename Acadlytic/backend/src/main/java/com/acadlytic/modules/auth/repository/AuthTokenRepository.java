@@ -16,6 +16,8 @@ public interface AuthTokenRepository extends JpaRepository<AuthToken, Long> {
 
     Optional<AuthToken> findByTokenHashAndTokenType(String tokenHash, AuthTokenType tokenType);
 
+    Optional<AuthToken> findTopByUserIdAndTokenTypeOrderByCreatedAtDesc(Long userId, AuthTokenType tokenType);
+
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("SELECT t FROM AuthToken t WHERE t.tokenHash = :tokenHash AND t.tokenType = :tokenType")
     Optional<AuthToken> findByTokenHashAndTokenTypeForUpdate(

@@ -22,7 +22,7 @@ import org.springframework.web.bind.annotation.RestController;
  */
 @RestController
 @RequestMapping("/api/v1/college/profile")
-@PreAuthorize("hasRole('COLLEGE_ADMIN')")
+@PreAuthorize("hasAnyRole('COLLEGE_OWNER', 'COLLEGE_ADMIN')")
 @Tag(name = "College Profile", description = "Self-service operational profile inspection and modification for College Admins")
 public class CollegeProfileController {
 

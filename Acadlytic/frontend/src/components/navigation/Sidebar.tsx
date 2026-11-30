@@ -1,160 +1,198 @@
-import React from 'react';
-import { NavLink } from 'react-router-dom';
-import {
-  LayoutDashboard,
-  Shield,
-  Building2,
-  Activity,
-  FileText,
-  Clock,
-  ClipboardCheck,
-  ChevronLeft,
-} from 'lucide-react';
+import React, { useState } from 'react';
+import { NavLink, useLocation } from 'react-router-dom';
+import { ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
 import { clsx } from 'clsx';
 import { useAuthStore } from '@/stores/authStore';
 import { useAppStore } from '@/stores/appStore';
+import { getNavigationGroupsForUser, NavItem } from '@/config/navigation';
 
 export const Sidebar: React.FC = () => {
   const { user, isAuthenticated } = useAuthStore();
-  const { sidebarOpen, setSidebarOpen } = useAppStore();
+  const { sidebarOpen, setSidebarOpen, sidebarCollapsed } = useAppStore();
+  const location = useLocation();
+  const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>({
+    'sa-settings': true,
+    'ca-settings': true,
+    'ca-restricted-settings': true,
+  });
 
   if (!isAuthenticated || !user) {
     return null;
   }
 
-  const isSuperAdmin = user.role === 'SUPER_ADMIN';
-  const isCollegeAdmin = user.role === 'COLLEGE_ADMIN';
+  const navGroups = getNavigationGroupsForUser(user);
 
-  const navLinkClass = ({ isActive }: { isActive: boolean }) =>
-    clsx(
-      'flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors',
-      isActive
-        ? 'bg-sky-600 text-white shadow-sm'
-        : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+  const toggleGroup = (id: string) => {
+    setExpandedGroups((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
+  const renderItem = (item: NavItem) => {
+    const Icon = item.icon;
+    const hasChildren = Boolean(item.children && item.children.length > 0);
+    const isExpanded = Boolean(expandedGroups[item.id]);
+
+    if (hasChildren) {
+      return (
+        <div key={item.id} className="space-y-1">
+          <button
+            type="button"
+            onClick={() => toggleGroup(item.id)}
+            title={sidebarCollapsed ? item.label : undefined}
+            aria-expanded={isExpanded}
+            className={clsx(
+              'flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary',
+              item.available
+                ? 'text-content-secondary hover:bg-subtle hover:text-content-primary'
+                : 'cursor-not-allowed text-content-secondary/60'
+            )}
+          >
+            <span className="flex items-center gap-3 min-w-0">
+              <Icon className="h-4 w-4 shrink-0" />
+              {!sidebarCollapsed && (
+                <span className="truncate">{item.label}</span>
+              )}
+            </span>
+            {!sidebarCollapsed &&
+              (isExpanded ? (
+                <ChevronDown className="h-4 w-4 shrink-0" />
+              ) : (
+                <ChevronRight className="h-4 w-4 shrink-0" />
+              ))}
+          </button>
+
+          {!sidebarCollapsed && isExpanded && (
+            <div className="ml-6 space-y-1 border-l border-line pl-3">
+              {item.children!.map((child) =>
+                child.available ? (
+                  <NavLink
+                    key={child.id}
+                    to={child.to}
+                    onClick={() => setSidebarOpen(false)}
+                    className={({ isActive }) =>
+                      clsx(
+                        'block rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors',
+                        isActive
+                          ? 'bg-nav-active text-nav-active-text font-semibold'
+                          : 'text-content-secondary hover:bg-subtle hover:text-content-primary'
+                      )
+                    }
+                  >
+                    {child.label}
+                  </NavLink>
+                ) : (
+                  <span
+                    key={child.id}
+                    aria-disabled="true"
+                    className="flex items-center justify-between rounded-lg px-2.5 py-1.5 text-xs text-content-secondary/60 cursor-not-allowed"
+                  >
+                    <span>{child.label}</span>
+                    <span className="text-[10px] uppercase tracking-wide opacity-75">
+                      Soon
+                    </span>
+                  </span>
+                )
+              )}
+            </div>
+          )}
+        </div>
+      );
+    }
+
+    if (!item.available || !item.to) {
+      return (
+        <span
+          key={item.id}
+          aria-disabled="true"
+          title={sidebarCollapsed ? `${item.label} (Coming Soon)` : item.label}
+          className={clsx(
+            'flex items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-[13px] font-medium text-content-secondary/60 cursor-not-allowed',
+            sidebarCollapsed && 'justify-center px-2'
+          )}
+        >
+          <span className="flex items-center gap-2.5 min-w-0">
+            <Icon className="h-4 w-4 shrink-0" />
+            {!sidebarCollapsed && (
+              <span className="truncate">{item.label}</span>
+            )}
+          </span>
+          {!sidebarCollapsed && (
+            <span className="shrink-0 rounded bg-subtle px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide opacity-80">
+              Soon
+            </span>
+          )}
+        </span>
+      );
+    }
+
+    return (
+      <NavLink
+        key={item.id}
+        to={item.to}
+        end={item.end}
+        onClick={() => setSidebarOpen(false)}
+        title={sidebarCollapsed ? item.label : undefined}
+        className={({ isActive }) => {
+          const active = item.isActivePath
+            ? item.isActivePath(location.pathname)
+            : isActive;
+          return clsx(
+            'flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[13px] font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary',
+            sidebarCollapsed && 'justify-center px-2',
+            active
+              ? 'bg-nav-active text-nav-active-text font-semibold'
+              : 'text-content-secondary hover:bg-subtle hover:text-content-primary'
+          );
+        }}
+      >
+        <Icon className="h-4 w-4 shrink-0" />
+        {!sidebarCollapsed && <span className="truncate">{item.label}</span>}
+      </NavLink>
     );
+  };
 
   return (
     <>
-      {/* Mobile Backdrop */}
       {sidebarOpen && (
         <div
-          className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-30 md:hidden"
+          className="fixed inset-0 z-40 bg-slate-900/50 backdrop-blur-sm md:hidden"
           onClick={() => setSidebarOpen(false)}
         />
       )}
 
-      {/* Sidebar Panel */}
       <aside
+        aria-label="Primary Sidebar"
         className={clsx(
-          'fixed inset-y-0 left-0 z-30 w-64 bg-white border-r border-slate-200 transform transition-transform duration-200 ease-in-out md:translate-x-0 md:static md:inset-auto',
-          sidebarOpen ? 'translate-x-0' : '-translate-x-full'
+          'fixed inset-y-0 left-0 z-50 flex h-full shrink-0 flex-col border-r border-line bg-surface transition-all duration-200 ease-in-out md:static md:inset-auto md:z-auto md:translate-x-0',
+          sidebarOpen ? 'translate-x-0' : '-translate-x-full',
+          sidebarCollapsed ? 'md:w-[72px]' : 'w-[248px]'
         )}
       >
-        <div className="flex flex-col h-full justify-between p-4">
-          <div className="space-y-6">
-            {/* User Profile summary */}
-            <div className="p-3 bg-slate-50 rounded-xl border border-slate-100 flex items-center justify-between">
-              <div className="truncate">
-                <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
-                  Signed in as
-                </p>
-                <p className="text-sm font-medium text-slate-900 truncate">
-                  {user.email}
-                </p>
-                <div className="mt-1 flex items-center gap-1.5">
-                  <span className="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-sky-100 text-sky-800">
-                    {user.role}
-                  </span>
-                  {user.collegeApprovalStatus && (
-                    <span
-                      className={clsx(
-                        'inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold',
-                        user.collegeApprovalStatus === 'APPROVED'
-                          ? 'bg-emerald-100 text-emerald-800'
-                          : 'bg-amber-100 text-amber-800'
-                      )}
-                    >
-                      {user.collegeApprovalStatus}
-                    </span>
-                  )}
-                </div>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => setSidebarOpen(false)}
-                className="p-1 rounded-md text-slate-400 hover:text-slate-600 md:hidden"
-                aria-label="Close sidebar"
-              >
-                <ChevronLeft className="h-5 w-5" />
-              </button>
-            </div>
-
-            {/* Navigation Menus */}
-            <nav className="space-y-1">
-              <p className="px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">
-                Navigation
-              </p>
-
-              <NavLink to="/" end className={navLinkClass}>
-                <LayoutDashboard className="h-4 w-4" />
-                Home Overview
-              </NavLink>
-
-              {isSuperAdmin && (
-                <>
-                  <NavLink to="/admin/dashboard" className={navLinkClass}>
-                    <Shield className="h-4 w-4 text-sky-500" />
-                    Super Admin Portal
-                  </NavLink>
-                  <NavLink to="/admin/colleges/reviews" className={navLinkClass}>
-                    <ClipboardCheck className="h-4 w-4 text-amber-500" />
-                    Approval Queue
-                  </NavLink>
-                  <NavLink to="/admin/colleges" className={navLinkClass}>
-                    <Building2 className="h-4 w-4 text-indigo-500" />
-                    College Directory
-                  </NavLink>
-                </>
-              )}
-
-              {isCollegeAdmin && (
-                <>
-                  <NavLink to="/college/dashboard" className={navLinkClass}>
-                    <Building2 className="h-4 w-4 text-indigo-500" />
-                    College Dashboard
-                  </NavLink>
-                  {user.collegeApprovalStatus !== 'APPROVED' && (
-                    <NavLink to="/onboarding-status" className={navLinkClass}>
-                      <Clock className="h-4 w-4 text-amber-500" />
-                      Approval Status
-                    </NavLink>
-                  )}
-                </>
-              )}
-
-              <NavLink to="/health" className={navLinkClass}>
-                <Activity className="h-4 w-4 text-emerald-500" />
-                System Health Check
-              </NavLink>
-            </nav>
-
-            {/* Post-MVP Architecture Notice */}
-            <div className="p-3 bg-slate-50 border border-slate-200/60 rounded-xl text-xs space-y-1 text-slate-500">
-              <div className="flex items-center gap-1.5 font-semibold text-slate-700">
-                <FileText className="h-3.5 w-3.5 text-sky-600" />
-                <span>MVP Boundaries</span>
-              </div>
-              <p className="text-[11px] leading-relaxed">
-                Staff & Student portals are designated as Post-MVP extensions.
-              </p>
-            </div>
-          </div>
-
-          <div className="text-[11px] text-slate-400 text-center py-2 border-t border-slate-100">
-            Acadlytic Foundation v1.0
-          </div>
+        <div className="flex h-16 items-center justify-between border-b border-line px-4 md:hidden">
+          <span className="text-sm font-semibold text-content-primary">
+            Navigation
+          </span>
+          <button
+            type="button"
+            onClick={() => setSidebarOpen(false)}
+            className="rounded-md p-1 text-content-secondary hover:text-content-primary"
+            aria-label="Close sidebar"
+          >
+            <ChevronLeft className="h-5 w-5" />
+          </button>
         </div>
+
+        <nav className="flex-1 overflow-y-auto p-3 space-y-5">
+          {navGroups.map((group) => (
+            <div key={group.id} className="space-y-1">
+              {!sidebarCollapsed && (
+                <p className="px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-content-secondary">
+                  {group.label}
+                </p>
+              )}
+              {group.items.map(renderItem)}
+            </div>
+          ))}
+        </nav>
       </aside>
     </>
   );

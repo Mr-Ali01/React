@@ -28,10 +28,15 @@ export const CollegeApprovalGuard: React.FC = () => {
   const isUnlocked = user.managementUnlocked === true;
 
   if (
-    user.role === 'COLLEGE_ADMIN' &&
+    (user.role === 'COLLEGE_OWNER' || user.role === 'COLLEGE_ADMIN') &&
     (!isApproved || !isActive || !isUnlocked)
   ) {
-    return <Navigate to="/onboarding-status" replace />;
+    return (
+      <Navigate
+        to={user.role === 'COLLEGE_OWNER' ? '/onboarding-status' : '/unauthorized'}
+        replace
+      />
+    );
   }
 
   return <Outlet />;

@@ -1,0 +1,314 @@
+import type { ComponentType } from 'react';
+import {
+  Activity,
+  Award,
+  BarChart3,
+  BookOpen,
+  Building2,
+  ClipboardCheck,
+  Clock,
+  FileSpreadsheet,
+  FileText,
+  GraduationCap,
+  LayoutDashboard,
+  Layers,
+  ListChecks,
+  Settings,
+  ShieldCheck,
+  User as UserIcon,
+  Users,
+} from 'lucide-react';
+import type { CurrentUser } from '@/types';
+
+export interface NavChildItem {
+  id: string;
+  label: string;
+  to: string;
+  available: boolean;
+}
+
+export interface NavItem {
+  id: string;
+  label: string;
+  to?: string;
+  end?: boolean;
+  icon: ComponentType<{ className?: string }>;
+  available: boolean;
+  children?: NavChildItem[];
+  isActivePath?: (pathname: string) => boolean;
+}
+
+export interface NavGroup {
+  id: string;
+  label: string;
+  items: NavItem[];
+}
+
+export const SUPER_ADMIN_NAV_GROUPS: NavGroup[] = [
+  {
+    id: 'overview',
+    label: 'Overview',
+    items: [
+      {
+        id: 'sa-dashboard',
+        label: 'Dashboard',
+        to: '/admin/dashboard',
+        end: true,
+        icon: LayoutDashboard,
+        available: true,
+      },
+    ],
+  },
+  {
+    id: 'college-management',
+    label: 'College Management',
+    items: [
+      {
+        id: 'sa-approval-queue',
+        label: 'Approval Queue',
+        to: '/admin/colleges/reviews',
+        icon: ClipboardCheck,
+        available: true,
+        isActivePath: (pathname) =>
+          pathname.startsWith('/admin/colleges/reviews') ||
+          pathname.startsWith('/admin/reviews'),
+      },
+      {
+        id: 'sa-college-directory',
+        label: 'College Directory',
+        to: '/admin/colleges',
+        icon: Building2,
+        available: true,
+        isActivePath: (pathname) =>
+          pathname === '/admin/colleges' ||
+          (pathname.startsWith('/admin/colleges/') &&
+            !pathname.startsWith('/admin/colleges/reviews')),
+      },
+    ],
+  },
+  {
+    id: 'academic-management',
+    label: 'Academic Management',
+    items: [
+      {
+        id: 'sa-universities',
+        label: 'Universities',
+        icon: GraduationCap,
+        available: false,
+      },
+      {
+        id: 'sa-academic-catalog',
+        label: 'Academic Catalog',
+        icon: BookOpen,
+        available: false,
+        children: [
+          { id: 'sa-programs', label: 'Programs', to: '/admin/academic-catalog/programs', available: false },
+          { id: 'sa-regulations', label: 'Regulations', to: '/admin/academic-catalog/regulations', available: false },
+          { id: 'sa-subjects', label: 'Subjects & Credits', to: '/admin/academic-catalog/subjects', available: false },
+          { id: 'sa-grading', label: 'Grading Systems', to: '/admin/academic-catalog/grading', available: false },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'platform-management',
+    label: 'Platform Management',
+    items: [
+      {
+        id: 'sa-analytics',
+        label: 'Platform Analytics',
+        icon: BarChart3,
+        available: false,
+      },
+      {
+        id: 'sa-system-health',
+        label: 'System Health',
+        to: '/health',
+        icon: Activity,
+        available: true,
+      },
+      {
+        id: 'sa-audit-logs',
+        label: 'Audit Logs',
+        icon: ShieldCheck,
+        available: false,
+      },
+    ],
+  },
+  {
+    id: 'preferences',
+    label: 'Preferences',
+    items: [
+      {
+        id: 'sa-settings',
+        label: 'Settings',
+        icon: Settings,
+        available: true,
+        children: [
+          { id: 'sa-my-profile', label: 'My Profile', to: '/admin/profile', available: true },
+          { id: 'sa-account-security', label: 'Account Security', to: '/settings/change-password', available: true },
+        ],
+      },
+    ],
+  },
+];
+
+export const COLLEGE_ADMIN_RESTRICTED_NAV_GROUPS: NavGroup[] = [
+  {
+    id: 'onboarding',
+    label: 'Onboarding',
+    items: [
+      {
+        id: 'ca-approval-status',
+        label: 'Approval Status',
+        to: '/onboarding-status',
+        icon: Clock,
+        available: true,
+      },
+    ],
+  },
+  {
+    id: 'preferences',
+    label: 'Preferences',
+    items: [
+      {
+        id: 'ca-restricted-settings',
+        label: 'Settings',
+        icon: Settings,
+        available: true,
+        children: [
+          { id: 'ca-restricted-my-profile', label: 'My Profile', to: '/college/settings/profile', available: true },
+          { id: 'ca-security', label: 'Account Security', to: '/settings/change-password', available: true },
+        ],
+      },
+    ],
+  },
+];
+
+export const COLLEGE_ADMIN_APPROVED_NAV_GROUPS: NavGroup[] = [
+  {
+    id: 'overview',
+    label: 'Overview',
+    items: [
+      {
+        id: 'ca-dashboard',
+        label: 'Dashboard',
+        to: '/college/dashboard',
+        end: true,
+        icon: LayoutDashboard,
+        available: true,
+      },
+    ],
+  },
+  {
+    id: 'academic-management',
+    label: 'Academic Management',
+    items: [
+      {
+        id: 'ca-academic-structure',
+        label: 'Academic Structure',
+        icon: Layers,
+        available: false,
+        children: [
+          { id: 'ca-programs', label: 'Programs', to: '/college/academic/programs', available: false },
+          { id: 'ca-regulations', label: 'Regulations', to: '/college/academic/regulations', available: false },
+          { id: 'ca-semesters', label: 'Semesters', to: '/college/academic/semesters', available: false },
+          { id: 'ca-subjects', label: 'Subjects & Credits', to: '/college/academic/subjects', available: false },
+        ],
+      },
+      {
+        id: 'ca-students',
+        label: 'Students',
+        icon: Users,
+        available: false,
+        children: [
+          { id: 'ca-student-directory', label: 'Student Directory', to: '/college/students', available: false },
+          { id: 'ca-enrollments', label: 'Enrollments', to: '/college/students/enrollments', available: false },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'examination-management',
+    label: 'Examination Management',
+    items: [
+      { id: 'ca-result-import', label: 'Result Import', icon: FileSpreadsheet, available: false },
+      { id: 'ca-result-validation', label: 'Result Validation', icon: ListChecks, available: false },
+      { id: 'ca-result-processing', label: 'Result Processing', icon: ClipboardCheck, available: false },
+      { id: 'ca-academic-records', label: 'Academic Records', icon: FileText, available: false },
+      { id: 'ca-backlogs', label: 'Backlog Management', icon: BookOpen, available: false },
+    ],
+  },
+  {
+    id: 'academic-intelligence',
+    label: 'Academic Intelligence',
+    items: [
+      { id: 'ca-academic-passport', label: 'Academic Passport', icon: Award, available: false },
+      { id: 'ca-analytics', label: 'Analytics', icon: BarChart3, available: false },
+    ],
+  },
+  {
+    id: 'administration',
+    label: 'Administration',
+    items: [
+      {
+        id: 'ca-college-profile',
+        label: 'College Profile',
+        to: '/college/profile',
+        icon: Building2,
+        available: true,
+      },
+      {
+        id: 'ca-settings',
+        label: 'Settings',
+        icon: Settings,
+        available: true,
+        children: [
+          { id: 'ca-my-profile', label: 'My Profile', to: '/college/settings/profile', available: true },
+          { id: 'ca-account-security', label: 'Account Security', to: '/settings/change-password', available: true },
+        ],
+      },
+    ],
+  },
+];
+
+export function getNavigationGroupsForUser(user: CurrentUser | null): NavGroup[] {
+  if (!user) return [];
+  if (user.role === 'SUPER_ADMIN') {
+    return SUPER_ADMIN_NAV_GROUPS;
+  }
+  if (user.role === 'COLLEGE_OWNER' || user.role === 'COLLEGE_ADMIN') {
+    const isApprovedAndActive =
+      user.collegeApprovalStatus === 'APPROVED' &&
+      user.collegeStatus === 'ACTIVE' &&
+      user.managementUnlocked === true;
+    if (isApprovedAndActive) {
+      if (user.role === 'COLLEGE_OWNER') {
+        return COLLEGE_ADMIN_APPROVED_NAV_GROUPS.map((group) =>
+          group.id === 'administration'
+            ? {
+                ...group,
+                items: [
+                  ...group.items,
+                  {
+                    id: 'co-administrators',
+                    label: 'Administrators',
+                    to: '/college/administrators',
+                    icon: Users,
+                    available: true,
+                  },
+                ],
+              }
+            : group
+        );
+      }
+      return COLLEGE_ADMIN_APPROVED_NAV_GROUPS;
+    }
+    return user.role === 'COLLEGE_OWNER'
+      ? COLLEGE_ADMIN_RESTRICTED_NAV_GROUPS
+      : [];
+  }
+  return [];
+}
+
+export { UserIcon };

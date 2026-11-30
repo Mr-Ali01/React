@@ -18,7 +18,7 @@ export const Card: React.FC<CardProps> = ({
     <div
       className={twMerge(
         clsx(
-          'bg-white border border-slate-200 rounded-xl shadow-sm p-6',
+          'bg-surface border border-line rounded-card shadow-sm p-6',
           className
         )
       )}
@@ -27,10 +27,10 @@ export const Card: React.FC<CardProps> = ({
       {(title || subtitle) && (
         <div className="mb-4">
           {title && (
-            <h3 className="text-lg font-semibold text-slate-900">{title}</h3>
+            <h3 className="text-lg font-semibold text-content-primary">{title}</h3>
           )}
           {subtitle && (
-            <p className="text-sm text-slate-500 mt-0.5">{subtitle}</p>
+            <p className="text-sm text-content-secondary mt-0.5">{subtitle}</p>
           )}
         </div>
       )}

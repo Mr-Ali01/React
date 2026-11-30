@@ -1,6 +1,7 @@
 package com.acadlytic.modules.auth.controller;
 
 import com.acadlytic.common.response.ApiResponse;
+import com.acadlytic.modules.auth.dto.AcceptInvitationRequest;
 import com.acadlytic.modules.auth.dto.ChangeEmailRequest;
 import com.acadlytic.modules.auth.dto.ChangePasswordRequest;
 import com.acadlytic.modules.auth.dto.CurrentUserResponse;
@@ -135,5 +136,14 @@ public class AuthController {
             HttpServletRequest httpRequest) {
         authService.resendVerification(httpRequest);
         return ResponseEntity.ok(ApiResponse.success("A verification email has been sent to your registered email address.", null));
+    }
+
+    @PostMapping("/accept-invitation")
+    @Operation(summary = "Accept College Admin invitation", description = "Redeems a 72-hour single-use invitation token, sets password, verifies email, and activates the COLLEGE_ADMIN account")
+    public ResponseEntity<ApiResponse<Void>> acceptInvitation(
+            @Valid @RequestBody AcceptInvitationRequest request,
+            HttpServletRequest httpRequest) {
+        authService.acceptInvitation(request, httpRequest);
+        return ResponseEntity.ok(ApiResponse.success("Invitation accepted successfully. You may now log in.", null));
     }
 }

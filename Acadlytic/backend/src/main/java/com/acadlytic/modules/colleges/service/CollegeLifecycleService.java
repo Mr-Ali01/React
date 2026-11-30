@@ -348,7 +348,7 @@ public class CollegeLifecycleService {
         }
 
         User adminUser = userRepository.findByCollegeId(college.getId()).stream()
-                .filter(u -> u.getRole() == Role.COLLEGE_ADMIN && u.getStatus() == UserStatus.ACTIVE)
+                .filter(u -> u.getRole() == Role.COLLEGE_OWNER && u.getStatus() == UserStatus.ACTIVE)
                 .findFirst()
                 .orElse(null);
 

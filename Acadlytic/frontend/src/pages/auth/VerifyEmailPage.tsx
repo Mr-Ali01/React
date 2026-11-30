@@ -12,7 +12,13 @@ import {
 export const VerifyEmailPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const location = useLocation();
-  const { isAuthenticated } = useAuthStore();
+  const { isAuthenticated, user } = useAuthStore();
+  const canResend = Boolean(
+    isAuthenticated &&
+      user?.role === 'COLLEGE_OWNER' &&
+      user?.userStatus === 'ACTIVE' &&
+      user?.emailVerified === false
+  );
   const { mutate: verifyEmail } = useVerifyEmail();
 
   // Read raw token once into memory
@@ -137,6 +143,7 @@ export const VerifyEmailPage: React.FC = () => {
         data={verificationData}
         errorMessage={errorMessage}
         isAuthenticated={isAuthenticated}
+        canResend={canResend}
         onRetry={tokenToVerifyRef.current ? handleRetry : undefined}
       />
     </div>

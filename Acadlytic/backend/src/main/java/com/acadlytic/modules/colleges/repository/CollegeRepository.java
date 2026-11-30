@@ -70,4 +70,50 @@ public interface CollegeRepository extends JpaRepository<College, Long>, JpaSpec
     List<College> findPermanentlyRejectedForArchival(
             @Param("cutoff") Instant cutoff,
             Pageable pageable);
+
+    @Query("""
+        SELECT COUNT(c) FROM College c
+        WHERE c.approvalStatus = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.APPROVED
+          AND c.permanentlyRejected = false
+          AND c.archivedAt IS NULL
+    """)
+    long countApprovedColleges();
+
+    @Query("""
+        SELECT COUNT(c) FROM College c
+        WHERE c.approvalStatus = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.APPROVED
+          AND c.status = :status
+          AND c.permanentlyRejected = false
+          AND c.archivedAt IS NULL
+    """)
+    long countApprovedCollegesByStatus(@Param("status") CollegeStatus status);
+
+    @Query("""
+        SELECT COUNT(c) FROM College c
+        WHERE c.currentRegistrationId IS NOT NULL
+          AND c.archivedAt IS NULL
+    """)
+    long countTotalApplications();
+
+    @Query("""
+        SELECT COUNT(c) FROM College c, com.acadlytic.modules.auth.entity.User u
+        WHERE c.pendingAdminUserId = u.id
+          AND c.permanentlyRejected = false
+          AND c.archivedAt IS NULL
+          AND u.role = com.acadlytic.modules.auth.entity.Role.COLLEGE_ADMIN
+          AND u.status = com.acadlytic.modules.auth.entity.UserStatus.INACTIVE
+    """)
+    long countPendingAdminInvitations();
+
+    @Query("""
+        SELECT COUNT(DISTINCT u) FROM com.acadlytic.modules.auth.entity.User u, College c
+        WHERE u.collegeId = c.id
+          AND u.role = com.acadlytic.modules.auth.entity.Role.COLLEGE_ADMIN
+          AND u.status = com.acadlytic.modules.auth.entity.UserStatus.ACTIVE
+          AND u.emailVerifiedAt IS NOT NULL
+          AND c.approvalStatus = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.APPROVED
+          AND c.permanentlyRejected = false
+          AND c.archivedAt IS NULL
+    """)
+    long countActiveCollegeAdministrators();
 }

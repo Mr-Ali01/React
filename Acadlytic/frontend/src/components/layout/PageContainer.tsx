@@ -52,20 +52,20 @@ export const PageContainer: React.FC<PageContainerProps> = ({
       {breadcrumbs && breadcrumbs.length > 0 && (
         <nav
           aria-label="Breadcrumb"
-          className="flex items-center space-x-2 text-xs text-slate-500"
+          className="flex items-center space-x-2 text-xs text-content-secondary"
         >
           {breadcrumbs.map((crumb, idx) => (
             <React.Fragment key={crumb.label}>
-              {idx > 0 && <ChevronRight className="h-3 w-3 text-slate-400" />}
+              {idx > 0 && <ChevronRight className="h-3 w-3 text-content-secondary" />}
               {crumb.href ? (
                 <Link
                   to={crumb.href}
-                  className="hover:text-slate-900 transition-colors font-medium"
+                  className="hover:text-content-primary transition-colors font-medium"
                 >
                   {crumb.label}
                 </Link>
               ) : (
-                <span className="text-slate-700 font-semibold">
+                <span className="text-content-primary font-semibold">
                   {crumb.label}
                 </span>
               )}
@@ -76,15 +76,15 @@ export const PageContainer: React.FC<PageContainerProps> = ({
 
       {/* Page Header */}
       {(title || subtitle || actions) && (
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-slate-200">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-line">
           <div>
             {title && (
-              <h1 className="text-2xl font-bold tracking-tight text-slate-900">
+              <h1 className="text-2xl font-bold tracking-tight text-content-primary">
                 {title}
               </h1>
             )}
             {subtitle && (
-              <p className="mt-1 text-sm text-slate-500">{subtitle}</p>
+              <p className="mt-1 text-sm text-content-secondary">{subtitle}</p>
             )}
           </div>
           {actions && <div className="flex items-center gap-3">{actions}</div>}

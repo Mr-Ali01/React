@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { RouterProvider } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import axios from 'axios';
 import { router } from './routes';
 import { registerSessionPurgeHandler, isApiError } from '@/services/api';
+import { useThemeStore } from '@/stores/themeStore';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -33,6 +34,13 @@ registerSessionPurgeHandler(() => {
 });
 
 export const App: React.FC = () => {
+  const initTheme = useThemeStore((state) => state.initTheme);
+
+  useEffect(() => {
+    const cleanup = initTheme();
+    return cleanup;
+  }, [initTheme]);
+
   return (
     <QueryClientProvider client={queryClient}>
       <RouterProvider router={router} />

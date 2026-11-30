@@ -19,7 +19,7 @@ export interface HealthStatus {
 }
 
 // MVP Active User Roles matching backend com.acadlytic.modules.auth.entity.Role
-export type UserRole = 'SUPER_ADMIN' | 'COLLEGE_ADMIN';
+export type UserRole = 'SUPER_ADMIN' | 'COLLEGE_OWNER' | 'COLLEGE_ADMIN';
 
 // Extensible Role Definition for Post-MVP
 export type ExtendedUserRole = UserRole | 'ACADEMIC_STAFF' | 'STUDENT';
@@ -81,6 +81,11 @@ export interface ChangeEmailRequest {
 
 export interface VerifyEmailChangeRequest {
   token: string;
+}
+
+export interface AcceptInvitationRequest {
+  token: string;
+  password: string;
 }
 
 // Email Verification Payloads matching backend VerifyEmailRequest and VerifyEmailResponse
@@ -523,6 +528,291 @@ export type {
   ReviewQueueFilterFormValues,
   DocumentReviewDecisionFormValues,
 } from '@/schemas/reviewSchema';
+
+// ==========================================
+// Phase 04 Module 4.5: Super Admin College Management
+// ==========================================
+
+export type CollegeManagementSortBy =
+  | 'name'
+  | 'code'
+  | 'status'
+  | 'approvalStatus'
+  | 'city'
+  | 'state'
+  | 'affiliatedUniversityName'
+  | 'createdAt'
+  | 'updatedAt';
+
+export interface CollegeListParams {
+  search?: string;
+  status?: CollegeStatus | '';
+  approvalStatus?: CollegeApprovalStatus | '';
+  affiliatedUniversity?: string;
+  city?: string;
+  state?: string;
+  page?: number;
+  size?: number;
+  sortBy?: CollegeManagementSortBy;
+  sortDirection?: 'ASC' | 'DESC';
+}
+
+export interface SuperAdminCollegeSummaryResponse {
+  id: number;
+  name: string;
+  code: string;
+  approvalStatus: CollegeApprovalStatus;
+  status: CollegeStatus;
+  city?: string | null;
+  state?: string | null;
+  affiliatedUniversityName?: string | null;
+  activeAdminUserId?: number | null;
+  activeAdminName?: string | null;
+  activeAdminEmail?: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface ActiveAdminSummary {
+  id: number;
+  userId: number;
+  firstName: string;
+  lastName: string;
+  fullName: string;
+  email: string;
+  status: 'ACTIVE' | 'INACTIVE' | 'SUSPENDED';
+  emailVerified: boolean;
+}
+
+export interface SuperAdminCollegeDetailResponse {
+  id: number;
+  name: string;
+  code: string;
+  approvalStatus: CollegeApprovalStatus;
+  status: CollegeStatus;
+  permanentlyRejected: boolean;
+  archivedAt?: string | null;
+  version: number;
+  createdAt: string;
+  updatedAt: string;
+  addressLine1?: string | null;
+  addressLine2?: string | null;
+  city?: string | null;
+  state?: string | null;
+  country?: string | null;
+  postalCode?: string | null;
+  contactPhone?: string | null;
+  contactEmail?: string | null;
+  websiteUrl?: string | null;
+  affiliatedUniversityName?: string | null;
+  establishedYear?: number | null;
+  accreditationDetails?: string | null;
+  hasLogo: boolean;
+  currentRegistrationId?: number | null;
+  currentRegistrationVersion?: number | null;
+  currentRegistrationStatus?: CollegeApprovalStatus | null;
+  currentRegistrationSubmittedAt?: string | null;
+  collegeOwner?: ActiveAdminSummary | null;
+  activeAdmin?: ActiveAdminSummary | null;
+  pendingInvitation?: PendingAdminSummary | null;
+}
+
+export interface TenantAdminStateResponse {
+  owner: ActiveAdminSummary | null;
+  activeAdmin: ActiveAdminSummary | null;
+  pendingInvitation: PendingAdminSummary | null;
+  collegeVersion: number;
+  canManageAdministrators: boolean;
+}
+
+export interface InviteCollegeAdminRequest {
+  email: string;
+  firstName: string;
+  lastName: string;
+  expectedCollegeVersion: number;
+}
+
+export interface TargetAdminActionRequest {
+  expectedCollegeVersion: number;
+  expectedTargetUserId: number;
+  reason?: string;
+}
+
+export interface UpdateCollegeStatusRequest {
+  targetStatus: CollegeStatus;
+  reason: string;
+  expectedVersion: number;
+}
+
+export interface UpdateCollegeProfileRequest {
+  name: string;
+  code?: string | null;
+  addressLine1: string;
+  addressLine2?: string | null;
+  city: string;
+  state: string;
+  country: string;
+  postalCode: string;
+  contactPhone?: string | null;
+  contactEmail?: string | null;
+  websiteUrl?: string | null;
+  affiliatedUniversityName?: string | null;
+  establishedYear?: number | null;
+  accreditationDetails?: string | null;
+  version: number;
+}
+
+export interface AssignCollegeAdminRequest {
+  email: string;
+  firstName: string;
+  lastName: string;
+  reason: string;
+  expectedVersion: number;
+}
+
+export interface OutgoingAdminSummary {
+  userId: number;
+  email: string;
+  status: 'ACTIVE' | 'INACTIVE' | 'SUSPENDED';
+}
+
+export interface PendingAdminSummary {
+  userId: number;
+  email: string;
+  firstName: string;
+  lastName: string;
+  status: 'ACTIVE' | 'INACTIVE' | 'SUSPENDED';
+  emailVerified: boolean;
+  invitationExpiresAt: string;
+}
+
+export interface AssignCollegeAdminResponse {
+  collegeId: number;
+  collegeCode: string;
+  collegeStatus: CollegeStatus;
+  collegeVersion: number;
+  outgoingAdmin?: OutgoingAdminSummary | null;
+  pendingAdmin: PendingAdminSummary;
+  sessionsRevokedCount: number;
+}
+
+export interface ResendInvitationResponse {
+  collegeId: number;
+  pendingAdminUserId: number;
+  email: string;
+  invitationExpiresAt: string;
+}
+
+// ==========================================
+// Phase 04 Module 4.6 — College Admin Profile Types
+// ==========================================
+
+export interface CollegeAdminProfileResponse {
+  id: number;
+  name: string;
+  code: string;
+  approvalStatus: CollegeApprovalStatus;
+  status: CollegeStatus;
+  addressLine1: string;
+  addressLine2?: string | null;
+  city: string;
+  state: string;
+  country: string;
+  postalCode: string;
+  contactPhone?: string | null;
+  contactEmail?: string | null;
+  websiteUrl?: string | null;
+  affiliatedUniversityName?: string | null;
+  establishedYear?: number | null;
+  accreditationDetails?: string | null;
+  hasLogo: boolean;
+  version: number;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface UpdateOwnCollegeProfileRequest {
+  addressLine1: string;
+  addressLine2: string | null;
+  city: string;
+  state: string;
+  country: string;
+  postalCode: string;
+  contactPhone: string | null;
+  contactEmail: string | null;
+  websiteUrl: string | null;
+  establishedYear: number | null;
+  version: number;
+}
+
+// ==========================================
+// Phase 04 Permission Correction — SUPER_ADMIN Self-Profile Types
+// ==========================================
+
+export interface SuperAdminProfileResponse {
+  id: number;
+  email: string;
+  firstName: string;
+  lastName: string;
+  contactPhone?: string | null;
+  role: UserRole;
+  status: UserStatus;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface UpdateSuperAdminProfileRequest {
+  firstName: string;
+  lastName: string;
+  contactPhone: string | null;
+}
+
+// ==========================================
+// UI-02 — Super Admin Dashboard Summary
+// ==========================================
+
+export interface SuperAdminDashboardSummaryResponse {
+  totalColleges: number;
+  activeColleges: number;
+  suspendedColleges: number;
+  inactiveColleges: number;
+  pendingApprovals: number;
+  pendingAdminInvitations: number;
+  actionRequiredApplications: number;
+  totalApplications: number;
+  activeAdministrators: number;
+  statusDistribution: {
+    active: number;
+    suspended: number;
+    inactive: number;
+  };
+}
+
+// ==========================================
+// UI-03 — College Admin Personal Account Profile
+// ==========================================
+
+export interface CollegeAccountProfileResponse {
+  id: number;
+  email: string;
+  firstName: string;
+  lastName: string;
+  contactPhone?: string | null;
+  role: UserRole;
+  status: UserStatus;
+  emailVerified: boolean;
+  collegeId: number;
+  collegeName: string;
+  collegeCode: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface UpdateCollegeAccountProfileRequest {
+  firstName: string;
+  lastName: string;
+  contactPhone: string | null;
+}
 
 
 

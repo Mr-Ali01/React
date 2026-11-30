@@ -127,7 +127,7 @@ describe('Frontend Authentication Form State Persistence & Route Integrity', () 
     });
 
     const emailInput = screen.getByLabelText(/email address/i) as HTMLInputElement;
-    const passwordInput = screen.getByLabelText(/password/i) as HTMLInputElement;
+    const passwordInput = screen.getByLabelText(/password/i, { selector: 'input' }) as HTMLInputElement;
 
     // User types credentials into form
     fireEvent.change(emailInput, { target: { value: 'applicant@college.edu' } });
@@ -154,7 +154,7 @@ describe('Frontend Authentication Form State Persistence & Route Integrity', () 
 
     // CRITICAL: Inputs must still be in the document and have the EXACT same DOM identity (not remounted)
     const emailNodeAfterFocus = screen.getByLabelText(/email address/i);
-    const passwordNodeAfterFocus = screen.getByLabelText(/password/i);
+    const passwordNodeAfterFocus = screen.getByLabelText(/password/i, { selector: 'input' });
 
     expect(emailNodeAfterFocus).toBe(emailNodeBeforeFocus);
     expect(passwordNodeAfterFocus).toBe(passwordNodeBeforeFocus);
@@ -172,7 +172,7 @@ describe('Frontend Authentication Form State Persistence & Route Integrity', () 
     expect((screen.getByLabelText(/email address/i) as HTMLInputElement).value).toBe(
       'applicant@college.edu'
     );
-    expect((screen.getByLabelText(/password/i) as HTMLInputElement).value).toBe(
+    expect((screen.getByLabelText(/password/i, { selector: 'input' }) as HTMLInputElement).value).toBe(
       'SecretPassword!2026'
     );
     expect(screen.getByLabelText(/email address/i)).toBe(emailNodeBeforeFocus);
@@ -213,18 +213,18 @@ describe('Frontend Authentication Form State Persistence & Route Integrity', () 
     const legalNameInput = screen.getByLabelText(/college legal name/i) as HTMLInputElement;
     const codeInput = screen.getByLabelText(/college code/i) as HTMLInputElement;
     const phoneInput = screen.getByLabelText(/contact phone/i) as HTMLInputElement;
-    const emailInput = screen.getByLabelText(/administrator official email/i) as HTMLInputElement;
+    const universityInput = screen.getByLabelText(/affiliated university name/i) as HTMLInputElement;
 
-    // Fill in several registration fields
+    // Fill in Step 1 registration fields
     fireEvent.change(legalNameInput, { target: { value: 'Horizon Institute of Technology' } });
     fireEvent.change(codeInput, { target: { value: 'horizon-tech' } });
     fireEvent.change(phoneInput, { target: { value: '+1-555-0199' } });
-    fireEvent.change(emailInput, { target: { value: 'admin@horizon.edu' } });
+    fireEvent.change(universityInput, { target: { value: 'State Technological University' } });
 
     // Capture DOM element identities
     const legalNameBefore = legalNameInput;
     const codeBefore = codeInput;
-    const emailBefore = emailInput;
+    const universityBefore = universityInput;
 
     // Trigger tab switch return (window focus)
     focusManager.setFocused(false);
@@ -236,15 +236,15 @@ describe('Frontend Authentication Form State Persistence & Route Integrity', () 
     // DOM nodes must be identical instances (component remained mounted)
     expect(screen.getByLabelText(/college legal name/i)).toBe(legalNameBefore);
     expect(screen.getByLabelText(/college code/i)).toBe(codeBefore);
-    expect(screen.getByLabelText(/administrator official email/i)).toBe(emailBefore);
+    expect(screen.getByLabelText(/affiliated university name/i)).toBe(universityBefore);
 
     // Values must be completely preserved
     expect((screen.getByLabelText(/college legal name/i) as HTMLInputElement).value).toBe(
       'Horizon Institute of Technology'
     );
     expect((screen.getByLabelText(/college code/i) as HTMLInputElement).value).toBe('horizon-tech');
-    expect((screen.getByLabelText(/administrator official email/i) as HTMLInputElement).value).toBe(
-      'admin@horizon.edu'
+    expect((screen.getByLabelText(/affiliated university name/i) as HTMLInputElement).value).toBe(
+      'State Technological University'
     );
   });
 
@@ -488,7 +488,7 @@ describe('Frontend Authentication Form State Persistence & Route Integrity', () 
     fireEvent.change(screen.getByLabelText(/email address/i), {
       target: { value: 'owner@acadlytic.com' },
     });
-    fireEvent.change(screen.getByLabelText(/password/i), {
+    fireEvent.change(screen.getByLabelText(/password/i, { selector: 'input' }), {
       target: { value: 'SuperAdmin@Acadlytic2026!' },
     });
 

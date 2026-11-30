@@ -44,4 +44,25 @@ public interface CollegeRegistrationRepository extends JpaRepository<CollegeRegi
             @Param("fromInstant") Instant fromInstant,
             @Param("toInstant") Instant toInstant,
             Pageable pageable);
+
+    @Query("""
+        SELECT COUNT(cr) FROM CollegeRegistration cr, College c
+        WHERE cr.id = c.currentRegistrationId
+          AND c.permanentlyRejected = false
+          AND c.archivedAt IS NULL
+          AND c.approvalStatus = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.PENDING
+          AND cr.status = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.PENDING
+          AND cr.submittedForReviewAt IS NOT NULL
+    """)
+    long countPendingApprovals();
+
+    @Query("""
+        SELECT COUNT(cr) FROM CollegeRegistration cr, College c
+        WHERE cr.id = c.currentRegistrationId
+          AND c.permanentlyRejected = false
+          AND c.archivedAt IS NULL
+          AND c.approvalStatus = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.ACTION_REQUIRED
+          AND cr.status = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.ACTION_REQUIRED
+    """)
+    long countActionRequiredApplications();
 }

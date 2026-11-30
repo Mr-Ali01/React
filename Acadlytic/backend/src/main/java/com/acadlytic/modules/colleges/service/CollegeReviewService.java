@@ -212,7 +212,7 @@ public class CollegeReviewService {
 
                 // Batch fetch active College Admins
                 Map<Long, User> adminMap = userRepository.findByCollegeIdInAndRoleAndStatus(
-                                collegeIds, Role.COLLEGE_ADMIN, UserStatus.ACTIVE).stream()
+                                collegeIds, Role.COLLEGE_OWNER, UserStatus.ACTIVE).stream()
                                 .collect(Collectors.toMap(User::getCollegeId, u -> u,
                                                 (existing, replacement) -> existing));
 
@@ -301,7 +301,7 @@ public class CollegeReviewService {
                 }
 
                 User adminUser = userRepository.findByCollegeIdInAndRoleAndStatus(
-                                List.of(collegeId), Role.COLLEGE_ADMIN, UserStatus.ACTIVE).stream().findFirst()
+                                List.of(collegeId), Role.COLLEGE_OWNER, UserStatus.ACTIVE).stream().findFirst()
                                 .orElse(null);
 
                 // Fetch and compute active documents for submitted revision
@@ -623,7 +623,7 @@ public class CollegeReviewService {
 
                 // Record decision audit event
                 User proposedAdmin = userRepository.findByCollegeIdInAndRoleAndStatus(
-                                List.of(collegeId), Role.COLLEGE_ADMIN, UserStatus.ACTIVE).stream().findFirst()
+                                List.of(collegeId), Role.COLLEGE_OWNER, UserStatus.ACTIVE).stream().findFirst()
                                 .orElse(null);
                 Long targetUserId = proposedAdmin != null ? proposedAdmin.getId() : null;
 

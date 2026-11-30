@@ -33,5 +33,7 @@ public record SuperAdminCollegeDetailResponse(
         Integer currentRegistrationVersion,
         CollegeApprovalStatus currentRegistrationStatus,
         Instant currentRegistrationSubmittedAt,
-        ActiveAdminSummary activeAdmin
+        ActiveAdminSummary collegeOwner,
+        ActiveAdminSummary activeAdmin,
+        PendingAdminSummary pendingInvitation
 ) {}

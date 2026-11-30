@@ -45,6 +45,9 @@ public class User {
     @Column(name = "last_name", nullable = false, length = 100)
     private String lastName;
 
+    @Column(name = "contact_phone", length = 50)
+    private String contactPhone;
+
     @Enumerated(EnumType.STRING)
     @Column(name = "role", nullable = false, length = 30)
     private Role role;
@@ -58,6 +61,9 @@ public class User {
 
     @Column(name = "locked_until")
     private Instant lockedUntil;
+
+    @Column(name = "revoked_at")
+    private Instant revokedAt;
 
     @Column(name = "last_login_at")
     private Instant lastLoginAt;
@@ -162,6 +168,14 @@ public class User {
         this.lastName = lastName;
     }
 
+    public String getContactPhone() {
+        return contactPhone;
+    }
+
+    public void setContactPhone(String contactPhone) {
+        this.contactPhone = contactPhone;
+    }
+
     public Role getRole() {
         return role;
     }
@@ -192,6 +206,14 @@ public class User {
 
     public void setLockedUntil(Instant lockedUntil) {
         this.lockedUntil = lockedUntil;
+    }
+
+    public Instant getRevokedAt() {
+        return revokedAt;
+    }
+
+    public void setRevokedAt(Instant revokedAt) {
+        this.revokedAt = revokedAt;
     }
 
     public Instant getLastLoginAt() {

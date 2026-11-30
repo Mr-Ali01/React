@@ -29,7 +29,8 @@ import java.util.Optional;
 /**
  * Enforces on every authenticated request:
  * 1. 12-hour absolute session lifetime (ADR-01).
- * 2. Live server-side user status, MVP role check, and college operational status (ADR-10).
+ * 2. Live server-side user status, MVP role check, and college operational
+ * status (ADR-10).
  */
 @Component
 public class SessionValidationFilter extends OncePerRequestFilter {
@@ -74,7 +75,8 @@ public class SessionValidationFilter extends OncePerRequestFilter {
         HttpSession session = request.getSession(false);
         if (session == null) {
             SecurityContextHolder.clearContext();
-            writeError(response, HttpStatus.UNAUTHORIZED, "SESSION_EXPIRED", "Your session has expired. Please log in again.");
+            writeError(response, HttpStatus.UNAUTHORIZED, "SESSION_EXPIRED",
+                    "Your session has expired. Please log in again.");
             return;
         }
 
@@ -82,14 +84,16 @@ public class SessionValidationFilter extends OncePerRequestFilter {
         long absoluteLifetimeSeconds = securityProperties.getSession().getAbsoluteLifetimeSeconds();
         if (Instant.now().isAfter(createdAt.plusSeconds(absoluteLifetimeSeconds))) {
             invalidateAndClear(session);
-            writeError(response, HttpStatus.UNAUTHORIZED, "SESSION_EXPIRED", "Your session has reached its maximum lifetime. Please log in again.");
+            writeError(response, HttpStatus.UNAUTHORIZED, "SESSION_EXPIRED",
+                    "Your session has reached its maximum lifetime. Please log in again.");
             return;
         }
 
         Optional<User> userOpt = userRepository.findById(principal.getUserId());
         if (userOpt.isEmpty()) {
             invalidateAndClear(session);
-            writeError(response, HttpStatus.UNAUTHORIZED, "AUTH_UNAUTHENTICATED", "Authenticated account is no longer available.");
+            writeError(response, HttpStatus.UNAUTHORIZED, "AUTH_UNAUTHENTICATED",
+                    "Authenticated account is no longer available.");
             return;
         }
 
@@ -102,7 +106,8 @@ public class SessionValidationFilter extends OncePerRequestFilter {
 
         if (user.getStatus() == UserStatus.SUSPENDED) {
             invalidateAndClear(session);
-            writeError(response, HttpStatus.FORBIDDEN, "AUTH_ACCOUNT_SUSPENDED", "Your account has been suspended. Please contact support.");
+            writeError(response, HttpStatus.FORBIDDEN, "AUTH_ACCOUNT_SUSPENDED",
+                    "Your account has been suspended. Please contact support.");
             return;
         }
 
@@ -112,16 +117,18 @@ public class SessionValidationFilter extends OncePerRequestFilter {
             return;
         }
 
-        if (user.getRole() == Role.COLLEGE_ADMIN) {
+        if (user.getRole() == Role.COLLEGE_OWNER || user.getRole() == Role.COLLEGE_ADMIN) {
             if (user.getCollegeId() == null) {
                 invalidateAndClear(session);
-                writeError(response, HttpStatus.FORBIDDEN, "COLLEGE_INACTIVE", "No valid college tenant is associated with this account.");
+                writeError(response, HttpStatus.FORBIDDEN, "COLLEGE_INACTIVE",
+                        "No valid college tenant is associated with this account.");
                 return;
             }
             Optional<College> collegeOpt = collegeRepository.findById(user.getCollegeId());
             if (collegeOpt.isEmpty()) {
                 invalidateAndClear(session);
-                writeError(response, HttpStatus.FORBIDDEN, "COLLEGE_INACTIVE", "Associated college tenant was not found.");
+                writeError(response, HttpStatus.FORBIDDEN, "COLLEGE_INACTIVE",
+                        "Associated college tenant was not found.");
                 return;
             }
             College college = collegeOpt.get();
@@ -168,7 +175,8 @@ public class SessionValidationFilter extends OncePerRequestFilter {
         }
     }
 
-    private void writeError(HttpServletResponse response, HttpStatus status, String errorCode, String message) throws IOException {
+    private void writeError(HttpServletResponse response, HttpStatus status, String errorCode, String message)
+            throws IOException {
         response.setStatus(status.value());
         response.setContentType(MediaType.APPLICATION_JSON_VALUE);
         objectMapper.writeValue(response.getOutputStream(), ApiResponse.errorWithCode(errorCode, message));

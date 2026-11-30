@@ -232,7 +232,7 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
       expect(screen.getByText('Email Verified Successfully')).toBeInTheDocument();
       expect(screen.getAllByText('guest-admin@horizon.edu')[0]).toBeInTheDocument();
       expect(
-        screen.getByRole('button', { name: /proceed to sign in/i })
+        screen.getByRole('button', { name: /sign in to acadlytic/i })
       ).toBeInTheDocument();
     });
 
@@ -306,13 +306,13 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
 
     await waitFor(() => {
       expect(
-        screen.getByText(/college approval workflow separate/i)
+        screen.getByText(/college approval remains separate/i)
       ).toBeInTheDocument();
       expect(
-        screen.getByText(/your institution registration remains in/i)
+        screen.getByText(/email verification confirms your administrator identity/i)
       ).toBeInTheDocument();
       expect(
-        screen.getByText(/awaiting super admin accreditation review/i)
+        screen.getByText(/full academic access unlocks only after super admin review and approval/i)
       ).toBeInTheDocument();
     });
   });
@@ -335,7 +335,7 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
       screen.getByText('No Verification Token Found')
     ).toBeInTheDocument();
     expect(
-      screen.getByRole('button', { name: /sign in to your account/i })
+      screen.getByRole('button', { name: /sign in to acadlytic/i })
     ).toBeInTheDocument();
     expect(
       screen.getByRole('button', { name: /register an institution/i })
@@ -438,7 +438,8 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
         email: 'expired-auth@horizon.edu',
         firstName: 'Eleanor',
         lastName: 'Vane',
-        role: 'COLLEGE_ADMIN',
+        role: 'COLLEGE_OWNER',
+        userStatus: 'ACTIVE',
         collegeApprovalStatus: 'PENDING',
         managementUnlocked: false,
         emailVerified: false,
@@ -493,7 +494,7 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
     await waitFor(() => {
       expect(screen.getByText('Email Already Verified')).toBeInTheDocument();
       expect(
-        screen.getByRole('button', { name: /sign in to your account/i })
+        screen.getByRole('button', { name: /sign in to acadlytic/i })
       ).toBeInTheDocument();
     });
   });
@@ -907,7 +908,7 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
     // Renders clean Missing Token view; does not attempt re-verification
     expect(screen.getByText('No Verification Token Found')).toBeInTheDocument();
     expect(
-      screen.getByRole('button', { name: /sign in to your account/i })
+      screen.getByRole('button', { name: /sign in to acadlytic/i })
     ).toBeInTheDocument();
   });
 
@@ -974,7 +975,7 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
   // --------------------------------------------------------------------------
   // Scenario 25: Authenticated unverified login reaches restricted onboarding dashboard
   // --------------------------------------------------------------------------
-  it('25. ACTIVE but email-unverified COLLEGE_ADMIN can log in and reaches /onboarding-status', async () => {
+  it('25. ACTIVE but email-unverified COLLEGE_OWNER can log in and reaches /onboarding-status', async () => {
     useAuthStore.setState({
       isAuthenticated: true,
       user: {
@@ -982,7 +983,7 @@ describe('Module 3.2 — Email Verification & Account Activation (Frontend)', ()
         email: 'unverified-login@horizon.edu',
         firstName: 'Active',
         lastName: 'Unverified',
-        role: 'COLLEGE_ADMIN',
+        role: 'COLLEGE_OWNER',
         collegeId: 250,
         collegeCode: 'ACTIVE-UNVER',
         collegeApprovalStatus: 'PENDING',

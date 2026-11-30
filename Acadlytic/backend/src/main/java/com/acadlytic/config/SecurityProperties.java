@@ -113,6 +113,8 @@ public class SecurityProperties {
         private long passwordResetExpiryMinutes = 60;
         private long emailChangeExpiryHours = 48;
         private long emailVerificationExpiryHours = 48;
+        private long invitationExpiryHours = 72;
+        private long invitationResendCooldownSeconds = 60;
 
         public long getPasswordResetExpiryMinutes() {
             return passwordResetExpiryMinutes;
@@ -136,6 +138,22 @@ public class SecurityProperties {
 
         public void setEmailVerificationExpiryHours(long emailVerificationExpiryHours) {
             this.emailVerificationExpiryHours = emailVerificationExpiryHours;
+        }
+
+        public long getInvitationExpiryHours() {
+            return invitationExpiryHours;
+        }
+
+        public void setInvitationExpiryHours(long invitationExpiryHours) {
+            this.invitationExpiryHours = invitationExpiryHours;
+        }
+
+        public long getInvitationResendCooldownSeconds() {
+            return invitationResendCooldownSeconds;
+        }
+
+        public void setInvitationResendCooldownSeconds(long invitationResendCooldownSeconds) {
+            this.invitationResendCooldownSeconds = invitationResendCooldownSeconds;
         }
     }
 }

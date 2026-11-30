@@ -148,7 +148,7 @@ public class CollegeManagementService {
         Map<Long, User> adminMap = Collections.emptyMap();
         if (!collegeIds.isEmpty()) {
             List<User> activeAdmins = userRepository.findByCollegeIdInAndRoleAndStatus(
-                    collegeIds, Role.COLLEGE_ADMIN, UserStatus.ACTIVE);
+                    collegeIds, Role.COLLEGE_OWNER, UserStatus.ACTIVE);
             adminMap = activeAdmins.stream()
                     .collect(Collectors.toMap(User::getCollegeId, u -> u, (u1, u2) -> u1));
         }
@@ -324,7 +324,7 @@ public class CollegeManagementService {
         }
 
         Optional<User> activeAdminOpt = userRepository.findByCollegeIdAndRoleAndStatus(
-                college.getId(), Role.COLLEGE_ADMIN, UserStatus.ACTIVE);
+                college.getId(), Role.COLLEGE_OWNER, UserStatus.ACTIVE);
 
         if (activeAdminOpt.isPresent()) {
             User admin = activeAdminOpt.get();
@@ -509,10 +509,10 @@ public class CollegeManagementService {
             }
         }
 
-        Optional<User> adminOpt = userRepository.findByCollegeIdAndRoleAndStatus(
-                college.getId(), Role.COLLEGE_ADMIN, UserStatus.ACTIVE);
+        Optional<User> ownerOpt = userRepository.findByCollegeIdAndRoleAndStatus(
+                college.getId(), Role.COLLEGE_OWNER, UserStatus.ACTIVE);
 
-        ActiveAdminSummary adminSummary = adminOpt.map(u -> new ActiveAdminSummary(
+        ActiveAdminSummary ownerSummary = ownerOpt.map(u -> new ActiveAdminSummary(
                 u.getId(),
                 u.getId(),
                 u.getFirstName(),
@@ -522,6 +522,38 @@ public class CollegeManagementService {
                 u.getStatus(),
                 u.getEmailVerifiedAt() != null
         )).orElse(null);
+
+        Optional<User> delegatedOpt = userRepository.findByCollegeId(college.getId()).stream()
+                .filter(u -> u.getRole() == Role.COLLEGE_ADMIN
+                        && (u.getStatus() == UserStatus.ACTIVE || u.getStatus() == UserStatus.SUSPENDED))
+                .findFirst();
+
+        ActiveAdminSummary adminSummary = delegatedOpt.map(u -> new ActiveAdminSummary(
+                u.getId(),
+                u.getId(),
+                u.getFirstName(),
+                u.getLastName(),
+                u.getFullName(),
+                u.getEmail(),
+                u.getStatus(),
+                u.getEmailVerifiedAt() != null
+        )).orElse(null);
+
+        com.acadlytic.modules.colleges.dto.PendingAdminSummary pendingSummary = null;
+        if (college.getPendingAdminUserId() != null) {
+            pendingSummary = userRepository.findById(college.getPendingAdminUserId())
+                    .filter(u -> u.getStatus() == UserStatus.INACTIVE)
+                    .map(u -> new com.acadlytic.modules.colleges.dto.PendingAdminSummary(
+                            u.getId(),
+                            u.getEmail(),
+                            u.getFirstName(),
+                            u.getLastName(),
+                            u.getStatus(),
+                            u.getEmailVerifiedAt() != null,
+                            null
+                    ))
+                    .orElse(null);
+        }
 
         boolean hasLogo = college.getLogoStorageKey() != null && !college.getLogoStorageKey().isBlank();
 
@@ -553,7 +585,9 @@ public class CollegeManagementService {
                 regVersion,
                 regStatus,
                 regSubmittedAt,
-                adminSummary
+                ownerSummary,
+                adminSummary,
+                pendingSummary
         );
     }
 }

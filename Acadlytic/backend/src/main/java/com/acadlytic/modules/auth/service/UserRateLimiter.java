@@ -51,6 +51,8 @@ public class UserRateLimiter {
 
     private final ConcurrentHashMap<Long, Deque<Instant>> userAttempts = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<String, Deque<Instant>> ipAttempts = new ConcurrentHashMap<>();
+    private final ConcurrentHashMap<Long, Deque<Instant>> collegeInvitationAttempts = new ConcurrentHashMap<>();
+    private final ConcurrentHashMap<String, Deque<Instant>> collegeInvitationIpAttempts = new ConcurrentHashMap<>();
 
     @Autowired
     public UserRateLimiter(IpRateLimiter ipRateLimiter) {
@@ -109,6 +111,68 @@ public class UserRateLimiter {
 
         // 2. Check independent IP-level quota (max 5 / 60m)
         checkIpLimit(clientIp, now);
+    }
+
+    /**
+     * Enforces college-level (max 3 / 15m) and independent IP-level (max 5 / 60m)
+     * rate limits for College Admin invitation resend requests.
+     */
+    public void checkCollegeInvitationResendRateLimit(Long collegeId, HttpServletRequest request) {
+        String clientIp = ipRateLimiter != null && request != null
+                ? ipRateLimiter.resolveClientIp(request)
+                : "unknown";
+        checkCollegeInvitationResendRateLimit(collegeId, clientIp);
+    }
+
+    public void checkCollegeInvitationResendRateLimit(Long collegeId, String clientIp) {
+        Instant now = clock.instant();
+        checkSlidingLimit(
+                collegeInvitationAttempts,
+                collegeId,
+                userMaxAttempts,
+                userWindowSeconds,
+                now,
+                "Too many invitation resend requests for this college. Please wait before trying again.");
+        if (clientIp != null && !clientIp.isBlank() && !"unknown".equalsIgnoreCase(clientIp)) {
+            checkSlidingLimit(
+                    collegeInvitationIpAttempts,
+                    clientIp,
+                    ipMaxAttempts,
+                    ipWindowSeconds,
+                    now,
+                    "Too many invitation resend requests from this IP address. Please try again later.");
+        }
+    }
+
+    private <K> void checkSlidingLimit(
+            ConcurrentHashMap<K, Deque<Instant>> store,
+            K key,
+            int maxAttempts,
+            long windowSeconds,
+            Instant now,
+            String message) {
+        if (key == null) {
+            return;
+        }
+        Instant windowStart = now.minusSeconds(windowSeconds);
+        store.compute(key, (k, deque) -> {
+            if (deque == null) {
+                deque = new ArrayDeque<>();
+            }
+            while (!deque.isEmpty() && deque.peekFirst().isBefore(windowStart)) {
+                deque.pollFirst();
+            }
+            if (deque.size() >= maxAttempts) {
+                Instant oldestAttempt = deque.peekFirst();
+                long secondsUntilExpiry = Duration.between(windowStart, oldestAttempt).getSeconds();
+                long retryAfter = Math.max(1, secondsUntilExpiry);
+                log.warn("Invitation resend rate limit exceeded for key '{}'. Attempts in window: {}. Retry-After: {}s",
+                        key, deque.size(), retryAfter);
+                throw new RateLimitExceededException(message, retryAfter);
+            }
+            deque.addLast(now);
+            return deque;
+        });
     }
 
     private void checkUserLimit(Long userId, Instant now) {
@@ -211,6 +275,28 @@ public class UserRateLimiter {
                 ipAttempts.remove(ip, deque);
             }
         });
+
+        collegeInvitationAttempts.forEach((id, deque) -> {
+            synchronized (deque) {
+                while (!deque.isEmpty() && deque.peekFirst().isBefore(userWindowStart)) {
+                    deque.pollFirst();
+                }
+            }
+            if (deque.isEmpty()) {
+                collegeInvitationAttempts.remove(id, deque);
+            }
+        });
+
+        collegeInvitationIpAttempts.forEach((ip, deque) -> {
+            synchronized (deque) {
+                while (!deque.isEmpty() && deque.peekFirst().isBefore(ipWindowStart)) {
+                    deque.pollFirst();
+                }
+            }
+            if (deque.isEmpty()) {
+                collegeInvitationIpAttempts.remove(ip, deque);
+            }
+        });
     }
 
     /**
@@ -219,5 +305,7 @@ public class UserRateLimiter {
     public void clear() {
         userAttempts.clear();
         ipAttempts.clear();
+        collegeInvitationAttempts.clear();
+        collegeInvitationIpAttempts.clear();
     }
 }

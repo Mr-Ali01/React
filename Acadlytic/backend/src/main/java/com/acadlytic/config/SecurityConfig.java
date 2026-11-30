@@ -115,6 +115,7 @@ public class SecurityConfig {
                                 "/api/v1/auth/reset-password",
                                 "/api/v1/auth/verify-email",
                                 "/api/v1/auth/verify-email-change",
+                                "/api/v1/auth/accept-invitation",
                                 "/api/v1/college-registrations"
                         ).permitAll()
                         // All other endpoints require authenticated MVP session

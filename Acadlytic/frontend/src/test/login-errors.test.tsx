@@ -41,7 +41,7 @@ describe('2. Login Error Handling & Messages', () => {
       screen.getByLabelText(/email address/i),
       'admin@college.edu'
     );
-    await user.type(screen.getByLabelText(/password/i), 'WrongPassword123!');
+    await user.type(screen.getByLabelText(/password/i, { selector: 'input' }), 'WrongPassword123!');
     await user.click(screen.getByRole('button', { name: /sign in/i }));
 
     await waitFor(() => {
@@ -73,7 +73,7 @@ describe('2. Login Error Handling & Messages', () => {
       screen.getByLabelText(/email address/i),
       'admin@college.edu'
     );
-    await user.type(screen.getByLabelText(/password/i), 'GuessPassword123!');
+    await user.type(screen.getByLabelText(/password/i, { selector: 'input' }), 'GuessPassword123!');
     await user.click(screen.getByRole('button', { name: /sign in/i }));
 
     await waitFor(() => {

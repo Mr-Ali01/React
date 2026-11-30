@@ -2,6 +2,7 @@ package com.acadlytic.modules.auth.service;
 
 import com.acadlytic.common.exception.AppException;
 import com.acadlytic.config.SecurityProperties;
+import com.acadlytic.modules.auth.dto.AcceptInvitationRequest;
 import com.acadlytic.modules.auth.dto.ChangeEmailRequest;
 import com.acadlytic.modules.auth.dto.ChangePasswordRequest;
 import com.acadlytic.modules.auth.dto.CurrentUserResponse;
@@ -19,8 +20,10 @@ import com.acadlytic.modules.auth.entity.Role;
 import com.acadlytic.modules.auth.entity.User;
 import com.acadlytic.modules.auth.entity.UserStatus;
 import com.acadlytic.modules.auth.mapper.CurrentUserMapper;
+import com.acadlytic.modules.auth.repository.AuthTokenRepository;
 import com.acadlytic.modules.auth.repository.UserRepository;
 import com.acadlytic.modules.colleges.entity.College;
+import com.acadlytic.modules.colleges.entity.CollegeApprovalStatus;
 import com.acadlytic.modules.colleges.entity.CollegeStatus;
 import com.acadlytic.modules.colleges.repository.CollegeRepository;
 import com.acadlytic.modules.outbox.service.OutboxEmailService;
@@ -62,6 +65,7 @@ public class AuthService {
     private final PasswordPolicyValidator passwordPolicyValidator;
     private final LoginAttemptService loginAttemptService;
     private final AuthTokenService authTokenService;
+    private final AuthTokenRepository authTokenRepository;
     private final AuditEventService auditEventService;
     private final OutboxEmailService outboxEmailService;
     private final SessionRevocationService sessionRevocationService;
@@ -80,6 +84,7 @@ public class AuthService {
             PasswordPolicyValidator passwordPolicyValidator,
             LoginAttemptService loginAttemptService,
             AuthTokenService authTokenService,
+            AuthTokenRepository authTokenRepository,
             AuditEventService auditEventService,
             OutboxEmailService outboxEmailService,
             SessionRevocationService sessionRevocationService,
@@ -96,6 +101,7 @@ public class AuthService {
         this.passwordPolicyValidator = passwordPolicyValidator;
         this.loginAttemptService = loginAttemptService;
         this.authTokenService = authTokenService;
+        this.authTokenRepository = authTokenRepository;
         this.auditEventService = auditEventService;
         this.outboxEmailService = outboxEmailService;
         this.sessionRevocationService = sessionRevocationService;
@@ -208,7 +214,7 @@ public class AuthService {
         }
 
         College college = null;
-        if (user.getRole() == Role.COLLEGE_ADMIN) {
+        if (user.getRole() == Role.COLLEGE_OWNER || user.getRole() == Role.COLLEGE_ADMIN) {
             college = validateCollegeAllowsLogin(user, clientIp);
         }
 
@@ -245,7 +251,8 @@ public class AuthService {
                         HttpStatus.UNAUTHORIZED));
 
         College college = null;
-        if (user.getRole() == Role.COLLEGE_ADMIN && user.getCollegeId() != null) {
+        if ((user.getRole() == Role.COLLEGE_OWNER || user.getRole() == Role.COLLEGE_ADMIN)
+                && user.getCollegeId() != null) {
             college = collegeRepository.findById(user.getCollegeId()).orElse(null);
         }
         return currentUserMapper.toResponse(user, college);
@@ -320,7 +327,8 @@ public class AuthService {
             return;
         }
 
-        if (user.getRole() == Role.COLLEGE_ADMIN && user.getCollegeId() != null) {
+        if ((user.getRole() == Role.COLLEGE_OWNER || user.getRole() == Role.COLLEGE_ADMIN)
+                && user.getCollegeId() != null) {
             Optional<College> collegeOpt = collegeRepository.findById(user.getCollegeId());
             if (collegeOpt.isEmpty()) {
                 return;
@@ -740,10 +748,10 @@ public class AuthService {
                         "Authenticated account not found.",
                         HttpStatus.UNAUTHORIZED));
 
-        if (user.getRole() != Role.COLLEGE_ADMIN) {
+        if (user.getRole() != Role.COLLEGE_OWNER) {
             throw new AppException(
                     "ACCESS_DENIED",
-                    "Only college administrators can request verification resend.",
+                    "Only college owners can request registration verification resend.",
                     HttpStatus.FORBIDDEN);
         }
 
@@ -786,5 +794,167 @@ public class AuthService {
                 AuditOutcome.SUCCESS,
                 clientIp,
                 Map.of("email", user.getEmail()));
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public void acceptInvitation(AcceptInvitationRequest request, HttpServletRequest httpRequest) {
+        if (request.token() == null || request.token().isBlank()) {
+            throw new AppException(
+                    "INVALID_OR_EXPIRED_TOKEN",
+                    "The invitation token is invalid or has expired.",
+                    HttpStatus.BAD_REQUEST);
+        }
+
+        // Validate basic password policy before acquiring database locks
+        passwordPolicyValidator.validate(request.password(), null);
+
+        String tokenHash = authTokenService.sha256Hex(request.token().trim());
+        AuthToken tokenPreview = authTokenRepository.findByTokenHashAndTokenType(tokenHash, AuthTokenType.INVITATION)
+                .orElseThrow(() -> new AppException(
+                        "INVALID_OR_EXPIRED_TOKEN",
+                        "The invitation token is invalid or has expired.",
+                        HttpStatus.BAD_REQUEST));
+
+        User userPreview = userRepository.findById(tokenPreview.getUserId())
+                .orElseThrow(() -> new AppException(
+                        "INVALID_OR_EXPIRED_TOKEN",
+                        "The invitation token is invalid or has expired.",
+                        HttpStatus.BAD_REQUEST));
+
+        if (userPreview.getCollegeId() == null) {
+            throw new AppException(
+                    "INVALID_OR_EXPIRED_TOKEN",
+                    "The invitation token is invalid or has expired.",
+                    HttpStatus.BAD_REQUEST);
+        }
+
+        // Canonical Lock Order: 1. College -> 2. User -> 3. AuthToken
+        College college = collegeRepository.findByIdWithLock(userPreview.getCollegeId())
+                .orElseThrow(() -> new AppException(
+                        "INVALID_OR_EXPIRED_TOKEN",
+                        "The invitation token is invalid or has expired.",
+                        HttpStatus.BAD_REQUEST));
+
+        User user = userRepository.findByIdWithLock(userPreview.getId())
+                .orElseThrow(() -> new AppException(
+                        "INVALID_OR_EXPIRED_TOKEN",
+                        "The invitation token is invalid or has expired.",
+                        HttpStatus.BAD_REQUEST));
+
+        AuthToken token = authTokenService.lockAndValidateToken(request.token(), AuthTokenType.INVITATION);
+
+        // Re-verify all 12 eligibility rules after acquiring locks
+        if (!token.getUserId().equals(user.getId())
+                || token.getTokenType() != AuthTokenType.INVITATION
+                || !college.getId().equals(user.getCollegeId())) {
+            throw new AppException(
+                    "INVALID_OR_EXPIRED_TOKEN",
+                    "The invitation token is invalid or has expired.",
+                    HttpStatus.BAD_REQUEST);
+        }
+
+        if (user.getRole() != Role.COLLEGE_ADMIN) {
+            throw new AppException(
+                    "ROLE_INCOMPATIBLE",
+                    "Only College Administrator invitations can be accepted here.",
+                    HttpStatus.BAD_REQUEST);
+        }
+
+        if (user.getStatus() == UserStatus.SUSPENDED) {
+            throw new AppException(
+                    "AUTH_ACCOUNT_SUSPENDED",
+                    "Your account is suspended and cannot be activated.",
+                    HttpStatus.FORBIDDEN);
+        }
+
+        if (user.getStatus() != UserStatus.INACTIVE || user.isEmailReleased()) {
+            throw new AppException(
+                    "INVALID_OR_EXPIRED_TOKEN",
+                    "The invitation token is no longer valid.",
+                    HttpStatus.BAD_REQUEST);
+        }
+
+        if (!user.getId().equals(college.getPendingAdminUserId())) {
+            throw new AppException(
+                    "INVALID_OR_EXPIRED_TOKEN",
+                    "This invitation has been superseded by another assignment.",
+                    HttpStatus.BAD_REQUEST);
+        }
+
+        if (college.getStatus() != CollegeStatus.ACTIVE) {
+            throw new AppException(
+                    "COLLEGE_INACTIVE_OR_SUSPENDED",
+                    "This college is not currently active and cannot accept administrator invitations.",
+                    HttpStatus.CONFLICT);
+        }
+
+        if (college.isPermanentlyRejected()) {
+            throw new AppException(
+                    "REGISTRATION_PERMANENTLY_REJECTED",
+                    "This college registration has been permanently rejected.",
+                    HttpStatus.CONFLICT);
+        }
+        if (college.getArchivedAt() != null) {
+            throw new AppException(
+                    "COLLEGE_ARCHIVED",
+                    "This college has been archived.",
+                    HttpStatus.CONFLICT);
+        }
+        if (college.getApprovalStatus() != CollegeApprovalStatus.APPROVED
+                || college.getStatus() == CollegeStatus.PENDING_VERIFICATION) {
+            throw new AppException(
+                    "COLLEGE_NOT_APPROVED",
+                    "This college is not approved.",
+                    HttpStatus.CONFLICT);
+        }
+        if (college.getStatus() == CollegeStatus.INACTIVE) {
+            throw new AppException(
+                    "COLLEGE_INACTIVE",
+                    "This college account is inactive.",
+                    HttpStatus.CONFLICT);
+        }
+
+        if (userRepository.findByCollegeIdAndRoleAndStatus(
+                college.getId(), Role.COLLEGE_ADMIN, UserStatus.ACTIVE).isPresent()) {
+            throw new AppException(
+                    "ACTIVE_COLLEGE_ADMIN_ALREADY_EXISTS",
+                    "This college already has an active College Administrator.",
+                    HttpStatus.CONFLICT);
+        }
+
+        passwordPolicyValidator.validate(request.password(), user.getEmail());
+
+        Instant now = Instant.now();
+        authTokenService.markTokenUsed(token);
+        authTokenService.revokeActiveTokensForUser(user.getId(), AuthTokenType.INVITATION, now);
+        authTokenService.revokeActiveTokensForUser(user.getId(), AuthTokenType.PASSWORD_RESET, now);
+        authTokenService.revokeActiveTokensForUser(user.getId(), AuthTokenType.EMAIL_CHANGE, now);
+
+        user.setPasswordHash(passwordEncoder.encode(request.password()));
+        user.setEmailVerifiedAt(now);
+        user.setStatus(UserStatus.ACTIVE);
+        user.setRevokedAt(null);
+        user.setFailedLoginAttempts(0);
+        user.setLockedUntil(null);
+        userRepository.saveAndFlush(user);
+
+        college.setPendingAdminUserId(null);
+        collegeRepository.saveAndFlush(college);
+
+        String clientIp = clientIpResolver.resolve(httpRequest);
+        auditEventService.record(
+                AuditEventType.COLLEGE_ADMIN_INVITATION_ACCEPTED,
+                user.getId(),
+                Role.COLLEGE_ADMIN,
+                user.getId(),
+                college.getId(),
+                AuditOutcome.SUCCESS,
+                clientIp,
+                Map.of(
+                        "collegeId", college.getId(),
+                        "collegeCode", college.getCode(),
+                        "email", user.getEmail(),
+                        "verifiedAt", now.toString()
+                ));
     }
 }

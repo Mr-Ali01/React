@@ -3,11 +3,12 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { LogIn } from 'lucide-react';
+import { Lock, LogIn, Mail } from 'lucide-react';
 
 import { useLogin } from '@/hooks/useAuth';
 import { isApiError } from '@/services/api';
 import { Input } from '@/components/ui/Input';
+import { PasswordInput } from '@/components/ui/PasswordInput';
 import { Button } from '@/components/ui/Button';
 import { Alert } from '@/components/ui/Alert';
 
@@ -76,7 +77,9 @@ export const LoginPage: React.FC = () => {
   const [authError, setAuthError] = useState<string | null>(null);
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const fromLocation = (location.state as any)?.from?.pathname;
+  const locationState = location.state as any;
+  const fromLocation: string | undefined = locationState?.from?.pathname;
+  const sessionExpired: boolean = Boolean(locationState?.sessionExpired);
 
   const {
     register,
@@ -92,12 +95,17 @@ export const LoginPage: React.FC = () => {
   });
 
   const onSubmit = async (values: LoginFormValues) => {
+    if (isSubmitting || loginMutation.isPending) return;
     setAuthError(null);
     try {
       const user = await loginMutation.mutateAsync(values);
 
-      if (fromLocation && !fromLocation.startsWith('/auth')) {
+      if (fromLocation && fromLocation.startsWith('/') && !fromLocation.startsWith('/auth')) {
         navigate(fromLocation, { replace: true });
+      } else if (user.role === 'COLLEGE_OWNER' && !user.managementUnlocked) {
+        navigate('/onboarding-status', { replace: true });
+      } else if (user.role === 'COLLEGE_ADMIN' && !user.managementUnlocked) {
+        navigate('/unauthorized', { replace: true });
       } else if (user.role === 'SUPER_ADMIN') {
         navigate('/admin/dashboard', { replace: true });
       } else {
@@ -112,14 +120,20 @@ export const LoginPage: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      <div>
-        <h2 className="text-xl font-bold text-slate-900 tracking-tight">
+      <div className="space-y-1">
+        <h2 className="text-xl sm:text-2xl font-bold text-content-primary tracking-tight">
           Sign in to Acadlytic
         </h2>
-        <p className="mt-1 text-sm text-slate-500">
+        <p className="text-sm text-content-secondary">
           Enter your institutional credentials to access your dashboard.
         </p>
       </div>
+
+      {sessionExpired && !authError && (
+        <Alert variant="warning">
+          Your session has expired. Please sign in again to continue.
+        </Alert>
+      )}
 
       {authError && <Alert variant="error">{authError}</Alert>}
 
@@ -129,27 +143,28 @@ export const LoginPage: React.FC = () => {
           type="email"
           placeholder="admin@college.edu"
           autoComplete="email"
+          leadingIcon={<Mail className="h-4 w-4" />}
           error={errors.email?.message}
           disabled={isPending}
           required
           {...register('email')}
         />
 
-        <div className="space-y-1">
-          <Input
+        <div className="space-y-1.5">
+          <PasswordInput
             label="Password"
-            type="password"
             placeholder="••••••••••••"
             autoComplete="current-password"
+            leadingIcon={<Lock className="h-4 w-4" />}
             error={errors.password?.message}
             disabled={isPending}
             required
             {...register('password')}
           />
-          <div className="flex justify-end pt-1">
+          <div className="flex justify-end">
             <Link
               to="/auth/forgot-password"
-              className="text-xs font-medium text-sky-600 hover:text-sky-700 hover:underline"
+              className="text-xs font-medium text-primary hover:underline"
             >
               Forgot password?
             </Link>
@@ -167,13 +182,13 @@ export const LoginPage: React.FC = () => {
         </Button>
       </form>
 
-      <div className="pt-4 border-t border-slate-100 text-center text-xs text-slate-500">
+      <div className="pt-4 border-t border-line text-center text-xs text-content-secondary">
         <span>Need to onboard a college? </span>
         <Link
           to="/auth/register-college"
-          className="font-medium text-sky-600 hover:text-sky-700 hover:underline"
+          className="font-medium text-primary hover:underline"
         >
-          Register College
+          Register your institution
         </Link>
       </div>
     </div>

@@ -360,7 +360,7 @@ public class CollegeOnboardingService {
         auditEventService.record(
                 AuditEventType.COLLEGE_REGISTRATION_CORRECTION_DRAFT_CREATED,
                 principal.getUserId(),
-                Role.COLLEGE_ADMIN,
+                Role.COLLEGE_OWNER,
                 principal.getUserId(),
                 college.getId(),
                 AuditOutcome.SUCCESS,
@@ -589,7 +589,7 @@ public class CollegeOnboardingService {
         auditEventService.record(
                 AuditEventType.COLLEGE_REGISTRATION_DOC_UPLOADED,
                 principal.getUserId(),
-                Role.COLLEGE_ADMIN,
+                Role.COLLEGE_OWNER,
                 principal.getUserId(),
                 college.getId(),
                 AuditOutcome.SUCCESS,
@@ -696,7 +696,7 @@ public class CollegeOnboardingService {
         auditEventService.record(
                 AuditEventType.COLLEGE_REGISTRATION_DOC_REMOVED,
                 principal.getUserId(),
-                Role.COLLEGE_ADMIN,
+                Role.COLLEGE_OWNER,
                 principal.getUserId(),
                 college.getId(),
                 AuditOutcome.SUCCESS,
@@ -776,7 +776,7 @@ public class CollegeOnboardingService {
             auditEventService.record(
                     AuditEventType.COLLEGE_REGISTRATION_SUBMITTED_FOR_REVIEW,
                     principal.getUserId(),
-                    Role.COLLEGE_ADMIN,
+                    Role.COLLEGE_OWNER,
                     principal.getUserId(),
                     college.getId(),
                     AuditOutcome.SUCCESS,
@@ -826,7 +826,7 @@ public class CollegeOnboardingService {
             auditEventService.record(
                     AuditEventType.COLLEGE_REGISTRATION_RESUBMITTED,
                     principal.getUserId(),
-                    Role.COLLEGE_ADMIN,
+                    Role.COLLEGE_OWNER,
                     principal.getUserId(),
                     college.getId(),
                     AuditOutcome.SUCCESS,

@@ -162,13 +162,13 @@ public class CollegeRegistrationService {
         college.setCurrentRegistrationId(registration.getId());
         collegeRepository.save(college);
 
-        // 6. Create initial College Administrator User
+        // 6. Create initial College Owner User (BD-01)
         User adminUser = new User();
         adminUser.setCollegeId(college.getId());
         adminUser.setEmail(normalizedEmail);
         adminUser.setFirstName(request.adminFirstName().trim());
         adminUser.setLastName(request.adminLastName().trim());
-        adminUser.setRole(Role.COLLEGE_ADMIN);
+        adminUser.setRole(Role.COLLEGE_OWNER);
         adminUser.setStatus(UserStatus.ACTIVE);
         adminUser.setEmailVerifiedAt(null);
         adminUser.setEmailReleased(false);
@@ -194,7 +194,7 @@ public class CollegeRegistrationService {
         auditEventService.record(
                 AuditEventType.COLLEGE_REGISTRATION_CREATED,
                 adminUser.getId(),
-                Role.COLLEGE_ADMIN,
+                Role.COLLEGE_OWNER,
                 adminUser.getId(),
                 college.getId(),
                 AuditOutcome.SUCCESS,

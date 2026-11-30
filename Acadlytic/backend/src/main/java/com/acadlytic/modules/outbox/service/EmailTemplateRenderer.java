@@ -142,6 +142,19 @@ public class EmailTemplateRenderer {
                         + loginLink + "\n\n"
                         + "Thank you,\nAcadlytic Administration Team";
             }
+            case "COLLEGE_ADMIN_INVITATION" -> {
+                String collegeName = stringOrDefault(payload.get("legalName"), "your institution");
+                String collegeCode = stringOrDefault(payload.get("collegeCode"), "");
+                String token = stringOrDefault(payload.get("token"), "");
+                String link = frontendBaseUrl + "/auth/accept-invitation?token=" + urlEncode(token);
+                yield "Hello " + name + ",\n\n"
+                        + "You have been invited by your institution's College Owner as a College Administrator for " + collegeName
+                        + (collegeCode.isBlank() ? "" : " (" + collegeCode + ")") + " on Acadlytic.\n\n"
+                        + "Please accept this invitation and set up your password within 72 hours:\n"
+                        + link + "\n\n"
+                        + "If you did not expect this invitation, you can safely ignore this email.\n\n"
+                        + "Thank you,\nAcadlytic Administration Team";
+            }
             default -> "Hello " + name + ",\n\nYou have a new notification from Acadlytic.";
         };
     }

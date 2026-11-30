@@ -38,7 +38,7 @@ function createValidFormValues(
   };
 }
 
-function fillRegistrationForm(overrides?: Partial<Record<string, string>>) {
+async function fillRegistrationForm(overrides?: Partial<Record<string, string>>) {
   const values = {
     legalName: 'Horizon Institute of Science & Technology',
     code: 'horizon-tech',
@@ -69,6 +69,9 @@ function fillRegistrationForm(overrides?: Partial<Record<string, string>>) {
   fireEvent.change(screen.getByLabelText(/contact phone/i), {
     target: { value: values.contactPhone },
   });
+  fireEvent.click(screen.getByRole('button', { name: /continue to address/i }));
+
+  await screen.findByLabelText(/address line 1/i);
   fireEvent.change(screen.getByLabelText(/address line 1/i), {
     target: { value: values.addressLine1 },
   });
@@ -84,6 +87,11 @@ function fillRegistrationForm(overrides?: Partial<Record<string, string>>) {
   fireEvent.change(screen.getByLabelText(/postal \/ pin code/i), {
     target: { value: values.postalCode },
   });
+  fireEvent.click(
+    screen.getByRole('button', { name: /continue to college owner account/i })
+  );
+
+  await screen.findByLabelText(/administrator first name/i);
   fireEvent.change(screen.getByLabelText(/administrator first name/i), {
     target: { value: values.adminFirstName },
   });
@@ -93,12 +101,20 @@ function fillRegistrationForm(overrides?: Partial<Record<string, string>>) {
   fireEvent.change(screen.getByLabelText(/administrator official email/i), {
     target: { value: values.adminEmail },
   });
-  fireEvent.change(screen.getByLabelText(/^password/i), {
+  fireEvent.change(screen.getByLabelText(/^password/i, { selector: 'input' }), {
     target: { value: values.password },
   });
-  fireEvent.change(screen.getByLabelText(/^confirm password/i), {
-    target: { value: values.confirmPassword },
-  });
+  fireEvent.change(
+    screen.getByLabelText(/^confirm password/i, { selector: 'input' }),
+    {
+      target: { value: values.confirmPassword },
+    }
+  );
+  fireEvent.click(
+    screen.getByRole('button', { name: /continue to review & submit/i })
+  );
+
+  await screen.findByRole('button', { name: /submit registration/i });
 }
 
 describe('Module 3.1B — Public College Registration Portal', () => {
@@ -113,14 +129,14 @@ describe('Module 3.1B — Public College Registration Portal', () => {
   // --------------------------------------------------------------------------
   // Scenario 1: All 16 controls render
   // --------------------------------------------------------------------------
-  it('1. renders all 16 controls (15 payload fields + 1 confirmPassword)', () => {
+  it('1. renders Step 1 controls and 4-step progress stepper', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/auth/register-college']}>
         <RegisterCollegePage />
       </MemoryRouter>
     );
 
-    // Section 1: Institution Details (5)
+    // Step 1: Institution Details (5 controls)
     expect(screen.getByLabelText(/college legal name/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/college code/i)).toBeInTheDocument();
     expect(
@@ -130,51 +146,27 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       screen.getByLabelText(/official website url/i)
     ).toBeInTheDocument();
     expect(screen.getByLabelText(/contact phone/i)).toBeInTheDocument();
-
-    // Section 2: Campus Address & Location (6)
-    expect(screen.getByLabelText(/address line 1/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/address line 2/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/^city/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/state \/ province/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/^country/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/postal \/ pin code/i)).toBeInTheDocument();
-
-    // Section 3: Primary Administrator Account (5)
     expect(
-      screen.getByLabelText(/administrator first name/i)
-    ).toBeInTheDocument();
-    expect(
-      screen.getByLabelText(/administrator last name/i)
-    ).toBeInTheDocument();
-    expect(
-      screen.getByLabelText(/administrator official email/i)
-    ).toBeInTheDocument();
-    expect(screen.getByLabelText(/^password/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/^confirm password/i)).toBeInTheDocument();
-
-    // Submit button
-    expect(
-      screen.getByRole('button', { name: /submit registration application/i })
+      screen.getByRole('button', { name: /continue to address/i })
     ).toBeInTheDocument();
   });
 
   // --------------------------------------------------------------------------
-  // Scenario 2: Three registration sections render
+  // Scenario 2: Four-step registration stepper renders
   // --------------------------------------------------------------------------
-  it('2. renders all three registration sections with headers', () => {
+  it('2. renders all four registration stepper labels', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/auth/register-college']}>
         <RegisterCollegePage />
       </MemoryRouter>
     );
 
-    expect(screen.getByText('Institution Details')).toBeInTheDocument();
-    expect(
-      screen.getByText('Campus Address & Location')
-    ).toBeInTheDocument();
-    expect(
-      screen.getByText('Primary Administrator Account')
-    ).toBeInTheDocument();
+    expect(screen.getAllByText('Institution Details').length).toBeGreaterThan(
+      0
+    );
+    expect(screen.getByText('Campus Address')).toBeInTheDocument();
+    expect(screen.getByText('College Owner Account')).toBeInTheDocument();
+    expect(screen.getByText('Review & Submit')).toBeInTheDocument();
   });
 
   // --------------------------------------------------------------------------
@@ -394,22 +386,19 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm();
+    await fillRegistrationForm();
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
     await waitFor(() => {
       expect(
-        screen.getByRole('heading', { name: /application received/i })
+        screen.getByRole('heading', { name: /registration submitted!/i })
       ).toBeInTheDocument();
       expect(
-        screen.getByText(/check your inbox and spam folder/i)
-      ).toBeInTheDocument();
-      expect(
-        screen.getByText(/48-hour expiration:/i)
+        screen.getByText(/verify your email within 48 hours/i)
       ).toBeInTheDocument();
       expect(
         screen.getByRole('button', { name: /proceed to sign in/i })
@@ -434,10 +423,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({ code: 'DUP-CODE' });
+await fillRegistrationForm({ code: 'DUP-CODE' });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
@@ -468,10 +457,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({ adminEmail: 'existing@college.edu' });
+await fillRegistrationForm({ adminEmail: 'existing@college.edu' });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
@@ -505,13 +494,13 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({
+await fillRegistrationForm({
       password: 'password12345678',
       confirmPassword: 'password12345678',
     });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
@@ -542,10 +531,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({ code: 'RATE-TEST', adminEmail: 'admin@rate.edu' });
+await fillRegistrationForm({ code: 'RATE-TEST', adminEmail: 'admin@rate.edu' });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
@@ -608,10 +597,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({ code: 'NO-RETRY', adminEmail: 'admin@noretry.edu' });
+await fillRegistrationForm({ code: 'NO-RETRY', adminEmail: 'admin@noretry.edu' });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
 
     // 17.1: First submit attempt
@@ -707,10 +696,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({ code: 'MALFORM-RETRY', adminEmail: 'admin@malform.edu' });
+await fillRegistrationForm({ code: 'MALFORM-RETRY', adminEmail: 'admin@malform.edu' });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
 
     fireEvent.click(submitBtn);
@@ -742,7 +731,7 @@ describe('Module 3.1B — Public College Registration Portal', () => {
 
     await waitFor(() => {
       expect(registerSpy).toHaveBeenCalledTimes(2);
-      expect(screen.getByText('Application Received')).toBeInTheDocument();
+      expect(screen.getByText('Registration Submitted!')).toBeInTheDocument();
     });
   });
 
@@ -763,10 +752,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({ code: 'CSRF-CODE', adminEmail: 'admin@csrf.edu' });
+await fillRegistrationForm({ code: 'CSRF-CODE', adminEmail: 'admin@csrf.edu' });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
@@ -801,16 +790,18 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm({ code: 'LOAD-CODE', adminEmail: 'admin@load.edu' });
+await fillRegistrationForm({ code: 'LOAD-CODE', adminEmail: 'admin@load.edu' });
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
     await waitFor(() => {
       expect(submitBtn).toBeDisabled();
-      expect(screen.getByLabelText(/college legal name/i)).toBeDisabled();
+      expect(
+        screen.getByRole('button', { name: /back to college owner account/i })
+      ).toBeDisabled();
     });
 
     await act(async () => {
@@ -827,7 +818,7 @@ describe('Module 3.1B — Public College Registration Portal', () => {
     });
 
     await waitFor(() => {
-      expect(screen.getByText('Application Received')).toBeInTheDocument();
+      expect(screen.getByText('Registration Submitted!')).toBeInTheDocument();
     });
   });
 
@@ -886,10 +877,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm();
+await fillRegistrationForm();
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
@@ -918,10 +909,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm();
+await fillRegistrationForm();
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
@@ -952,10 +943,10 @@ describe('Module 3.1B — Public College Registration Portal', () => {
       </MemoryRouter>
     );
 
-    fillRegistrationForm();
+await fillRegistrationForm();
 
     const submitBtn = screen.getByRole('button', {
-      name: /submit registration application/i,
+      name: /submit registration/i,
     });
     fireEvent.click(submitBtn);
 
