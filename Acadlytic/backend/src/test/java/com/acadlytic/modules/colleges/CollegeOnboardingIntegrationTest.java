@@ -84,6 +84,8 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         ipRateLimiter.clear();
         jdbcTemplate.execute("DELETE FROM SPRING_SESSION_ATTRIBUTES");
         jdbcTemplate.execute("DELETE FROM SPRING_SESSION");
+        jdbcTemplate.execute("DELETE FROM college_correction_explanations");
+        jdbcTemplate.execute("DELETE FROM college_correction_requests");
         jdbcTemplate.execute("TRUNCATE TABLE college_document_reviews");
         jdbcTemplate.execute("UPDATE colleges SET current_registration_id = NULL");
         jdbcTemplate.execute("UPDATE college_registration_documents SET source_document_id = NULL, source_registration_id = NULL, replaces_document_id = NULL");
@@ -206,6 +208,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
                         .file(affiliationPdf)
                         .param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                        .param("expectedDraftVersion", draftVer(ctx.college().getId()))
                         .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
                         .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isCreated())
@@ -218,6 +221,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
                         .file(signatoryJpg)
                         .param("documentCategory", "AUTHORIZED_SIGNATORY_ID")
+                        .param("expectedDraftVersion", draftVer(ctx.college().getId()))
                         .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
                         .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isCreated())
@@ -234,6 +238,8 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         // 6. Submit for review
         mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(submitBody(ctx.college().getId()))
                         .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
                         .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isOk())
@@ -273,6 +279,8 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         // 1. Submit with unverified email -> 400 EMAIL_NOT_VERIFIED
         mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(submitBody(ctx.college().getId()))
                         .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
                         .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isBadRequest())
@@ -284,6 +292,8 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         // 3. Submit with email verified but missing docs -> 400 REQUIRED_DOCUMENTS_MISSING
         mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(submitBody(ctx.college().getId()))
                         .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
                         .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isBadRequest())
@@ -302,15 +312,16 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         MockMultipartFile signatoryJpg = new MockMultipartFile("file", "sig1.jpg", "image/jpeg", VALID_JPEG_BYTES);
 
         mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
-                .file(affiliationPdf).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                .file(affiliationPdf).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isCreated());
 
         mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
-                .file(signatoryJpg).param("documentCategory", "AUTHORIZED_SIGNATORY_ID")
+                .file(signatoryJpg).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isCreated());
 
         // Submit Rev 1
         mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                .contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         // Super Admin sets status = ACTION_REQUIRED
@@ -326,12 +337,13 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         // In Rev 2, replace signatory ID
         MockMultipartFile newSigJpg = new MockMultipartFile("file", "sig2_clear.jpg", "image/jpeg", VALID_JPEG_BYTES);
         mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
-                .file(newSigJpg).param("documentCategory", "AUTHORIZED_SIGNATORY_ID")
+                .file(newSigJpg).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isCreated());
 
         // Submit Rev 2
         mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                .contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         Integer actionReqCount = jdbcTemplate.queryForObject(
@@ -352,6 +364,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         // Submit Rev 3
         mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                .contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         Integer actionReqCountAfterRev3 = jdbcTemplate.queryForObject(
@@ -376,9 +389,9 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         // Setup submitted rev 1
         MockMultipartFile aff = new MockMultipartFile("file", "aff.pdf", "application/pdf", VALID_PDF_BYTES);
         MockMultipartFile sig = new MockMultipartFile("file", "sig.jpg", "image/jpeg", VALID_JPEG_BYTES);
-        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
-        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
-        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").param("expectedDraftVersion", draftVer(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").param("expectedDraftVersion", draftVer(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
 
         // Mark ACTION_REQUIRED
         simulateActionRequired(ctx.college().getId(), "Mandatory update: Provide official 2026 affiliation certificate.");
@@ -403,7 +416,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         MockMultipartFile aff1 = new MockMultipartFile("file", "aff1.pdf", "application/pdf", VALID_PDF_BYTES);
         MvcResult res1 = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
-                .file(aff1).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                .file(aff1).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isCreated())
                 .andReturn();
@@ -415,6 +428,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         MvcResult res2 = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
                 .file(aff2).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
                 .param("replacesDocumentId", String.valueOf(doc1Id))
+                .param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isCreated())
                 .andReturn();
@@ -429,6 +443,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         // Delete doc2 (replacement)
         mockMvc.perform(delete("/api/v1/college-registrations/my-application/documents/" + doc2Id)
+                .param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isOk());
 
@@ -448,11 +463,11 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         MockMultipartFile aff = new MockMultipartFile("file", "aff.pdf", "application/pdf", VALID_PDF_BYTES);
         MockMultipartFile sig = new MockMultipartFile("file", "sig.jpg", "image/jpeg", VALID_JPEG_BYTES);
-        MvcResult resAff = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andReturn();
+        MvcResult resAff = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").param("expectedDraftVersion", draftVer(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andReturn();
         long rev1DocId = objectMapper.readTree(resAff.getResponse().getContentAsString()).path("data").path("id").asLong();
 
-        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
-        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").param("expectedDraftVersion", draftVer(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
 
         // Mark ACTION_REQUIRED & create Rev 2 draft
         simulateActionRequired(ctx.college().getId(), "Need re-upload");
@@ -464,6 +479,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
                 .file(aff2).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
                 .param("replacesDocumentId", String.valueOf(rev1DocId))
+                .param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.errorCode").value(org.hamcrest.Matchers.isOneOf(
@@ -477,7 +493,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         MockMultipartFile aff = new MockMultipartFile("file", "aff.pdf", "application/pdf", VALID_PDF_BYTES);
         MvcResult resAff = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
-                .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andReturn();
         long affId = objectMapper.readTree(resAff.getResponse().getContentAsString()).path("data").path("id").asLong();
 
@@ -486,6 +502,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
         mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
                 .file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID")
                 .param("replacesDocumentId", String.valueOf(affId))
+                .param("expectedDraftVersion", draftVer(ctx.college().getId()))
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.errorCode").value("CATEGORY_MISMATCH_ON_REPLACEMENT"));
@@ -506,7 +523,9 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
                 "80301",
                 "https://apex-engineering.edu",
                 "+1-303-555-0888",
-                "University of Colorado"
+                "University of Colorado",
+                Long.valueOf(draftVer(ctx.college().getId())),
+                null
         );
 
         mockMvc.perform(put("/api/v1/college-registrations/my-application")
@@ -529,7 +548,7 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         MockMultipartFile aff = new MockMultipartFile("file", "collegeA_doc.pdf", "application/pdf", VALID_PDF_BYTES);
         MvcResult res = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
-                .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").param("expectedDraftVersion", draftVer(ctx1.college().getId()))
                 .cookie(ctx1.session().sessionCookie(), ctx1.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx1.session().xsrfCookie().getValue()))
                 .andExpect(status().isCreated())
                 .andReturn();
@@ -560,31 +579,31 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
 
         MockMultipartFile aff = new MockMultipartFile("file", "aff.pdf", "application/pdf", VALID_PDF_BYTES);
         MockMultipartFile sig = new MockMultipartFile("file", "sig.jpg", "image/jpeg", VALID_JPEG_BYTES);
-        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
-        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE").param("expectedDraftVersion", draftVer(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents").file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID").param("expectedDraftVersion", draftVer(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()));
 
         // Step 1: Submit Rev 1 -> (0, 0)
-        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         // Step 2: ACTION_REQUIRED -> Rev 2 draft -> submit Rev 2 -> (1, 0)
         simulateActionRequired(ctx.college().getId(), "Action required notes");
         mockMvc.perform(post("/api/v1/college-registrations/my-application/correction-draft").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isCreated());
-        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         // Step 3: REJECTED -> Rev 3 draft -> submit Rev 3 -> (1, 1) [1st rejected resubmission]
         simulateRejected(ctx.college().getId(), "Rejection 1", false);
         mockMvc.perform(post("/api/v1/college-registrations/my-application/correction-draft").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isCreated());
-        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         // Step 4: REJECTED -> Rev 4 draft -> submit Rev 4 -> (1, 2) [2nd rejected resubmission]
         simulateRejected(ctx.college().getId(), "Rejection 2", false);
         mockMvc.perform(post("/api/v1/college-registrations/my-application/correction-draft").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isCreated());
-        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         // Step 5: REJECTED -> Rev 5 draft -> submit Rev 5 -> (1, 3) [3rd rejected resubmission]
         simulateRejected(ctx.college().getId(), "Rejection 3", false);
         mockMvc.perform(post("/api/v1/college-registrations/my-application/correction-draft").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isCreated());
-        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit").contentType(MediaType.APPLICATION_JSON).content(submitBody(ctx.college().getId())).cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())).andExpect(status().isOk());
 
         Integer finalResubCount = jdbcTemplate.queryForObject(
                 "SELECT resubmission_count FROM colleges WHERE id = ?", Integer.class, ctx.college().getId());
@@ -597,6 +616,163 @@ class CollegeOnboardingIntegrationTest extends AbstractMySqlIntegrationTest {
                 .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie()).header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.errorCode").value("MAX_RESUBMISSION_LIMIT_EXCEEDED"));
+    }
+
+    @Test
+    @DisplayName("Scenario 11 (IG-R1-02): Mandatory expectedDraftVersion Enforced & Advances on All Draft Mutations")
+    void testMandatoryDraftVersionEnforcement() throws Exception {
+        RegisteredContext ctx = setupRegisteredCollege("APEX11", "admin11@apex.edu");
+        ctx.user().setEmailVerifiedAt(Instant.now());
+        userRepository.save(ctx.user());
+
+        // 1. Missing expectedDraftVersion on PUT -> 400 VALIDATION_ERROR
+        UpdateApplicationRequest missingVerReq = new UpdateApplicationRequest(
+                "Apex V11", "Addr", null, "City", "State", "Country", "12345", null, "+123", "Univ", null, null);
+        mockMvc.perform(put("/api/v1/college-registrations/my-application")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(missingVerReq)))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.errorCode").value("VALIDATION_ERROR"));
+
+        // 2. Valid PUT advances draftVersion 0 -> 1
+        UpdateApplicationRequest validReq = new UpdateApplicationRequest(
+                "Apex V11 Updated", "Addr", null, "City", "State", "Country", "12345", null, "+123", "Univ", 0L, null);
+        mockMvc.perform(put("/api/v1/college-registrations/my-application")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(validReq)))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.draftVersion").value(1));
+
+        // 3. Stale PUT (version 0) -> 409 STALE_DRAFT_VERSION
+        mockMvc.perform(put("/api/v1/college-registrations/my-application")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue())
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(validReq)))
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.errorCode").value("STALE_DRAFT_VERSION"));
+
+        // 4. Child upload with valid version 1 advances draftVersion 1 -> 2; stale upload (1) -> 409
+        MockMultipartFile aff = new MockMultipartFile("file", "aff.pdf", "application/pdf", VALID_PDF_BYTES);
+        MvcResult upRes = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
+                        .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                        .param("expectedDraftVersion", "1")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isCreated())
+                .andReturn();
+        long docId = objectMapper.readTree(upRes.getResponse().getContentAsString()).path("data").path("id").asLong();
+        assertThat(draftVer(ctx.college().getId())).isEqualTo("2");
+
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
+                        .file(aff).param("documentCategory", "AUTHORIZED_SIGNATORY_ID")
+                        .param("expectedDraftVersion", "1")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.errorCode").value("STALE_DRAFT_VERSION"));
+
+        // 5. Stale delete (1) -> 409; valid delete (2) -> 200 and advances draftVersion 2 -> 3
+        mockMvc.perform(delete("/api/v1/college-registrations/my-application/documents/" + docId)
+                        .param("expectedDraftVersion", "1")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.errorCode").value("STALE_DRAFT_VERSION"));
+
+        mockMvc.perform(delete("/api/v1/college-registrations/my-application/documents/" + docId)
+                        .param("expectedDraftVersion", "2")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isOk());
+        assertThat(draftVer(ctx.college().getId())).isEqualTo("3");
+
+        // 6. Upload mandatory docs + replacement (replacesDocumentId) advances draftVersion 3 -> 4 -> 5 -> 6; stale replacement rejected
+        MockMultipartFile sig = new MockMultipartFile("file", "sig.jpg", "image/jpeg", VALID_JPEG_BYTES);
+        MvcResult aff2Res = mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
+                        .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                        .param("expectedDraftVersion", "3")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isCreated())
+                .andReturn();
+        long aff2Id = objectMapper.readTree(aff2Res.getResponse().getContentAsString()).path("data").path("id").asLong();
+        assertThat(draftVer(ctx.college().getId())).isEqualTo("4");
+
+        // Stale replacement (expectedDraftVersion=3) -> 409 STALE_DRAFT_VERSION
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
+                        .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                        .param("replacesDocumentId", String.valueOf(aff2Id))
+                        .param("expectedDraftVersion", "3")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.errorCode").value("STALE_DRAFT_VERSION"));
+
+        // Valid replacement (expectedDraftVersion=4) -> 201 and advances 4 -> 5
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
+                        .file(aff).param("documentCategory", "UNIVERSITY_AFFILIATION_CERTIFICATE")
+                        .param("replacesDocumentId", String.valueOf(aff2Id))
+                        .param("expectedDraftVersion", "4")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isCreated());
+        assertThat(draftVer(ctx.college().getId())).isEqualTo("5");
+
+        mockMvc.perform(multipart("/api/v1/college-registrations/my-application/documents")
+                        .file(sig).param("documentCategory", "AUTHORIZED_SIGNATORY_ID")
+                        .param("expectedDraftVersion", "5")
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isCreated());
+        assertThat(draftVer(ctx.college().getId())).isEqualTo("6");
+
+        // 7. Submit: missing expectedDraftVersion -> 400 VALIDATION_ERROR; stale -> 409 STALE_DRAFT_VERSION; two-client competing submit -> second fails 409
+        String missingSubmitBody = objectMapper.writeValueAsString(new com.acadlytic.modules.colleges.dto.SubmitApplicationRequest(null, null));
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                        .contentType(MediaType.APPLICATION_JSON).content(missingSubmitBody)
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.errorCode").value("VALIDATION_ERROR"));
+
+        String staleSubmitBody = objectMapper.writeValueAsString(new com.acadlytic.modules.colleges.dto.SubmitApplicationRequest(5L, null));
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                        .contentType(MediaType.APPLICATION_JSON).content(staleSubmitBody)
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.errorCode").value("STALE_DRAFT_VERSION"));
+
+        // Client A submits with v6 -> 200 OK
+        String clientABody = objectMapper.writeValueAsString(new com.acadlytic.modules.colleges.dto.SubmitApplicationRequest(6L, null));
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                        .contentType(MediaType.APPLICATION_JSON).content(clientABody)
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isOk());
+
+        // Client B competing submit with v6 -> 409 (already frozen/submitted)
+        mockMvc.perform(post("/api/v1/college-registrations/my-application/submit")
+                        .contentType(MediaType.APPLICATION_JSON).content(clientABody)
+                        .cookie(ctx.session().sessionCookie(), ctx.session().xsrfCookie())
+                        .header("X-XSRF-TOKEN", ctx.session().xsrfCookie().getValue()))
+                .andExpect(status().isConflict());
+    }
+
+    private String draftVer(Long collegeId) {
+        CollegeRegistration latest = registrationRepository.findFirstByCollegeIdOrderByVersionNumberDesc(collegeId).orElseThrow();
+        return String.valueOf(latest.getVersion() != null ? latest.getVersion() : 0L);
+    }
+
+    private String submitBody(Long collegeId) throws Exception {
+        CollegeRegistration latest = registrationRepository.findFirstByCollegeIdOrderByVersionNumberDesc(collegeId).orElseThrow();
+        return objectMapper.writeValueAsString(new com.acadlytic.modules.colleges.dto.SubmitApplicationRequest(
+                latest.getVersion() != null ? latest.getVersion() : 0L, null));
     }
 
     private record RegisteredContext(

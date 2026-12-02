@@ -5,7 +5,7 @@ import { Modal } from '@/components/ui/Modal';
 import { Input } from '@/components/ui/Input';
 import { Button } from '@/components/ui/Button';
 import { Alert } from '@/components/ui/Alert';
-import { useUpdateDraftProfile } from '@/hooks/useOnboarding';
+import { useMyApplication, useUpdateDraftProfile } from '@/hooks/useOnboarding';
 import { updateApplicationSchema } from '@/schemas/onboardingSchema';
 import { CollegeProfileResponse, UpdateApplicationRequest } from '@/types';
 import { isApiError } from '@/services/api';
@@ -15,6 +15,8 @@ interface EditProfileModalProps {
   onClose: () => void;
   profile: CollegeProfileResponse;
   collegeCode: string;
+  expectedDraftVersion?: number;
+  correctionExplanations?: Record<number, string>;
 }
 
 export const EditProfileModal: React.FC<EditProfileModalProps> = ({
@@ -22,7 +24,10 @@ export const EditProfileModal: React.FC<EditProfileModalProps> = ({
   onClose,
   profile,
   collegeCode,
+  expectedDraftVersion,
+  correctionExplanations,
 }) => {
+  const { data: appData } = useMyApplication();
   const { mutate: updateProfile, isPending } = useUpdateDraftProfile();
   const [serverError, setServerError] = useState<string | null>(null);
 
@@ -49,7 +54,15 @@ export const EditProfileModal: React.FC<EditProfileModalProps> = ({
 
   const onSubmit = (data: UpdateApplicationRequest) => {
     setServerError(null);
-    updateProfile(data, {
+    const resolvedDraftVersion =
+      expectedDraftVersion ?? appData?.currentRevision?.draftVersion ?? 0;
+    updateProfile(
+      {
+        ...data,
+        expectedDraftVersion: resolvedDraftVersion,
+        ...(correctionExplanations ? { correctionExplanations } : {}),
+      },
+      {
       onSuccess: () => {
         onClose();
       },

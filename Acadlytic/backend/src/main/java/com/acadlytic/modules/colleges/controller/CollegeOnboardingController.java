@@ -5,6 +5,7 @@ import com.acadlytic.modules.colleges.dto.CurrentRevisionResponse;
 import com.acadlytic.modules.colleges.dto.DocumentDownload;
 import com.acadlytic.modules.colleges.dto.DocumentResponse;
 import com.acadlytic.modules.colleges.dto.MyApplicationResponse;
+import com.acadlytic.modules.colleges.dto.SubmitApplicationRequest;
 import com.acadlytic.modules.colleges.dto.SubmitApplicationResponse;
 import com.acadlytic.modules.colleges.dto.UpdateApplicationRequest;
 import com.acadlytic.modules.colleges.entity.DocumentCategory;
@@ -19,6 +20,7 @@ import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -39,7 +41,8 @@ import java.util.List;
  */
 @RestController
 @RequestMapping("/api/v1/college-registrations/my-application")
-@Tag(name = "College Onboarding", description = "College Admin restricted dashboard, document management, and review submission")
+@PreAuthorize("hasRole('COLLEGE_OWNER')")
+@Tag(name = "College Onboarding", description = "College Owner restricted dashboard, document management, and review submission")
 public class CollegeOnboardingController {
 
     private final CollegeOnboardingService collegeOnboardingService;
@@ -92,8 +95,10 @@ public class CollegeOnboardingController {
     public ResponseEntity<ApiResponse<DocumentResponse>> uploadDocument(
             @RequestParam("file") MultipartFile file,
             @RequestParam("documentCategory") DocumentCategory documentCategory,
-            @RequestParam(value = "replacesDocumentId", required = false) Long replacesDocumentId) {
-        DocumentResponse response = collegeOnboardingService.uploadDocument(file, documentCategory, replacesDocumentId);
+            @RequestParam(value = "replacesDocumentId", required = false) Long replacesDocumentId,
+            @RequestParam(value = "expectedDraftVersion", required = false) Long expectedDraftVersion) {
+        DocumentResponse response = collegeOnboardingService.uploadDocument(
+                file, documentCategory, replacesDocumentId, expectedDraftVersion);
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(ApiResponse.success("Document uploaded successfully.", response));
     }
@@ -117,13 +122,21 @@ public class CollegeOnboardingController {
     })
     public ResponseEntity<Resource> downloadDocument(@PathVariable("documentId") Long documentId) {
         DocumentDownload download = collegeOnboardingService.downloadDocument(documentId);
+        String safeFilename = sanitizeContentDispositionFilename(download.filename());
 
         return ResponseEntity.ok()
                 .contentType(MediaType.parseMediaType(download.mimeType()))
                 .contentLength(download.contentLength())
-                .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"" + download.filename() + "\"")
+                .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"" + safeFilename + "\"")
                 .header("X-Content-Type-Options", "nosniff")
                 .body(download.resource());
+    }
+
+    private String sanitizeContentDispositionFilename(String filename) {
+        if (filename == null || filename.isBlank()) {
+            return "document";
+        }
+        return filename.replaceAll("[\";\\r\\n]", "_");
     }
 
     @DeleteMapping("/documents/{documentId}")
@@ -133,8 +146,10 @@ public class CollegeOnboardingController {
             @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "400", description = "Cannot delete historical or superseded document"),
             @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "409", description = "Application is frozen under review")
     })
-    public ApiResponse<Void> deleteDocument(@PathVariable("documentId") Long documentId) {
-        collegeOnboardingService.deleteDocument(documentId);
+    public ApiResponse<Void> deleteDocument(
+            @PathVariable("documentId") Long documentId,
+            @RequestParam(value = "expectedDraftVersion", required = false) Long expectedDraftVersion) {
+        collegeOnboardingService.deleteDocument(documentId, expectedDraftVersion);
         return ApiResponse.success("Document deleted successfully.", null);
     }
 
@@ -145,7 +160,12 @@ public class CollegeOnboardingController {
             @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "400", description = "Email not verified, mandatory documents missing, or resubmission limit exceeded"),
             @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "409", description = "Revision already submitted for review")
     })
-    public ApiResponse<SubmitApplicationResponse> submitApplication() {
-        return ApiResponse.success("Application submitted for review successfully.", collegeOnboardingService.submitApplicationForReview());
+    public ApiResponse<SubmitApplicationResponse> submitApplication(
+            @Valid @RequestBody(required = false) SubmitApplicationRequest request) {
+        return ApiResponse.success(
+                "Application submitted for review successfully.",
+                collegeOnboardingService.submitApplicationForReview(
+                        request != null ? request.expectedDraftVersion() : null,
+                        request != null ? request.correctionExplanations() : null));
     }
 }

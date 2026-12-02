@@ -7,3 +7,4 @@ export * from './DocumentManagementSection';
 export * from './DocumentUploadModal';
 export * from './SubmitApplicationModal';
 export * from './RevisionHistoryDrawer';
+export * from './StructuredCorrectionTasksCard';

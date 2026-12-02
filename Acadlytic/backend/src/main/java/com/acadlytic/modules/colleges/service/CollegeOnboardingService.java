@@ -10,6 +10,7 @@ import com.acadlytic.modules.auth.repository.UserRepository;
 import com.acadlytic.modules.auth.service.AuditEventService;
 import com.acadlytic.modules.colleges.dto.CollegeProfileResponse;
 import com.acadlytic.modules.colleges.dto.CollegeSummaryResponse;
+import com.acadlytic.modules.colleges.dto.CorrectionRequestResponse;
 import com.acadlytic.modules.colleges.dto.CurrentRevisionResponse;
 import com.acadlytic.modules.colleges.dto.DocumentDownload;
 import com.acadlytic.modules.colleges.dto.DocumentResponse;
@@ -76,6 +77,12 @@ public class CollegeOnboardingService {
     private final SecurityContextService securityContextService;
     private final DocumentProperties documentProperties;
 
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    private StructuredCorrectionService structuredCorrectionService;
+
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    private ApplicationReadinessService applicationReadinessService;
+
     public CollegeOnboardingService(
             CollegeRepository collegeRepository,
             CollegeRegistrationRepository collegeRegistrationRepository,
@@ -125,26 +132,74 @@ public class CollegeOnboardingService {
         // Resolve authoritative review feedback strictly from submitted revision
         ReviewFeedbackResponse reviewFeedback = resolveReviewFeedback(college);
 
-        // Resolve active documents for current revision
+        boolean isFrozenInReview = (latestRevision.getSubmittedForReviewAt() != null)
+                && (latestRevision.getStatus() == CollegeApprovalStatus.PENDING);
+
+        // Resolve active documents for current revision (mask unpublished doc-level reviews while pending final decision)
         List<CollegeRegistrationDocument> allDraftDocs = collegeRegistrationDocumentRepository
                 .findByRegistrationId(latestRevision.getId());
-        List<DocumentResponse> activeDocuments = computeActiveDocuments(allDraftDocs);
+        List<DocumentResponse> activeDocuments = computeActiveDocuments(allDraftDocs, isFrozenInReview);
 
-        // Resolve checklist status
+        // Resolve checklist status & structured corrections
         User user = userRepository.findById(principal.getUserId())
                 .orElseThrow(() -> new AppException("USER_NOT_FOUND", "Authenticated user not found.", HttpStatus.NOT_FOUND));
         boolean emailVerified = user.getEmailVerifiedAt() != null;
 
-        Set<DocumentCategory> activeCategories = activeDocuments.stream()
-                .map(DocumentResponse::documentCategory)
-                .collect(Collectors.toSet());
-        boolean requiredDocumentsUploaded = activeCategories.contains(DocumentCategory.UNIVERSITY_AFFILIATION_CERTIFICATE)
-                && activeCategories.contains(DocumentCategory.AUTHORIZED_SIGNATORY_ID);
+        List<CorrectionRequestResponse> correctionResponses = structuredCorrectionService != null
+                ? structuredCorrectionService.getCorrectionResponsesForCollege(
+                        college.getId(), latestRevision, allRevisions, allDraftDocs)
+                : List.of();
 
-        boolean isFrozenInReview = (latestRevision.getSubmittedForReviewAt() != null)
-                && (latestRevision.getStatus() == CollegeApprovalStatus.PENDING);
+        boolean requiredDocumentsUploaded;
+        boolean canSubmitForReview;
+        int requiredDocumentCount = 2;
+        int satisfiedRequiredDocumentCount = 0;
+        int openCorrectionCount = 0;
+        int addressedCorrectionCount = 0;
 
-        boolean canSubmitForReview = isDraft && emailVerified && requiredDocumentsUploaded;
+        if (applicationReadinessService != null && structuredCorrectionService != null) {
+            Map<Long, CollegeRegistration> registrationsById = allRevisions.stream()
+                    .collect(Collectors.toMap(CollegeRegistration::getId, r -> r, (a, b) -> a));
+            List<com.acadlytic.modules.colleges.entity.CollegeCorrectionRequest> allCorrectionEntities =
+                    correctionResponses.isEmpty()
+                            ? List.of()
+                            : allRevisions.isEmpty() ? List.of() : null;
+            // Compute via structuredCorrectionService & applicationReadinessService
+            Set<DocumentCategory> requiredCategories = new java.util.HashSet<>(ApplicationReadinessService.MANDATORY_CATEGORIES);
+            for (CorrectionRequestResponse corr : correctionResponses) {
+                if ((corr.resolutionStatus() == com.acadlytic.modules.colleges.entity.CorrectionResolutionStatus.OPEN
+                        || corr.resolutionStatus() == com.acadlytic.modules.colleges.entity.CorrectionResolutionStatus.CARRIED_FORWARD)) {
+                    openCorrectionCount++;
+                    if (corr.draftAddressed()) {
+                        addressedCorrectionCount++;
+                    }
+                    if (corr.targetType() == com.acadlytic.modules.colleges.entity.CorrectionTargetType.ADDITIONAL_DOCUMENT
+                            && corr.targetDocumentCategory() != null) {
+                        requiredCategories.add(corr.targetDocumentCategory());
+                    }
+                }
+            }
+            Set<DocumentCategory> satisfiedCategories = activeDocuments.stream()
+                    .filter(d -> d.verificationStatus() != DocumentVerificationStatus.REJECTED)
+                    .map(DocumentResponse::documentCategory)
+                    .collect(Collectors.toSet());
+            requiredDocumentCount = requiredCategories.size();
+            satisfiedRequiredDocumentCount = (int) requiredCategories.stream()
+                    .filter(satisfiedCategories::contains)
+                    .count();
+            requiredDocumentsUploaded = satisfiedRequiredDocumentCount == requiredDocumentCount;
+            canSubmitForReview = isDraft && emailVerified && requiredDocumentsUploaded
+                    && (addressedCorrectionCount == openCorrectionCount);
+        } else {
+            Set<DocumentCategory> activeCategories = activeDocuments.stream()
+                    .map(DocumentResponse::documentCategory)
+                    .collect(Collectors.toSet());
+            requiredDocumentsUploaded = activeCategories.contains(DocumentCategory.UNIVERSITY_AFFILIATION_CERTIFICATE)
+                    && activeCategories.contains(DocumentCategory.AUTHORIZED_SIGNATORY_ID);
+            satisfiedRequiredDocumentCount = (activeCategories.contains(DocumentCategory.UNIVERSITY_AFFILIATION_CERTIFICATE) ? 1 : 0)
+                    + (activeCategories.contains(DocumentCategory.AUTHORIZED_SIGNATORY_ID) ? 1 : 0);
+            canSubmitForReview = isDraft && emailVerified && requiredDocumentsUploaded;
+        }
 
         boolean canStartCorrectionDraft = false;
         if (!isDraft) {
@@ -161,7 +216,11 @@ public class CollegeOnboardingService {
                 requiredDocumentsUploaded,
                 canSubmitForReview,
                 canStartCorrectionDraft,
-                isFrozenInReview);
+                isFrozenInReview,
+                requiredDocumentCount,
+                satisfiedRequiredDocumentCount,
+                openCorrectionCount,
+                addressedCorrectionCount);
 
         ResubmissionAllowanceResponse resubmission = new ResubmissionAllowanceResponse(
                 college.getResubmissionCount(),
@@ -196,6 +255,7 @@ public class CollegeOnboardingService {
                 resubmission,
                 checklist,
                 activeDocuments,
+                correctionResponses,
                 revisionHistory);
     }
 
@@ -395,6 +455,8 @@ public class CollegeOnboardingService {
                     HttpStatus.CONFLICT);
         }
 
+        assertValidDraftVersion(latestRevision, request.expectedDraftVersion());
+
         latestRevision.setLegalName(request.legalName().trim());
         latestRevision.setAddressLine1(request.addressLine1().trim());
         latestRevision.setAddressLine2(request.addressLine2() != null ? request.addressLine2().trim() : null);
@@ -413,8 +475,20 @@ public class CollegeOnboardingService {
             log.info("Synchronized college tenant name for college {}: {}", college.getId(), college.getName());
         }
 
-        latestRevision = collegeRegistrationRepository.save(latestRevision);
+        if (structuredCorrectionService != null && request.correctionExplanations() != null) {
+            structuredCorrectionService.saveDraftExplanations(
+                    college.getId(), latestRevision, principal.getUserId(), request.correctionExplanations());
+        }
+
+        latestRevision.setUpdatedAt(Instant.now());
+        latestRevision = collegeRegistrationRepository.saveAndFlush(latestRevision);
         return toCurrentRevisionResponse(latestRevision, true);
+    }
+
+    @Transactional
+    public DocumentResponse uploadDocument(MultipartFile file, DocumentCategory documentCategory, Long replacesDocumentId) {
+        CollegeRegistration latestRevision = getCurrentDraftForVersionFallback();
+        return uploadDocument(file, documentCategory, replacesDocumentId, latestRevision != null ? latestRevision.getVersion() : null);
     }
 
     /**
@@ -422,7 +496,7 @@ public class CollegeOnboardingService {
      * registers rollback compensation, and records audit event under parent College lock.
      */
     @Transactional
-    public DocumentResponse uploadDocument(MultipartFile file, DocumentCategory documentCategory, Long replacesDocumentId) {
+    public DocumentResponse uploadDocument(MultipartFile file, DocumentCategory documentCategory, Long replacesDocumentId, Long expectedDraftVersion) {
         collegeAccessGuard.requireRestrictedOnboardingAccess();
         AcadlyticUserPrincipal principal = securityContextService.requireCurrentPrincipal();
 
@@ -448,6 +522,8 @@ public class CollegeOnboardingService {
                     "Application is currently frozen under review. Document uploads are prohibited.",
                     HttpStatus.CONFLICT);
         }
+
+        assertValidDraftVersion(latestRevision, expectedDraftVersion);
 
         byte[] bytes;
         try {
@@ -579,6 +655,9 @@ public class CollegeOnboardingService {
         doc.setVersion(0L);
         doc = collegeRegistrationDocumentRepository.save(doc);
 
+        latestRevision.setUpdatedAt(Instant.now());
+        collegeRegistrationRepository.saveAndFlush(latestRevision);
+
         Map<String, Object> metadata = new HashMap<>();
         metadata.put("collegeId", college.getId());
         metadata.put("registrationId", latestRevision.getId());
@@ -614,7 +693,10 @@ public class CollegeOnboardingService {
         List<CollegeRegistrationDocument> docs = collegeRegistrationDocumentRepository
                 .findByRegistrationId(latestRevision.getId());
 
-        return computeActiveDocuments(docs);
+        boolean isFrozenInReview = (latestRevision.getSubmittedForReviewAt() != null)
+                && (latestRevision.getStatus() == CollegeApprovalStatus.PENDING);
+
+        return computeActiveDocuments(docs, isFrozenInReview);
     }
 
     /**
@@ -641,6 +723,12 @@ public class CollegeOnboardingService {
      */
     @Transactional
     public void deleteDocument(Long documentId) {
+        CollegeRegistration latestRevision = getCurrentDraftForVersionFallback();
+        deleteDocument(documentId, latestRevision != null ? latestRevision.getVersion() : null);
+    }
+
+    @Transactional
+    public void deleteDocument(Long documentId, Long expectedDraftVersion) {
         collegeAccessGuard.requireRestrictedOnboardingAccess();
         AcadlyticUserPrincipal principal = securityContextService.requireCurrentPrincipal();
 
@@ -659,6 +747,8 @@ public class CollegeOnboardingService {
                     "Application is currently frozen under review. Document deletion is prohibited.",
                     HttpStatus.CONFLICT);
         }
+
+        assertValidDraftVersion(latestRevision, expectedDraftVersion);
 
         CollegeRegistrationDocument doc = collegeRegistrationDocumentRepository.findById(documentId)
                 .orElseThrow(() -> new AppException("DOCUMENT_NOT_FOUND", "Document not found.", HttpStatus.NOT_FOUND));
@@ -687,6 +777,9 @@ public class CollegeOnboardingService {
         // Delete database row. Physical storage file is retained as an immutable object.
         collegeRegistrationDocumentRepository.delete(doc);
 
+        latestRevision.setUpdatedAt(Instant.now());
+        collegeRegistrationRepository.saveAndFlush(latestRevision);
+
         Map<String, Object> metadata = new HashMap<>();
         metadata.put("collegeId", college.getId());
         metadata.put("registrationId", latestRevision.getId());
@@ -712,6 +805,17 @@ public class CollegeOnboardingService {
      */
     @Transactional
     public SubmitApplicationResponse submitApplicationForReview() {
+        return submitApplicationForReview(null);
+    }
+
+    @Transactional
+    public SubmitApplicationResponse submitApplicationForReview(java.util.Map<Long, String> correctionExplanations) {
+        CollegeRegistration latestRevision = getCurrentDraftForVersionFallback();
+        return submitApplicationForReview(latestRevision != null ? latestRevision.getVersion() : null, correctionExplanations);
+    }
+
+    @Transactional
+    public SubmitApplicationResponse submitApplicationForReview(Long expectedDraftVersion, java.util.Map<Long, String> correctionExplanations) {
         collegeAccessGuard.requireRestrictedOnboardingAccess();
         AcadlyticUserPrincipal principal = securityContextService.requireCurrentPrincipal();
 
@@ -730,6 +834,8 @@ public class CollegeOnboardingService {
                     "Application revision has already been submitted for review.",
                     HttpStatus.CONFLICT);
         }
+
+        assertValidDraftVersion(draftRevision, expectedDraftVersion);
 
         User user = userRepository.findById(principal.getUserId())
                 .orElseThrow(() -> new AppException("USER_NOT_FOUND", "Authenticated user not found.", HttpStatus.NOT_FOUND));
@@ -754,6 +860,11 @@ public class CollegeOnboardingService {
                     "REQUIRED_DOCUMENTS_MISSING",
                     "Required verification documents missing: University Affiliation Certificate and Authorized Signatory ID are mandatory.",
                     HttpStatus.BAD_REQUEST);
+        }
+
+        if (structuredCorrectionService != null) {
+            structuredCorrectionService.validateAndMarkResubmitted(
+                    college.getId(), draftRevision, principal.getUserId(), draftDocs, correctionExplanations);
         }
 
         Instant now = Instant.now();
@@ -875,6 +986,10 @@ public class CollegeOnboardingService {
     }
 
     private List<DocumentResponse> computeActiveDocuments(List<CollegeRegistrationDocument> docs) {
+        return computeActiveDocuments(docs, false);
+    }
+
+    private List<DocumentResponse> computeActiveDocuments(List<CollegeRegistrationDocument> docs, boolean maskUnpublishedReview) {
         Set<Long> supersededIds = docs.stream()
                 .map(CollegeRegistrationDocument::getReplacesDocumentId)
                 .filter(Objects::nonNull)
@@ -882,11 +997,13 @@ public class CollegeOnboardingService {
 
         return docs.stream()
                 .filter(d -> !supersededIds.contains(d.getId()))
-                .map(this::toDocumentResponse)
+                .map(doc -> toOwnerDocumentResponse(doc, maskUnpublishedReview))
                 .toList();
     }
 
-    private DocumentResponse toDocumentResponse(CollegeRegistrationDocument doc) {
+    private DocumentResponse toOwnerDocumentResponse(CollegeRegistrationDocument doc, boolean maskUnpublishedReview) {
+        boolean shouldMask = maskUnpublishedReview
+                && doc.getVerificationProvenance() != DocumentVerificationProvenance.CARRIED_FORWARD;
         return new DocumentResponse(
                 doc.getId(),
                 doc.getRegistrationId(),
@@ -897,13 +1014,21 @@ public class CollegeOnboardingService {
                 doc.getSha256Checksum(),
                 doc.getReplacesDocumentId(),
                 doc.getCreatedAt(),
-                doc.getVerificationStatus() != null ? doc.getVerificationStatus() : DocumentVerificationStatus.PENDING,
-                doc.getVerificationProvenance() != null ? doc.getVerificationProvenance() : DocumentVerificationProvenance.NOT_REVIEWED,
-                doc.getRejectionReason(),
-                doc.getLastReviewedAt(),
-                doc.getLastReviewedByUserId(),
+                shouldMask
+                        ? DocumentVerificationStatus.PENDING
+                        : (doc.getVerificationStatus() != null ? doc.getVerificationStatus() : DocumentVerificationStatus.PENDING),
+                shouldMask
+                        ? DocumentVerificationProvenance.NOT_REVIEWED
+                        : (doc.getVerificationProvenance() != null ? doc.getVerificationProvenance() : DocumentVerificationProvenance.NOT_REVIEWED),
+                shouldMask ? null : doc.getRejectionReason(),
+                shouldMask ? null : doc.getLastReviewedAt(),
+                shouldMask ? null : doc.getLastReviewedByUserId(),
                 doc.getVersion() != null ? doc.getVersion() : 0L
         );
+    }
+
+    private DocumentResponse toDocumentResponse(CollegeRegistrationDocument doc) {
+        return toOwnerDocumentResponse(doc, false);
     }
 
     private CurrentRevisionResponse toCurrentRevisionResponse(CollegeRegistration revision, boolean isDraft) {
@@ -925,6 +1050,32 @@ public class CollegeOnboardingService {
                 revision.getStatus(),
                 revision.getSubmittedForReviewAt(),
                 isDraft,
+                revision.getVersion() != null ? revision.getVersion() : 0L,
                 profile);
+    }
+
+    private void assertValidDraftVersion(CollegeRegistration draft, Long expectedDraftVersion) {
+        if (expectedDraftVersion == null || expectedDraftVersion < 0) {
+            throw new AppException(
+                    "VALIDATION_ERROR",
+                    "Expected draft version is required and must be non-negative.",
+                    HttpStatus.BAD_REQUEST);
+        }
+        Long actualVersion = draft.getVersion() != null ? draft.getVersion() : 0L;
+        if (!Objects.equals(actualVersion, expectedDraftVersion)) {
+            throw new AppException(
+                    "STALE_DRAFT_VERSION",
+                    "Draft application was modified by another request. Please reload and try again.",
+                    HttpStatus.CONFLICT);
+        }
+    }
+
+    private CollegeRegistration getCurrentDraftForVersionFallback() {
+        AcadlyticUserPrincipal principal = securityContextService.requireCurrentPrincipal();
+        if (principal.getCollegeId() == null) {
+            return null;
+        }
+        return collegeRegistrationRepository.findFirstByCollegeIdOrderByVersionNumberDesc(principal.getCollegeId())
+                .orElse(null);
     }
 }

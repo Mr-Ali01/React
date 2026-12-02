@@ -30,19 +30,19 @@ export const ReviewFeedbackCard: React.FC<ReviewFeedbackCardProps> = ({
 
   return (
     <div
-      className={`rounded-xl border p-5 shadow-sm space-y-3 ${
+      className={`rounded-2xl border p-5 shadow-sm space-y-3 ${
         isRejected
-          ? 'bg-rose-50/80 border-rose-200 text-rose-950'
-          : 'bg-amber-50/80 border-amber-200 text-amber-950'
+          ? 'bg-rose-50/80 dark:bg-rose-950/35 border-rose-200 dark:border-rose-800/60 text-rose-950 dark:text-rose-200'
+          : 'bg-amber-50/80 dark:bg-amber-950/35 border-amber-200 dark:border-amber-800/60 text-amber-950 dark:text-amber-200'
       }`}
       role="region"
       aria-label="Super Admin Review Feedback"
     >
       <div className="flex items-center gap-2.5">
         {isRejected ? (
-          <ShieldAlert className="h-5 w-5 text-rose-600 shrink-0" />
+          <ShieldAlert className="h-5 w-5 text-rose-600 dark:text-rose-400 shrink-0" />
         ) : (
-          <AlertTriangle className="h-5 w-5 text-amber-600 shrink-0" />
+          <AlertTriangle className="h-5 w-5 text-amber-600 dark:text-amber-400 shrink-0" />
         )}
         <h3 className="font-semibold text-base">
           {isRejected
@@ -56,7 +56,7 @@ export const ReviewFeedbackCard: React.FC<ReviewFeedbackCardProps> = ({
           <p className="text-xs uppercase font-bold tracking-wider opacity-75">
             Primary Reason:
           </p>
-          <p className="text-sm font-medium leading-relaxed bg-white/60 p-3 rounded-lg border border-rose-200/60">
+          <p className="text-sm font-medium leading-relaxed bg-surface/90 p-3 rounded-lg border border-rose-200/60 dark:border-rose-800/50 text-content-primary">
             {rejectionReason}
           </p>
         </div>
@@ -68,14 +68,14 @@ export const ReviewFeedbackCard: React.FC<ReviewFeedbackCardProps> = ({
             <MessageSquareQuote className="h-3.5 w-3.5" />
             <span>Reviewer Notes & Action Items:</span>
           </div>
-          <p className="text-sm leading-relaxed bg-white/70 p-3.5 rounded-lg border border-amber-200/60 whitespace-pre-line text-slate-800">
+          <p className="text-sm leading-relaxed bg-surface/90 p-3.5 rounded-lg border border-amber-200/60 dark:border-amber-800/50 whitespace-pre-line text-content-primary">
             {reviewNotes}
           </p>
         </div>
       )}
 
       {formattedDate && (
-        <div className="flex items-center gap-2 pt-1 text-xs opacity-75 border-t border-slate-200/50">
+        <div className="flex items-center gap-2 pt-1 text-xs opacity-75 border-t border-line">
           <Clock className="h-3.5 w-3.5" />
           <span>Reviewed on {formattedDate}</span>
         </div>

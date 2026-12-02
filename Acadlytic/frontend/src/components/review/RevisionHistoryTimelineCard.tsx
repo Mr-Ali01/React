@@ -113,7 +113,7 @@ export const RevisionHistoryTimelineCard: React.FC<
               </div>
 
               {item.rejectionReason && (
-                <div className="p-3 bg-red-50 border border-red-200 rounded-lg text-xs text-red-900">
+                <div className="p-3 bg-rose-50 dark:bg-rose-950/35 border border-rose-200 dark:border-rose-800/60 rounded-lg text-xs text-rose-900 dark:text-rose-200">
                   <span className="font-semibold block mb-0.5">
                     Rejection Reason:
                   </span>
@@ -122,7 +122,7 @@ export const RevisionHistoryTimelineCard: React.FC<
               )}
 
               {(item.reviewNotes || item.notes) && (
-                <div className="p-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-800">
+                <div className="p-3 bg-subtle border border-line rounded-lg text-xs text-content-primary">
                   <span className="font-semibold block mb-0.5">
                     Review Notes / Feedback:
                   </span>

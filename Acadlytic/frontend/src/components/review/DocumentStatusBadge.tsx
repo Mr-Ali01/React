@@ -48,7 +48,7 @@ export const DocumentStatusBadge: React.FC<DocumentStatusBadgeProps> = ({
     case 'PENDING':
       return (
         <span
-          className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200 ${className}`}
+          className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold whitespace-nowrap bg-amber-50 text-amber-800 border border-amber-200 ${className}`}
           title="Verification Status: Pending Super Admin review"
         >
           <Clock className="h-3.5 w-3.5 text-amber-600" />

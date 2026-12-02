@@ -15,6 +15,9 @@ import { HealthCheckPage } from '@/pages/HealthCheckPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { UnauthorizedPage } from '@/pages/UnauthorizedPage';
 import { OnboardingStatusPage } from '@/pages/OnboardingStatusPage';
+import { VerificationDocumentsPage } from '@/pages/VerificationDocumentsPage';
+import { ApplicationStatusPage } from '@/pages/ApplicationStatusPage';
+import { RequiredCorrectionsPage } from '@/pages/RequiredCorrectionsPage';
 import { LoginPage } from '@/pages/auth/LoginPage';
 import { ForgotPasswordPage } from '@/pages/auth/ForgotPasswordPage';
 import { ResetPasswordPage } from '@/pages/auth/ResetPasswordPage';
@@ -195,6 +198,26 @@ export const router = createBrowserRouter([
                   {
                     path: 'onboarding-status',
                     element: <OnboardingStatusPage />,
+                  },
+                  {
+                    path: 'onboarding-status/institution',
+                    element: <OnboardingStatusPage section="institution" />,
+                  },
+                  {
+                    path: 'onboarding-status/documents',
+                    element: <VerificationDocumentsPage />,
+                  },
+                  {
+                    path: 'onboarding-status/application-status',
+                    element: <ApplicationStatusPage />,
+                  },
+                  {
+                    path: 'onboarding-status/history',
+                    element: <OnboardingStatusPage section="history" />,
+                  },
+                  {
+                    path: 'onboarding-status/corrections',
+                    element: <RequiredCorrectionsPage />,
                   },
                 ],
               },

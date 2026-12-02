@@ -58,14 +58,17 @@ public class CollegeReviewController {
     })
     public ApiResponse<PageResponse<ReviewQueueItemResponse>> getReviewQueue(
             @RequestParam(name = "search", required = false) String search,
+            @RequestParam(name = "status", required = false) String status,
+            @RequestParam(name = "documentReadiness", required = false) String documentReadiness,
+            @RequestParam(name = "revisionStage", required = false) String revisionStage,
             @RequestParam(name = "from", required = false) Instant from,
             @RequestParam(name = "to", required = false) Instant to,
             @RequestParam(name = "page", defaultValue = "0") int page,
             @RequestParam(name = "size", defaultValue = "20") int size,
             @RequestParam(name = "sort", defaultValue = "submittedForReviewAt,asc") String sort) {
 
-        PageResponse<ReviewQueueItemResponse> response = collegeReviewService.getPendingReviewQueue(
-                search, from, to, page, size, sort);
+        PageResponse<ReviewQueueItemResponse> response = collegeReviewService.getReviewQueue(
+                search, status, documentReadiness, revisionStage, from, to, page, size, sort);
         return ApiResponse.success("Review queue retrieved successfully.", response);
     }
 
@@ -97,11 +100,14 @@ public class CollegeReviewController {
             @PathVariable("documentId") Long documentId) {
 
         DocumentDownload download = collegeReviewService.downloadDocument(collegeId, documentId);
+        String safeFilename = download.filename() == null || download.filename().isBlank()
+                ? "document"
+                : download.filename().replaceAll("[\";\\r\\n]", "_");
 
         return ResponseEntity.ok()
                 .contentType(MediaType.parseMediaType(download.mimeType()))
                 .contentLength(download.contentLength())
-                .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"" + download.filename() + "\"")
+                .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"" + safeFilename + "\"")
                 .header("X-Content-Type-Options", "nosniff")
                 .header(HttpHeaders.CACHE_CONTROL, "private, no-cache, no-store, must-revalidate")
                 .body(download.resource());

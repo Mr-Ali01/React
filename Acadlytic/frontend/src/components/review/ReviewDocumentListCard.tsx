@@ -1,38 +1,45 @@
 import React, { useState } from 'react';
 import {
-  FileText,
   AlertTriangle,
+  ArrowRight,
+  CheckCircle2,
+  Clock,
+  FileText,
+  Info,
   Lock,
+  XCircle,
 } from 'lucide-react';
-import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from '@/components/ui/Table';
-import {
-  DocumentStatusBadge,
-} from './DocumentStatusBadge';
+import { DocumentStatusBadge } from './DocumentStatusBadge';
 import { DocumentPreviewReviewModal } from './DocumentPreviewReviewModal';
 import { DocumentReviewDecisionModal } from './DocumentReviewDecisionModal';
-import { DocumentReviewHistoryModal } from './DocumentReviewHistoryModal';
 import type {
   CollegeApprovalStatus,
   DocumentCategory,
   DocumentResponse,
-  DocumentVerificationStatus,
   DocumentVerificationProvenance,
+  DocumentVerificationStatus,
 } from '@/types';
 
 export const REVIEW_DOCUMENT_CATEGORY_LABELS: Record<DocumentCategory, string> = {
   INSTITUTION_REGISTRATION_PROOF: 'Institution Registration Proof',
   AUTHORIZED_SIGNATORY_ID: 'Authorized Signatory ID',
   UNIVERSITY_AFFILIATION_CERTIFICATE: 'University Affiliation Certificate',
+  INSTITUTIONAL_AUTHORIZATION_LETTER: 'Institutional Authorization Letter',
   ADDITIONAL_SUPPORTING_DOCUMENT: 'Additional Supporting Document',
+};
+
+const CATEGORY_DESCRIPTIONS: Record<DocumentCategory, string> = {
+  UNIVERSITY_AFFILIATION_CERTIFICATE:
+    'Affiliation proof with a recognized university.',
+  AUTHORIZED_SIGNATORY_ID:
+    'Photo ID proof of the authorized signatory.',
+  INSTITUTION_REGISTRATION_PROOF:
+    'Legal registration or trust/society proof.',
+  INSTITUTIONAL_AUTHORIZATION_LETTER:
+    'Authorization letter for the institution representative.',
+  ADDITIONAL_SUPPORTING_DOCUMENT:
+    'Additional supporting or compliance document.',
 };
 
 export const MANDATORY_DOCUMENT_CATEGORIES: DocumentCategory[] = [
@@ -40,18 +47,20 @@ export const MANDATORY_DOCUMENT_CATEGORIES: DocumentCategory[] = [
   'AUTHORIZED_SIGNATORY_ID',
 ];
 
-export const VALID_VERIFICATION_STATUSES: readonly (DocumentVerificationStatus | string)[] = [
-  'PENDING',
-  'ACCEPTED',
-  'REJECTED',
-];
+export const VALID_VERIFICATION_STATUSES: readonly (
+  | DocumentVerificationStatus
+  | string
+)[] = ['PENDING', 'ACCEPTED', 'REJECTED'];
 
-export const VALID_VERIFICATION_PROVENANCES: readonly (DocumentVerificationProvenance | string)[] = [
-  'NOT_REVIEWED',
-  'DIRECT_REVIEW',
-  'CARRIED_FORWARD',
-  'LEGACY_COLLEGE_APPROVAL',
-];
+export const VALID_VERIFICATION_PROVENANCES: readonly (
+  | DocumentVerificationProvenance
+  | string
+)[] = [
+    'NOT_REVIEWED',
+    'DIRECT_REVIEW',
+    'CARRIED_FORWARD',
+    'LEGACY_COLLEGE_APPROVAL',
+  ];
 
 export function formatBytes(bytes: number, decimals = 1): string {
   if (bytes === 0) return '0 Bytes';
@@ -103,7 +112,9 @@ export function assessDocumentReadiness(
 
     const isValidStatus =
       Boolean(doc.verificationStatus) &&
-      VALID_VERIFICATION_STATUSES.includes(doc.verificationStatus as DocumentVerificationStatus);
+      VALID_VERIFICATION_STATUSES.includes(
+        doc.verificationStatus as DocumentVerificationStatus
+      );
     const isValidProvenance =
       Boolean(doc.verificationProvenance) &&
       VALID_VERIFICATION_PROVENANCES.includes(
@@ -188,16 +199,21 @@ interface ReviewDocumentListCardProps {
   documents?: DocumentResponse[];
   collegeApprovalStatus?: CollegeApprovalStatus;
   onRefresh?: () => void;
+  onPrepareReplacement?: (item: import('./StructuredCorrectionBuilder').StructuredCorrectionDraftItem) => void;
 }
+
+type DocFilter = 'all' | 'mandatory' | 'additional';
 
 export const ReviewDocumentListCard: React.FC<ReviewDocumentListCardProps> = ({
   collegeId,
   documents = [],
   collegeApprovalStatus = 'PENDING',
   onRefresh,
+  onPrepareReplacement,
 }) => {
   const docs = documents ?? [];
   const isCollegeIdValid = typeof collegeId === 'number' && collegeId > 0;
+  const [filter, setFilter] = useState<DocFilter>('all');
 
   // Unified Preview & Review Modal state
   const [selectedDocForReview, setSelectedDocForReview] =
@@ -208,10 +224,6 @@ export const ReviewDocumentListCard: React.FC<ReviewDocumentListCardProps> = ({
   const [selectedDocForDecision, setSelectedDocForDecision] =
     useState<DocumentResponse | null>(null);
   const [isDecisionModalOpen, setIsDecisionModalOpen] = useState(false);
-
-  const [selectedDocForHistory, setSelectedDocForHistory] =
-    useState<DocumentResponse | null>(null);
-  const [isHistoryModalOpen, setIsHistoryModalOpen] = useState(false);
 
   const handleOpenReviewModal = (doc: DocumentResponse) => {
     setSelectedDocForReview(doc);
@@ -228,186 +240,396 @@ export const ReviewDocumentListCard: React.FC<ReviewDocumentListCardProps> = ({
     setSelectedDocForDecision(null);
   };
 
-  const handleCloseHistoryModal = () => {
-    setIsHistoryModalOpen(false);
-    setSelectedDocForHistory(null);
+  const isLifecycleFrozen = collegeApprovalStatus !== 'PENDING';
+  const readiness = assessDocumentReadiness(docs);
+
+  const mandatoryDocs = docs.filter((d) =>
+    MANDATORY_DOCUMENT_CATEGORIES.includes(d.documentCategory)
+  );
+  const additionalDocs = docs.filter(
+    (d) => !MANDATORY_DOCUMENT_CATEGORIES.includes(d.documentCategory)
+  );
+
+  const filteredDocs =
+    filter === 'mandatory'
+      ? mandatoryDocs
+      : filter === 'additional'
+        ? additionalDocs
+        : docs;
+
+  const reviewedCount = readiness.acceptedCount + readiness.rejectedCount;
+  const verificationPercent =
+    docs.length > 0 ? Math.round((reviewedCount / docs.length) * 100) : 0;
+
+  const overallPill = isLifecycleFrozen
+    ? {
+      classes:
+        'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-800/70',
+      label: `Decisions Frozen (${collegeApprovalStatus})`,
+      icon: <Lock className="h-3.5 w-3.5" />,
+    }
+    : readiness.isReadyForApproval
+      ? {
+        classes:
+          'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800/70',
+        label: 'All Documents Accepted',
+        icon: <CheckCircle2 className="h-3.5 w-3.5" />,
+      }
+      : readiness.hasRejectedDocuments
+        ? {
+          classes:
+            'bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/50 dark:text-rose-300 dark:border-rose-800/70',
+          label: 'Rejected Docs Present',
+          icon: <XCircle className="h-3.5 w-3.5" />,
+        }
+        : reviewedCount > 0
+          ? {
+            classes:
+              'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-800/70',
+            label: 'Partially Reviewed',
+            icon: <Clock className="h-3.5 w-3.5" />,
+          }
+          : {
+            classes:
+              'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/50 dark:text-blue-300 dark:border-blue-800/70',
+            label: 'Pending Verification',
+            icon: <Clock className="h-3.5 w-3.5" />,
+          };
+
+  const renderIntegrityMeta = (doc: DocumentResponse) => {
+    const hasValidVersion =
+      typeof doc.version === 'number' &&
+      Number.isSafeInteger(doc.version) &&
+      doc.version >= 0;
+    const hasInvalidStatus =
+      !doc.verificationStatus ||
+      !VALID_VERIFICATION_STATUSES.includes(
+        doc.verificationStatus as DocumentVerificationStatus
+      );
+    const hasInvalidProvenance =
+      !doc.verificationProvenance ||
+      !VALID_VERIFICATION_PROVENANCES.includes(
+        doc.verificationProvenance as DocumentVerificationProvenance
+      );
+    return !hasValidVersion || hasInvalidStatus || hasInvalidProvenance;
   };
 
-  const isLifecycleFrozen = collegeApprovalStatus !== 'PENDING';
-
   return (
-    <Card className="p-6">
-      <div className="flex items-center justify-between mb-4 pb-2 border-b border-slate-100">
-        <div>
-          <h3 className="text-base font-semibold text-slate-900 flex items-center gap-2">
-            <FileText className="h-5 w-5 text-sky-600" />
-            Active Verification Documents ({docs.length})
-          </h3>
-          <p className="text-xs text-slate-500 mt-0.5">
-            Individual document verification decisions with audit provenance and version tracking.
-          </p>
+    <div className="rounded-2xl border border-line bg-surface p-5 sm:p-6 shadow-sm space-y-5">
+      {/* Header */}
+      <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+        <div className="flex items-start gap-3">
+          <div className="h-9 w-9 rounded-xl bg-blue-50 dark:bg-blue-950/50 border border-blue-100 dark:border-blue-800/60 text-primary flex items-center justify-center shrink-0 mt-0.5">
+            <FileText className="h-5 w-5" />
+          </div>
+          <div>
+            <h3 className="text-base font-bold text-content-primary">
+              Document Review &amp; Verification
+            </h3>
+            <p className="text-xs text-content-secondary mt-0.5 leading-relaxed">
+              Review submitted documents, verify their authenticity and completeness, and use the decision bar above to take the final application decision.
+            </p>
+          </div>
         </div>
-        {isLifecycleFrozen && (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded text-xs font-medium bg-amber-50 text-amber-800 border border-amber-200">
-            <Lock className="h-3.5 w-3.5 text-amber-600" />
-            Decisions Frozen ({collegeApprovalStatus})
-          </span>
-        )}
+
+        <span
+          className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold border shrink-0 self-start ${overallPill.classes}`}
+        >
+          {overallPill.icon}
+          {overallPill.label}
+        </span>
       </div>
 
-      {docs.length === 0 ? (
-        <div className="text-center py-8 text-slate-500 text-sm">
-          No verification documents currently attached to this revision.
+      {/* Filter Tabs + Verification Progress */}
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-line">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setFilter('all')}
+            className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${filter === 'all'
+                ? 'bg-primary text-white border-primary'
+                : 'bg-surface text-content-secondary border-line hover:text-content-primary hover:bg-subtle'
+              }`}
+          >
+            All Documents ({docs.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setFilter('mandatory')}
+            className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${filter === 'mandatory'
+                ? 'bg-primary text-white border-primary'
+                : 'bg-surface text-content-secondary border-line hover:text-content-primary hover:bg-subtle'
+              }`}
+          >
+            Mandatory ({mandatoryDocs.length})
+          </button>
+          {additionalDocs.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setFilter('additional')}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${filter === 'additional'
+                  ? 'bg-primary text-white border-primary'
+                  : 'bg-surface text-content-secondary border-line hover:text-content-primary hover:bg-subtle'
+                }`}
+            >
+              Additional ({additionalDocs.length})
+            </button>
+          )}
+        </div>
+
+        <div className="flex items-center gap-3 text-xs">
+          <span className="text-content-secondary">
+            Verification:{' '}
+            <span className="font-semibold text-content-primary">
+              {reviewedCount} of {docs.length} reviewed ({verificationPercent}%)
+            </span>
+          </span>
+          <div className="w-24 h-2 rounded-full bg-subtle overflow-hidden">
+            <div
+              className="h-full rounded-full bg-primary transition-all duration-300"
+              style={{ width: `${verificationPercent}%` }}
+            />
+          </div>
+        </div>
+      </div>
+
+      {/* Documents Table / Empty State */}
+      {filteredDocs.length === 0 ? (
+        <div className="text-center py-10 text-content-secondary text-sm border border-dashed border-line rounded-xl bg-subtle/30">
+          No verification documents currently attached in this view.
         </div>
       ) : (
-        <div className="overflow-x-auto">
-          <Table>
-            <TableHeader>
-              <TableRow>
-                <TableHead>Category</TableHead>
-                <TableHead>Document</TableHead>
-                <TableHead>Status</TableHead>
-                <TableHead>Checksum & Version</TableHead>
-                <TableHead className="text-right">Actions</TableHead>
-              </TableRow>
-            </TableHeader>
-            <TableBody>
-              {docs.map((doc) => {
-                const hasValidVersion =
-                  typeof doc.version === 'number' &&
-                  Number.isSafeInteger(doc.version) &&
-                  doc.version >= 0;
-
-                const hasInvalidStatus =
-                  !doc.verificationStatus ||
-                  !VALID_VERIFICATION_STATUSES.includes(
-                    doc.verificationStatus as DocumentVerificationStatus
+        <>
+          {/* Desktop Table (xl+ where lg:col-span-8 has sufficient width without horizontal overflow) */}
+          <div className="hidden xl:block overflow-x-auto">
+            <table className="w-full min-w-[640px] table-fixed text-left border-collapse text-xs">
+              <thead>
+                <tr className="border-b border-line text-content-secondary">
+                  <th className="w-[33%] py-2.5 pr-3 font-semibold">
+                    Document Category
+                  </th>
+                  <th className="w-[14%] py-2.5 px-2.5 font-semibold">
+                    Requirement
+                  </th>
+                  <th className="w-[21%] py-2.5 px-2.5 font-semibold">
+                    Submitted Document
+                  </th>
+                  <th className="w-[18%] py-2.5 px-2.5 font-semibold">
+                    Status
+                  </th>
+                  <th className="w-[14%] py-2.5 pl-2.5 font-semibold text-right">
+                    Action
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line">
+                {filteredDocs.map((doc) => {
+                  const isMandatory = MANDATORY_DOCUMENT_CATEGORIES.includes(
+                    doc.documentCategory
+                  );
+                  const hasIntegrityIssue = renderIntegrityMeta(doc);
+                  const uploadedDate = new Date(doc.createdAt).toLocaleString(
+                    undefined,
+                    {
+                      day: '2-digit',
+                      month: 'short',
+                      hour: '2-digit',
+                      minute: '2-digit',
+                    }
                   );
 
-                const hasInvalidProvenance =
-                  !doc.verificationProvenance ||
-                  !VALID_VERIFICATION_PROVENANCES.includes(
-                    doc.verificationProvenance as DocumentVerificationProvenance
-                  );
-
-                const hasIntegrityIssue =
-                  !hasValidVersion || hasInvalidStatus || hasInvalidProvenance;
-
-                return (
-                  <TableRow key={doc.id}>
-                    {/* Category Column */}
-                    <TableCell className="font-medium text-slate-900 align-top">
-                      <div className="space-y-1">
-                        <span className="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-semibold bg-sky-50 text-sky-800 border border-sky-200">
-                          {REVIEW_DOCUMENT_CATEGORY_LABELS[
-                            doc.documentCategory
-                          ] || doc.documentCategory}
-                        </span>
-
-                        {/* Replacement Document Indicator */}
-                        {doc.replacesDocumentId != null && (
-                          <div>
-                            <span
-                              className="inline-flex items-center gap-1 text-[11px] font-medium text-amber-700 bg-amber-50 border border-amber-200 px-1.5 py-0.5 rounded"
-                              title={`This document replaces previous document ID #${doc.replacesDocumentId}`}
-                            >
-                              <AlertTriangle className="h-3 w-3 text-amber-600" />
-                              Replacement for #{doc.replacesDocumentId}
-                            </span>
+                  return (
+                    <tr key={doc.id} className="align-middle hover:bg-subtle/30">
+                      {/* Category */}
+                      <td className="py-3.5 pr-4">
+                        <div className="flex items-start gap-2.5 min-w-0">
+                          <div className="h-8 w-8 rounded-lg bg-blue-50 dark:bg-blue-950/50 border border-blue-100 dark:border-blue-800/60 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                            <FileText className="h-4 w-4" />
                           </div>
-                        )}
-                      </div>
-                    </TableCell>
+                          <div className="min-w-0 flex-1 space-y-0.5">
+                            <p className="font-semibold text-content-primary leading-snug">
+                              {REVIEW_DOCUMENT_CATEGORY_LABELS[
+                                doc.documentCategory
+                              ] || doc.documentCategory}
+                            </p>
+                            <p className="text-[11px] text-content-secondary leading-snug">
+                              {CATEGORY_DESCRIPTIONS[doc.documentCategory]}
+                            </p>
+                            {doc.replacesDocumentId != null && (
+                              <span className="inline-flex items-center gap-1 text-[10px] font-medium text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-800/70 px-1.5 py-0.5 rounded mt-0.5">
+                                <AlertTriangle className="h-3 w-3" />
+                                Replaces #{doc.replacesDocumentId}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                      </td>
 
-                    {/* Document Details Column */}
-                    <TableCell className="text-slate-700 align-top">
-                      <div className="space-y-1">
-                        <div className="flex items-center gap-1.5 font-medium text-sm">
-                          <FileText className="h-4 w-4 text-slate-400 shrink-0" />
-                          <span
-                            className="truncate max-w-xs"
+                      {/* Requirement */}
+                      <td className="py-3.5 px-3">
+                        <span
+                          className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold border whitespace-nowrap ${isMandatory
+                              ? 'bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/50 dark:text-rose-300 dark:border-rose-800/70'
+                              : 'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/50 dark:text-blue-300 dark:border-blue-800/70'
+                            }`}
+                        >
+                          {isMandatory ? 'Mandatory' : 'Additional'}
+                        </span>
+                      </td>
+
+                      {/* Submitted Document */}
+                      <td className="py-3.5 px-3 min-w-0">
+                        <div className="space-y-0.5 min-w-0">
+                          <p
+                            className="font-medium text-content-primary truncate"
                             title={doc.originalFilename}
                           >
                             {doc.originalFilename}
-                          </span>
+                          </p>
+                          <p className="text-[11px] text-content-secondary truncate">
+                            {formatBytes(doc.fileSizeBytes)} · {uploadedDate}
+                          </p>
+                          {doc.verificationStatus === 'REJECTED' &&
+                            doc.rejectionReason && (
+                              <p
+                                className="text-[11px] text-rose-600 dark:text-rose-400 truncate"
+                                title={doc.rejectionReason}
+                              >
+                                Reason: {doc.rejectionReason}
+                              </p>
+                            )}
                         </div>
-                        <div className="text-xs text-slate-500">
-                          {formatBytes(doc.fileSizeBytes)}
-                        </div>
+                      </td>
 
-                        {/* Rejection Reason Callout */}
-                        {doc.verificationStatus === 'REJECTED' && doc.rejectionReason && (
-                          <div className="mt-2 p-2 bg-rose-50 border border-rose-200 rounded text-xs text-rose-900">
-                            <span className="font-semibold block text-[11px] uppercase tracking-wider text-rose-700 mb-0.5">
-                              Rejection Reason:
-                            </span>
-                            <p className="whitespace-pre-wrap text-rose-800">
-                              {doc.rejectionReason}
-                            </p>
-                          </div>
-                        )}
-                      </div>
-                    </TableCell>
-
-                    {/* Status Column (Only verification status badge, Direct Review provenance badge removed) */}
-                    <TableCell className="align-top">
-                      <div className="flex flex-col gap-1.5">
-                        <DocumentStatusBadge status={doc.verificationStatus} />
-                        {hasIntegrityIssue && (
-                          <span className="text-[11px] text-red-600 font-medium">
-                            Lockout: Data integrity error
-                          </span>
-                        )}
-                      </div>
-                    </TableCell>
-
-                    {/* Checksum & Version Column */}
-                    <TableCell className="align-top">
-                      <div className="space-y-1 text-xs">
-                        <div>
-                          {doc.sha256Checksum ? (
-                            <code
-                              className="font-mono text-[11px] bg-slate-100 text-slate-700 px-1.5 py-0.5 rounded cursor-help border border-slate-200"
-                              title={`Full SHA-256 Checksum: ${doc.sha256Checksum}`}
-                            >
-                              {doc.sha256Checksum.slice(0, 8)}...
-                              {doc.sha256Checksum.slice(-6)}
-                            </code>
-                          ) : (
-                            <span className="text-slate-400 text-xs">None</span>
-                          )}
-                        </div>
-                        <div className="text-[11px] text-slate-500 font-mono">
-                          {hasValidVersion ? (
-                            <span>Version #{doc.version}</span>
-                          ) : (
-                            <span className="text-red-600 font-bold">
-                              Version Invalid
+                      {/* Verification Status */}
+                      <td className="py-3.5 px-3">
+                        <div className="flex flex-col gap-1 items-start">
+                          <DocumentStatusBadge status={doc.verificationStatus} />
+                          {hasIntegrityIssue && (
+                            <span className="text-[10px] text-rose-600 dark:text-rose-400 font-medium">
+                              Integrity lockout
                             </span>
                           )}
                         </div>
-                      </div>
-                    </TableCell>
+                      </td>
 
-                    {/* Actions Column (Single Review Button) */}
-                    <TableCell className="text-right align-top">
-                      <Button
-                        variant="outline"
-                        size="sm"
-                        onClick={() => handleOpenReviewModal(doc)}
-                        aria-label={`Review ${doc.originalFilename}`}
-                        className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 h-8 font-medium text-sky-700 border-sky-300 hover:bg-sky-50"
-                      >
-                        Review
-                      </Button>
-                    </TableCell>
-                  </TableRow>
-                );
-              })}
-            </TableBody>
-          </Table>
-        </div>
+                      {/* Action (Single clean Review CTA; History moved inside B3 dialog) */}
+                      <td className="py-3.5 pl-3 text-right">
+                        <Button
+                          type="button"
+                          variant="outline"
+                          size="sm"
+                          onClick={() => handleOpenReviewModal(doc)}
+                          aria-label={`Review ${doc.originalFilename}`}
+                          className="h-8 px-3 text-xs font-semibold text-primary border-primary/40 hover:bg-blue-50 dark:hover:bg-blue-950/40 whitespace-nowrap"
+                        >
+                          Review
+                          <ArrowRight className="h-3.5 w-3.5 ml-1" />
+                        </Button>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+
+          {/* Responsive Document Cards (< xl viewports where table would be constrained) */}
+          <div className="xl:hidden space-y-3">
+            {filteredDocs.map((doc) => {
+              const isMandatory = MANDATORY_DOCUMENT_CATEGORIES.includes(
+                doc.documentCategory
+              );
+              const uploadedDate = new Date(doc.createdAt).toLocaleString(
+                undefined,
+                {
+                  day: '2-digit',
+                  month: 'short',
+                  hour: '2-digit',
+                  minute: '2-digit',
+                }
+              );
+
+              return (
+                <div
+                  key={doc.id}
+                  className="rounded-xl border border-line bg-subtle/30 p-4 space-y-3 text-xs"
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-start gap-2.5 min-w-0">
+                      <div className="h-8 w-8 rounded-lg bg-blue-50 dark:bg-blue-950/50 border border-blue-100 dark:border-blue-800/60 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                        <FileText className="h-4 w-4" />
+                      </div>
+                      <div className="min-w-0 space-y-0.5">
+                        <p className="font-semibold text-content-primary leading-snug">
+                          {REVIEW_DOCUMENT_CATEGORY_LABELS[doc.documentCategory] ||
+                            doc.documentCategory}
+                        </p>
+                        <p className="text-[11px] text-content-secondary">
+                          {CATEGORY_DESCRIPTIONS[doc.documentCategory]}
+                        </p>
+                      </div>
+                    </div>
+                    <span
+                      className={`inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold border shrink-0 ${isMandatory
+                          ? 'bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/50 dark:text-rose-300 dark:border-rose-800/70'
+                          : 'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/50 dark:text-blue-300 dark:border-blue-800/70'
+                        }`}
+                    >
+                      {isMandatory ? 'Mandatory' : 'Additional'}
+                    </span>
+                  </div>
+
+                  <div className="rounded-lg border border-line/70 bg-surface/60 px-3 py-2 space-y-1">
+                    <p
+                      className="font-medium text-content-primary break-all"
+                      title={doc.originalFilename}
+                    >
+                      {doc.originalFilename}
+                    </p>
+                    <p className="text-[11px] text-content-secondary">
+                      {formatBytes(doc.fileSizeBytes)} · {uploadedDate}
+                    </p>
+                    {doc.verificationStatus === 'REJECTED' &&
+                      doc.rejectionReason && (
+                        <p className="text-[11px] text-rose-600 dark:text-rose-400">
+                          Reason: {doc.rejectionReason}
+                        </p>
+                      )}
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                    <DocumentStatusBadge status={doc.verificationStatus} />
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => handleOpenReviewModal(doc)}
+                      className="h-8 px-3 text-xs font-semibold text-primary"
+                    >
+                      Review Document
+                      <ArrowRight className="h-3.5 w-3.5 ml-1" />
+                    </Button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </>
       )}
+
+      {/* Document Verification vs. Final Decision Info Callout */}
+      <div className="rounded-xl border border-blue-200/80 dark:border-blue-800/60 bg-blue-50/70 dark:bg-blue-950/30 p-4 flex items-start gap-3 text-xs">
+        <Info className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+        <div className="space-y-0.5">
+          <p className="font-semibold text-content-primary">
+            Document Verification vs. Final Decision
+          </p>
+          <p className="text-content-secondary leading-relaxed">
+            Document verification checks the authenticity and completeness of individual documents. The final application decision (Approve / Request Corrections / Reject) is a separate step that considers the overall application, including institutional information and all required documents.
+          </p>
+        </div>
+      </div>
 
       {/* Document Review Decision (Reject) Modal */}
       <DocumentReviewDecisionModal
@@ -423,28 +645,23 @@ export const ReviewDocumentListCard: React.FC<ReviewDocumentListCardProps> = ({
         }}
       />
 
-      {/* Document Review History Audit Modal */}
-      <DocumentReviewHistoryModal
-        isOpen={isHistoryModalOpen}
-        onClose={handleCloseHistoryModal}
-        collegeId={isCollegeIdValid ? (collegeId as number) : 0}
-        document={selectedDocForHistory}
-      />
-
-      {/* Unified Document Preview & Review Modal */}
+      {/* Unified Document Preview & Review Workspace (B3) */}
       <DocumentPreviewReviewModal
         isOpen={isReviewModalOpen}
         onClose={handleCloseReviewModal}
         collegeId={isCollegeIdValid ? (collegeId as number) : 0}
         document={selectedDocForReview}
         collegeApprovalStatus={collegeApprovalStatus}
+        totalDocuments={docs.length}
+        reviewedDocumentsCount={reviewedCount}
         onDecisionSuccess={() => {
           if (onRefresh) onRefresh();
         }}
         onStaleConflict={() => {
           if (onRefresh) onRefresh();
         }}
+        onPrepareReplacement={onPrepareReplacement}
       />
-    </Card>
+    </div>
   );
 };

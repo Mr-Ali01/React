@@ -9,6 +9,7 @@ public enum DocumentCategory {
     UNIVERSITY_AFFILIATION_CERTIFICATE(true),
     AUTHORIZED_SIGNATORY_ID(true),
     INSTITUTION_REGISTRATION_PROOF(false),
+    INSTITUTIONAL_AUTHORIZATION_LETTER(false),
     ADDITIONAL_SUPPORTING_DOCUMENT(false);
 
     private final boolean required;

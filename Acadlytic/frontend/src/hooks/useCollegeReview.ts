@@ -51,6 +51,9 @@ export function useRecordDecision(collegeId: number) {
       queryClient.invalidateQueries({
         queryKey: queryKeys.reviews.queueRoot(),
       });
+      queryClient.invalidateQueries({
+        queryKey: queryKeys.colleges.dashboardSummary(),
+      });
     },
   });
 }

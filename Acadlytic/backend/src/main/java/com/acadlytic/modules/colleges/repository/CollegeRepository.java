@@ -96,12 +96,14 @@ public interface CollegeRepository extends JpaRepository<College, Long>, JpaSpec
     long countTotalApplications();
 
     @Query("""
-        SELECT COUNT(c) FROM College c, com.acadlytic.modules.auth.entity.User u
-        WHERE c.pendingAdminUserId = u.id
+        SELECT COUNT(DISTINCT u.id) FROM com.acadlytic.modules.auth.entity.User u, College c
+        WHERE u.collegeId = c.id
+          AND c.approvalStatus = com.acadlytic.modules.colleges.entity.CollegeApprovalStatus.APPROVED
           AND c.permanentlyRejected = false
           AND c.archivedAt IS NULL
           AND u.role = com.acadlytic.modules.auth.entity.Role.COLLEGE_ADMIN
           AND u.status = com.acadlytic.modules.auth.entity.UserStatus.INACTIVE
+          AND u.revokedAt IS NULL
     """)
     long countPendingAdminInvitations();
 

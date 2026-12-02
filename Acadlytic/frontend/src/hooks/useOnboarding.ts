@@ -8,6 +8,7 @@ import {
   DocumentResponse,
   MyApplicationResponse,
   OnboardingChecklistResponse,
+  SubmitApplicationRequest,
   SubmitApplicationResponse,
   UpdateApplicationRequest,
 } from '@/types';
@@ -138,10 +139,16 @@ export function useUploadDocument() {
       file: File;
       documentCategory: DocumentCategory;
       replacesDocumentId?: number | null;
+      expectedDraftVersion?: number | null;
     }
   >({
-    mutationFn: ({ file, documentCategory, replacesDocumentId }) =>
-      onboardingService.uploadDocument(file, documentCategory, replacesDocumentId),
+    mutationFn: ({ file, documentCategory, replacesDocumentId, expectedDraftVersion }) =>
+      onboardingService.uploadDocument(
+        file,
+        documentCategory,
+        replacesDocumentId,
+        expectedDraftVersion
+      ),
     onSuccess: () => {
       queryClient.invalidateQueries({
         queryKey: queryKeys.onboarding.myApplication(),
@@ -161,9 +168,15 @@ export function useUploadDocument() {
 export function useDeleteDocument() {
   const queryClient = useQueryClient();
 
-  return useMutation<void, ApiError, number>({
-    mutationFn: (documentId: number) =>
-      onboardingService.deleteDocument(documentId),
+  return useMutation<
+    void,
+    ApiError,
+    number | { documentId: number; expectedDraftVersion?: number | null }
+  >({
+    mutationFn: (arg) =>
+      typeof arg === 'number'
+        ? onboardingService.deleteDocument(arg)
+        : onboardingService.deleteDocument(arg.documentId, arg.expectedDraftVersion),
     onSuccess: () => {
       queryClient.invalidateQueries({
         queryKey: queryKeys.onboarding.myApplication(),
@@ -183,8 +196,13 @@ export function useDeleteDocument() {
 export function useSubmitApplication() {
   const queryClient = useQueryClient();
 
-  return useMutation<SubmitApplicationResponse, ApiError, void>({
-    mutationFn: () => onboardingService.submitApplication(),
+  return useMutation<
+    SubmitApplicationResponse,
+    ApiError,
+    SubmitApplicationRequest | void
+  >({
+    mutationFn: (payload) =>
+      onboardingService.submitApplication(payload ?? undefined),
     onSuccess: () => {
       queryClient.invalidateQueries({
         queryKey: queryKeys.onboarding.myApplication(),

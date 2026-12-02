@@ -105,6 +105,7 @@ export const documentUploadSchema = z.object({
     'UNIVERSITY_AFFILIATION_CERTIFICATE',
     'AUTHORIZED_SIGNATORY_ID',
     'INSTITUTION_REGISTRATION_PROOF',
+    'INSTITUTIONAL_AUTHORIZATION_LETTER',
     'ADDITIONAL_SUPPORTING_DOCUMENT',
   ] as const, {
     required_error: 'Please select a document category.',

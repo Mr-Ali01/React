@@ -140,11 +140,11 @@ export const DocumentReviewHistoryModal: React.FC<DocumentReviewHistoryModalProp
                   </div>
 
                   {item.rejectionReason && (
-                    <div className="mt-2 p-2.5 bg-white border border-rose-200 rounded text-rose-900">
-                      <p className="font-semibold text-[11px] uppercase tracking-wider text-rose-700 mb-0.5">
+                    <div className="mt-2 p-2.5 bg-surface border border-rose-200 dark:border-rose-800/60 rounded text-rose-900 dark:text-rose-200">
+                      <p className="font-semibold text-[11px] uppercase tracking-wider text-rose-700 dark:text-rose-400 mb-0.5">
                         Rejection Reason:
                       </p>
-                      <p className="whitespace-pre-wrap text-xs text-rose-800">
+                      <p className="whitespace-pre-wrap text-xs text-rose-800 dark:text-rose-200">
                         {item.rejectionReason}
                       </p>
                     </div>

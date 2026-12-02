@@ -190,10 +190,10 @@ public class CollegeLifecycleService {
 
         if (adminUser != null && adminUser.getEmail() != null) {
             Map<String, Object> payload = new HashMap<>();
-            payload.put("firstName", adminUser.getFirstName() != null ? adminUser.getFirstName() : "Admin");
+            payload.put("firstName", adminUser.getFirstName() != null ? adminUser.getFirstName() : "Owner");
             payload.put("legalName", submittedRevision.getLegalName());
-            payload.put("reviewNotes", submittedRevision.getReviewNotes() != null ? submittedRevision.getReviewNotes() : "");
             payload.put("actionRequiredCount", college.getActionRequiredCount());
+            payload.put("correctionWorkspacePath", "/onboarding-status/corrections");
 
             outboxEmailService.enqueue(
                     "COLLEGE_REGISTRATION_ACTION_REQUIRED",
@@ -447,7 +447,7 @@ public class CollegeLifecycleService {
         Instant cutoff = Instant.now().minus(cleanupProperties.getAbandonedRetentionDays(), ChronoUnit.DAYS);
         List<College> candidates = collegeRepository.findAbandonedRegistrations(
                 cutoff,
-                Role.COLLEGE_ADMIN,
+                Role.COLLEGE_OWNER,
                 UserStatus.ACTIVE,
                 CollegeApprovalStatus.PENDING,
                 CollegeStatus.PENDING_VERIFICATION,

@@ -1,17 +1,28 @@
 import React from 'react';
 import {
+  AlertCircle,
   CheckCircle2,
+  ChevronRight,
   Circle,
-  FileCheck,
-  FileText,
-  MailCheck,
-  Send,
-  ArrowRight,
+  ClipboardCheck,
+  Clock,
+  Target,
 } from 'lucide-react';
-import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
-import { ResendVerificationButton } from '@/components/verification/ResendVerificationButton';
-import { CollegeApprovalStatus, OnboardingChecklistResponse } from '@/types';
+import {
+  CollegeApprovalStatus,
+  CorrectionRequestDto,
+  DocumentResponse,
+  OnboardingChecklistResponse,
+} from '@/types';
+import { computeDocumentRequirements } from '@/utils/documentRequirements';
+
+export interface NextActionConfig {
+  title: string;
+  description: string;
+  cta: string | null;
+  onClick?: () => void;
+}
 
 interface OnboardingChecklistCardProps {
   checklist: OnboardingChecklistResponse;
@@ -19,10 +30,29 @@ interface OnboardingChecklistCardProps {
   isFrozen: boolean;
   isDraft: boolean;
   status?: CollegeApprovalStatus;
+  hasProfileCompleted: boolean;
+  mandatoryDocsCount: number;
+  activeDocuments: DocumentResponse[];
+  corrections?: CorrectionRequestDto[];
+  nextAction: NextActionConfig | null;
   onEditProfile?: () => void;
   onOpenUploadModal?: () => void;
   onSubmitForReview?: () => void;
+  onScrollToDocuments?: () => void;
   isSubmitting?: boolean;
+  isStartingCorrection?: boolean;
+}
+
+type TaskVisualState = 'completed' | 'in_progress' | 'action_required' | 'pending';
+
+interface SetupTaskItem {
+  id: string;
+  title: string;
+  description: string;
+  state: TaskVisualState;
+  badgeLabel: string;
+  onClick?: () => void;
+  disabled?: boolean;
 }
 
 export const OnboardingChecklistCard: React.FC<OnboardingChecklistCardProps> = ({
@@ -31,233 +61,285 @@ export const OnboardingChecklistCard: React.FC<OnboardingChecklistCardProps> = (
   isFrozen,
   isDraft,
   status,
+  hasProfileCompleted,
+  mandatoryDocsCount,
+  activeDocuments,
+  corrections = [],
+  nextAction,
   onEditProfile,
   onOpenUploadModal,
   onSubmitForReview,
+  onScrollToDocuments,
   isSubmitting = false,
+  isStartingCorrection = false,
 }) => {
-  // 4 Core Checklist milestones
   const emailComplete = isEmailVerified || checklist.emailVerified;
-  const docsComplete = checklist.requiredDocumentsUploaded;
+  const docReqs = computeDocumentRequirements(
+    activeDocuments,
+    corrections,
+    checklist
+  );
+  const docsComplete =
+    checklist.requiredDocumentsUploaded || docReqs.mandatoryUploadedCount >= 2;
   const canSubmit = checklist.canSubmitForReview && isDraft && !isFrozen;
-  // Step 4 represents that the revision has been submitted and is currently under review
-  // or that the application has reached final approval.
-  // CRITICAL: !isDraft must NEVER be treated as sufficient proof that an application was submitted.
   const reviewSubmitted = status === 'APPROVED' || Boolean(isFrozen && !isDraft);
 
-  // Derive profile complete: if docs and email are ready, profile is complete from registration
-  const profileComplete = true;
+  const conditionalDocsCount = docReqs.uploadedAdditionalCategories.length;
+  const requestedDocCorrections = corrections.filter(
+    (c) =>
+      (c.targetType === 'ADDITIONAL_DOCUMENT' ||
+        c.targetType === 'DOCUMENT_ISSUE') &&
+      c.targetDocumentCategory &&
+      docReqs.requestedAdditionalCategories.includes(c.targetDocumentCategory)
+  );
+  const openDocCorrections = requestedDocCorrections.filter(
+    (c) => c.resolutionStatus === 'OPEN' || c.resolutionStatus === 'REJECTED'
+  );
 
-  const completedCount = [
-    emailComplete,
-    profileComplete,
-    docsComplete,
-    reviewSubmitted,
-  ].filter(Boolean).length;
+  const conditionalState: TaskVisualState =
+    openDocCorrections.length > 0
+      ? 'action_required'
+      : requestedDocCorrections.length > 0 || conditionalDocsCount > 0
+        ? 'completed'
+        : 'pending';
+
+  const conditionalBadge =
+    openDocCorrections.length > 0
+      ? `Action Required (${openDocCorrections.length})`
+      : requestedDocCorrections.length > 0
+        ? 'Completed'
+        : conditionalDocsCount > 0
+          ? `Uploaded (${conditionalDocsCount})`
+          : 'Optional';
+
+  const submitState: TaskVisualState = reviewSubmitted
+    ? 'completed'
+    : status === 'ACTION_REQUIRED' && !isDraft
+      ? 'action_required'
+      : canSubmit
+        ? 'in_progress'
+        : 'pending';
+
+  const submitBadge =
+    status === 'APPROVED'
+      ? 'Approved'
+      : reviewSubmitted
+        ? 'Submitted'
+        : status === 'ACTION_REQUIRED' && !isDraft
+          ? 'Action Required'
+          : canSubmit
+            ? 'Ready'
+            : 'Pending';
+
+  const tasks: SetupTaskItem[] = [
+    {
+      id: 'institutional-info',
+      title: '1. Institutional Information',
+      description: "Provide your college's basic, affiliation and contact details.",
+      state: hasProfileCompleted ? 'completed' : isDraft ? 'in_progress' : 'pending',
+      badgeLabel: hasProfileCompleted ? 'Completed' : isDraft ? 'In Progress' : 'Pending',
+      onClick: isDraft && !isFrozen ? onEditProfile : undefined,
+      disabled: !isDraft || isFrozen || !onEditProfile,
+    },
+    {
+      id: 'mandatory-docs',
+      title: '2. Mandatory Verification Documents',
+      description: 'Upload the two required verification documents.',
+      state: docsComplete
+        ? 'completed'
+        : emailComplete && isDraft
+          ? 'in_progress'
+          : 'pending',
+      badgeLabel: docsComplete
+        ? 'Completed'
+        : `${Math.min(mandatoryDocsCount, 2)}/2 Uploaded`,
+      onClick:
+        emailComplete && isDraft && !isFrozen
+          ? onOpenUploadModal ?? onScrollToDocuments
+          : onScrollToDocuments,
+      disabled: !onOpenUploadModal && !onScrollToDocuments,
+    },
+    ...(docReqs.hasVisibleAdditional
+      ? [
+        {
+          id: 'conditional-docs',
+          title: '3. Additional Verification Documents',
+          description:
+            requestedDocCorrections.length > 0
+              ? 'Upload the additional documents requested by the reviewer.'
+              : 'Additional uploaded supporting documents.',
+          state: conditionalState,
+          badgeLabel: conditionalBadge,
+          onClick:
+            emailComplete && isDraft && !isFrozen
+              ? onOpenUploadModal ?? onScrollToDocuments
+              : onScrollToDocuments,
+          disabled: !onOpenUploadModal && !onScrollToDocuments,
+        } as SetupTaskItem,
+      ]
+      : []),
+    {
+      id: 'review-submit',
+      title: `${docReqs.hasVisibleAdditional ? '4' : '3'}. Review & Submit Application`,
+      description: 'Review your information and documents, then submit for verification.',
+      state: submitState,
+      badgeLabel: submitBadge,
+      onClick: canSubmit ? onSubmitForReview : undefined,
+      disabled: !canSubmit || !onSubmitForReview || isSubmitting,
+    },
+  ];
+
+  const getRowStyles = (state: TaskVisualState) => {
+    switch (state) {
+      case 'completed':
+        return 'border-line bg-surface hover:border-emerald-300 dark:hover:border-emerald-700/70';
+      case 'in_progress':
+        return 'border-blue-300 dark:border-blue-700 bg-blue-50/40 dark:bg-blue-950/25';
+      case 'action_required':
+        return 'border-amber-300 dark:border-amber-700 bg-amber-50/40 dark:bg-amber-950/20';
+      default:
+        return 'border-line bg-surface';
+    }
+  };
+
+  const getBadgeStyles = (state: TaskVisualState) => {
+    switch (state) {
+      case 'completed':
+        return 'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800/70';
+      case 'in_progress':
+        return 'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-700/70';
+      case 'action_required':
+        return 'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-700/70';
+      default:
+        return 'bg-subtle text-content-secondary border-line';
+    }
+  };
+
+  const renderStatusIcon = (state: TaskVisualState) => {
+    switch (state) {
+      case 'completed':
+        return (
+          <CheckCircle2 className="h-5 w-5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+        );
+      case 'in_progress':
+        return (
+          <span className="h-5 w-5 rounded-full border-2 border-blue-600 dark:border-blue-400 flex items-center justify-center shrink-0">
+            <Clock className="h-3 w-3 text-blue-600 dark:text-blue-400" />
+          </span>
+        );
+      case 'action_required':
+        return (
+          <AlertCircle className="h-5 w-5 text-amber-600 dark:text-amber-400 shrink-0" />
+        );
+      default:
+        return <Circle className="h-5 w-5 text-content-secondary/50 shrink-0" />;
+    }
+  };
 
   return (
-    <Card className="space-y-5">
-      {/* Header & Progress Indicator */}
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-slate-100 pb-4">
+    <div className="rounded-2xl border border-line bg-surface shadow-sm p-5 sm:p-6 space-y-5">
+      {/* Header */}
+      <div className="flex items-start gap-3">
+        <div className="h-9 w-9 rounded-lg bg-blue-50 dark:bg-blue-950/50 border border-blue-100 dark:border-blue-800/60 text-primary flex items-center justify-center shrink-0 mt-0.5">
+          <ClipboardCheck className="h-5 w-5" />
+        </div>
         <div>
-          <h3 className="text-base font-semibold text-slate-900">
-            Onboarding Verification Checklist
+          <h3 className="text-base font-semibold text-content-primary">
+            Your Setup Tasks
           </h3>
-          <p className="text-xs text-slate-500 mt-0.5">
-            Complete all four steps to qualify for Super Admin review and institutional activation.
+          <p className="text-xs text-content-secondary mt-0.5">
+            Complete the following steps to submit your application.
           </p>
         </div>
-        <div className="flex items-center gap-2">
-          <span className="text-xs font-semibold text-slate-700">
-            {completedCount} of 4 Completed
-          </span>
-          <div className="w-24 h-2 bg-slate-100 rounded-full overflow-hidden">
-            <div
-              className={`h-full transition-all duration-300 ${
-                completedCount === 4
-                  ? 'bg-emerald-500'
-                  : completedCount >= 2
-                  ? 'bg-sky-500'
-                  : 'bg-amber-500'
-              }`}
-              style={{ width: `${(completedCount / 4) * 100}%` }}
-            />
-          </div>
-        </div>
       </div>
 
-      {/* Checklist Items */}
-      <div className="space-y-4">
-        {/* Step 1: Email Verification */}
-        <div
-          className={`flex items-start justify-between gap-3 p-3.5 rounded-lg border transition-colors ${
-            emailComplete
-              ? 'bg-emerald-50/60 border-emerald-200'
-              : 'bg-amber-50/60 border-amber-200'
-          }`}
-        >
-          <div className="flex items-start gap-3">
-            {emailComplete ? (
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 mt-0.5 shrink-0" />
-            ) : (
-              <Circle className="h-5 w-5 text-amber-500 mt-0.5 shrink-0" />
-            )}
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <MailCheck className="h-4 w-4 text-slate-600" />
-                <span className="font-semibold text-sm text-slate-900">
-                  Step 1: Administrator Email Verification
-                </span>
-              </div>
-              <p className="text-xs text-slate-600">
-                {emailComplete
-                  ? 'Your administrator email address has been verified.'
-                  : 'Verify your email address using the link sent upon registration. Required before document upload and submission.'}
-              </p>
-            </div>
-          </div>
-          {!emailComplete && (
-            <div className="shrink-0 self-center">
-              <ResendVerificationButton size="sm" variant="outline" />
-            </div>
-          )}
-        </div>
-
-        {/* Step 2: Institutional Profile */}
-        <div
-          className={`flex items-start justify-between gap-3 p-3.5 rounded-lg border transition-colors ${
-            profileComplete
-              ? 'bg-emerald-50/60 border-emerald-200'
-              : 'bg-slate-50 border-slate-200'
-          }`}
-        >
-          <div className="flex items-start gap-3">
-            {profileComplete ? (
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 mt-0.5 shrink-0" />
-            ) : (
-              <Circle className="h-5 w-5 text-slate-400 mt-0.5 shrink-0" />
-            )}
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <FileText className="h-4 w-4 text-slate-600" />
-                <span className="font-semibold text-sm text-slate-900">
-                  Step 2: Institutional Profile Information
-                </span>
-              </div>
-              <p className="text-xs text-slate-600">
-                Institutional address, contact phone, and affiliation details recorded.
-              </p>
-            </div>
-          </div>
-          {onEditProfile && isDraft && !isFrozen && (
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={onEditProfile}
-              className="shrink-0 self-center text-xs"
-            >
-              Edit Profile
-            </Button>
-          )}
-        </div>
-
-        {/* Step 3: Mandatory Documents */}
-        <div
-          className={`flex items-start justify-between gap-3 p-3.5 rounded-lg border transition-colors ${
-            docsComplete
-              ? 'bg-emerald-50/60 border-emerald-200'
-              : 'bg-slate-50 border-slate-200'
-          }`}
-        >
-          <div className="flex items-start gap-3">
-            {docsComplete ? (
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 mt-0.5 shrink-0" />
-            ) : (
-              <Circle className="h-5 w-5 text-slate-400 mt-0.5 shrink-0" />
-            )}
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <FileCheck className="h-4 w-4 text-slate-600" />
-                <span className="font-semibold text-sm text-slate-900">
-                  Step 3: Mandatory Verification Documents
-                </span>
-              </div>
-              <p className="text-xs text-slate-600">
-                {docsComplete
-                  ? 'All mandatory verification documents have been uploaded.'
-                  : 'Upload required documents: Registration Proof, Authorized Signatory ID, and University Affiliation.'}
-              </p>
-            </div>
-          </div>
-          {!docsComplete && onOpenUploadModal && isDraft && !isFrozen && emailComplete && (
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={onOpenUploadModal}
-              className="shrink-0 self-center text-xs"
-            >
-              Upload Files
-            </Button>
-          )}
-        </div>
-
-        {/* Step 4: Submission */}
-        <div
-          className={`flex items-start justify-between gap-3 p-3.5 rounded-lg border transition-colors ${
-            reviewSubmitted
-              ? 'bg-emerald-50/60 border-emerald-200'
-              : canSubmit
-              ? 'bg-sky-50/60 border-sky-200'
-              : 'bg-slate-50 border-slate-200'
-          }`}
-        >
-          <div className="flex items-start gap-3">
-            {reviewSubmitted ? (
-              <CheckCircle2 className="h-5 w-5 text-emerald-600 mt-0.5 shrink-0" />
-            ) : (
-              <Circle
-                className={`h-5 w-5 mt-0.5 shrink-0 ${
-                  canSubmit ? 'text-sky-500' : 'text-slate-400'
+      {/* Task Rows */}
+      <div className="space-y-3">
+        {tasks.map((task) => {
+          const isInteractive = Boolean(task.onClick) && !task.disabled;
+          return (
+            <button
+              key={task.id}
+              type="button"
+              onClick={isInteractive ? task.onClick : undefined}
+              disabled={!isInteractive}
+              className={`w-full text-left rounded-xl border px-4 py-3.5 flex items-start sm:items-center justify-between gap-3 transition-colors ${getRowStyles(
+                task.state
+              )} ${isInteractive
+                  ? 'cursor-pointer hover:shadow-sm'
+                  : 'cursor-default opacity-95'
                 }`}
-              />
-            )}
-            <div className="space-y-1">
-              <div className="flex items-center gap-2">
-                <Send className="h-4 w-4 text-slate-600" />
-                <span className="font-semibold text-sm text-slate-900">
-                  Step 4: Submit Application for Super Admin Review
+            >
+              <div className="flex items-start sm:items-center gap-3.5 min-w-0 flex-1">
+                <span className="mt-0.5 sm:mt-0 shrink-0">
+                  {renderStatusIcon(task.state)}
                 </span>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm font-semibold text-content-primary leading-snug">
+                    {task.title}
+                  </p>
+                  <p className="text-xs text-content-secondary mt-0.5 leading-relaxed">
+                    {task.description}
+                  </p>
+                </div>
               </div>
-              <p className="text-xs text-slate-600">
-                {status === 'APPROVED'
-                  ? 'Application approved by Super Admin.'
-                  : reviewSubmitted
-                  ? 'Application revision submitted and currently under review.'
-                  : canSubmit
-                  ? 'All prerequisites satisfied! You can now submit your application.'
-                  : status === 'ACTION_REQUIRED'
-                  ? 'Super Admin requested corrections. Create a correction draft to proceed.'
-                  : status === 'REJECTED'
-                  ? 'Revision rejected by Super Admin. Start a correction draft to resubmit.'
-                  : 'Complete Steps 1-3 to unlock review submission.'}
+
+              <div className="flex items-center gap-2 shrink-0 pt-0.5 sm:pt-0">
+                <span
+                  className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium border whitespace-nowrap ${getBadgeStyles(
+                    task.state
+                  )}`}
+                >
+                  {task.badgeLabel}
+                </span>
+                <ChevronRight
+                  className={`h-4 w-4 ${isInteractive
+                      ? 'text-content-secondary'
+                      : 'text-content-secondary/40'
+                    }`}
+                />
+              </div>
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Embedded Next Action Callout */}
+      {nextAction && (
+        <div className="rounded-xl border border-amber-200/90 dark:border-amber-800/60 bg-amber-50/75 dark:bg-amber-950/25 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex items-start gap-3 min-w-0">
+            <div className="h-9 w-9 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+              <Target className="h-5 w-5" />
+            </div>
+            <div className="min-w-0 space-y-0.5">
+              <p className="text-xs font-semibold text-amber-800 dark:text-amber-300">
+                Next Action
+              </p>
+              <p className="text-sm font-semibold text-content-primary">
+                {nextAction.title}
+              </p>
+              <p className="text-xs text-content-secondary leading-relaxed">
+                {nextAction.description}
               </p>
             </div>
           </div>
-          {!reviewSubmitted && onSubmitForReview && (
+
+          {nextAction.cta && nextAction.onClick && (
             <Button
-              variant="primary"
+              type="button"
               size="sm"
-              onClick={onSubmitForReview}
-              disabled={!canSubmit || isSubmitting}
-              isLoading={isSubmitting}
-              className="shrink-0 self-center text-xs"
+              variant="primary"
+              onClick={nextAction.onClick}
+              disabled={isStartingCorrection || isSubmitting}
+              isLoading={isStartingCorrection || isSubmitting}
+              className="shrink-0 self-start sm:self-center px-4 py-2 text-xs font-semibold"
             >
-              Submit Application
-              <ArrowRight className="h-3.5 w-3.5 ml-1" />
+              {nextAction.cta}
+              <ChevronRight className="h-4 w-4 ml-1" />
             </Button>
           )}
         </div>
-      </div>
-    </Card>
+      )}
+    </div>
   );
 };

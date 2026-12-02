@@ -89,8 +89,8 @@ export function normalizeReviewDetail(
             (rev as any).resubmissionCountAtDecision ?? null,
           // Strictly from reviewedAt, NEVER from createdAt
           decisionAt: rev.reviewedAt ?? (rev as any).decisionAt ?? null,
-          // Do not invent reviewer emails or roles
-          decisionByAdminEmail: (rev as any).decisionByAdminEmail ?? null,
+          decisionByAdminEmail:
+            (rev as any).reviewerEmail ?? (rev as any).decisionByAdminEmail ?? null,
           reviewerUserId: rev.reviewerUserId ?? null,
         };
       });
@@ -151,6 +151,7 @@ export function normalizeReviewDetail(
       }
       : null,
     activeDocuments: raw.activeDocuments ?? [],
+    correctionRequests: rawAny.correctionRequests ?? [],
     currentRevision: rawSubmitted
       ? {
         ...rawSubmitted,
@@ -198,6 +199,23 @@ export const reviewService = {
 
     if (params?.search && params.search.trim()) {
       cleanParams.search = params.search.trim();
+    }
+    if (params?.status && params.status.trim() && params.status !== 'ALL') {
+      cleanParams.status = params.status.trim();
+    }
+    if (
+      params?.documentReadiness &&
+      params.documentReadiness.trim() &&
+      params.documentReadiness !== 'ALL'
+    ) {
+      cleanParams.documentReadiness = params.documentReadiness.trim();
+    }
+    if (
+      params?.revisionStage &&
+      params.revisionStage.trim() &&
+      params.revisionStage !== 'ALL'
+    ) {
+      cleanParams.revisionStage = params.revisionStage.trim();
     }
     if (params?.from && params.from.trim()) {
       cleanParams.from = params.from.trim();
@@ -327,6 +345,9 @@ export const reviewService = {
       expectedVersion: request.expectedVersion,
       reviewNotes: request.reviewNotes ?? request.notes ?? null,
       rejectionReason: request.rejectionReason ?? null,
+      ...(request.correctionRequests && request.correctionRequests.length > 0
+        ? { correctionRequests: request.correctionRequests }
+        : {}),
     };
     const response = await apiClient.post<
       ApiResponse<ReviewDecisionResponse>

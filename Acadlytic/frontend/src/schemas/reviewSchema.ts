@@ -20,7 +20,7 @@ export const reviewDecisionSchema = z
       .nullable(),
     rejectionReason: z
       .string()
-      .max(1000, 'Rejection reason cannot exceed 1000 characters.')
+      .max(2000, 'Rejection reason cannot exceed 2000 characters.')
       .optional()
       .nullable(),
     expectedVersion: z
@@ -29,16 +29,6 @@ export const reviewDecisionSchema = z
       .min(0, 'Invalid concurrency version.'),
   })
   .superRefine((data, ctx) => {
-    if (data.action === 'REQUEST_ACTION') {
-      const trimmedNotes = typeof data.notes === 'string' ? data.notes.trim() : '';
-      if (trimmedNotes.length < 10) {
-        ctx.addIssue({
-          code: z.ZodIssueCode.custom,
-          path: ['notes'],
-          message: 'Review notes must be at least 10 characters when requesting action.',
-        });
-      }
-    }
     if (data.action === 'REJECT') {
       const trimmedReason =
         typeof data.rejectionReason === 'string'
@@ -49,6 +39,16 @@ export const reviewDecisionSchema = z
           code: z.ZodIssueCode.custom,
           path: ['rejectionReason'],
           message: 'Rejection reason must be at least 10 characters when rejecting an application.',
+        });
+      }
+    } else if (data.action === 'REQUEST_ACTION') {
+      const trimmedNotes =
+        typeof data.notes === 'string' ? data.notes.trim() : '';
+      if (trimmedNotes.length > 0 && trimmedNotes.length < 10) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ['notes'],
+          message: 'Additional general instructions, when provided, must be at least 10 characters.',
         });
       }
     }

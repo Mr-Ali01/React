@@ -1,10 +1,10 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { FileUp, Upload } from 'lucide-react';
 import { Modal } from '@/components/ui/Modal';
 import { Select } from '@/components/ui/Select';
 import { Button } from '@/components/ui/Button';
 import { Alert } from '@/components/ui/Alert';
-import { useUploadDocument } from '@/hooks/useOnboarding';
+import { useMyApplication, useUploadDocument } from '@/hooks/useOnboarding';
 import {
   ALLOWED_DOCUMENT_EXTENSIONS,
   MAX_DOCUMENT_FILE_SIZE,
@@ -12,29 +12,37 @@ import {
 } from '@/schemas/onboardingSchema';
 import { DocumentCategory, DocumentResponse } from '@/types';
 import { isApiError } from '@/services/api';
+import { MANDATORY_DOCUMENT_CATEGORIES } from '@/utils/documentRequirements';
 
 interface DocumentUploadModalProps {
   isOpen: boolean;
   onClose: () => void;
   existingReplacingDoc?: DocumentResponse | null;
+  initialCategory?: DocumentCategory | null;
+  allowedCategories?: DocumentCategory[];
+  expectedDraftVersion?: number;
 }
 
 const CATEGORY_OPTIONS: { value: DocumentCategory; label: string }[] = [
   {
-    value: 'INSTITUTION_REGISTRATION_PROOF',
-    label: 'Institution Registration Proof (Mandatory)',
+    value: 'UNIVERSITY_AFFILIATION_CERTIFICATE',
+    label: 'University Affiliation Certificate (Required)',
   },
   {
     value: 'AUTHORIZED_SIGNATORY_ID',
-    label: 'Authorized Signatory ID (Mandatory)',
+    label: 'Authorized Signatory Identity Proof (Required)',
   },
   {
-    value: 'UNIVERSITY_AFFILIATION_CERTIFICATE',
-    label: 'University Affiliation Certificate (Mandatory)',
+    value: 'INSTITUTION_REGISTRATION_PROOF',
+    label: 'Institution Registration Proof (Conditional)',
+  },
+  {
+    value: 'INSTITUTIONAL_AUTHORIZATION_LETTER',
+    label: 'Institutional Authorization Letter (Conditional)',
   },
   {
     value: 'ADDITIONAL_SUPPORTING_DOCUMENT',
-    label: 'Additional Supporting Document',
+    label: 'Additional Supporting Document (Conditional)',
   },
 ];
 
@@ -42,16 +50,58 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
   isOpen,
   onClose,
   existingReplacingDoc,
+  initialCategory,
+  allowedCategories,
+  expectedDraftVersion,
 }) => {
+  const { data: appData } = useMyApplication();
+  const effectiveAllowed = React.useMemo(() => {
+    const base = new Set<DocumentCategory>(
+      allowedCategories && allowedCategories.length > 0
+        ? allowedCategories
+        : MANDATORY_DOCUMENT_CATEGORIES
+    );
+    if (existingReplacingDoc?.documentCategory) {
+      base.add(existingReplacingDoc.documentCategory);
+    }
+    if (initialCategory) {
+      base.add(initialCategory);
+    }
+    return base;
+  }, [allowedCategories, existingReplacingDoc, initialCategory]);
+
+  const filteredCategoryOptions = React.useMemo(
+    () => CATEGORY_OPTIONS.filter((opt) => effectiveAllowed.has(opt.value)),
+    [effectiveAllowed]
+  );
+
   const { mutate: uploadDocument, isPending } = useUploadDocument();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [category, setCategory] = useState<DocumentCategory>(
-    existingReplacingDoc?.documentCategory || 'INSTITUTION_REGISTRATION_PROOF'
+    existingReplacingDoc?.documentCategory ||
+      initialCategory ||
+      'UNIVERSITY_AFFILIATION_CERTIFICATE'
   );
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [validationError, setValidationError] = useState<string | null>(null);
   const [serverError, setServerError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (isOpen) {
+      setCategory(
+        existingReplacingDoc?.documentCategory ||
+          initialCategory ||
+          'UNIVERSITY_AFFILIATION_CERTIFICATE'
+      );
+      setSelectedFile(null);
+      setValidationError(null);
+      setServerError(null);
+      if (fileInputRef.current) {
+        fileInputRef.current.value = '';
+      }
+    }
+  }, [isOpen, existingReplacingDoc, initialCategory]);
 
   const isReplacing = Boolean(existingReplacingDoc);
 
@@ -64,7 +114,6 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
       return;
     }
 
-    // 1. Check file size (10 MB)
     if (file.size > MAX_DOCUMENT_FILE_SIZE) {
       setValidationError(
         `File exceeds maximum allowed size of 10 MB (${(
@@ -76,7 +125,6 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
       return;
     }
 
-    // 2. Check extension
     const extension = `.${file.name.split('.').pop()?.toLowerCase()}`;
     if (!ALLOWED_DOCUMENT_EXTENSIONS.includes(extension)) {
       setValidationError(
@@ -101,7 +149,6 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
       return;
     }
 
-    // Pre-upload binary magic byte validation
     const magicValid = await probeFileMagicBytes(selectedFile);
     if (!magicValid) {
       setValidationError(
@@ -115,6 +162,8 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
         documentCategory: category,
         file: selectedFile,
         replacesDocumentId: existingReplacingDoc?.id,
+        expectedDraftVersion:
+          expectedDraftVersion ?? appData?.currentRevision?.draftVersion ?? 0,
       },
       {
         onSuccess: () => {
@@ -147,7 +196,7 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
       description={
         isReplacing
           ? `Uploading a new file will replace document "${existingReplacingDoc?.originalFilename}". The previous version remains archived in the revision lineage.`
-          : 'Upload institutional credentials for Super Admin review. Supported formats: PDF, JPEG, PNG up to 10MB.'
+          : 'Upload institutional credentials for Super Admin review. Supported formats: PDF, JPG, JPEG, PNG up to 10 MB.'
       }
       size="md"
     >
@@ -167,7 +216,7 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
         <Select
           label="Document Category"
           required
-          options={CATEGORY_OPTIONS}
+          options={filteredCategoryOptions}
           value={category}
           onChange={(e) => setCategory(e.target.value as DocumentCategory)}
           disabled={isReplacing || isPending}
@@ -179,10 +228,10 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
         />
 
         <div className="space-y-1.5">
-          <label className="block text-sm font-medium text-slate-700 select-none">
-            Document File <span className="text-red-500">*</span>
+          <label className="block text-sm font-medium text-content-primary select-none">
+            Document File <span className="text-rose-500">*</span>
           </label>
-          <div className="border-2 border-dashed border-slate-300 rounded-lg p-4 text-center hover:bg-slate-50 transition-colors">
+          <div className="border-2 border-dashed border-line rounded-xl p-5 text-center hover:bg-subtle/60 transition-colors">
             <input
               ref={fileInputRef}
               type="file"
@@ -196,29 +245,29 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
               htmlFor="document-upload-file"
               className="cursor-pointer flex flex-col items-center justify-center space-y-2"
             >
-              <FileUp className="h-8 w-8 text-slate-400" />
-              <div className="text-sm text-slate-600">
-                <span className="font-semibold text-indigo-600 hover:text-indigo-500">
+              <FileUp className="h-8 w-8 text-content-secondary" />
+              <div className="text-sm text-content-secondary">
+                <span className="font-semibold text-primary hover:text-primary-hover">
                   Click to select file
                 </span>{' '}
                 or drag and drop
               </div>
-              <p className="text-xs text-slate-400">
-                PDF, JPG, JPEG, or PNG up to 10MB
+              <p className="text-xs text-content-secondary">
+                PDF, JPG, JPEG, or PNG up to 10 MB
               </p>
             </label>
           </div>
           {selectedFile && (
-            <div className="flex items-center justify-between text-xs bg-slate-100 p-2 rounded text-slate-700">
+            <div className="flex items-center justify-between text-xs bg-subtle border border-line p-2.5 rounded-lg text-content-primary">
               <span className="truncate font-medium">{selectedFile.name}</span>
-              <span className="font-mono text-slate-500 ml-2">
+              <span className="font-mono text-content-secondary ml-2 shrink-0">
                 {(selectedFile.size / (1024 * 1024)).toFixed(2)} MB
               </span>
             </div>
           )}
         </div>
 
-        <div className="flex justify-end gap-3 pt-4 border-t border-slate-100">
+        <div className="flex justify-end gap-3 pt-4 border-t border-line">
           <Button
             type="button"
             variant="outline"

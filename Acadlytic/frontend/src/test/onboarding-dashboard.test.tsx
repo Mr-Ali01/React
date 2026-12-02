@@ -1438,7 +1438,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
           email: 'pending@institution.edu',
           firstName: 'Pending',
           lastName: 'Admin',
-          role: 'COLLEGE_ADMIN',
+          role: 'COLLEGE_OWNER',
           collegeId: 1,
           collegeCode: 'AVCAS-TEST-001',
           collegeApprovalStatus: 'PENDING',

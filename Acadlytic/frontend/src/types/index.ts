@@ -131,7 +131,40 @@ export type DocumentCategory =
   | 'UNIVERSITY_AFFILIATION_CERTIFICATE'
   | 'AUTHORIZED_SIGNATORY_ID'
   | 'INSTITUTION_REGISTRATION_PROOF'
+  | 'INSTITUTIONAL_AUTHORIZATION_LETTER'
   | 'ADDITIONAL_SUPPORTING_DOCUMENT';
+
+export type CorrectionTargetType =
+  | 'DOCUMENT_ISSUE'
+  | 'INFO_ISSUE'
+  | 'ADDITIONAL_DOCUMENT';
+
+export type CorrectionResolutionStatus =
+  | 'OPEN'
+  | 'PENDING_REVIEW'
+  | 'ACCEPTED'
+  | 'REJECTED'
+  | 'CARRIED_FORWARD';
+
+export interface CorrectionRequestDto {
+  id: number;
+  sourceRegistrationId: number;
+  targetType: CorrectionTargetType;
+  targetDocumentCategory: DocumentCategory | null;
+  targetDocumentId: number | null;
+  targetDocumentFilename?: string | null;
+  targetDocumentFileSizeBytes?: number | null;
+  targetSectionOrField: string | null;
+  reason: string;
+  instructions: string;
+  clarificationAllowed: boolean;
+  applicantExplanation: string | null;
+  addressedInRevisionId: number | null;
+  resolvedInRevisionId: number | null;
+  resolutionStatus: CorrectionResolutionStatus;
+  draftAddressed?: boolean;
+  createdAt: string;
+}
 
 // Module 3.6 Document Verification Enums matching backend com.acadlytic.modules.colleges.entity
 export type DocumentVerificationStatus = 'PENDING' | 'ACCEPTED' | 'REJECTED';
@@ -175,6 +208,7 @@ export interface CurrentRevisionResponse {
   status: CollegeApprovalStatus;
   submittedForReviewAt?: string | null;
   isDraft: boolean;
+  draftVersion?: number;
   profile: CollegeProfileResponse;
 }
 
@@ -199,6 +233,10 @@ export interface OnboardingChecklistResponse {
   canStartCorrectionDraft: boolean;
   isFrozenInReview?: boolean;
   frozenInReview?: boolean;
+  requiredDocumentCount?: number;
+  satisfiedRequiredDocumentCount?: number;
+  openCorrectionCount?: number;
+  addressedCorrectionCount?: number;
 }
 
 export interface DocumentResponse {
@@ -237,6 +275,12 @@ export interface MyApplicationResponse {
   checklist: OnboardingChecklistResponse;
   activeDocuments: DocumentResponse[];
   revisionHistory: RevisionSummaryResponse[];
+  correctionRequests?: CorrectionRequestDto[];
+}
+
+export interface SubmitApplicationRequest {
+  expectedDraftVersion?: number;
+  correctionExplanations?: Record<number, string>;
 }
 
 export interface UpdateApplicationRequest {
@@ -250,6 +294,8 @@ export interface UpdateApplicationRequest {
   websiteUrl?: string | null;
   contactPhone: string;
   affiliatedUniversityName: string;
+  expectedDraftVersion?: number;
+  correctionExplanations?: Record<number, string>;
 }
 
 export interface SubmitApplicationResponse {
@@ -300,6 +346,13 @@ export interface ReviewQueueItemResponse {
   resubmissionCount: number;
   actionRequiredCount: number;
   documentCount: number;
+  affiliatedUniversityName?: string | null;
+  acceptedDocCount?: number;
+  pendingDocCount?: number;
+  rejectedDocCount?: number;
+  requiredDocCount?: number;
+  readyForApproval?: boolean;
+  lastActivityAt?: string | null;
 }
 
 // ==========================================
@@ -439,6 +492,7 @@ export interface CollegeReviewDetailResponse {
   college: CollegeReviewSummaryResponse;
   adminUser?: ReviewAdminUserResponse | null;
   activeDocuments: DocumentResponse[];
+  correctionRequests?: CorrectionRequestDto[];
   currentRevision?: SubmittedRevisionResponse | null;
   submittedRevision?: SubmittedRevisionResponse | null;
   submittedRevisions: SubmittedRevisionResponse[];
@@ -447,12 +501,23 @@ export interface CollegeReviewDetailResponse {
   concurrencyVersion?: number | null;
 }
 
+export interface StructuredCorrectionPayload {
+  targetType: CorrectionTargetType;
+  targetDocumentCategory?: DocumentCategory | null;
+  targetDocumentId?: number | null;
+  targetSectionOrField?: string | null;
+  reason: string;
+  instructions: string;
+  clarificationAllowed?: boolean;
+}
+
 export interface ReviewDecisionRequest {
   action: ReviewDecisionAction;
   expectedVersion: number;
   reviewNotes?: string | null;
   notes?: string | null;
   rejectionReason?: string | null;
+  correctionRequests?: StructuredCorrectionPayload[];
 }
 
 export interface ReviewDecisionResponse {
@@ -469,6 +534,9 @@ export interface ReviewDecisionResponse {
 
 export interface ReviewQueueParams {
   search?: string;
+  status?: string;
+  documentReadiness?: string;
+  revisionStage?: string;
   from?: string; // ISO-8601 Instant string
   to?: string;   // ISO-8601 Instant string
   page?: number; // 0-based
@@ -511,6 +579,7 @@ export interface DocumentReviewHistoryItemResponse {
   collegeId: number;
   action: DocumentHistoryAction;
   rejectionReason: string | null;
+  notes?: string | null;
   reviewerUserId: number | null;
   reviewerEmail: string | null;
   reviewedAt: string;
@@ -781,6 +850,8 @@ export interface SuperAdminDashboardSummaryResponse {
   actionRequiredApplications: number;
   totalApplications: number;
   activeAdministrators: number;
+  readyForDecisionCount?: number;
+  needsDocumentReviewCount?: number;
   statusDistribution: {
     active: number;
     suspended: number;

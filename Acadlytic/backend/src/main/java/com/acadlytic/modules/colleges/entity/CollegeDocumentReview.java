@@ -38,6 +38,9 @@ public class CollegeDocumentReview {
     @Column(name = "rejection_reason")
     private String rejectionReason;
 
+    @Column(name = "review_notes", length = 1000)
+    private String reviewNotes;
+
     @Column(name = "reviewer_user_id", nullable = false)
     private Long reviewerUserId;
 
@@ -104,6 +107,14 @@ public class CollegeDocumentReview {
 
     public void setRejectionReason(String rejectionReason) {
         this.rejectionReason = rejectionReason;
+    }
+
+    public String getReviewNotes() {
+        return reviewNotes;
+    }
+
+    public void setReviewNotes(String reviewNotes) {
+        this.reviewNotes = reviewNotes;
     }
 
     public Long getReviewerUserId() {

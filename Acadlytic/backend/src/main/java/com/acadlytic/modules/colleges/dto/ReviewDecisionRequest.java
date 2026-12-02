@@ -1,8 +1,11 @@
 package com.acadlytic.modules.colleges.dto;
 
+import jakarta.validation.Valid;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
+
+import java.util.List;
 
 /**
  * Super Admin review decision request payload.
@@ -19,5 +22,17 @@ public record ReviewDecisionRequest(
         String reviewNotes,
 
         @Size(max = 2000, message = "Rejection reason must not exceed 2000 characters.")
-        String rejectionReason
-) {}
+        String rejectionReason,
+
+        @Valid
+        List<CorrectionRequestInput> correctionRequests
+) {
+    public ReviewDecisionRequest(
+            ReviewDecisionAction action,
+            Long expectedVersion,
+            String reviewNotes,
+            String rejectionReason
+    ) {
+        this(action, expectedVersion, reviewNotes, rejectionReason, null);
+    }
+}

@@ -14,9 +14,27 @@ public record ReviewHistoryItemResponse(
         String legalName,
         Instant submittedForReviewAt,
         Long reviewerUserId,
+        String reviewerEmail,
         String reviewNotes,
         String rejectionReason,
         boolean isPermanentRejection,
         Instant reviewedAt,
         Instant createdAt
-) {}
+) {
+    public ReviewHistoryItemResponse(
+            Long id,
+            int versionNumber,
+            CollegeApprovalStatus status,
+            String legalName,
+            Instant submittedForReviewAt,
+            Long reviewerUserId,
+            String reviewNotes,
+            String rejectionReason,
+            boolean isPermanentRejection,
+            Instant reviewedAt,
+            Instant createdAt
+    ) {
+        this(id, versionNumber, status, legalName, submittedForReviewAt, reviewerUserId, null,
+                reviewNotes, rejectionReason, isPermanentRejection, reviewedAt, createdAt);
+    }
+}

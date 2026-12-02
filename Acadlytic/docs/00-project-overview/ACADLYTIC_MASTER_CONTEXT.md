@@ -156,17 +156,17 @@ Important rules:
 
 # 4. TARGET USERS AND ROLE SYSTEM
 
-Acadlytic is designed as a multi-tenant platform.
+Acadlytic is a multi-tenant B2B SaaS platform.
 
-Each college is a separate tenant.
+Each college is an independent customer organization (tenant).
 
 ## MVP roles
 
-Only these two roles are active in the MVP:
+Three roles are active in the MVP:
 
 ### SUPER_ADMIN
 
-The platform owner and administrator.
+Platform governance and operator role. `SUPER_ADMIN` owns and governs the Acadlytic platform, not individual customer colleges.
 
 Responsibilities:
 
@@ -176,27 +176,35 @@ Responsibilities:
 - Monitor registered colleges.
 - Manage platform-level operations.
 - Suspend or reactivate colleges where permitted.
+- View read-only institutional profile, ownership, and delegated administrator information.
 
-SUPER_ADMIN is not responsible for manually creating college administrator credentials during normal college onboarding.
+`SUPER_ADMIN` does **not** perform routine College Administrator assignment, replacement, or invitation resend operations (retired in V10).
 
-### COLLEGE_ADMIN
+### COLLEGE_OWNER
 
-The primary administrator of an approved college.
+Institutional owner created during initial college registration. Every eligible college has exactly one `COLLEGE_OWNER`.
 
 Responsibilities include:
 
-- Manage college academic information.
-- Manage student records.
-- Manage academic structures.
-- Import examination results.
-- Validate and process results.
-- Track backlogs.
-- View Academic Passport information.
-- Access college-level academic analytics.
+- Complete institutional onboarding and registration email verification.
+- Manage college operational profile and authorized college operations.
+- Exclusively manage the college's optional delegated `COLLEGE_ADMIN` (invite, resend, cancel, revoke, and eligible same-tenant reinstatement).
+- Access all shared College Dashboard and academic operations.
 
-MVP rule: Exactly one active COLLEGE_ADMIN account per college.
+Dedicated ownership transfer and exceptional institutional ownership recovery remain post-MVP and must not be treated as implemented capabilities.
 
-The architecture should not prevent future support for multiple college administrators and branch-level administration.
+### COLLEGE_ADMIN
+
+Optional delegated institutional administrator invited by the `COLLEGE_OWNER`. A college can operate without a delegated `COLLEGE_ADMIN`.
+
+Responsibilities include:
+
+- Manage college academic information, student records, and academic structures.
+- Import, validate, and process examination results.
+- Track backlogs and view Academic Passport information.
+- Access college-level academic analytics and shared College Dashboard operations.
+
+MVP rule: Maximum one assigned (`ACTIVE` or `SUSPENDED`) delegated `COLLEGE_ADMIN` per college, and maximum one pending administrator invitation. Temporary login lockout does not release the delegated administrator slot.
 
 ## Post-MVP roles
 
@@ -439,19 +447,19 @@ Approved policies:
 - Password change: revoke all other sessions and rotate current session.
 - Password reset: revoke all sessions.
 - User suspension: revoke all sessions.
-- College suspension: revoke all sessions belonging to that college.
+- College suspension: revoke all sessions belonging to that college (applies to both `COLLEGE_OWNER` and `COLLEGE_ADMIN`).
 - Permanent rejection: revoke associated sessions.
-- Admin replacement: revoke affected sessions.
+- Admin revocation / replacement: revoke affected sessions, credentials, and authentication tokens.
 - SUPER_ADMIN suspension: revoke all affected sessions.
 - Email change: revoke all other sessions and rotate current session.
 
-## 8.6 Single Active College Admin
+## 8.6 Single Active College Admin (Amended by ADR-20 & ADR-21)
 
-MVP supports one active COLLEGE_ADMIN per college.
+*Note: Original ADR-06 is amended by ADR-20 and ADR-21 under the Tenant Ownership Architecture Amendment (2026-11-30). Its delegated-administrator uniqueness principles remain preserved.*
 
-The database uses a MySQL 8 VIRTUAL generated column named `active_college_admin_college_id` with a unique index to enforce this constraint.
+MVP supports at most one assigned (`ACTIVE` or `SUSPENDED`) delegated `COLLEGE_ADMIN` per college, and at most one pending administrator invitation.
 
-Do not make `users.college_id` globally unique.
+The database uses a MySQL 8 VIRTUAL generated column (`active_college_admin_college_id`) with a unique index to enforce delegated administrator slot uniqueness, while `users.college_id` is not globally unique. Temporary login lockout does not release the delegated administrator slot.
 
 ## 8.7 Registration Revisions
 
@@ -507,6 +515,27 @@ Other finalized ADRs cover:
 - Production email and storage release gates.
 
 When implementing these areas, inspect the ADR documentation for the exact rules rather than relying only on this overview.
+
+## 8.12 ADR-20: Institutional Ownership and Delegated Administrator Cardinality (`APPROVED` — 2026-11-30)
+
+- **Three-Role Model:** `SUPER_ADMIN` (platform governance), `COLLEGE_OWNER` (institutional owner), `COLLEGE_ADMIN` (optional delegated administrator).
+- **Ownership Cardinality:** Every eligible college has exactly one `COLLEGE_OWNER` (enforced transactionally; database enforces status-independent uniqueness via generated column `college_owner_college_id` and `uk_users_single_college_owner`, plus non-null tenant association `chk_users_college_owner_tenant`).
+- **Delegated Administrator Cardinality:** Maximum one assigned (`ACTIVE` or `SUSPENDED`) `COLLEGE_ADMIN` per college and maximum one pending invitation (`colleges.pending_admin_user_id`). Colleges can operate without a delegated `COLLEGE_ADMIN`.
+- **V10 Migration (`V10__tenant_ownership_role.sql`):** Promoted eligible original institutional registrants to `COLLEGE_OWNER` using deterministic original-registration ownership evidence validated by `V10TenantOwnershipMigrationPreflightCallback`, invalidated migrated-account sessions, retired legacy `SUPER_ADMIN`-generated invitations, and added `users.revoked_at`.
+- **Post-MVP Exclusions:** Dedicated ownership transfer and exceptional institutional ownership recovery remain post-MVP.
+
+## 8.13 ADR-21: Tenant-Scoped Self-Service Administrator Lifecycle (`APPROVED` — 2026-11-30)
+
+- **Owner-Only Authority:** Routine administrator management is exclusively controlled by `COLLEGE_OWNER` via:
+  - `GET /api/v1/college/administrators`
+  - `POST /api/v1/college/administrators/invite`
+  - `POST /api/v1/college/administrators/pending-invitation/resend`
+  - `DELETE /api/v1/college/administrators/pending-invitation`
+  - `POST /api/v1/college/administrators/active/revoke`
+- **Concurrency & Locking:** Mutations use `expectedCollegeVersion` / `expectedTargetUserId` (`STALE_COLLEGE_VERSION` `409`) and canonical lock ordering (`College -> User -> AuthToken`).
+- **Invitation & Acceptance:** 72-hour invitation validity, 60-second resend cooldown (`429 INVITATION_RESEND_COOLDOWN`), superseded token invalidation (`400 INVALID_OR_EXPIRED_TOKEN`). `AuthService.acceptInvitation()` requires the college to remain approved and `ACTIVE` (`409 COLLEGE_INACTIVE_OR_SUSPENDED` otherwise).
+- **Revocation & Reinstatement:** Revocation invalidates credentials, authentication tokens, and sessions. Eligible previously revoked same-tenant `COLLEGE_ADMIN` accounts may be reinstated via a fresh `COLLEGE_OWNER` invitation preserving `userId`, while `SUSPENDED` accounts are blocked from reinstatement (`409 USER_NOT_ELIGIBLE_FOR_REINSTATEMENT`).
+- **Super Admin Retirement:** Legacy `PUT /api/v1/super-admin/colleges/{id}/admin` and `POST /api/v1/super-admin/colleges/{id}/admin/resend-invitation` fail closed with HTTP `403`, and corresponding Super Admin UI actions are removed.
 
 # 9. IMPORTANT BUSINESS AND DATA PRINCIPLES
 
@@ -720,9 +749,9 @@ The project maintains an active, living record of architectural planning, phase 
 
 - **Current Development Phase:** Phase 03 — College Registration, Restricted Dashboard & Approval Workflow (`APPROVED`, 2026-11-29) / Phase 04 — College Management (Tenant Management & Profile) (`APPROVED`, Modules 4.1–4.7 APPROVED)
 - **Current Module / Status:** Phase 03 Baseline Backend Modules (3.1A, 3.2, 3.3, 3.4 & 3.5), Baseline Frontend Modules (3.1B, 3.2, 3.3, 3.4 & 3.5), Document-Level Review Database Schema & Flyway Migration Module 3.6A, Document-Level Review Backend Service & APIs Module 3.6B, Backend College Approval Integration & Lifecycle Module 3.6C, Super Admin Frontend Document Review Workflow (Unassigned), Document Review UI Redesign & College Admin Hooks Fix (Unassigned), and DEF-01 Targeted Remediation are **APPROVED**. Complete Phase 03 baseline backend verified on Testcontainers MySQL 8.0.36 (237/237 tests passing, schema V5 baseline). Module 3.6A database schema and Flyway V6 migration verified on Testcontainers MySQL 8.0.36 (17/17 migration test cases passing in `V6DocumentLevelReviewMigrationTest`, schema V6 active) and explicitly APPROVED by the project owner on 2026-11-26 (reference report `Module-3.6A-Implementation-Report-v1.3.md`). Module 3.6B backend service and APIs verified across the full backend suite (273/273 tests passing, 0 failures, 0 errors, 0 skipped, clean package build `target/acadlytic-backend-0.0.1-SNAPSHOT.jar`; 125 targeted review/onboarding/migration tests passing including 19/19 in `DocumentReviewIntegrationTest` on Testcontainers MySQL 8.0.36) and explicitly APPROVED by the project owner on 2026-11-26 (reference report `Module-3.6B-Implementation-Report-v1.1.md` — Consolidated Verification Edition). Module 3.6C backend college approval integration and lifecycle verified across full backend test suite (291/291 tests passing, 0 failures, 0 errors, 0 skipped, clean package build `BUILD SUCCESS`; 140 targeted Module 3.6 regression tests passing; 15/15 dedicated college approval integration tests in `CollegeApprovalIntegrationTest` on Testcontainers MySQL 8.0.36; replacement-document relationship and active-document selection verified correct with no production-code correction required) and explicitly APPROVED by the project owner on 2026-11-26 (reference reports `Module-3.6C-Implementation-Report-v1.0.md` and `Module-3.6C-Replacement-Verification-Report-v1.0.md`). Super Admin Frontend Document Review Workflow (Unassigned) verified via automated tests (212/212 full frontend tests passing across 13 test files; 58/58 review tests passing in `super-admin-review.test.tsx`; strict `tsc -b` passed, and production Vite build passed) and explicitly APPROVED by the project owner on 2026-11-26 (reference report `Module-03-Frontend-Document-Review-Implementation-Report-v1.1.md`; planning baseline `Module-03-Frontend-Document-Review-Planning-Report-v1.1.md`). Document Review UI Redesign & College Admin Hooks Fix (Unassigned) verified via automated tests (211/211 full frontend tests passing across 14 test files, strict `tsc` clean, production build clean) and manual browser Tests 1–4 completed successfully by user; explicitly APPROVED by project owner on 2026-11-27 (reference report `Module-03-Frontend-Document-Review-Implementation-Report-v1.0.md` / `v1.1`). Phase 03 DEF-01 Targeted Remediation (backend document verification gate moved to `APPROVE` branch, `REJECT` and `REQUEST_ACTION` unrestricted, frontend 409 error handling distinguishes `STALE_APPLICATION_VERSION`, `saveAndFlush` optimistic version fix, `DocumentReviewIntegrationTest` fixture stabilized) verified across full backend suite (296/296 passed on Testcontainers MySQL 8.0.36), full frontend suite (213/213 passed across 14 test files), and clean package build; Manual DEF-01 Test A PASSED (HTTP 409 `DOCUMENTS_REJECTED` with zero database/outbox mutations verified); explicitly APPROVED by project owner on 2026-11-27 (reference reports `Phase-03-Final-Backend-Verification-And-Test-Stabilization-Report-v1.0.md`, `DEF-01-Manual-API-Verification-Preflight-Report-v1.0.md`, `DEF-01-Test-A-Post-Request-Database-Invariant-Verification-Report-v1.0.md`, `DEF-01-Test-A-Outbox-Invariant-Evidence-Report-v1.0.md`). Phase 03 is formally **`APPROVED`** on `2026-11-29` (11 manual E2E scenarios `USER_REPORTED_COMPLETED` on live local stack; local environment readiness agent-verified; detailed HTTP logs/screenshots/DB snapshots not captured; reference `docs/04-phase/Acadlytic_Phase_03_Final_Verification_Report_v1.0.md`). Phase 04 Final Module Breakdown & Dependency Plan v1.2 explicitly APPROVED by project owner on 2026-11-27 (reference artifact `docs/04-phase/Acadlytic_Phase_04_Final_Module_Breakdown_and_Dependency_Plan_v1.2.md`). Phase 04 Module 4.1 College Operational Profile & Schema Foundation (Database + Backend Entity) (Plan v1.2 & Implementation explicitly APPROVED by project owner on 2026-11-28; reference reports: `docs/04-phase/Acadlytic_Module_4.1_Implementation_Report_v1.0.md` and `docs/04-phase/Acadlytic_Module_4.1_Callback_Boundary_Verification_Report_v1.0.md`; verified Flyway V7 DDL adding 13 nullable columns and DML backfill from single authoritative approved revision with 13-column all-null predicate and decoupled contact_email; College entity extended with 13 fields and @Version locking; CollegeLifecycleService#onCollegeApproved synchronized with 9 operational fields; 6 distinct invariant checks across 5 logical categories in preflight callback; callback boundaries verified for V1–V5, V6, and V7; 64/64 focused tests passing [18/18 migration tests in V7CollegeProfileMigrationTest, 25/25 approval integration tests in CollegeApprovalIntegrationTest, 21/21 lifecycle unit tests in CollegeLifecycleServiceUnitTest]; 329/329 full backend test suite passing with 0 failures, 0 errors, 0 skipped; clean package build acadlytic-backend-0.0.1-SNAPSHOT.jar). Phase 04 Module 4.2 Super Admin College Management APIs (Backend) (Plan v1.3 & Implementation explicitly APPROVED by project owner on 2026-11-28; reference report: `docs/04-phase/Acadlytic_Module_4.2_Implementation_Report_v1.2.md`; approved planning baseline: `docs/04-phase/Acadlytic_Module_4.2_Detailed_Implementation_Plan_v1.3.md`; REST endpoints for directory listing, deep college details, status lifecycle management, and profile update; strict state transition rules enforced including INACTIVE → SUSPENDED prohibited with HTTP 400 INVALID_STATUS_TRANSITION, INACTIVE → ACTIVE allowed with mandatory reason and COLLEGE_REACTIVATED audit event, and same-status rejection with HTTP 400 SAME_STATUS_NOOP; reactivation audit event COLLEGE_REACTIVATED decoupled from email template COLLEGE_ACTIVATED; ADR-10 immediate session revocation on transition to SUSPENDED or INACTIVE; active admin summary exposing all 7 Plan v1.3 fields [userId, id, firstName, lastName, fullName, email, status, emailVerified]; INACTIVE college login attempts blocked by AuthService with HTTP 403 COLLEGE_INACTIVE and protected API requests blocked by CollegeAccessGuard with HTTP 403 COLLEGE_INACTIVE; 6/6 unit tests in CollegeManagementServiceUnitTest, 46/46 integration tests in SuperAdminCollegeIntegrationTest on Testcontainers MySQL 8.0.36, 64/64 Module 4.1 regression tests, and 382/382 full backend regression tests passing with 0 failures, 0 errors, 0 skipped; clean package build acadlytic-backend-0.0.1-SNAPSHOT.jar; no new migration; existing V1–V7 preserved; no frontend scope). Phase 04 Module 4.3 College Admin Profile APIs (Self-Service Backend) (Plan v1.1 & Implementation explicitly APPROVED by project owner on 2026-11-28; reference report: `docs/04-phase/Acadlytic_Module_4.3_Implementation_Report_v1.2.md`; approved planning baseline: `docs/04-phase/Acadlytic_Module_4.3_Detailed_Implementation_Plan_v1.1.md`; canonical self-service endpoints `GET /api/v1/college/profile` and `PUT /api/v1/college/profile`; college tenant identity derived strictly from server-side security context via `CollegeAccessGuard.requireApprovedAndActiveCurrentCollege()` calling `SecurityContextService.requireCurrentCollegeId()`; College Admin can edit only 10 approved operational profile fields [addressLine1, addressLine2, city, state, country, postalCode, contactPhone, contactEmail, websiteUrl, establishedYear]; 4 fields remain strictly read-only for College Admin [name, code, affiliatedUniversityName, accreditationDetails], guarded by `FieldPresence<String>` where modification attempts, explicit nulls, and whitespace return HTTP 400 `FIELD_IMMUTABLE`; raw `logoStorageKey` is never exposed, derived boolean `hasLogo` returned; optimistic concurrency locking enforced via mandatory `version` token; no-op updates perform zero DB writes, zero version increments, and zero audit events; atomic transactional audit diff logging for `COLLEGE_PROFILE_UPDATED` under `source: SELF_SERVICE` with 10-field allowlist; transactional rollback verified via `@SpyBean AuditEventService`; 4 dedicated mass-assignment injection tests verifying body/query `id` and `collegeId` cannot alter tenant identity while target college data and version remain untouched; 14/14 unit tests in `CollegeProfileServiceUnitTest`, 64/64 integration tests in `CollegeProfileIntegrationTest` on Testcontainers MySQL 8.0.36 [78/78 Module 4.3 tests passed]; 52/52 Module 4.2 regression tests passed; 64/64 Module 4.1 regression tests passed; 460/460 full backend platform tests passed across 39 test classes with 0 failures, 0 errors, 0 skipped; clean package build `mvn clean package -DskipTests` BUILD SUCCESS in 42.89s; no database migration introduced; existing V1–V7 schema preserved; no frontend scope). Phase 04 Module 4.4 College Admin Assignment & Succession (Backend + Security) (Planning Report v1.1, Implementation Report v1.0 & Consolidated Correction Report v1.1 explicitly APPROVED by project owner on 2026-11-29; reference reports: `docs/04-phase/Acadlytic_Module_4.4_Implementation_Report_v1.0.md` and `docs/04-phase/Acadlytic_Module_4.4_Consolidated_Correction_Report_v1.1.md`; Flyway V8 migration `V8__college_admin_invitation.sql` extending `chk_auth_tokens_type` for `INVITATION` and adding `colleges.pending_admin_user_id`; endpoints `PUT /api/v1/super-admin/colleges/{id}/admin`, `POST /api/v1/super-admin/colleges/{id}/admin/resend-invitation`, and `POST /api/v1/auth/accept-invitation`; canonical lock ordering `College -> User(s) ascending ID -> AuthToken`; synchronous `colleges.version` increment on assignment/replacement; ADR-05 session revocation after DB/outbox/audit writes; ADR-06 single active admin enforcement; college-keyed resend rate limiting [3/15m per collegeId, 5/60m per IP] + 60s DB cooldown; 55/55 focused post-correction tests passing across 4 classes [`CollegeAdminServiceUnitTest`: 11, `AuthServiceUnitTest`: 15, `CollegeAdminSuccessionIntegrationTest`: 18, `EmailVerificationIntegrationTest`: 11]; earlier user-run full backend verification: 486/486 tests passing and `mvn clean package -DskipTests` BUILD SUCCESS; remaining limitations: node-local in-memory rate-limit counters and theoretical partial session-deletion failure post-audit). All Phase 04 modules (4.1–4.7) and the Phase 04 Permission Amendment (`SUPER_ADMIN` college `PUT` disabled `403`, `SUPER_ADMIN` self-profile `GET/PUT /api/v1/super-admin/profile`, Flyway `V9`) are `APPROVED` and formally closed on `2026-11-29`.
-- **Last Approved Module / Workflow:** Phase 04 Formal Closure (Modules 4.1–4.7 + Permission Amendment & `SUPER_ADMIN` My Profile, `APPROVED` 2026-11-29) & Dashboard UI Foundation & Navigation Architecture (`UI-01`–`UI-04`, `APPROVED` 2026-11-29).
-- **Next Planned Phase / Module:** **Phase 05 — Academic Structure (Programs, Semesters, Subjects, Credits)** (`NOT_STARTED`; pending scope and dependency inspection).
-- **Overall MVP Progress Status:** Phase 01/02 Implemented (Verification Pending); Phase 03 Baseline Backend Complete & APPROVED (Modules 3.1A, 3.2, 3.3, 3.4, and 3.5 Approved; 237/237 baseline backend tests passing); Phase 03 Baseline Frontend Complete & APPROVED (Modules 3.1B, 3.2, 3.3, 3.4, and 3.5 Approved; 200/200 baseline frontend tests passing across 13 test files); Phase 03 Document-Level Review Module 3.6A Database Schema & Flyway Migration APPROVED (Flyway schema V6 active; 17/17 Testcontainers migration tests passing; zero-artifact preflight callback verified; append-only audit schema verified); Phase 03 Document-Level Review Module 3.6B Backend Document Review Service & APIs APPROVED (273/273 full backend test suite passed; 125 targeted review/onboarding tests passed; clean package build verified; idempotency, reversals, hierarchical locking, zero parent mutation, duplicate replacement protection, and lifecycle freeze verified); Phase 03 Backend College Approval Integration & Lifecycle Module 3.6C APPROVED (291/291 full backend tests passing, 140 targeted Module 3.6 regression tests passing, 15/15 dedicated college approval tests passing; clean package build verified; replacement document active-set verification validated); Phase 03 Super Admin Frontend Document Review Workflow (Unassigned) APPROVED (58/58 review tests passing in `super-admin-review.test.tsx`; 212/212 full frontend tests passing across 13 test files; strict `tsc -b` and production Vite build clean; modal workflows, authoritative document version isolation, fail-closed data integrity warning badge & lockout, lifecycle freeze lockout with active history access, assessDocumentReadiness mandatory category enforcement, and error mapping delivered across 14 files); Phase 03 Document Review UI Redesign & College Admin Hooks Fix (Unassigned) APPROVED (single Review button per row, DocumentPreviewReviewModal, Direct Review provenance badge removed from UI, Rules of Hooks violation in OnboardingStatusPage fixed, post-approval navigation fixed, invalid 409 review-detail refetch eliminated; 211/211 frontend tests passing; manual browser Tests 1–4 passed); Phase 03 DEF-01 Targeted Remediation APPROVED (document verification gate moved to `case APPROVE ->`, `REQUEST_ACTION` and `REJECT` unrestricted, frontend 409 error disambiguation, `saveAndFlush` optimistic version fix; 296/296 full backend tests passing, 213/213 full frontend tests passing; Manual DEF-01 Test A PASSED with HTTP 409 `DOCUMENTS_REJECTED` and zero database/outbox mutations verified). Phase 03 is **`APPROVED`** (2026-11-29). Phase 04 is **`APPROVED`** and formally closed on `2026-11-29` (Modules 4.1–4.7 and Phase 04 Permission Amendment + `SUPER_ADMIN` My Profile `APPROVED`; `SuperAdminCollegeIntegrationTest` tests 39–41 remediated and verified `46/46 PASS` standalone with `STANDALONE_VERIFIED — COMBINED_JVM_TEST_ISOLATION_PENDING`). Dashboard UI Foundation & Navigation Architecture (`UI-01`–`UI-04`, Blueprint v1.1) is **`APPROVED`** and formally closed on `2026-11-29` (59/59 focused backend tests across separate executions; 34/34 focused frontend tests across 8 files; `tsc -b` 0 errors; `npm run build` 12.21s; manual verification `USER_REPORTED_COMPLETED — 25/25`; outstanding verification caveats preserved for targeted remediation / Phase 13). Phase 05 remains `NOT_STARTED`.
+- **Last Approved Module / Workflow:** Tenant Ownership, Administration & Access Control Architecture Amendment (`TO-01`–`TO-05` + `V10 Controlled Database Cutover`, `APPROVED / CLOSED` 2026-11-30; Manual Browser Verification `USER_REPORTED_COMPLETED — 30/30 PASSED`).
+- **Next Planned Phase / Module:** **Internal Application UI/UX Refinement — SaaS-Level Workflow and Responsive Design** (`NEXT_PLANNED`; pending separate review and approval). **Phase 05 — Academic Structure (Programs, Semesters, Subjects, Credits)** remains `ON HOLD / NOT_STARTED`. Comprehensive MVP verification is deferred to Phase 13.
+- **Overall MVP Progress Status:** Phase 01/02 Implemented (Verification Pending); Phase 03 Baseline Backend Complete & APPROVED (Modules 3.1A, 3.2, 3.3, 3.4, and 3.5 Approved; 237/237 baseline backend tests passing); Phase 03 Baseline Frontend Complete & APPROVED (Modules 3.1B, 3.2, 3.3, 3.4, and 3.5 Approved; 200/200 baseline frontend tests passing across 13 test files); Phase 03 Document-Level Review Module 3.6A Database Schema & Flyway Migration APPROVED (Flyway schema V6 active; 17/17 Testcontainers migration tests passing; zero-artifact preflight callback verified; append-only audit schema verified); Phase 03 Document-Level Review Module 3.6B Backend Document Review Service & APIs APPROVED (273/273 full backend test suite passed; 125 targeted review/onboarding tests passed; clean package build verified; idempotency, reversals, hierarchical locking, zero parent mutation, duplicate replacement protection, and lifecycle freeze verified); Phase 03 Backend College Approval Integration & Lifecycle Module 3.6C APPROVED (291/291 full backend tests passing, 140 targeted Module 3.6 regression tests passing, 15/15 dedicated college approval tests passing; clean package build verified; replacement document active-set verification validated); Phase 03 Super Admin Frontend Document Review Workflow (Unassigned) APPROVED (58/58 review tests passing in `super-admin-review.test.tsx`; 212/212 full frontend tests passing across 13 test files; strict `tsc -b` and production Vite build clean; modal workflows, authoritative document version isolation, fail-closed data integrity warning badge & lockout, lifecycle freeze lockout with active history access, assessDocumentReadiness mandatory category enforcement, and error mapping delivered across 14 files); Phase 03 Document Review UI Redesign & College Admin Hooks Fix (Unassigned) APPROVED (single Review button per row, DocumentPreviewReviewModal, Direct Review provenance badge removed from UI, Rules of Hooks violation in OnboardingStatusPage fixed, post-approval navigation fixed, invalid 409 review-detail refetch eliminated; 211/211 frontend tests passing; manual browser Tests 1–4 passed); Phase 03 DEF-01 Targeted Remediation APPROVED (document verification gate moved to `case APPROVE ->`, `REQUEST_ACTION` and `REJECT` unrestricted, frontend 409 error disambiguation, `saveAndFlush` optimistic version fix; 296/296 full backend tests passing, 213/213 full frontend tests passing; Manual DEF-01 Test A PASSED with HTTP 409 `DOCUMENTS_REJECTED` and zero database/outbox mutations verified). Phase 03 is **`APPROVED`** (2026-11-29). Phase 04 is **`APPROVED`** and formally closed on `2026-11-29` (Modules 4.1–4.7 and Phase 04 Permission Amendment + `SUPER_ADMIN` My Profile `APPROVED`; `SuperAdminCollegeIntegrationTest` tests 39–41 remediated and verified `46/46 PASS` standalone with `STANDALONE_VERIFIED — COMBINED_JVM_TEST_ISOLATION_PENDING`; note: Module 4.4 and Module 4.5 `SUPER_ADMIN`-controlled administrator succession behavior is superseded by the Tenant Ownership Architecture Amendment). Dashboard UI Foundation & Navigation Architecture (`UI-01`–`UI-04`, Blueprint v1.1) is **`APPROVED`** and formally closed on `2026-11-29` (59/59 focused backend tests across separate executions; 34/34 focused frontend tests across 8 files; `tsc -b` 0 errors; `npm run build` 12.21s; manual verification `USER_REPORTED_COMPLETED — 25/25`; outstanding verification caveats preserved for targeted remediation / Phase 13). Tenant Ownership, Administration & Access Control Architecture Amendment (`TO-01`–`TO-05` + `V10 Controlled Database Cutover`) is **`APPROVED / CLOSED`** on `2026-11-30` (focused automated verification passed; V10 cutover completed on `127.0.0.1:3306/acadlytic`; manual browser verification `USER_REPORTED_COMPLETED — 30/30 PASSED`). `AUTH-UI-04` historical implementation/verification evidence is preserved and not automatically closed under this amendment. Phase 05 remains `ON HOLD / NOT_STARTED`.
 
 ---
 
@@ -743,7 +772,9 @@ Status Definitions:
 | **Phase 03** | College Registration, Restricted Dashboard & Approval Workflow | APPROVED (3.1A, 3.2, 3.3, 3.4, 3.5, 3.6A, 3.6B, 3.6C & DEF-01 Remediation Approved) | APPROVED (3.1B, 3.2, 3.3, 3.4 & 3.5 Approved; Frontend Document Review Workflow Approved [Unassigned]; Document Review UI & Hooks Fix Approved [Unassigned]; DEF-01 Frontend 409 Fix Approved) | APPROVED (V6 Schema & Migration, Module 3.6A Approved) | APPROVED (296/296 Full Backend Tests Passed, Testcontainers MySQL; 213/213 Full Frontend Tests Passed across 14 test files, Vitest) | USER_REPORTED_COMPLETED (All 11 E2E scenarios reported completed by user on live local stack; agent verified local environment readiness; detailed HTTP logs/screenshots/DB snapshots not captured) | APPROVED (2026-11-29; Modules 3.1A–3.6C, Document Review UI & DEF-01 Approved; `Acadlytic_Phase_03_Final_Verification_Report_v1.0.md`) |
 | **Phase 04** | College Management (Tenant Management & Profile) | APPROVED (Modules 4.1–4.7 & Permission Amendment Approved) | APPROVED (Modules 4.5, 4.6 & SUPER_ADMIN My Profile Approved) | APPROVED (V7, V8 & V9 Schemas Approved) | STANDALONE_VERIFIED — COMBINED_JVM_TEST_ISOLATION_PENDING (`SuperAdminCollegeIntegrationTest`: 46/46 PASS standalone after tests 39–41 Permission Amendment remediation; `SuperAdminProfileIntegrationTest`: 3/3; `Phase04CrossTenantSecurityIntegrationTest`: 3/3; `CollegeProfileIntegrationTest`: 64/64; Focused Frontend: 16/16; `tsc -b` PASS; `npm run build` SUCCESS; Caveat: `SuperAdminCollegeIntegrationTest` combined-JVM CSRF `setUp()` NPE after `Phase04CrossTenantSecurityIntegrationTest` deferred to targeted remediation / Phase 13) | USER_REPORTED_COMPLETED | APPROVED (2026-11-29; Modules 4.1–4.7 & Permission Amendment Closed) |
 | **UI Foundation** | Dashboard UI Foundation & Navigation Architecture (`UI-01`–`UI-04`) | APPROVED (`GET /super-admin/dashboard/summary`, `GET/PUT /college/account/profile`) | APPROVED (`UI-01`–`UI-04`: Locked Light/Dark/System Theme, 9-Tab Super Admin & 12-Tab College Admin Dashboards) | APPROVED (Reuses V9 `users.contact_phone`; no new migration) | FOCUSED_VERIFIED (59/59 focused backend tests across separate executions; 34/34 focused frontend tests across 8 files; `tsc -b` 0 errors; `npm run build` 12.21s; outstanding caveats preserved) | USER_REPORTED_COMPLETED (UI-03: 15/15; UI-04: 25/25) | APPROVED (2026-11-29; Planning & `UI-01`–`UI-04` Closed with documented caveats) |
-| **Phase 05** | Academic Structure (Programs, Semesters, Subjects, Credits) | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED |
+| **Tenant Ownership Amendment** | Tenant Ownership, Administration & Access Control (`TO-01`–`TO-05` + `V10 Cutover`) | APPROVED (`COLLEGE_OWNER` role, `/api/v1/college/administrators/*`, retired Super Admin mutations `403`, `acceptInvitation` active-college check) | APPROVED (Three-role shell, `/college/administrators`, read-only Super Admin ownership) | APPROVED (`V10__tenant_ownership_role.sql` + `V10TenantOwnershipMigrationPreflightCallback`; V10 Cutover `2026-11-30`) | FOCUSED_VERIFIED (V10 migration 3/3; Unit 26/26; Registration 5/5; Onboarding 10/10; CrossTenant 3/3; TenantAdmin 1/1; Vitest 108/108; SuperAdmin FE 3/3; builds clean) | USER_REPORTED_COMPLETED (30/30 PASSED on 2026-11-30) | APPROVED / CLOSED (2026-11-30) |
+| **Internal UI/UX Refinement** | Internal Application UI/UX Refinement — SaaS-Level Workflow & Responsive Design | NEXT_PLANNED | NEXT_PLANNED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NEXT_PLANNED (Pending separate review & approval) |
+| **Phase 05** | Academic Structure (Programs, Semesters, Subjects, Credits) | ON HOLD / NOT_STARTED | ON HOLD / NOT_STARTED | ON HOLD / NOT_STARTED | ON HOLD / NOT_STARTED | ON HOLD / NOT_STARTED | ON HOLD / NOT_STARTED |
 | **Phase 06** | Student Records Management (Records & Enrollment) | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED |
 | **Phase 07** | Result Import (Excel & CSV Parsing & Ingestion) | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED |
 | **Phase 08** | Result Validation & Error Resolution | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED | NOT_STARTED |
@@ -1962,6 +1993,43 @@ Phase 03 is formally **`APPROVED`** on `2026-11-29` (see `docs/04-phase/Acadlyti
 - **Independence:** Phase 04 is permitted to progress independently, but completing Phase 04 does not automatically complete, approve, or close Phase 03.
 
 ---
+
+### Tenant Ownership, Administration & Access Control Architecture Amendment (`APPROVED / CLOSED` — 2026-11-30)
+
+- **Formal Closure:** Approved on `2026-11-30` covering Impact Inspection v1.0, Consolidated Final Correction v1.1, Business Decisions `BD-01`–`BD-12`, Modules `TO-01`–`TO-05`, V10 Controlled Database Cutover, and post-cutover manual browser verification (`30/30 PASSED`).
+- **Supersession Notice:** Phase 04 Module 4.4 and Module 4.5 `SUPER_ADMIN`-controlled administrator succession behavior is superseded by this amendment. Historical implementation reports and approval dates remain preserved.
+- **Locked Business Decisions (`BD-01`–`BD-12`):**
+  1. `BD-01`: Initial institutional registration creates `COLLEGE_OWNER`.
+  2. `BD-02`: Exactly one `COLLEGE_OWNER` per eligible college; maximum one assigned (`ACTIVE`/`SUSPENDED`) delegated `COLLEGE_ADMIN`; maximum one pending invitation; colleges may operate without a delegated `COLLEGE_ADMIN`.
+  3. `BD-03`: Routine administrator management is exclusively tenant-controlled by `COLLEGE_OWNER`.
+  4. `BD-04`: Separate `invite`, `resend`, `cancel`, and `revoke` operations.
+  5. `BD-05`: Independent user identities and verified email changes.
+  6. `BD-06`: Dedicated ownership transfer and exceptional ownership recovery remain post-MVP.
+  7. `BD-07`: Approved-and-active college invitation eligibility (`AuthService.acceptInvitation()` requires approved and `ACTIVE` college; suspended/inactive colleges return `409`).
+  8. `BD-08`: College lifecycle restrictions apply to both `COLLEGE_OWNER` and `COLLEGE_ADMIN`.
+  9. `BD-09`: Shared College Dashboard and application shell (`COLLEGE_OWNER` and `COLLEGE_ADMIN`), with owner-only `/college/administrators` route and navigation.
+  10. `BD-10`: Controlled V10 migration (`V10__tenant_ownership_role.sql` + `V10TenantOwnershipMigrationPreflightCallback`), preserving historical identities and invalidating migrated-account sessions.
+  11. `BD-11`: Eligible same-tenant `COLLEGE_ADMIN` reinstatement via fresh `COLLEGE_OWNER` invitation preserving `userId` (`SUSPENDED` accounts blocked).
+  12. `BD-12`: Retirement of legacy `SUPER_ADMIN`-generated invitations and `PUT /api/v1/super-admin/colleges/{id}/admin` / `POST /api/v1/super-admin/colleges/{id}/admin/resend-invitation` (`403`).
+- **Focused Automated Verification:**
+  - V10 migration integration: `3/3` passed.
+  - `AuthServiceUnitTest` and `CollegeAdminServiceUnitTest`: `26/26` passed.
+  - `CollegeRegistrationIntegrationTest`: `5/5` passed.
+  - Standalone `CollegeOnboardingIntegrationTest`: `10/10` passed.
+  - `Phase04CrossTenantSecurityIntegrationTest`: `3/3` passed.
+  - Extended `TenantAdminManagementIntegrationTest`: `1/1` passed (covering full administrator lifecycle).
+  - Consolidated frontend Vitest: `108/108` passed across 11 files; Super Admin frontend verification: `3/3` passed; backend compilation, `tsc -b`, and frontend production build passed.
+- **V10 Controlled Database Cutover (`2026-11-30`):**
+  - Target: `127.0.0.1:3306/acadlytic`; Backup: `backups/pre-tenant-ownership-v10/acadlytic_pre_v10_20261130_220300.sql` (`200,532` bytes, SHA-256 `b7b9f1a4b0684aaab4c56b9ba78ebfd9be5ec3e625629d65465d1e82400969b7`); isolated MySQL `8.0.36` restore rehearsal passed.
+  - Historical cutover snapshot: `colleges: 8 -> 8`, `users: 9 -> 9`, `SUPER_ADMIN: 1 -> 1`, `COLLEGE_OWNER: 0 -> 8`, `COLLEGE_ADMIN: 8 -> 0`, `college_registrations: 11 -> 11`, `college_registration_documents: 38 -> 38`, `outbox_emails: 23 -> 23`, `audit_events: 190 -> 190`; `0` duplicate owners, `0` null-tenant owners, `0` colleges without owner, `0` legacy pending pointers, `0` active legacy invitation tokens.
+- **Manual Browser Verification (`2026-11-30`, Project-Owner-Reported):** `30/30 PASSED` (Existing College Owner login `4/4`, Restricted College Owner `3/3`, Super Admin governance `5/5`, Administrator invitation `5/5`, Administrator acceptance `4/4`, Revocation & reinstatement `6/6`, College lifecycle `3/3`).
+- **Preserved Verification Caveats:**
+  1. Combined-JVM `XSRF-TOKEN` test-isolation issue remains deferred to Phase 13 (standalone executions passed).
+  2. Cutover report does not explicitly identify the owner of the preserved `SPRING_SESSION` row.
+  3. Cutover report does not explicitly provide the obsolete pending/processing invitation outbox count.
+  4. Exact successful version advancement evidence for every administrator mutation remains limited.
+  5. Comprehensive full-project regression testing remains deferred to Phase 13.
+- **Next Planned Milestone:** **Internal Application UI/UX Refinement — SaaS-Level Workflow and Responsive Design** (pending separate review and approval; provisional `APP-UI` identifiers not yet locked). **Phase 05 — Academic Structure** remains `ON HOLD / NOT_STARTED`.
 
 # 14. IMPORTANT PROJECT BOUNDARIES
 

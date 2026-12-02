@@ -1,15 +1,18 @@
 import type { ComponentType } from 'react';
 import {
   Activity,
+  AlertCircle,
   Award,
   BarChart3,
   BookOpen,
   Building2,
   ClipboardCheck,
   Clock,
+  FileCheck2,
   FileSpreadsheet,
   FileText,
   GraduationCap,
+  History,
   LayoutDashboard,
   Layers,
   ListChecks,
@@ -155,14 +158,50 @@ export const SUPER_ADMIN_NAV_GROUPS: NavGroup[] = [
 
 export const COLLEGE_ADMIN_RESTRICTED_NAV_GROUPS: NavGroup[] = [
   {
-    id: 'onboarding',
-    label: 'Onboarding',
+    id: 'application',
+    label: 'Application',
     items: [
       {
-        id: 'ca-approval-status',
-        label: 'Approval Status',
+        id: 'ca-onboarding-setup',
+        label: 'Onboarding & Setup',
         to: '/onboarding-status',
+        end: true,
+        icon: ClipboardCheck,
+        available: true,
+      },
+      {
+        id: 'ca-institutional-info',
+        label: 'Institutional Information',
+        to: '/onboarding-status/institution',
+        icon: Building2,
+        available: true,
+      },
+      {
+        id: 'ca-verification-documents',
+        label: 'Verification Documents',
+        to: '/onboarding-status/documents',
+        icon: FileCheck2,
+        available: true,
+      },
+      {
+        id: 'ca-application-status',
+        label: 'Application Status',
+        to: '/onboarding-status/application-status',
         icon: Clock,
+        available: true,
+      },
+      {
+        id: 'ca-review-history',
+        label: 'Review & History',
+        to: '/onboarding-status/history',
+        icon: History,
+        available: true,
+      },
+      {
+        id: 'ca-required-corrections',
+        label: 'Required Corrections',
+        to: '/onboarding-status/corrections',
+        icon: AlertCircle,
         available: true,
       },
     ],
@@ -304,9 +343,23 @@ export function getNavigationGroupsForUser(user: CurrentUser | null): NavGroup[]
       }
       return COLLEGE_ADMIN_APPROVED_NAV_GROUPS;
     }
-    return user.role === 'COLLEGE_OWNER'
-      ? COLLEGE_ADMIN_RESTRICTED_NAV_GROUPS
-      : [];
+    if (user.role === 'COLLEGE_OWNER') {
+      const hasCorrectionsStage =
+        user.collegeApprovalStatus === 'ACTION_REQUIRED' ||
+        user.collegeApprovalStatus === 'REJECTED';
+      return COLLEGE_ADMIN_RESTRICTED_NAV_GROUPS.map((group) =>
+        group.id === 'application'
+          ? {
+              ...group,
+              items: group.items.filter(
+                (item) =>
+                  item.id !== 'ca-required-corrections' || hasCorrectionsStage
+              ),
+            }
+          : group
+      );
+    }
+    return [];
   }
   return [];
 }

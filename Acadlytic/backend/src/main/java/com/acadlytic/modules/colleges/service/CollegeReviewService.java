@@ -11,6 +11,7 @@ import com.acadlytic.modules.auth.repository.UserRepository;
 import com.acadlytic.modules.auth.service.AuditEventService;
 import com.acadlytic.modules.colleges.dto.CollegeReviewDetailResponse;
 import com.acadlytic.modules.colleges.dto.CollegeReviewSummaryResponse;
+import com.acadlytic.modules.colleges.dto.CorrectionRequestResponse;
 import com.acadlytic.modules.colleges.dto.DocumentDownload;
 import com.acadlytic.modules.colleges.dto.DocumentResponse;
 import com.acadlytic.modules.colleges.dto.DocumentReviewAction;
@@ -26,12 +27,16 @@ import com.acadlytic.modules.colleges.dto.ReviewQueueItemResponse;
 import com.acadlytic.modules.colleges.dto.SubmittedRevisionResponse;
 import com.acadlytic.modules.colleges.entity.College;
 import com.acadlytic.modules.colleges.entity.CollegeApprovalStatus;
+import com.acadlytic.modules.colleges.entity.CollegeCorrectionRequest;
 import com.acadlytic.modules.colleges.entity.CollegeDocumentReview;
 import com.acadlytic.modules.colleges.entity.CollegeRegistration;
 import com.acadlytic.modules.colleges.entity.CollegeRegistrationDocument;
+import com.acadlytic.modules.colleges.entity.CorrectionResolutionStatus;
+import com.acadlytic.modules.colleges.entity.CorrectionTargetType;
 import com.acadlytic.modules.colleges.entity.DocumentCategory;
 import com.acadlytic.modules.colleges.entity.DocumentVerificationProvenance;
 import com.acadlytic.modules.colleges.entity.DocumentVerificationStatus;
+import com.acadlytic.modules.colleges.repository.CollegeCorrectionRequestRepository;
 import com.acadlytic.modules.colleges.repository.CollegeDocumentReviewRepository;
 import com.acadlytic.modules.colleges.repository.CollegeRegistrationDocumentRepository;
 import com.acadlytic.modules.colleges.repository.CollegeRegistrationRepository;
@@ -88,8 +93,17 @@ public class CollegeReviewService {
         private final CollegeLifecycleService collegeLifecycleService;
         private final PlatformTransactionManager transactionManager;
 
-        @Autowired
-        public CollegeReviewService(
+    @Autowired(required = false)
+    private StructuredCorrectionService structuredCorrectionService;
+
+    @Autowired(required = false)
+    private ApplicationReadinessService applicationReadinessService;
+
+    @Autowired(required = false)
+    private CollegeCorrectionRequestRepository collegeCorrectionRequestRepository;
+
+    @Autowired
+    public CollegeReviewService(
                         CollegeRepository collegeRepository,
                         CollegeRegistrationRepository collegeRegistrationRepository,
                         CollegeRegistrationDocumentRepository collegeRegistrationDocumentRepository,
@@ -112,7 +126,7 @@ public class CollegeReviewService {
                 this.transactionManager = transactionManager;
         }
 
-        public CollegeReviewService(
+    public CollegeReviewService(
                         CollegeRepository collegeRepository,
                         CollegeRegistrationRepository collegeRegistrationRepository,
                         CollegeRegistrationDocumentRepository collegeRegistrationDocumentRepository,
@@ -147,8 +161,21 @@ public class CollegeReviewService {
                         int page,
                         int size,
                         String sortParam) {
+                return getReviewQueue(search, "PENDING_ALL", null, null, from, to, page, size, sortParam);
+        }
 
-                // Validate search parameter
+        @Transactional(readOnly = true)
+        public PageResponse<ReviewQueueItemResponse> getReviewQueue(
+                        String search,
+                        String statusFilter,
+                        String documentReadinessFilter,
+                        String revisionStageFilter,
+                        Instant from,
+                        Instant to,
+                        int page,
+                        int size,
+                        String sortParam) {
+
                 String normalizedSearch = null;
                 if (search != null) {
                         String trimmed = search.trim();
@@ -163,7 +190,6 @@ public class CollegeReviewService {
                         }
                 }
 
-                // Validate date range
                 if (from != null && to != null && from.isAfter(to)) {
                         throw new AppException(
                                         "INVALID_DATE_RANGE",
@@ -171,7 +197,6 @@ public class CollegeReviewService {
                                         HttpStatus.BAD_REQUEST);
                 }
 
-                // Validate pagination parameters
                 if (page < 0 || size < 1 || size > 100) {
                         throw new AppException(
                                         "VALIDATION_ERROR",
@@ -179,25 +204,61 @@ public class CollegeReviewService {
                                         HttpStatus.BAD_REQUEST);
                 }
 
-                // Parse and validate sort parameter
+                String normalizedStatus = normalizeQueueStatusFilter(statusFilter);
+                String normalizedReadiness = normalizeDocumentReadinessFilter(documentReadinessFilter);
+                String normalizedStage = normalizeRevisionStageFilter(revisionStageFilter);
                 Sort sort = parseAndValidateSort(sortParam);
-                Pageable pageable = PageRequest.of(page, size, sort);
 
-                // Execute primary queue query
-                Page<CollegeRegistration> regPage = collegeRegistrationRepository.findPendingReviewQueue(
-                                normalizedSearch, from, to, pageable);
-
-                if (regPage.isEmpty()) {
-                        return new PageResponse<>(
-                                        Collections.emptyList(),
-                                        regPage.getNumber(),
-                                        regPage.getSize(),
-                                        regPage.getTotalElements(),
-                                        regPage.getTotalPages(),
-                                        regPage.isLast());
+                // Legacy PENDING-only path when statusFilter == "PENDING_ALL" and no readiness/stage filters
+                if ("PENDING_ALL".equals(normalizedStatus) && normalizedReadiness == null && normalizedStage == null
+                                && collegeCorrectionRequestRepository == null) {
+                        Pageable pageable = PageRequest.of(page, size, sort);
+                        Page<CollegeRegistration> regPage = collegeRegistrationRepository.findPendingReviewQueue(
+                                        normalizedSearch, from, to, pageable);
+                        List<ReviewQueueItemResponse> items = enrichQueueItems(regPage.getContent());
+                        return new PageResponse<>(items, regPage.getNumber(), regPage.getSize(),
+                                        regPage.getTotalElements(), regPage.getTotalPages(), regPage.isLast());
                 }
 
-                List<CollegeRegistration> registrations = regPage.getContent();
+                String dbQueueStatus = "PENDING_ALL".equals(normalizedStatus) ? null : normalizedStatus;
+                List<CollegeRegistration> eligible = collegeRegistrationRepository.findEligibleApprovalQueue(
+                                normalizedSearch, from, to, dbQueueStatus, normalizedStage);
+
+                if ("PENDING_ALL".equals(normalizedStatus)) {
+                        eligible = eligible.stream()
+                                        .filter(cr -> cr.getStatus() == CollegeApprovalStatus.PENDING)
+                                        .toList();
+                }
+
+                List<ReviewQueueItemResponse> enriched = enrichQueueItems(eligible);
+
+                if (normalizedReadiness != null) {
+                        enriched = enriched.stream()
+                                        .filter(item -> matchesDocumentReadiness(item, normalizedReadiness))
+                                        .toList();
+                }
+
+                List<ReviewQueueItemResponse> sorted = sortQueueItems(enriched, sort);
+                int totalElements = sorted.size();
+                int totalPages = totalElements == 0 ? 0 : (int) Math.ceil((double) totalElements / size);
+                int fromIdx = Math.min(page * size, totalElements);
+                int toIdx = Math.min(fromIdx + size, totalElements);
+                List<ReviewQueueItemResponse> pageContent = sorted.subList(fromIdx, toIdx);
+                boolean isLast = totalPages == 0 || page >= totalPages - 1;
+
+                return new PageResponse<>(
+                                pageContent,
+                                page,
+                                size,
+                                totalElements,
+                                totalPages,
+                                isLast);
+        }
+
+        private List<ReviewQueueItemResponse> enrichQueueItems(List<CollegeRegistration> registrations) {
+                if (registrations == null || registrations.isEmpty()) {
+                        return Collections.emptyList();
+                }
                 List<Long> collegeIds = registrations.stream()
                                 .map(CollegeRegistration::getCollegeId)
                                 .distinct()
@@ -206,24 +267,38 @@ public class CollegeReviewService {
                                 .map(CollegeRegistration::getId)
                                 .toList();
 
-                // Batch fetch colleges
                 Map<Long, College> collegeMap = collegeRepository.findAllById(collegeIds).stream()
                                 .collect(Collectors.toMap(College::getId, c -> c));
 
-                // Batch fetch active College Admins
                 Map<Long, User> adminMap = userRepository.findByCollegeIdInAndRoleAndStatus(
                                 collegeIds, Role.COLLEGE_OWNER, UserStatus.ACTIVE).stream()
                                 .collect(Collectors.toMap(User::getCollegeId, u -> u,
                                                 (existing, replacement) -> existing));
 
-                // Batch fetch documents for all page registrations
                 List<CollegeRegistrationDocument> allDocs = collegeRegistrationDocumentRepository
                                 .findByRegistrationIdIn(registrationIds);
                 Map<Long, List<CollegeRegistrationDocument>> docsByRegId = allDocs.stream()
                                 .collect(Collectors.groupingBy(CollegeRegistrationDocument::getRegistrationId));
 
-                // Assemble ReviewQueueItemResponse items with in-memory active document count
-                List<ReviewQueueItemResponse> items = registrations.stream().map(cr -> {
+                Map<Long, Set<DocumentCategory>> requiredConditionalByCollege = new HashMap<>();
+                if (collegeCorrectionRequestRepository != null) {
+                        for (Long cid : collegeIds) {
+                                Set<DocumentCategory> cats = collegeCorrectionRequestRepository
+                                                .findByCollegeIdAndResolutionStatusInOrderByIdAsc(
+                                                                cid,
+                                                                List.of(CorrectionResolutionStatus.OPEN,
+                                                                                CorrectionResolutionStatus.PENDING_REVIEW,
+                                                                                CorrectionResolutionStatus.CARRIED_FORWARD))
+                                                .stream()
+                                                .filter(c -> c.getTargetType() == CorrectionTargetType.ADDITIONAL_DOCUMENT
+                                                                && c.getTargetDocumentCategory() != null)
+                                                .map(CollegeCorrectionRequest::getTargetDocumentCategory)
+                                                .collect(Collectors.toSet());
+                                requiredConditionalByCollege.put(cid, cats);
+                        }
+                }
+
+                return registrations.stream().map(cr -> {
                         College college = collegeMap.get(cr.getCollegeId());
                         User admin = adminMap.get(cr.getCollegeId());
                         List<CollegeRegistrationDocument> docs = docsByRegId.getOrDefault(cr.getId(),
@@ -234,9 +309,16 @@ public class CollegeReviewService {
                                         .filter(Objects::nonNull)
                                         .collect(Collectors.toSet());
 
-                        long activeDocCount = docs.stream()
+                        List<CollegeRegistrationDocument> activeDocs = docs.stream()
                                         .filter(d -> !supersededIds.contains(d.getId()))
-                                        .count();
+                                        .filter(d -> d.getFilePurgedAt() == null)
+                                        .toList();
+
+                        Set<DocumentCategory> requiredCond = requiredConditionalByCollege.getOrDefault(
+                                        cr.getCollegeId(), Collections.emptySet());
+                        ApplicationReadinessService.ReviewerReadinessSummary readiness = applicationReadinessService != null
+                                        ? applicationReadinessService.computeReviewerReadiness(activeDocs, requiredCond)
+                                        : computeFallbackReviewerReadiness(activeDocs, requiredCond);
 
                         String adminName = admin != null
                                         ? (admin.getFirstName() + " " + admin.getLastName()).trim()
@@ -245,6 +327,9 @@ public class CollegeReviewService {
                         String collegeCode = college != null ? college.getCode() : null;
                         int resubmissionCount = college != null ? college.getResubmissionCount() : 0;
                         int actionRequiredCount = college != null ? college.getActionRequiredCount() : 0;
+                        Instant lastActivityAt = cr.getReviewedAt() != null
+                                        ? cr.getReviewedAt()
+                                        : (cr.getSubmittedForReviewAt() != null ? cr.getSubmittedForReviewAt() : cr.getUpdatedAt());
 
                         return new ReviewQueueItemResponse(
                                         cr.getCollegeId(),
@@ -258,22 +343,102 @@ public class CollegeReviewService {
                                         adminEmail,
                                         resubmissionCount,
                                         actionRequiredCount,
-                                        activeDocCount);
+                                        readiness.totalActiveDocuments(),
+                                        cr.getAffiliatedUniversityName(),
+                                        readiness.acceptedCount(),
+                                        readiness.pendingCount(),
+                                        readiness.rejectedCount(),
+                                        readiness.requiredDocumentCount(),
+                                        cr.getStatus() == CollegeApprovalStatus.PENDING && readiness.readyForApproval(),
+                                        lastActivityAt);
                 }).toList();
+        }
 
-                return new PageResponse<>(
-                                items,
-                                regPage.getNumber(),
-                                regPage.getSize(),
-                                regPage.getTotalElements(),
-                                regPage.getTotalPages(),
-                                regPage.isLast());
+        private ApplicationReadinessService.ReviewerReadinessSummary computeFallbackReviewerReadiness(
+                        List<CollegeRegistrationDocument> activeDocs,
+                        Set<DocumentCategory> requiredCond) {
+                int accepted = (int) activeDocs.stream()
+                                .filter(d -> d.getVerificationStatus() == DocumentVerificationStatus.ACCEPTED).count();
+                int rejected = (int) activeDocs.stream()
+                                .filter(d -> d.getVerificationStatus() == DocumentVerificationStatus.REJECTED).count();
+                int pending = activeDocs.size() - accepted - rejected;
+                Set<DocumentCategory> required = new java.util.HashSet<>(ApplicationReadinessService.MANDATORY_CATEGORIES);
+                required.addAll(requiredCond);
+                Set<DocumentCategory> present = activeDocs.stream()
+                                .map(CollegeRegistrationDocument::getDocumentCategory).collect(Collectors.toSet());
+                boolean ready = present.containsAll(required) && rejected == 0 && pending == 0;
+                return new ApplicationReadinessService.ReviewerReadinessSummary(
+                                activeDocs.size(), accepted, pending, rejected, required.size(),
+                                !activeDocs.isEmpty() && pending == 0, ready);
+        }
+
+        private String normalizeQueueStatusFilter(String statusFilter) {
+                if (statusFilter == null || statusFilter.trim().isEmpty() || "ALL".equalsIgnoreCase(statusFilter.trim())) {
+                        return null;
+                }
+                String upper = statusFilter.trim().toUpperCase();
+                if (!Set.of("PENDING_ALL", "PENDING_REVIEW", "RESUBMITTED", "ACTION_REQUIRED", "REJECTED").contains(upper)) {
+                        throw new AppException("VALIDATION_ERROR", "Invalid queue status filter: " + statusFilter, HttpStatus.BAD_REQUEST);
+                }
+                return upper;
+        }
+
+        private String normalizeDocumentReadinessFilter(String readiness) {
+                if (readiness == null || readiness.trim().isEmpty() || "ALL".equalsIgnoreCase(readiness.trim())) {
+                        return null;
+                }
+                String upper = readiness.trim().toUpperCase();
+                if (!Set.of("READY_FOR_DECISION", "NEEDS_DOC_REVIEW", "INCOMPLETE").contains(upper)) {
+                        throw new AppException("VALIDATION_ERROR", "Invalid document readiness filter: " + readiness, HttpStatus.BAD_REQUEST);
+                }
+                return upper;
+        }
+
+        private String normalizeRevisionStageFilter(String stage) {
+                if (stage == null || stage.trim().isEmpty() || "ALL".equalsIgnoreCase(stage.trim())) {
+                        return null;
+                }
+                String upper = stage.trim().toUpperCase();
+                if (!Set.of("INITIAL", "RESUBMISSION").contains(upper)) {
+                        throw new AppException("VALIDATION_ERROR", "Invalid revision stage filter: " + stage, HttpStatus.BAD_REQUEST);
+                }
+                return upper;
+        }
+
+        private boolean matchesDocumentReadiness(ReviewQueueItemResponse item, String readinessFilter) {
+                return switch (readinessFilter) {
+                        case "READY_FOR_DECISION" -> item.readyForApproval();
+                        case "NEEDS_DOC_REVIEW" -> item.status() == CollegeApprovalStatus.PENDING
+                                        && !item.readyForApproval() && item.pendingDocCount() > 0;
+                        case "INCOMPLETE" -> !item.readyForApproval() && (item.rejectedDocCount() > 0
+                                        || item.documentCount() < item.requiredDocCount());
+                        default -> true;
+                };
+        }
+
+        private List<ReviewQueueItemResponse> sortQueueItems(List<ReviewQueueItemResponse> items, Sort sort) {
+                Sort.Order primary = sort.iterator().hasNext() ? sort.iterator().next()
+                                : Sort.Order.asc("submittedForReviewAt");
+                java.util.Comparator<ReviewQueueItemResponse> cmp = switch (primary.getProperty()) {
+                        case "legalName" -> java.util.Comparator.comparing(
+                                        item -> item.legalName() != null ? item.legalName().toLowerCase() : "");
+                        case "createdAt" -> java.util.Comparator.comparing(
+                                        ReviewQueueItemResponse::registrationId);
+                        default -> java.util.Comparator.comparing(
+                                        item -> item.submittedForReviewAt() != null
+                                                        ? item.submittedForReviewAt()
+                                                        : (item.lastActivityAt() != null ? item.lastActivityAt() : Instant.EPOCH));
+                };
+                if (primary.isDescending()) {
+                        cmp = cmp.reversed();
+                }
+                cmp = cmp.thenComparing(ReviewQueueItemResponse::registrationId);
+                return items.stream().sorted(cmp).toList();
         }
 
         /**
-         * Retrieves full application review detail, submitted revision, active
-         * documents,
-         * and historical revisions for a pending application.
+         * Retrieves full application review detail, submitted/current revision, active
+         * documents, structured corrections, and historical revisions (read-only for non-PENDING).
          */
         @Transactional(readOnly = true)
         public CollegeReviewDetailResponse getReviewDetail(Long collegeId) {
@@ -283,7 +448,12 @@ public class CollegeReviewService {
                                                 "Target college not found.",
                                                 HttpStatus.NOT_FOUND));
 
-                validatePendingReviewEligibility(college);
+                if (college.getArchivedAt() != null || college.getCurrentRegistrationId() == null) {
+                        throw new AppException(
+                                        "INCONSISTENT_REGISTRATION_STATE",
+                                        "Current registration revision not found.",
+                                        HttpStatus.NOT_FOUND);
+                }
 
                 CollegeRegistration submittedRevision = collegeRegistrationRepository
                                 .findById(college.getCurrentRegistrationId())
@@ -291,14 +461,6 @@ public class CollegeReviewService {
                                                 "INCONSISTENT_REGISTRATION_STATE",
                                                 "Current registration revision not found.",
                                                 HttpStatus.INTERNAL_SERVER_ERROR));
-
-                if (submittedRevision.getStatus() != CollegeApprovalStatus.PENDING
-                                || submittedRevision.getSubmittedForReviewAt() == null) {
-                        throw new AppException(
-                                        "APPLICATION_NOT_AWAITING_REVIEW",
-                                        "Application is not currently pending review.",
-                                        HttpStatus.CONFLICT);
-                }
 
                 User adminUser = userRepository.findByCollegeIdInAndRoleAndStatus(
                                 List.of(collegeId), Role.COLLEGE_OWNER, UserStatus.ACTIVE).stream().findFirst()
@@ -316,12 +478,25 @@ public class CollegeReviewService {
                                 .map(this::toDocumentResponse)
                                 .toList();
 
-                // Fetch revision history
+                // Fetch revision history with reviewer emails
                 List<CollegeRegistration> allRevisions = collegeRegistrationRepository
                                 .findByCollegeIdOrderByVersionNumberAsc(collegeId);
+                Set<Long> reviewerIds = allRevisions.stream()
+                                .map(CollegeRegistration::getReviewerUserId)
+                                .filter(Objects::nonNull)
+                                .collect(Collectors.toSet());
+                Map<Long, String> reviewerEmails = reviewerIds.isEmpty()
+                                ? Collections.emptyMap()
+                                : userRepository.findAllById(reviewerIds).stream()
+                                                .collect(Collectors.toMap(User::getId, User::getEmail));
                 List<ReviewHistoryItemResponse> revisionHistory = allRevisions.stream()
-                                .map(this::toReviewHistoryItem)
+                                .map(rev -> toReviewHistoryItem(rev, reviewerEmails.get(rev.getReviewerUserId())))
                                 .toList();
+
+                List<CorrectionRequestResponse> correctionRequests = structuredCorrectionService != null
+                                ? structuredCorrectionService.getCorrectionResponsesForCollege(
+                                                collegeId, submittedRevision, allRevisions, docs)
+                                : List.of();
 
                 return new CollegeReviewDetailResponse(
                                 new CollegeReviewSummaryResponse(
@@ -357,6 +532,7 @@ public class CollegeReviewService {
                                                 submittedRevision.getAffiliatedUniversityName(),
                                                 submittedRevision.getSubmittedForReviewAt()),
                                 activeDocuments,
+                                correctionRequests,
                                 revisionHistory,
                                 college.getVersion());
         }
@@ -466,12 +642,15 @@ public class CollegeReviewService {
 
                 AuditEventType auditEventType = switch (action) {
                         case REQUEST_ACTION -> {
-                                if (request.reviewNotes() == null
-                                                || request.reviewNotes().trim().length() < 10
-                                                || request.reviewNotes().trim().length() > 2000) {
+                                String trimmedNotes = (request.reviewNotes() != null
+                                                && !request.reviewNotes().trim().isEmpty())
+                                                                ? request.reviewNotes().trim()
+                                                                : null;
+                                if (trimmedNotes != null
+                                                && (trimmedNotes.length() < 10 || trimmedNotes.length() > 2000)) {
                                         throw new AppException(
                                                         "VALIDATION_ERROR",
-                                                        "Review notes are required for action request (between 10 and 2000 characters).",
+                                                        "Review notes, when provided, must be between 10 and 2000 characters.",
                                                         HttpStatus.BAD_REQUEST);
                                 }
                                 if (college.getActionRequiredCount() >= 10) {
@@ -481,10 +660,18 @@ public class CollegeReviewService {
                                                         HttpStatus.BAD_REQUEST);
                                 }
 
+                                int createdCorrectionCount = 0;
+                                if (structuredCorrectionService != null) {
+                                        List<CollegeCorrectionRequest> createdItems = structuredCorrectionService
+                                                        .createForActionRequired(college, submittedRevision,
+                                                                        reviewerUserId, request.correctionRequests());
+                                        createdCorrectionCount = createdItems.size();
+                                }
+
                                 // Update submitted revision
                                 submittedRevision.setStatus(CollegeApprovalStatus.ACTION_REQUIRED);
                                 submittedRevision.setReviewerUserId(reviewerUserId);
-                                submittedRevision.setReviewNotes(request.reviewNotes().trim());
+                                submittedRevision.setReviewNotes(trimmedNotes);
                                 submittedRevision.setReviewedAt(now);
                                 collegeRegistrationRepository.save(submittedRevision);
 
@@ -493,7 +680,10 @@ public class CollegeReviewService {
                                 college.setApprovalStatus(CollegeApprovalStatus.ACTION_REQUIRED);
                                 collegeRepository.save(college);
 
-                                metadata.put("reviewNotes", request.reviewNotes().trim());
+                                if (trimmedNotes != null) {
+                                        metadata.put("reviewNotes", trimmedNotes);
+                                }
+                                metadata.put("correctionItemCount", createdCorrectionCount);
                                 yield AuditEventType.COLLEGE_REGISTRATION_ACTION_REQUIRED;
                         }
                         case REJECT -> {
@@ -505,12 +695,23 @@ public class CollegeReviewService {
                                                         "Rejection reason is required (between 10 and 2000 characters).",
                                                         HttpStatus.BAD_REQUEST);
                                 }
+                                String trimmedNotes = (request.reviewNotes() != null
+                                                && !request.reviewNotes().trim().isEmpty())
+                                                                ? request.reviewNotes().trim()
+                                                                : null;
+                                if (trimmedNotes != null && trimmedNotes.length() > 2000) {
+                                        throw new AppException(
+                                                        "VALIDATION_ERROR",
+                                                        "Review notes must not exceed 2000 characters.",
+                                                        HttpStatus.BAD_REQUEST);
+                                }
 
                                 boolean isPermanent = college.getResubmissionCount() >= 3;
 
-                                // Update submitted revision
+                                // Update submitted revision (reviewNotes is internal to Super Admin; BD-R1-05)
                                 submittedRevision.setStatus(CollegeApprovalStatus.REJECTED);
                                 submittedRevision.setReviewerUserId(reviewerUserId);
+                                submittedRevision.setReviewNotes(trimmedNotes);
                                 submittedRevision.setRejectionReason(request.rejectionReason().trim());
                                 submittedRevision.setReviewedAt(now);
                                 collegeRegistrationRepository.save(submittedRevision);
@@ -520,6 +721,9 @@ public class CollegeReviewService {
                                 collegeRepository.save(college);
 
                                 metadata.put("rejectionReason", request.rejectionReason().trim());
+                                if (trimmedNotes != null) {
+                                        metadata.put("reviewNotes", trimmedNotes);
+                                }
                                 if (isPermanent) {
                                         metadata.put("isPermanentRejection", true);
                                 }
@@ -549,8 +753,7 @@ public class CollegeReviewService {
                                                 .filter(d -> !supersededIds.contains(d.getId()))
                                                 .toList();
 
-                                // 1. Mandatory categories check: UNIVERSITY_AFFILIATION_CERTIFICATE and
-                                // AUTHORIZED_SIGNATORY_ID must both be present
+                                // 1. Mandatory & requested conditional categories check (CR-05)
                                 Set<DocumentCategory> activeCategories = activeDocs.stream()
                                                 .map(CollegeRegistrationDocument::getDocumentCategory)
                                                 .collect(Collectors.toSet());
@@ -562,6 +765,19 @@ public class CollegeReviewService {
                                                         "REQUIRED_DOCUMENTS_MISSING",
                                                         "Required verification documents missing: University Affiliation Certificate and Authorized Signatory ID are mandatory.",
                                                         HttpStatus.BAD_REQUEST);
+                                }
+
+                                if (structuredCorrectionService != null) {
+                                        Set<DocumentCategory> requiredConditional = structuredCorrectionService
+                                                        .getRequiredConditionalCategories(college.getId());
+                                        for (DocumentCategory reqCond : requiredConditional) {
+                                                if (!activeCategories.contains(reqCond)) {
+                                                        throw new AppException(
+                                                                        "REQUIRED_DOCUMENTS_MISSING",
+                                                                        "Requested conditional document missing: " + reqCond.name(),
+                                                                        HttpStatus.BAD_REQUEST);
+                                                }
+                                        }
                                 }
 
                                 // 2. Document Status check:
@@ -640,11 +856,21 @@ public class CollegeReviewService {
                 // Execute lifecycle transitions and outbox notifications in the same
                 // transaction (Module 3.5)
                 switch (action) {
-                        case APPROVE -> collegeLifecycleService.onCollegeApproved(
-                                        college, submittedRevision, proposedAdmin, reviewerUserId, reviewerRole);
+                        case APPROVE -> {
+                                if (structuredCorrectionService != null) {
+                                        structuredCorrectionService.resolveOnFinalDecision(
+                                                        college.getId(), submittedRevision.getId(), true);
+                                }
+                                collegeLifecycleService.onCollegeApproved(
+                                                college, submittedRevision, proposedAdmin, reviewerUserId, reviewerRole);
+                        }
                         case REQUEST_ACTION -> collegeLifecycleService.onActionRequired(
                                         college, submittedRevision, proposedAdmin);
                         case REJECT -> {
+                                if (structuredCorrectionService != null) {
+                                        structuredCorrectionService.resolveOnFinalDecision(
+                                                        college.getId(), submittedRevision.getId(), false);
+                                }
                                 if (college.getResubmissionCount() >= 3) {
                                         collegeLifecycleService.onPermanentRejection(
                                                         college, submittedRevision, proposedAdmin, reviewerUserId,
@@ -898,13 +1124,24 @@ public class CollegeReviewService {
                 User reviewerUser = userRepository.findById(reviewerUserId).orElse(null);
                 Instant now = Instant.now();
 
-                // Append-only review history table insertion
+                String normalizedDocNotes = (request.notes() != null && !request.notes().trim().isEmpty())
+                                ? request.notes().trim()
+                                : null;
+                if (normalizedDocNotes != null && normalizedDocNotes.length() > 1000) {
+                        throw new AppException(
+                                        "VALIDATION_ERROR",
+                                        "Review notes cannot exceed 1000 characters.",
+                                        HttpStatus.BAD_REQUEST);
+                }
+
+                // Append-only review history table insertion (reviewNotes is internal to Super Admin; BD-R1-05)
                 CollegeDocumentReview auditRecord = new CollegeDocumentReview();
                 auditRecord.setCollegeId(college.getId());
                 auditRecord.setRegistrationId(doc.getRegistrationId());
                 auditRecord.setDocumentId(doc.getId());
                 auditRecord.setAction(action.toHistoryAction());
                 auditRecord.setRejectionReason(normalizedRejectionReason);
+                auditRecord.setReviewNotes(normalizedDocNotes);
                 auditRecord.setReviewerUserId(reviewerUserId);
                 auditRecord.setReviewedAt(now);
                 auditRecord.setCreatedAt(now);
@@ -931,6 +1168,9 @@ public class CollegeReviewService {
                 metadata.put("newDocumentVersion", savedDoc.getVersion());
                 if (normalizedRejectionReason != null) {
                         metadata.put("rejectionReason", normalizedRejectionReason);
+                }
+                if (normalizedDocNotes != null) {
+                        metadata.put("reviewNotes", normalizedDocNotes);
                 }
 
                 AuditEventType auditEventType = (targetStatus == DocumentVerificationStatus.ACCEPTED)
@@ -998,6 +1238,7 @@ public class CollegeReviewService {
                                                 r.getCollegeId(),
                                                 r.getAction(),
                                                 r.getRejectionReason(),
+                                                r.getReviewNotes(),
                                                 r.getReviewerUserId(),
                                                 reviewerEmails.get(r.getReviewerUserId()),
                                                 r.getReviewedAt(),
@@ -1021,7 +1262,7 @@ public class CollegeReviewService {
                                 doc.getVersion());
         }
 
-        private ReviewHistoryItemResponse toReviewHistoryItem(CollegeRegistration rev) {
+        private ReviewHistoryItemResponse toReviewHistoryItem(CollegeRegistration rev, String reviewerEmail) {
                 return new ReviewHistoryItemResponse(
                                 rev.getId(),
                                 rev.getVersionNumber(),
@@ -1029,6 +1270,7 @@ public class CollegeReviewService {
                                 rev.getLegalName(),
                                 rev.getSubmittedForReviewAt(),
                                 rev.getReviewerUserId(),
+                                reviewerEmail,
                                 rev.getReviewNotes(),
                                 rev.getRejectionReason(),
                                 rev.isPermanentRejection(),

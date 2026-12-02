@@ -13,11 +13,28 @@ public record DocumentReviewHistoryItemResponse(
         Long collegeId,
         String action,
         String rejectionReason,
+        String notes,
         Long reviewerUserId,
         String reviewerEmail,
         Instant reviewedAt,
         Instant createdAt
 ) {
+    public DocumentReviewHistoryItemResponse(
+            Long id,
+            Long reviewId,
+            Long documentId,
+            Long registrationId,
+            Long collegeId,
+            String action,
+            String rejectionReason,
+            Long reviewerUserId,
+            String reviewerEmail,
+            Instant reviewedAt,
+            Instant createdAt
+    ) {
+        this(id, reviewId, documentId, registrationId, collegeId, action, rejectionReason, null, reviewerUserId, reviewerEmail, reviewedAt, createdAt);
+    }
+
     public DocumentReviewHistoryItemResponse(
             Long id,
             Long documentId,
@@ -30,6 +47,6 @@ public record DocumentReviewHistoryItemResponse(
             Instant reviewedAt,
             Instant createdAt
     ) {
-        this(id, id, documentId, registrationId, collegeId, action, rejectionReason, reviewerUserId, reviewerEmail, reviewedAt, createdAt);
+        this(id, id, documentId, registrationId, collegeId, action, rejectionReason, null, reviewerUserId, reviewerEmail, reviewedAt, createdAt);
     }
 }

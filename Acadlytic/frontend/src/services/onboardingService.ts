@@ -5,6 +5,7 @@ import {
   DocumentCategory,
   DocumentResponse,
   MyApplicationResponse,
+  SubmitApplicationRequest,
   SubmitApplicationResponse,
   UpdateApplicationRequest,
 } from '@/types';
@@ -63,13 +64,17 @@ export const onboardingService = {
   async uploadDocument(
     file: File,
     documentCategory: DocumentCategory,
-    replacesDocumentId?: number | null
+    replacesDocumentId?: number | null,
+    expectedDraftVersion?: number | null
   ): Promise<DocumentResponse> {
     const formData = new FormData();
     formData.append('file', file);
     formData.append('documentCategory', documentCategory);
     if (replacesDocumentId != null) {
       formData.append('replacesDocumentId', replacesDocumentId.toString());
+    }
+    if (expectedDraftVersion !== undefined && expectedDraftVersion !== null) {
+      formData.append('expectedDraftVersion', expectedDraftVersion.toString());
     }
 
     const response = await apiClient.post<ApiResponse<DocumentResponse>>(
@@ -132,12 +137,39 @@ export const onboardingService = {
   },
 
   /**
+   * Fetches a verification document as an authenticated Blob URL for inline preview.
+   * Caller is responsible for revoking the returned object URL on unmount/close.
+   */
+  async getDocumentPreviewUrl(documentId: number): Promise<{ url: string; mimeType: string }> {
+    const response = await apiClient.get(
+      `/college-registrations/my-application/documents/${documentId}`,
+      {
+        responseType: 'blob',
+      }
+    );
+    const mimeType =
+      (response.headers['content-type'] as string) || 'application/octet-stream';
+    const blob = new Blob([response.data], { type: mimeType });
+    const url = window.URL.createObjectURL(blob);
+    return { url, mimeType };
+  },
+
+  /**
    * Deletes a document from the active draft revision and deterministically restores any predecessor.
    * Endpoint: DELETE /api/v1/college-registrations/my-application/documents/{documentId}
    */
-  async deleteDocument(documentId: number): Promise<void> {
+  async deleteDocument(
+    documentId: number,
+    expectedDraftVersion?: number | null
+  ): Promise<void> {
     await apiClient.delete<ApiResponse<void>>(
-      `/college-registrations/my-application/documents/${documentId}`
+      `/college-registrations/my-application/documents/${documentId}`,
+      {
+        params:
+          expectedDraftVersion !== undefined && expectedDraftVersion !== null
+            ? { expectedDraftVersion }
+            : undefined,
+      }
     );
   },
 
@@ -147,9 +179,12 @@ export const onboardingService = {
    * Freezes revision and updates current_registration_id atomically.
    * Endpoint: POST /api/v1/college-registrations/my-application/submit
    */
-  async submitApplication(): Promise<SubmitApplicationResponse> {
+  async submitApplication(
+    payload?: SubmitApplicationRequest
+  ): Promise<SubmitApplicationResponse> {
     const response = await apiClient.post<ApiResponse<SubmitApplicationResponse>>(
-      '/college-registrations/my-application/submit'
+      '/college-registrations/my-application/submit',
+      payload
     );
     return response.data.data;
   },
