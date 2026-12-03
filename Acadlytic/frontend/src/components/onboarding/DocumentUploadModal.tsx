@@ -18,6 +18,7 @@ interface DocumentUploadModalProps {
   isOpen: boolean;
   onClose: () => void;
   existingReplacingDoc?: DocumentResponse | null;
+  replacesDocumentIdOverride?: number | null;
   initialCategory?: DocumentCategory | null;
   allowedCategories?: DocumentCategory[];
   expectedDraftVersion?: number;
@@ -50,6 +51,7 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
   isOpen,
   onClose,
   existingReplacingDoc,
+  replacesDocumentIdOverride,
   initialCategory,
   allowedCategories,
   expectedDraftVersion,
@@ -161,7 +163,8 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
       {
         documentCategory: category,
         file: selectedFile,
-        replacesDocumentId: existingReplacingDoc?.id,
+        replacesDocumentId:
+          existingReplacingDoc?.id ?? replacesDocumentIdOverride ?? undefined,
         expectedDraftVersion:
           expectedDraftVersion ?? appData?.currentRevision?.draftVersion ?? 0,
       },

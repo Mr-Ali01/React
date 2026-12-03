@@ -82,6 +82,9 @@ export const RequiredCorrectionsPage: React.FC = () => {
   const [replacingDoc, setReplacingDoc] = useState<DocumentResponse | null>(
     null
   );
+  const [replacingDocumentId, setReplacingDocumentId] = useState<number | null>(
+    null
+  );
   const [isSubmitModalOpen, setIsSubmitModalOpen] = useState(false);
   const [isHistoryDrawerOpen, setIsHistoryDrawerOpen] = useState(false);
   const [actionError, setActionError] = useState<string | null>(null);
@@ -285,10 +288,12 @@ export const RequiredCorrectionsPage: React.FC = () => {
 
   const handleOpenUpload = (
     category?: DocumentCategory,
-    replaceDoc?: DocumentResponse
+    replaceDoc?: DocumentResponse,
+    replacesDocId?: number
   ) => {
     setActionError(null);
     setReplacingDoc(replaceDoc || null);
+    setReplacingDocumentId(replaceDoc?.id ?? replacesDocId ?? null);
     setUploadCategory(category || replaceDoc?.documentCategory || null);
     setIsUploadModalOpen(true);
   };
@@ -296,6 +301,7 @@ export const RequiredCorrectionsPage: React.FC = () => {
   const handleCloseUpload = () => {
     setIsUploadModalOpen(false);
     setReplacingDoc(null);
+    setReplacingDocumentId(null);
     setUploadCategory(null);
   };
 
@@ -823,7 +829,9 @@ export const RequiredCorrectionsPage: React.FC = () => {
                           }))
                         }
                         onEditInfo={() => setIsEditProfileOpen(true)}
-                        onUploadDocument={(cat) => handleOpenUpload(cat)}
+                        onUploadDocument={(cat, replacesDocId) =>
+                          handleOpenUpload(cat, undefined, replacesDocId)
+                        }
                         onReplaceDocument={(doc) =>
                           handleOpenUpload(doc.documentCategory, doc)
                         }
@@ -1073,6 +1081,7 @@ export const RequiredCorrectionsPage: React.FC = () => {
                 isOpen={isUploadModalOpen}
                 onClose={handleCloseUpload}
                 existingReplacingDoc={replacingDoc}
+                replacesDocumentIdOverride={replacingDocumentId}
                 initialCategory={uploadCategory}
                 allowedCategories={docReqs.allowedUploadCategories}
                 expectedDraftVersion={currentRevision.draftVersion ?? 0}

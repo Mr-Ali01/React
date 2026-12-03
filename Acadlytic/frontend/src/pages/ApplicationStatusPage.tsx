@@ -1106,6 +1106,33 @@ export const ApplicationStatusPage: React.FC = () => {
                             {mandatoryDocsCount >= 2 ? 'Completed' : 'Upload'}
                           </button>
                         </div>
+
+                        {isCorrectionDraft && (application?.checklist?.openCorrectionCount ?? 0) > 0 && (() => {
+                          const totalCorr = application.checklist.openCorrectionCount ?? 0;
+                          const addressedCorr = application.checklist.addressedCorrectionCount ?? 0;
+                          const allAddressed = addressedCorr >= totalCorr;
+                          return (
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="flex items-center gap-2 text-content-primary font-medium">
+                                {allAddressed ? (
+                                  <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                                ) : (
+                                  <AlertCircle className="h-4 w-4 text-amber-600 dark:text-amber-400 shrink-0" />
+                                )}
+                                <span>
+                                  Required Corrections ({addressedCorr}/{totalCorr})
+                                </span>
+                              </span>
+                              <button
+                                type="button"
+                                onClick={() => navigate('/onboarding-status/corrections')}
+                                className="font-semibold text-primary hover:underline shrink-0"
+                              >
+                                {allAddressed ? 'View' : 'Resolve'}
+                              </button>
+                            </div>
+                          );
+                        })()}
                       </div>
 
                       <div className="pt-2 border-t border-line space-y-2">
@@ -1123,9 +1150,26 @@ export const ApplicationStatusPage: React.FC = () => {
                             : 'Review & Submit Application'}
                         </Button>
                         {!canSubmit && (
-                          <p className="text-[11px] text-content-secondary text-center">
-                            Complete all required items above to enable submission.
-                          </p>
+                          <div className="space-y-1.5 text-center">
+                            <p className="text-[11px] text-content-secondary">
+                              {isCorrectionDraft &&
+                              (application?.checklist?.openCorrectionCount ?? 0) >
+                                (application?.checklist?.addressedCorrectionCount ?? 0)
+                                ? `Address all required corrections (${application?.checklist?.addressedCorrectionCount ?? 0}/${application?.checklist?.openCorrectionCount ?? 0}) to enable resubmission.`
+                                : 'Complete all required items above to enable submission.'}
+                            </p>
+                            {isCorrectionDraft && (
+                              <Button
+                                type="button"
+                                variant="outline"
+                                size="sm"
+                                className="w-full text-xs"
+                                onClick={() => navigate('/onboarding-status/corrections')}
+                              >
+                                View Required Corrections
+                              </Button>
+                            )}
+                          </div>
                         )}
                       </div>
                     </div>

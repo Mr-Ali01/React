@@ -46,6 +46,7 @@ export const VerificationDocumentsPage: React.FC = () => {
     null
   );
   const [replacingDoc, setReplacingDoc] = useState<DocumentResponse | null>(null);
+  const [replacingDocumentId, setReplacingDocumentId] = useState<number | null>(null);
   const [deletingDoc, setDeletingDoc] = useState<DocumentResponse | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
 
@@ -141,6 +142,19 @@ export const VerificationDocumentsPage: React.FC = () => {
   ) => {
     setActionError(null);
     setReplacingDoc(replaceDoc || null);
+    if (!replaceDoc && category && application?.correctionRequests) {
+      const matchingIssue = application.correctionRequests.find(
+        (c) =>
+          c.targetType === 'DOCUMENT_ISSUE' &&
+          c.targetDocumentCategory === category &&
+          c.targetDocumentId != null &&
+          !c.draftAddressed &&
+          (c.resolutionStatus === 'OPEN' || c.resolutionStatus === 'CARRIED_FORWARD')
+      );
+      setReplacingDocumentId(matchingIssue?.targetDocumentId ?? null);
+    } else {
+      setReplacingDocumentId(null);
+    }
     setUploadCategory(category || null);
     setIsUploadModalOpen(true);
   };
@@ -148,6 +162,7 @@ export const VerificationDocumentsPage: React.FC = () => {
   const handleCloseUpload = () => {
     setIsUploadModalOpen(false);
     setReplacingDoc(null);
+    setReplacingDocumentId(null);
     setUploadCategory(null);
   };
 
@@ -361,8 +376,10 @@ export const VerificationDocumentsPage: React.FC = () => {
               isOpen={isUploadModalOpen}
               onClose={handleCloseUpload}
               existingReplacingDoc={replacingDoc}
+              replacesDocumentIdOverride={replacingDocumentId}
               initialCategory={uploadCategory}
               allowedCategories={docReqs.allowedUploadCategories}
+              expectedDraftVersion={currentRevision.draftVersion ?? 0}
             />
           </>
         )}

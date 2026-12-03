@@ -17,6 +17,13 @@ interface CollegeStatusTransitionModalProps {
   onReloadRequired: () => void;
 }
 
+const STATUS_LABELS: Record<string, string> = {
+  ACTIVE: 'Active',
+  SUSPENDED: 'Suspended',
+  INACTIVE: 'Inactive',
+  PENDING_VERIFICATION: 'Pending Verification',
+};
+
 export function getAllowedTargetStatuses(
   currentStatus: CollegeStatus
 ): CollegeStatus[] {
@@ -115,15 +122,21 @@ export const CollegeStatusTransitionModal: React.FC<
           </Alert>
         )}
 
-        <div className="text-sm text-slate-600">
-          Current Status: <span className="font-semibold text-slate-900">{college.status}</span>
+        <div className="text-sm text-content-secondary flex items-center gap-2">
+          <span>Current Status:</span>
+          <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-subtle border border-line text-content-primary">
+            {STATUS_LABELS[college.status] || college.status.replace(/_/g, ' ')}
+          </span>
         </div>
 
         <Select
           label="Target Operational Status *"
           {...register('targetStatus')}
           error={errors.targetStatus?.message}
-          options={allowedTargets.map((s) => ({ value: s, label: s }))}
+          options={allowedTargets.map((s) => ({
+            value: s,
+            label: STATUS_LABELS[s] || s,
+          }))}
         />
 
         {(selectedTarget === 'SUSPENDED' || selectedTarget === 'INACTIVE') && (

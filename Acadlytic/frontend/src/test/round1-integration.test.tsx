@@ -694,4 +694,162 @@ describe('Round 1 Consolidated Frontend Integration (G5: A1-A4 & B1-B4)', () => 
       });
     });
   });
+
+  it('G5.8 (DEF-MV-03): RequiredCorrectionsPage passes targetDocumentId as replacesDocumentId for omitted rejected document and shows Addressed badge', async () => {
+    useAuthStore.setState({
+      user: {
+        id: 21,
+        email: 'owner@def01.edu',
+        role: 'COLLEGE_OWNER',
+        emailVerified: true,
+        collegeApprovalStatus: 'ACTION_REQUIRED',
+        collegeStatus: 'PENDING_VERIFICATION',
+        managementUnlocked: false,
+      } as never,
+    });
+
+    const app: MyApplicationResponse = {
+      college: {
+        id: 5,
+        name: 'DEF01 Test College',
+        code: 'DEF01-TEST-001',
+        approvalStatus: 'ACTION_REQUIRED',
+        status: 'PENDING_VERIFICATION',
+      },
+      currentRevision: {
+        id: 15,
+        versionNumber: 2,
+        status: 'PENDING',
+        submittedForReviewAt: null,
+        isDraft: true,
+        draftVersion: 9,
+        profile: {
+          legalName: 'DEF01 Test College',
+          addressLine1: '1 Main St',
+          city: 'Pune',
+          state: 'MH',
+          country: 'India',
+          postalCode: '411001',
+          contactPhone: '+911234567890',
+          affiliatedUniversityName: 'Updated Univ',
+        },
+      },
+      reviewFeedback: {
+        reviewNotes: null,
+        rejectionReason: null,
+        isPermanentRejection: false,
+        reviewedAt: '2026-11-27T10:15:39Z',
+      },
+      resubmission: {
+        resubmissionCount: 0,
+        actionRequiredCount: 0,
+        maxRejections: 3,
+        maxActionRequired: 10,
+      },
+      checklist: {
+        emailVerified: true,
+        requiredDocumentsUploaded: true,
+        canSubmitForReview: false,
+        canStartCorrectionDraft: false,
+        isFrozenInReview: false,
+        requiredDocumentCount: 2,
+        satisfiedRequiredDocumentCount: 2,
+        openCorrectionCount: 2,
+        addressedCorrectionCount: 1,
+      },
+      activeDocuments: [],
+      revisionHistory: [],
+      correctionRequests: [
+        {
+          id: 1,
+          sourceRegistrationId: 6,
+          targetType: 'INFO_ISSUE',
+          targetDocumentCategory: null,
+          targetDocumentId: null,
+          targetSectionOrField: 'affiliatedUniversityName',
+          reason: 'University mismatch',
+          instructions: 'Update affiliated university',
+          clarificationAllowed: false,
+          applicantExplanation: null,
+          addressedInRevisionId: null,
+          resolvedInRevisionId: null,
+          resolutionStatus: 'OPEN',
+          draftAddressed: true,
+          createdAt: '2026-11-27T10:15:39Z',
+        },
+        {
+          id: 2,
+          sourceRegistrationId: 6,
+          targetType: 'DOCUMENT_ISSUE',
+          targetDocumentCategory: 'INSTITUTION_REGISTRATION_PROOF',
+          targetDocumentId: 19,
+          targetSectionOrField: null,
+          reason: 'Wrong image uploaded',
+          instructions: 'Upload valid registration proof',
+          clarificationAllowed: false,
+          applicantExplanation: null,
+          addressedInRevisionId: null,
+          resolvedInRevisionId: null,
+          resolutionStatus: 'OPEN',
+          draftAddressed: false,
+          createdAt: '2026-11-27T10:15:39Z',
+        },
+      ],
+    };
+
+    vi.mocked(onboardingService.getMyApplication).mockResolvedValue(app);
+    vi.mocked(onboardingService.uploadDocument).mockResolvedValue({
+      id: 54,
+      registrationId: 15,
+      documentCategory: 'INSTITUTION_REGISTRATION_PROOF',
+      originalFilename: 'proof.png',
+      mimeType: 'image/png',
+      fileSizeBytes: 1024,
+      sha256Checksum: 'abc',
+      replacesDocumentId: 19,
+      createdAt: '2026-12-02T16:40:00Z',
+      verificationStatus: 'PENDING',
+      verificationProvenance: 'NOT_REVIEWED',
+      version: 0,
+    });
+
+    renderWithProviders(
+      <MemoryRouter>
+        <RequiredCorrectionsPage />
+      </MemoryRouter>
+    );
+
+    await waitFor(() => {
+      expect(screen.getByText('Addressed')).toBeInTheDocument();
+      expect(screen.getByText('Open')).toBeInTheDocument();
+    });
+
+    fireEvent.click(
+      screen.getByRole('button', { name: /Upload Institution Registration Proof/i })
+    );
+
+    const pngBytes = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+    const file = new File([pngBytes], 'proof.png', { type: 'image/png' });
+    Object.defineProperty(file, 'slice', {
+      value: () => ({ arrayBuffer: async () => pngBytes.buffer }),
+    });
+    const fileInput = document.querySelector('input[type="file"]') as HTMLInputElement;
+    fireEvent.change(fileInput, { target: { files: [file] } });
+
+    await waitFor(() => {
+      expect(screen.getByText('proof.png')).toBeInTheDocument();
+    });
+
+    const uploadBtn = screen.getByRole('button', { name: /^Upload Document$/i });
+    fireEvent.click(uploadBtn);
+
+    await waitFor(() => {
+      expect(onboardingService.uploadDocument).toHaveBeenCalledWith(
+        file,
+        'INSTITUTION_REGISTRATION_PROOF',
+        19,
+        9
+      );
+    });
+  });
 });

@@ -1,6 +1,7 @@
 package com.acadlytic.modules.colleges;
 
 import com.acadlytic.modules.colleges.migration.V11StructuredCorrectionMigrationPreflightCallback;
+import com.acadlytic.modules.colleges.migration.V12StructuredCorrectionSchemaPreflightCallback;
 import com.acadlytic.support.AbstractMySqlIntegrationTest;
 import org.flywaydb.core.Flyway;
 import org.flywaydb.core.api.FlywayException;
@@ -117,9 +118,31 @@ class V11StructuredCorrectionMigrationTest extends AbstractMySqlIntegrationTest 
                 Integer.class, rehearsalDb);
         assertThat(ccrExistsAfterAbort).isEqualTo(0);
 
-        // 4. Restore chk_crd_category and run valid V10 -> V11 upgrade
+        // 4. Restore chk_crd_category and run valid V10 -> V11 (target 11, checksum 934156028) -> V12 upgrade
         rehearsalJdbc.execute("ALTER TABLE college_registration_documents ADD CONSTRAINT chk_crd_category CHECK (document_category IN ('UNIVERSITY_AFFILIATION_CERTIFICATE','AUTHORIZED_SIGNATORY_ID','INSTITUTION_REGISTRATION_PROOF','ADDITIONAL_SUPPORTING_DOCUMENT'))");
-        v11Flyway.migrate();
+        Flyway v11OnlyFlyway = Flyway.configure()
+                .dataSource(rootJdbcUrl, MYSQL.getUsername(), MYSQL.getPassword())
+                .locations("classpath:db/migration")
+                .target("11")
+                .callbacks(new V11StructuredCorrectionMigrationPreflightCallback())
+                .load();
+        v11OnlyFlyway.migrate();
+
+        Integer v11Checksum = rehearsalJdbc.queryForObject(
+                "SELECT checksum FROM flyway_schema_history WHERE version = '11'", Integer.class);
+        assertThat(v11Checksum).isEqualTo(934156028);
+
+        Flyway v12Flyway = Flyway.configure()
+                .dataSource(rootJdbcUrl, MYSQL.getUsername(), MYSQL.getPassword())
+                .locations("classpath:db/migration")
+                .callbacks(new V11StructuredCorrectionMigrationPreflightCallback(),
+                        new V12StructuredCorrectionSchemaPreflightCallback())
+                .load();
+        v12Flyway.migrate();
+
+        Integer v12Success = rehearsalJdbc.queryForObject(
+                "SELECT success FROM flyway_schema_history WHERE version = '12'", Integer.class);
+        assertThat(v12Success).isEqualTo(1);
 
         List<Map<String, Object>> v10ChecksumsAfter = rehearsalJdbc.queryForList(
                 "SELECT version, checksum FROM flyway_schema_history WHERE CAST(version AS UNSIGNED) <= 10 ORDER BY installed_rank");

@@ -30,7 +30,7 @@ interface StructuredCorrectionTasksCardProps {
   explanations: Record<number, string>;
   onExplanationChange: (id: number, value: string) => void;
   onEditInfo: () => void;
-  onUploadDocument: (category?: DocumentCategory) => void;
+  onUploadDocument: (category?: DocumentCategory, replacesDocumentId?: number) => void;
   onReplaceDocument?: (doc: DocumentResponse) => void;
   onPreviewDocument?: (doc: DocumentResponse) => void;
   onDownloadDocument?: (doc: DocumentResponse) => void;
@@ -108,8 +108,8 @@ export const StructuredCorrectionTasksCard: React.FC<
     item.resolutionStatus === 'ACCEPTED' ||
     item.resolutionStatus === 'PENDING_REVIEW';
 
-  const statusBadge = (status: CorrectionRequestDto['resolutionStatus']) => {
-    switch (status) {
+  const statusBadge = (item: CorrectionRequestDto) => {
+    switch (item.resolutionStatus) {
       case 'ACCEPTED':
         return {
           classes:
@@ -132,6 +132,14 @@ export const StructuredCorrectionTasksCard: React.FC<
           icon: <XCircle className="h-3 w-3" />,
         };
       case 'CARRIED_FORWARD':
+        if (item.draftAddressed) {
+          return {
+            classes:
+              'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800/70',
+            label: 'Addressed',
+            icon: <CheckCircle2 className="h-3 w-3" />,
+          };
+        }
         return {
           classes:
             'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-800/70',
@@ -139,6 +147,14 @@ export const StructuredCorrectionTasksCard: React.FC<
           icon: <AlertCircle className="h-3 w-3" />,
         };
       default:
+        if (item.draftAddressed) {
+          return {
+            classes:
+              'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800/70',
+            label: 'Addressed',
+            icon: <CheckCircle2 className="h-3 w-3" />,
+          };
+        }
         return {
           classes:
             'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-800/70',
@@ -148,13 +164,18 @@ export const StructuredCorrectionTasksCard: React.FC<
     }
   };
 
-  const renderTaskIcon = (status: CorrectionRequestDto['resolutionStatus']) => {
-    if (status === 'ACCEPTED' || status === 'PENDING_REVIEW') {
+  const renderTaskIcon = (item: CorrectionRequestDto) => {
+    if (
+      item.resolutionStatus === 'ACCEPTED' ||
+      item.resolutionStatus === 'PENDING_REVIEW' ||
+      ((item.resolutionStatus === 'OPEN' || item.resolutionStatus === 'CARRIED_FORWARD') &&
+        Boolean(item.draftAddressed))
+    ) {
       return (
         <CheckCircle2 className="h-5 w-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
       );
     }
-    if (status === 'REJECTED') {
+    if (item.resolutionStatus === 'REJECTED') {
       return (
         <XCircle className="h-5 w-5 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5" />
       );
@@ -248,7 +269,7 @@ export const StructuredCorrectionTasksCard: React.FC<
 
           <div className="divide-y divide-line">
             {visibleInfo.map((item) => {
-              const badge = statusBadge(item.resolutionStatus);
+              const badge = statusBadge(item);
               const fieldLabel = item.targetSectionOrField
                 ? FIELD_LABELS[item.targetSectionOrField] || item.targetSectionOrField
                 : 'Institutional Profile';
@@ -261,7 +282,7 @@ export const StructuredCorrectionTasksCard: React.FC<
                 <div key={item.id} className="p-5 space-y-3.5">
                   <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-4">
                     <div className="flex items-start gap-3 min-w-0 flex-1">
-                      {renderTaskIcon(item.resolutionStatus)}
+                      {renderTaskIcon(item)}
                       <div className="space-y-1.5 min-w-0 flex-1">
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="text-sm font-semibold text-content-primary">
@@ -376,7 +397,7 @@ export const StructuredCorrectionTasksCard: React.FC<
 
           <div className="divide-y divide-line">
             {visibleDocTasks.map((item) => {
-              const badge = statusBadge(item.resolutionStatus);
+              const badge = statusBadge(item);
               const categoryLabel = item.targetDocumentCategory
                 ? DOCUMENT_CATEGORY_LABELS[item.targetDocumentCategory] ||
                   item.targetDocumentCategory
@@ -392,7 +413,7 @@ export const StructuredCorrectionTasksCard: React.FC<
                   className="p-5 flex flex-col xl:flex-row xl:items-start justify-between gap-4"
                 >
                   <div className="flex items-start gap-3 min-w-0 flex-1">
-                    {renderTaskIcon(item.resolutionStatus)}
+                    {renderTaskIcon(item)}
                     <div className="space-y-1.5 min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="text-sm font-semibold text-content-primary">
@@ -519,7 +540,10 @@ export const StructuredCorrectionTasksCard: React.FC<
                               size="sm"
                               onClick={() =>
                                 onUploadDocument(
-                                  item.targetDocumentCategory ?? undefined
+                                  item.targetDocumentCategory ?? undefined,
+                                  item.targetType === 'DOCUMENT_ISSUE'
+                                    ? (item.targetDocumentId ?? undefined)
+                                    : undefined
                                 )
                               }
                               className="text-xs font-semibold"
