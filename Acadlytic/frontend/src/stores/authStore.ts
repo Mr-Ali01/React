@@ -6,8 +6,10 @@ interface AuthState {
   isAuthenticated: boolean;
   isLoading: boolean;
   isInitialized: boolean;
+  authGeneration: number;
   setUser: (user: CurrentUser | null) => void;
   clearAuth: () => void;
+  bumpAuthGeneration: () => void;
   setLoading: (loading: boolean) => void;
   setInitialized: (isInitialized: boolean) => void;
   reset: () => void;
@@ -18,20 +20,35 @@ export const useAuthStore = create<AuthState>((set) => ({
   isAuthenticated: false,
   isLoading: true, // Start with loading true until initial getMe check completes
   isInitialized: false, // Distinguishes initial application bootstrap from background refetches
+  authGeneration: 1,
   setUser: (user: CurrentUser | null) =>
-    set({
-      user,
-      isAuthenticated: !!user,
-      isLoading: false,
-      isInitialized: true,
+    set((state) => {
+      const contextChanged =
+        !state.user ||
+        !user ||
+        state.user.id !== user.id ||
+        state.user.role !== user.role ||
+        state.user.collegeId !== user.collegeId;
+      return {
+        user,
+        isAuthenticated: !!user,
+        isLoading: false,
+        isInitialized: true,
+        authGeneration: contextChanged ? state.authGeneration + 1 : state.authGeneration,
+      };
     }),
   clearAuth: () =>
-    set({
+    set((state) => ({
       user: null,
       isAuthenticated: false,
       isLoading: false,
       isInitialized: true,
-    }),
+      authGeneration: state.authGeneration + 1,
+    })),
+  bumpAuthGeneration: () =>
+    set((state) => ({
+      authGeneration: state.authGeneration + 1,
+    })),
   setLoading: (isLoading: boolean) =>
     set({
       isLoading,
@@ -41,10 +58,11 @@ export const useAuthStore = create<AuthState>((set) => ({
       isInitialized,
     }),
   reset: () =>
-    set({
+    set((state) => ({
       user: null,
       isAuthenticated: false,
       isLoading: true,
       isInitialized: false,
-    }),
+      authGeneration: state.authGeneration + 1,
+    })),
 }));

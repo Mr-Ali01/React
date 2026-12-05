@@ -26,11 +26,13 @@ import {
 import { ApprovedDossierModal } from '@/components/activation';
 import { useAuthStore } from '@/stores/authStore';
 import { useOwnCollegeProfile } from '@/hooks/useCollegeProfile';
+import { useAcademicSummary } from '@/hooks/useAcademic';
 import { useMyApplication } from '@/hooks/useOnboarding';
 
 export const CollegeAdminDashboardPage: React.FC = () => {
   const { user } = useAuthStore();
   const { data: profile, isLoading: profileLoading } = useOwnCollegeProfile();
+  const { data: academicSummary } = useAcademicSummary();
   const { data: application, isLoading: appLoading } = useMyApplication();
   const [isDossierOpen, setIsDossierOpen] = useState(false);
 
@@ -118,12 +120,12 @@ export const CollegeAdminDashboardPage: React.FC = () => {
             unavailableText="Not yet available"
           />
           <KpiCard
-            label="Active Programs"
-            value={null}
-            helperText="Academic degree programs"
+            label="Active Courses"
+            value={academicSummary ? String(academicSummary.activeCoursesCount) : null}
+            helperText="Academic degree courses"
             icon={Layers}
             tone="info"
-            unavailableText="Not yet available"
+            unavailableText="Loading..."
           />
           <KpiCard
             label="Overall Pass Rate"
@@ -290,10 +292,18 @@ export const CollegeAdminDashboardPage: React.FC = () => {
                     Manage College Profile
                   </span>
                 </Link>
+                <Link
+                  to="/college/academic/courses"
+                  className="flex items-center justify-between rounded-lg border border-line bg-subtle px-3 py-2 text-xs font-medium text-content-primary hover:bg-line"
+                >
+                  <span className="flex items-center gap-2">
+                    <Layers className="h-4 w-4 text-primary" />
+                    Manage Courses
+                  </span>
+                </Link>
                 {[
                   { label: 'Add Student', Icon: UserPlus },
                   { label: 'Import Results', Icon: FileSpreadsheet },
-                  { label: 'Manage Programs', Icon: Layers },
                   { label: 'View Backlogs', Icon: BookOpen },
                   { label: 'Academic Passport', Icon: Award },
                   { label: 'View Analytics', Icon: BarChart3 },

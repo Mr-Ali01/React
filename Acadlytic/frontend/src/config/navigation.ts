@@ -247,12 +247,11 @@ export const COLLEGE_ADMIN_APPROVED_NAV_GROUPS: NavGroup[] = [
         id: 'ca-academic-structure',
         label: 'Academic Structure',
         icon: Layers,
-        available: false,
+        available: true,
         children: [
-          { id: 'ca-programs', label: 'Programs', to: '/college/academic/programs', available: false },
+          { id: 'ca-courses', label: 'Courses', to: '/college/academic/courses', available: true },
+          { id: 'ca-subjects', label: 'Subjects & Labs', to: '/college/academic/subjects', available: true },
           { id: 'ca-regulations', label: 'Regulations', to: '/college/academic/regulations', available: false },
-          { id: 'ca-semesters', label: 'Semesters', to: '/college/academic/semesters', available: false },
-          { id: 'ca-subjects', label: 'Subjects & Credits', to: '/college/academic/subjects', available: false },
         ],
       },
       {

@@ -117,6 +117,10 @@ public abstract class AbstractMySqlIntegrationTest {
             registry.add("spring.datasource.username", MYSQL::getUsername);
             registry.add("spring.datasource.password", MYSQL::getPassword);
             registry.add("spring.datasource.driver-class-name", MYSQL::getDriverClassName);
+            registry.add("spring.flyway.target", () -> "latest");
+            registry.add("app.flyway.v13.cutover-authorized", () -> "true");
+            registry.add("app.flyway.v13.authorized-jdbc-url", MYSQL::getJdbcUrl);
+            registry.add("app.flyway.v13.authorized-schema", MYSQL::getDatabaseName);
         } else {
             registry.add("spring.datasource.url",
                     () -> "jdbc:mysql://127.0.0.1:3306/acadlytic_test?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true");

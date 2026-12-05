@@ -3,6 +3,7 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { authService } from '@/services/authService';
 import { queryKeys } from '@/services/queryKeys';
 import { useAuthStore } from '@/stores/authStore';
+import { useAcademicMutationLockStore } from '@/hooks/useAcademic';
 import { CurrentUser, LoginRequest } from '@/types';
 
 /**
@@ -11,6 +12,7 @@ import { CurrentUser, LoginRequest } from '@/types';
  * Stale time is set to 1 minute with window focus refetching to detect session revocation or status change promptly.
  */
 export const useCurrentUser = () => {
+  const queryClient = useQueryClient();
   const { setUser, clearAuth, setLoading, isInitialized, isLoading } =
     useAuthStore();
 
@@ -35,6 +37,8 @@ export const useCurrentUser = () => {
       setUser(query.data);
     } else if (query.isError) {
       clearAuth();
+      useAcademicMutationLockStore.getState().resetAll();
+      queryClient.removeQueries({ queryKey: queryKeys.academic.all });
     }
   }, [
     query.data,
@@ -44,6 +48,7 @@ export const useCurrentUser = () => {
     setUser,
     clearAuth,
     setLoading,
+    queryClient,
   ]);
 
   return {
@@ -64,6 +69,8 @@ export const useLogin = () => {
   return useMutation({
     mutationFn: (credentials: LoginRequest) => authService.login(credentials),
     onSuccess: async (user: CurrentUser) => {
+      useAcademicMutationLockStore.getState().resetAll();
+      queryClient.removeQueries({ queryKey: queryKeys.academic.all });
       queryClient.setQueryData(queryKeys.auth.currentUser(), user);
       setUser(user);
       // Ensure fresh authoritative state from GET /api/v1/auth/me
@@ -86,6 +93,7 @@ export const useLogout = () => {
     mutationFn: () => authService.logout(),
     onSettled: () => {
       clearAuth();
+      useAcademicMutationLockStore.getState().resetAll();
       queryClient.clear();
     },
   });

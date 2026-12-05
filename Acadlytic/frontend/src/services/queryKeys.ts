@@ -1,4 +1,5 @@
 import type { CollegeListParams, ReviewQueueParams } from '@/types';
+import type { CourseListParams, SubjectListParams } from '@/types/academic';
 
 /**
  * Centralized TanStack Query Keys Factory.
@@ -42,6 +43,25 @@ export const queryKeys = {
       [...queryKeys.reviews.all, 'detail', collegeId] as const,
     documentHistory: (collegeId: number, documentId: number) =>
       [...queryKeys.reviews.detail(collegeId), 'documents', documentId, 'history'] as const,
+  },
+  academic: {
+    all: ['academic'] as const,
+    tenant: (collegeId: number | null | undefined) =>
+      [...queryKeys.academic.all, collegeId ?? 'anonymous'] as const,
+    summary: (collegeId: number | null | undefined) =>
+      [...queryKeys.academic.tenant(collegeId), 'summary'] as const,
+    coursesRoot: (collegeId: number | null | undefined) =>
+      [...queryKeys.academic.tenant(collegeId), 'courses'] as const,
+    courses: (collegeId: number | null | undefined, params?: CourseListParams) =>
+      [...queryKeys.academic.coursesRoot(collegeId), params] as const,
+    courseDetail: (collegeId: number | null | undefined, courseId: number) =>
+      [...queryKeys.academic.tenant(collegeId), 'course', courseId] as const,
+    curriculumDetail: (collegeId: number | null | undefined, curriculumId: number) =>
+      [...queryKeys.academic.tenant(collegeId), 'curriculum', curriculumId] as const,
+    subjectsRoot: (collegeId: number | null | undefined) =>
+      [...queryKeys.academic.tenant(collegeId), 'subjects'] as const,
+    subjects: (collegeId: number | null | undefined, params?: SubjectListParams) =>
+      [...queryKeys.academic.subjectsRoot(collegeId), params] as const,
   },
 };
 

@@ -96,6 +96,13 @@ class SuperAdminCollegeIntegrationTest extends AbstractMySqlIntegrationTest {
         ipRateLimiter.clear();
         jdbcTemplate.execute("DELETE FROM SPRING_SESSION_ATTRIBUTES");
         jdbcTemplate.execute("DELETE FROM SPRING_SESSION");
+        jdbcTemplate.execute("DELETE FROM curriculum_subjects");
+        jdbcTemplate.execute("DELETE FROM elective_groups");
+        jdbcTemplate.execute("DELETE FROM semesters");
+        jdbcTemplate.execute("UPDATE curricula SET cloned_from_curriculum_id = NULL");
+        jdbcTemplate.execute("DELETE FROM curricula");
+        jdbcTemplate.execute("DELETE FROM subjects");
+        jdbcTemplate.execute("DELETE FROM courses");
         jdbcTemplate.execute("UPDATE colleges SET current_registration_id = NULL");
         jdbcTemplate.execute("UPDATE college_registration_documents SET source_document_id = NULL, source_registration_id = NULL, replaces_document_id = NULL");
         jdbcTemplate.execute("TRUNCATE TABLE college_document_reviews");
@@ -1164,5 +1171,73 @@ class SuperAdminCollegeIntegrationTest extends AbstractMySqlIntegrationTest {
         // Verify zero transactional audit events or outbox emails were persisted
         assertThat(auditEventRepository.findAll().size()).isEqualTo(auditCountBefore);
         assertThat(outboxEmailRepository.findAll().size()).isEqualTo(outboxCountBefore);
+    }
+
+    @Autowired
+    private org.springframework.transaction.PlatformTransactionManager bv03TransactionManager;
+    @Autowired
+    private javax.sql.DataSource bv03DataSource;
+
+    @Test
+    @DisplayName("45 (BV-03): Non-academic PessimisticLockingFailureException returns 409 LOCK_CONFLICT and rolls back")
+    void testUpdateCollegeStatus_PessimisticLockConflict_Returns409AndRollsBack() throws Exception {
+        College c = createCollege("Lock Contention College", "LOCKC", CollegeApprovalStatus.APPROVED, CollegeStatus.ACTIVE);
+        Long initialVersion = c.getVersion();
+        int auditCountBefore = auditEventRepository.findAll().size();
+
+        java.util.concurrent.ExecutorService pool = java.util.concurrent.Executors.newSingleThreadExecutor();
+        java.util.concurrent.CountDownLatch locked = new java.util.concurrent.CountDownLatch(1);
+        java.util.concurrent.CountDownLatch release = new java.util.concurrent.CountDownLatch(1);
+        var writeTx = new org.springframework.transaction.support.TransactionTemplate(bv03TransactionManager);
+
+        try (var rootConn = java.sql.DriverManager.getConnection(MYSQL.getJdbcUrl(), "root", MYSQL.getPassword());
+             var st = rootConn.createStatement()) {
+            st.execute("SET GLOBAL innodb_lock_wait_timeout = 1");
+        }
+        if (bv03DataSource instanceof com.zaxxer.hikari.HikariDataSource hikari) {
+            hikari.getHikariPoolMXBean().softEvictConnections();
+        }
+        try {
+            var lockHolder = pool.submit(() -> writeTx.executeWithoutResult(status -> {
+                collegeRepository.findByIdWithLock(c.getId()).orElseThrow();
+                locked.countDown();
+                try {
+                    release.await(20, java.util.concurrent.TimeUnit.SECONDS);
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                }
+            }));
+            assertThat(locked.await(10, java.util.concurrent.TimeUnit.SECONDS)).isTrue();
+
+            UpdateCollegeStatusRequest req = new UpdateCollegeStatusRequest(
+                    CollegeStatus.SUSPENDED, "BV-03 lock conflict check", initialVersion);
+
+            mockMvc.perform(patch("/api/v1/super-admin/colleges/" + c.getId() + "/status")
+                            .cookie(superAdminCookies.sessionCookie(), superAdminCookies.xsrfCookie())
+                            .header("X-XSRF-TOKEN", superAdminCookies.xsrfCookie().getValue())
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content(objectMapper.writeValueAsString(req)))
+                    .andExpect(status().isConflict())
+                    .andExpect(jsonPath("$.errorCode", is("LOCK_CONFLICT")))
+                    .andExpect(jsonPath("$.message", containsString("currently being modified by another request")));
+
+            release.countDown();
+            lockHolder.get(10, java.util.concurrent.TimeUnit.SECONDS);
+        } finally {
+            release.countDown();
+            pool.shutdownNow();
+            try (var rootConn = java.sql.DriverManager.getConnection(MYSQL.getJdbcUrl(), "root", MYSQL.getPassword());
+                 var st = rootConn.createStatement()) {
+                st.execute("SET GLOBAL innodb_lock_wait_timeout = 50");
+            }
+            if (bv03DataSource instanceof com.zaxxer.hikari.HikariDataSource hikari) {
+                hikari.getHikariPoolMXBean().softEvictConnections();
+            }
+        }
+
+        College reloaded = collegeRepository.findById(c.getId()).orElseThrow();
+        assertThat(reloaded.getStatus()).isEqualTo(CollegeStatus.ACTIVE);
+        assertThat(reloaded.getVersion()).isEqualTo(initialVersion);
+        assertThat(auditEventRepository.findAll().size()).isEqualTo(auditCountBefore);
     }
 }

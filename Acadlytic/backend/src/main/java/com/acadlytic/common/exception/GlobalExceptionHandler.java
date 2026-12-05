@@ -4,6 +4,7 @@ import com.acadlytic.common.response.ApiResponse;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.dao.DataIntegrityViolationException;
+import org.springframework.dao.PessimisticLockingFailureException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -93,11 +94,70 @@ public class GlobalExceptionHandler {
                             "COLLEGE_CODE_ALREADY_EXISTS",
                             "An active college with this college code already exists."));
         }
+        if (rootMessage.contains("uq_courses_college_code")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "COURSE_CODE_ALREADY_EXISTS",
+                            "A course with this code already exists in your college."));
+        }
+        if (rootMessage.contains("uq_subjects_college_code")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "SUBJECT_CODE_ALREADY_EXISTS",
+                            "A subject with this code already exists in your college."));
+        }
+        if (rootMessage.contains("uq_curricula_course_version")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "CURRICULUM_VERSION_CONFLICT",
+                            "Curriculum version conflict. Please retry."));
+        }
+        if (rootMessage.contains("uq_semesters_curriculum_number")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "SEMESTER_NUMBER_ALREADY_EXISTS",
+                            "A semester with this number already exists in the curriculum."));
+        }
+        if (rootMessage.contains("uq_eg_semester_code")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "ELECTIVE_GROUP_CODE_ALREADY_EXISTS",
+                            "An elective group with this code already exists in the semester."));
+        }
+        if (rootMessage.contains("uq_cs_semester_subject")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "SUBJECT_ALREADY_ASSIGNED_TO_SEMESTER",
+                            "This catalog subject is already assigned to the semester."));
+        }
+        if (rootMessage.contains("uq_cs_semester_effective_code")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "EFFECTIVE_SUBJECT_CODE_CONFLICT",
+                            "Effective subject code conflicts with another assignment in this semester."));
+        }
 
         log.warn("Data integrity violation encountered");
         return ResponseEntity
                 .status(HttpStatus.CONFLICT)
                 .body(ApiResponse.errorWithCode("DATA_CONFLICT", "The request conflicts with existing data."));
+    }
+
+    @ExceptionHandler(PessimisticLockingFailureException.class)
+    public ResponseEntity<ApiResponse<Void>> handlePessimisticLockFailure(PessimisticLockingFailureException ex) {
+        log.warn("Pessimistic locking conflict encountered: {}", ex.getMessage());
+        return ResponseEntity
+                .status(HttpStatus.CONFLICT)
+                .body(ApiResponse.errorWithCode(
+                        "LOCK_CONFLICT",
+                        "The resource is currently being modified by another request. Please retry."));
     }
 
     @ExceptionHandler(org.springframework.orm.ObjectOptimisticLockingFailureException.class)
