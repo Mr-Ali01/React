@@ -73,6 +73,31 @@ public class CurriculumSubject {
     @Column(name = "display_order", nullable = false)
     private Integer displayOrder = 1;
 
+    @Column(name = "source_central_cs_id")
+    private Long sourceCentralCsId;
+
+    @Column(name = "official_subject_code", length = 32)
+    private String officialSubjectCode;
+
+    @Column(name = "official_subject_name", length = 200)
+    private String officialSubjectName;
+
+    @Column(name = "official_credits", precision = 4, scale = 2)
+    private BigDecimal officialCredits;
+
+    @Column(name = "official_max_marks", precision = 6, scale = 2)
+    private BigDecimal officialMaxMarks;
+
+    @Column(name = "official_passing_marks", precision = 6, scale = 2)
+    private BigDecimal officialPassingMarks;
+
+    @Column(name = "is_mandatory_official", nullable = false)
+    private Boolean isMandatoryOfficial = false;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "customization_origin", nullable = false, length = 30)
+    private CustomizationOrigin customizationOrigin = CustomizationOrigin.LOCAL_CUSTOM;
+
     @Version
     @Column(name = "version", nullable = false)
     private Long version = 0L;
@@ -244,4 +269,21 @@ public class CurriculumSubject {
     public void setUpdatedAt(Instant updatedAt) {
         this.updatedAt = updatedAt;
     }
+
+    public Long getSourceCentralCsId() { return sourceCentralCsId; }
+    public void setSourceCentralCsId(Long sourceCentralCsId) { this.sourceCentralCsId = sourceCentralCsId; }
+    public String getOfficialSubjectCode() { return officialSubjectCode; }
+    public void setOfficialSubjectCode(String officialSubjectCode) { this.officialSubjectCode = officialSubjectCode; }
+    public String getOfficialSubjectName() { return officialSubjectName; }
+    public void setOfficialSubjectName(String officialSubjectName) { this.officialSubjectName = officialSubjectName; }
+    public BigDecimal getOfficialCredits() { return officialCredits; }
+    public void setOfficialCredits(BigDecimal officialCredits) { this.officialCredits = officialCredits; }
+    public BigDecimal getOfficialMaxMarks() { return officialMaxMarks; }
+    public void setOfficialMaxMarks(BigDecimal officialMaxMarks) { this.officialMaxMarks = officialMaxMarks; }
+    public BigDecimal getOfficialPassingMarks() { return officialPassingMarks; }
+    public void setOfficialPassingMarks(BigDecimal officialPassingMarks) { this.officialPassingMarks = officialPassingMarks; }
+    public Boolean getIsMandatoryOfficial() { return isMandatoryOfficial; }
+    public void setIsMandatoryOfficial(Boolean isMandatoryOfficial) { this.isMandatoryOfficial = isMandatoryOfficial; }
+    public CustomizationOrigin getCustomizationOrigin() { return customizationOrigin; }
+    public void setCustomizationOrigin(CustomizationOrigin customizationOrigin) { this.customizationOrigin = customizationOrigin; }
 }

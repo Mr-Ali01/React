@@ -28,6 +28,9 @@ public interface CurriculumRepository extends JpaRepository<Curriculum, Long> {
 
     List<Curriculum> findByCourseIdAndCollegeIdOrderByVersionNumberDesc(Long courseId, Long collegeId);
 
+    List<Curriculum> findByCollegeIdAndStatusAndSourceCentralCurriculumIdIsNotNullOrderBySnapshotCourseCodeAscVersionNumberDesc(
+            Long collegeId, CurriculumStatus status);
+
     @Query("SELECT COALESCE(MAX(c.versionNumber), 0) FROM Curriculum c WHERE c.courseId = :courseId AND c.collegeId = :collegeId")
     int findMaxVersionNumberByCourseIdAndCollegeId(@Param("courseId") Long courseId, @Param("collegeId") Long collegeId);
 
@@ -36,6 +39,9 @@ public interface CurriculumRepository extends JpaRepository<Curriculum, Long> {
     boolean existsByClonedFromCurriculumIdAndCollegeId(Long sourceCurriculumId, Long collegeId);
 
     boolean existsByCourseIdAndCollegeIdAndStatus(Long courseId, Long collegeId, CurriculumStatus status);
+
+    boolean existsByCourseIdAndSourceCentralCurriculumIdAndClonedFromCurriculumIdIsNull(
+            Long courseId, Long sourceCentralCurriculumId);
 
     long countByCollegeIdAndStatus(Long collegeId, CurriculumStatus status);
 

@@ -143,6 +143,41 @@ public class GlobalExceptionHandler {
                             "EFFECTIVE_SUBJECT_CODE_CONFLICT",
                             "Effective subject code conflicts with another assignment in this semester."));
         }
+        if (rootMessage.contains("uq_universities_code")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "UNIVERSITY_CODE_ALREADY_EXISTS",
+                            "A university with this code already exists."));
+        }
+        if (rootMessage.contains("uq_cc_university_code")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "CENTRAL_COURSE_CODE_ALREADY_EXISTS",
+                            "A central course with this code already exists in the university."));
+        }
+        if (rootMessage.contains("uq_csubj_univ_code_ctx")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "CENTRAL_SUBJECT_CODE_ALREADY_EXISTS",
+                            "A central subject with this official code and context already exists in the university."));
+        }
+        if (rootMessage.contains("uq_courses_college_central_course")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "COURSE_ALREADY_ADOPTED",
+                            "This central university course has already been adopted by your college."));
+        }
+        if (rootMessage.contains("uq_curricula_direct_template_adoption")) {
+            return ResponseEntity
+                    .status(HttpStatus.CONFLICT)
+                    .body(ApiResponse.errorWithCode(
+                            "TEMPLATE_ALREADY_ADOPTED",
+                            "This central curriculum template has already been adopted for this course."));
+        }
 
         log.warn("Data integrity violation encountered");
         return ResponseEntity

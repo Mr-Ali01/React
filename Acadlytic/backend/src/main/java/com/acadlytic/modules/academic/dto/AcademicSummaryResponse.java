@@ -4,6 +4,9 @@ public record AcademicSummaryResponse(
         long activeCoursesCount,
         long draftCurriculaCount,
         long publishedCurriculaCount,
-        long activeSubjectsCount
+        long activeSubjectsCount,
+        boolean universityReconciled,
+        boolean manualSubjectCreationAllowed,
+        String manualSubjectCreationBlockedReason
 ) {
 }

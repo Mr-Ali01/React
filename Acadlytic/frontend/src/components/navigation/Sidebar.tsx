@@ -12,6 +12,7 @@ export const Sidebar: React.FC = () => {
   const location = useLocation();
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>({
     'sa-settings': true,
+    'sa-academic-catalog': true,
     'ca-settings': true,
     'ca-restricted-settings': true,
   });

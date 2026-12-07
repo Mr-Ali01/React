@@ -2,6 +2,7 @@ package com.acadlytic.modules.academic.dto;
 
 import com.acadlytic.modules.academic.entity.AcademicUnitType;
 import com.acadlytic.modules.academic.entity.CurriculumRequirementType;
+import com.acadlytic.modules.academic.entity.CustomizationOrigin;
 
 import java.math.BigDecimal;
 import java.time.Instant;
@@ -21,6 +22,15 @@ public record CurriculumSubjectResponse(
         BigDecimal maxMarks,
         BigDecimal passingMarks,
         Integer displayOrder,
+        Long sourceCentralCsId,
+        Long centralSubjectId,
+        String officialSubjectCode,
+        String officialSubjectName,
+        BigDecimal officialCredits,
+        BigDecimal officialMaxMarks,
+        BigDecimal officialPassingMarks,
+        boolean isMandatoryOfficial,
+        CustomizationOrigin customizationOrigin,
         Long version,
         Instant createdAt,
         Instant updatedAt

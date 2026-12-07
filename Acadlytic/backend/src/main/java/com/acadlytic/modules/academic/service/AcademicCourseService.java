@@ -11,8 +11,10 @@ import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
 import com.acadlytic.modules.academic.entity.Course;
 import com.acadlytic.modules.academic.entity.CourseDegreeType;
 import com.acadlytic.modules.academic.entity.Curriculum;
+import com.acadlytic.modules.academic.entity.University;
 import com.acadlytic.modules.academic.repository.CourseRepository;
 import com.acadlytic.modules.academic.repository.CurriculumRepository;
+import com.acadlytic.modules.academic.repository.UniversityRepository;
 import com.acadlytic.modules.auth.entity.AuditEventType;
 import com.acadlytic.modules.colleges.entity.College;
 import jakarta.persistence.criteria.Predicate;
@@ -39,16 +41,19 @@ public class AcademicCourseService {
     private final AcademicTenantSupport tenantSupport;
     private final CourseRepository courseRepository;
     private final CurriculumRepository curriculumRepository;
+    private final UniversityRepository universityRepository;
     private final AcademicMapper mapper;
 
     public AcademicCourseService(
             AcademicTenantSupport tenantSupport,
             CourseRepository courseRepository,
             CurriculumRepository curriculumRepository,
+            UniversityRepository universityRepository,
             AcademicMapper mapper) {
         this.tenantSupport = tenantSupport;
         this.courseRepository = courseRepository;
         this.curriculumRepository = curriculumRepository;
+        this.universityRepository = universityRepository;
         this.mapper = mapper;
     }
 
@@ -82,7 +87,20 @@ public class AcademicCourseService {
             return cb.and(predicates.toArray(Predicate[]::new));
         };
 
-        Page<CourseSummaryResponse> result = courseRepository.findAll(spec, pageable).map(mapper::toCourseSummary);
+        Page<Course> coursePage = courseRepository.findAll(spec, pageable);
+        List<Long> univIds = coursePage.getContent().stream()
+                .map(Course::getSourceUniversityId)
+                .filter(java.util.Objects::nonNull)
+                .distinct()
+                .toList();
+        Map<Long, University> univMap = new LinkedHashMap<>();
+        if (!univIds.isEmpty()) {
+            for (University u : universityRepository.findAllById(univIds)) {
+                univMap.put(u.getId(), u);
+            }
+        }
+        Page<CourseSummaryResponse> result = coursePage.map(c ->
+                mapper.toCourseSummary(c, c.getSourceUniversityId() != null ? univMap.get(c.getSourceUniversityId()) : null));
         return PageResponse.from(result);
     }
 
@@ -93,39 +111,19 @@ public class AcademicCourseService {
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Course not found.", HttpStatus.NOT_FOUND));
         List<Curriculum> curricula = curriculumRepository.findByCourseIdAndCollegeIdOrderByVersionNumberDesc(
                 course.getId(), college.getId());
-        return mapper.toCourseDetail(course, curricula);
+        University sourceUniv = course.getSourceUniversityId() != null
+                ? universityRepository.findById(course.getSourceUniversityId()).orElse(null)
+                : null;
+        return mapper.toCourseDetail(course, sourceUniv, curricula);
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public CourseDetailResponse createCourse(CreateCourseRequest request, HttpServletRequest httpRequest) {
-        College college = tenantSupport.requireLockedEligibleCollege();
-        String code = tenantSupport.normalizeRequiredCode(request.code());
-        String name = tenantSupport.normalizeRequiredText(request.name());
-
-        if (courseRepository.existsByCollegeIdAndCode(college.getId(), code)) {
-            throw new AppException(
-                    "COURSE_CODE_ALREADY_EXISTS",
-                    "A course with code '" + code + "' already exists in your college.",
-                    HttpStatus.CONFLICT);
-        }
-
-        Course course = new Course();
-        course.setCollegeId(college.getId());
-        course.setCode(code);
-        course.setName(name);
-        course.setDegreeType(request.degreeType());
-        course.setDurationSemesters(request.durationSemesters());
-        course.setStatus(AcademicRecordStatus.ACTIVE);
-
-        Course saved = courseRepository.saveAndFlush(course);
-
-        Map<String, Object> meta = new LinkedHashMap<>();
-        meta.put("courseId", saved.getId());
-        meta.put("code", saved.getCode());
-        meta.put("degreeType", saved.getDegreeType().name());
-        tenantSupport.recordAudit(AuditEventType.ACADEMIC_COURSE_CREATED, college.getId(), httpRequest, meta);
-
-        return mapper.toCourseDetail(saved, List.of());
+        tenantSupport.requireLockedEligibleCollege();
+        throw new AppException(
+                "CENTRAL_COURSE_ADOPTION_REQUIRED",
+                "Direct blank course creation is retired. Please adopt an eligible course from your university's central catalog.",
+                HttpStatus.FORBIDDEN);
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
@@ -145,6 +143,18 @@ public class AcademicCourseService {
 
         String newCode = tenantSupport.normalizeRequiredCode(request.code());
         String newName = tenantSupport.normalizeRequiredText(request.name());
+
+        if (course.getCentralCourseId() != null) {
+            if (!course.getCode().equals(newCode)
+                    || !course.getName().equals(newName)
+                    || course.getDegreeType() != request.degreeType()
+                    || !course.getDurationSemesters().equals(request.durationSemesters())) {
+                throw new AppException(
+                        "CENTRAL_COURSE_IDENTITY_LOCKED",
+                        "Official identity fields (code, name, degreeType, durationSemesters) of an adopted central course cannot be modified.",
+                        HttpStatus.CONFLICT);
+            }
+        }
 
         if (!course.getCode().equals(newCode)) {
             if (curriculumRepository.existsByCourseIdAndCollegeId(course.getId(), college.getId())) {
@@ -176,7 +186,10 @@ public class AcademicCourseService {
         meta.put("version", saved.getVersion());
         tenantSupport.recordAudit(AuditEventType.ACADEMIC_COURSE_UPDATED, college.getId(), httpRequest, meta);
 
-        return mapper.toCourseDetail(saved, curricula);
+        University sourceUniv = saved.getSourceUniversityId() != null
+                ? universityRepository.findById(saved.getSourceUniversityId()).orElse(null)
+                : null;
+        return mapper.toCourseDetail(saved, sourceUniv, curricula);
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
@@ -213,7 +226,10 @@ public class AcademicCourseService {
         meta.put("toStatus", saved.getStatus().name());
         tenantSupport.recordAudit(AuditEventType.ACADEMIC_COURSE_STATUS_CHANGED, college.getId(), httpRequest, meta);
 
-        return mapper.toCourseDetail(saved, curricula);
+        University sourceUniv = saved.getSourceUniversityId() != null
+                ? universityRepository.findById(saved.getSourceUniversityId()).orElse(null)
+                : null;
+        return mapper.toCourseDetail(saved, sourceUniv, curricula);
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)

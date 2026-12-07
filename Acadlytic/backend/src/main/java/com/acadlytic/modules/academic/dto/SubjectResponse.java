@@ -11,6 +11,8 @@ public record SubjectResponse(
         String name,
         AcademicUnitType defaultUnitType,
         AcademicRecordStatus status,
+        Long centralSubjectId,
+        String officialSubjectCode,
         Long version,
         Instant createdAt,
         Instant updatedAt

@@ -42,6 +42,15 @@ public class Course {
     @Column(name = "status", nullable = false, length = 20)
     private AcademicRecordStatus status = AcademicRecordStatus.ACTIVE;
 
+    @Column(name = "central_course_id")
+    private Long centralCourseId;
+
+    @Column(name = "source_university_id")
+    private Long sourceUniversityId;
+
+    @Column(name = "adopted_at")
+    private Instant adoptedAt;
+
     @Version
     @Column(name = "version", nullable = false)
     private Long version = 0L;
@@ -145,4 +154,11 @@ public class Course {
     public void setUpdatedAt(Instant updatedAt) {
         this.updatedAt = updatedAt;
     }
+
+    public Long getCentralCourseId() { return centralCourseId; }
+    public void setCentralCourseId(Long centralCourseId) { this.centralCourseId = centralCourseId; }
+    public Long getSourceUniversityId() { return sourceUniversityId; }
+    public void setSourceUniversityId(Long sourceUniversityId) { this.sourceUniversityId = sourceUniversityId; }
+    public Instant getAdoptedAt() { return adoptedAt; }
+    public void setAdoptedAt(Instant adoptedAt) { this.adoptedAt = adoptedAt; }
 }

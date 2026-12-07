@@ -34,10 +34,21 @@ public class AcademicSummaryService {
     public AcademicSummaryResponse getSummary() {
         College college = tenantSupport.requireEligibleCollegeForRead();
         Long collegeId = college.getId();
+        boolean universityReconciled = college.getUniversityId() != null;
+        boolean manualSubjectCreationAllowed =
+                courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(collegeId);
+        String blockedReason = manualSubjectCreationAllowed
+                ? null
+                : (!universityReconciled
+                        ? "COLLEGE_UNIVERSITY_NOT_RECONCILED"
+                        : "COLLEGE_COURSE_ADOPTION_REQUIRED");
         return new AcademicSummaryResponse(
                 courseRepository.countByCollegeIdAndStatus(collegeId, AcademicRecordStatus.ACTIVE),
                 curriculumRepository.countByCollegeIdAndStatus(collegeId, CurriculumStatus.DRAFT),
                 curriculumRepository.countByCollegeIdAndStatus(collegeId, CurriculumStatus.PUBLISHED),
-                subjectRepository.countByCollegeIdAndStatus(collegeId, AcademicRecordStatus.ACTIVE));
+                subjectRepository.countByCollegeIdAndStatus(collegeId, AcademicRecordStatus.ACTIVE),
+                universityReconciled,
+                manualSubjectCreationAllowed,
+                blockedReason);
     }
 }

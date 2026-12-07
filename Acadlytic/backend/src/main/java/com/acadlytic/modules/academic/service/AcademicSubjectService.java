@@ -9,6 +9,7 @@ import com.acadlytic.modules.academic.dto.UpdateSubjectRequest;
 import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
 import com.acadlytic.modules.academic.entity.AcademicUnitType;
 import com.acadlytic.modules.academic.entity.Subject;
+import com.acadlytic.modules.academic.repository.CourseRepository;
 import com.acadlytic.modules.academic.repository.CurriculumSubjectRepository;
 import com.acadlytic.modules.academic.repository.SubjectRepository;
 import com.acadlytic.modules.auth.entity.AuditEventType;
@@ -35,16 +36,19 @@ import java.util.Map;
 public class AcademicSubjectService {
 
     private final AcademicTenantSupport tenantSupport;
+    private final CourseRepository courseRepository;
     private final SubjectRepository subjectRepository;
     private final CurriculumSubjectRepository curriculumSubjectRepository;
     private final AcademicMapper mapper;
 
     public AcademicSubjectService(
             AcademicTenantSupport tenantSupport,
+            CourseRepository courseRepository,
             SubjectRepository subjectRepository,
             CurriculumSubjectRepository curriculumSubjectRepository,
             AcademicMapper mapper) {
         this.tenantSupport = tenantSupport;
+        this.courseRepository = courseRepository;
         this.subjectRepository = subjectRepository;
         this.curriculumSubjectRepository = curriculumSubjectRepository;
         this.mapper = mapper;
@@ -95,6 +99,12 @@ public class AcademicSubjectService {
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public SubjectResponse createSubject(CreateSubjectRequest request, HttpServletRequest httpRequest) {
         College college = tenantSupport.requireLockedEligibleCollege();
+        if (!courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(college.getId())) {
+            throw new AppException(
+                    "COLLEGE_COURSE_ADOPTION_REQUIRED",
+                    "Please adopt at least one course from the central university catalog before creating local subjects or labs.",
+                    HttpStatus.CONFLICT);
+        }
         String code = tenantSupport.normalizeRequiredCode(request.code());
         String name = tenantSupport.normalizeRequiredText(request.name());
 
@@ -142,6 +152,12 @@ public class AcademicSubjectService {
         String newName = tenantSupport.normalizeRequiredText(request.name());
 
         if (!subject.getCode().equals(newCode)) {
+            if (subject.getCentralSubjectId() != null) {
+                throw new AppException(
+                        "CENTRAL_SUBJECT_CODE_LOCKED",
+                        "Code of a centrally adopted subject cannot be modified.",
+                        HttpStatus.CONFLICT);
+            }
             if (curriculumSubjectRepository.existsBySubjectIdAndCollegeId(subject.getId(), college.getId())) {
                 throw new AppException(
                         "SUBJECT_IN_USE",

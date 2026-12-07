@@ -14,6 +14,8 @@ import com.acadlytic.modules.academic.entity.Curriculum;
 import com.acadlytic.modules.academic.entity.CurriculumRequirementType;
 import com.acadlytic.modules.academic.entity.CurriculumStatus;
 import com.acadlytic.modules.academic.entity.CurriculumSubject;
+import com.acadlytic.modules.academic.entity.CustomizationOrigin;
+import com.acadlytic.modules.academic.entity.DeviationTargetField;
 import com.acadlytic.modules.academic.entity.ElectiveGroup;
 import com.acadlytic.modules.academic.entity.Semester;
 import com.acadlytic.modules.academic.entity.Subject;
@@ -44,6 +46,7 @@ public class AcademicCurriculumConfigService {
     private final SubjectRepository subjectRepository;
     private final CurriculumSubjectRepository curriculumSubjectRepository;
     private final AcademicCurriculumService curriculumService;
+    private final AcademicDeviationService deviationService;
     private final AcademicMapper mapper;
 
     public AcademicCurriculumConfigService(
@@ -54,6 +57,7 @@ public class AcademicCurriculumConfigService {
             SubjectRepository subjectRepository,
             CurriculumSubjectRepository curriculumSubjectRepository,
             AcademicCurriculumService curriculumService,
+            AcademicDeviationService deviationService,
             AcademicMapper mapper) {
         this.tenantSupport = tenantSupport;
         this.curriculumRepository = curriculumRepository;
@@ -62,6 +66,7 @@ public class AcademicCurriculumConfigService {
         this.subjectRepository = subjectRepository;
         this.curriculumSubjectRepository = curriculumSubjectRepository;
         this.curriculumService = curriculumService;
+        this.deviationService = deviationService;
         this.mapper = mapper;
     }
 
@@ -335,6 +340,86 @@ public class AcademicCurriculumConfigService {
         Long validatedGroupId = validateAndResolveElectiveGroup(
                 request.requirementType(), request.electiveGroupId(), semester.getId(), college.getId());
 
+        if (cs.getSourceCentralCsId() != null) {
+            boolean deviated = false;
+            if (Boolean.TRUE.equals(cs.getIsMandatoryOfficial())
+                    && request.requirementType() != cs.getRequirementType()) {
+                throw new AppException(
+                        "MANDATORY_OFFICIAL_REQUIREMENT",
+                        "Requirement type of a mandatory official subject cannot be downgraded or changed.",
+                        HttpStatus.CONFLICT);
+            }
+            if (decimalChanged(cs.getOfficialCredits(), request.credits())) {
+                String reqStr = request.credits().setScale(2).toPlainString();
+                if (!decimalChanged(cs.getCredits(), request.credits())) {
+                    deviated = true;
+                } else {
+                    boolean authorized = deviationService.tryConsumeAuthorization(
+                            college.getId(),
+                            curriculum.getId(),
+                            cs.getId(),
+                            DeviationTargetField.CREDITS,
+                            reqStr,
+                            tenantSupport,
+                            httpRequest);
+                    if (!authorized) {
+                        throw new AppException(
+                                "OFFICIAL_VALUE_LOCKED",
+                                "Official credits are locked by the university curriculum. Super-admin deviation authorization is required.",
+                                HttpStatus.CONFLICT);
+                    }
+                    deviated = true;
+                }
+            }
+            if (decimalChanged(cs.getOfficialMaxMarks(), request.maxMarks())) {
+                String reqStr = request.maxMarks() != null ? request.maxMarks().setScale(2).toPlainString() : null;
+                if (!decimalChanged(cs.getMaxMarks(), request.maxMarks())) {
+                    deviated = true;
+                } else {
+                    boolean authorized = reqStr != null && deviationService.tryConsumeAuthorization(
+                            college.getId(),
+                            curriculum.getId(),
+                            cs.getId(),
+                            DeviationTargetField.MAX_MARKS,
+                            reqStr,
+                            tenantSupport,
+                            httpRequest);
+                    if (!authorized) {
+                        throw new AppException(
+                                "OFFICIAL_VALUE_LOCKED",
+                                "Official maximum marks are locked by the university curriculum. Super-admin deviation authorization is required.",
+                                HttpStatus.CONFLICT);
+                    }
+                    deviated = true;
+                }
+            }
+            if (decimalChanged(cs.getOfficialPassingMarks(), request.passingMarks())) {
+                String reqStr = request.passingMarks() != null ? request.passingMarks().setScale(2).toPlainString() : null;
+                if (!decimalChanged(cs.getPassingMarks(), request.passingMarks())) {
+                    deviated = true;
+                } else {
+                    boolean authorized = reqStr != null && deviationService.tryConsumeAuthorization(
+                            college.getId(),
+                            curriculum.getId(),
+                            cs.getId(),
+                            DeviationTargetField.PASSING_MARKS,
+                            reqStr,
+                            tenantSupport,
+                            httpRequest);
+                    if (!authorized) {
+                        throw new AppException(
+                                "OFFICIAL_VALUE_LOCKED",
+                                "Official passing marks are locked by the university curriculum. Super-admin deviation authorization is required.",
+                                HttpStatus.CONFLICT);
+                    }
+                    deviated = true;
+                }
+            }
+            cs.setCustomizationOrigin(deviated
+                    ? CustomizationOrigin.DEVIATION_AUTHORIZED
+                    : CustomizationOrigin.OFFICIAL_ADOPTED);
+        }
+
         cs.setAssignmentCode(assignmentCode);
         cs.setUnitType(request.unitType());
         cs.setRequirementType(request.requirementType());
@@ -387,6 +472,13 @@ public class AcademicCurriculumConfigService {
                 "STALE_ACADEMIC_VERSION",
                 "Subject assignment has been modified. Please refresh and retry.");
 
+        if (Boolean.TRUE.equals(cs.getIsMandatoryOfficial())) {
+            throw new AppException(
+                    "MANDATORY_OFFICIAL_REQUIREMENT",
+                    "Mandatory official subject assignments cannot be removed from an adopted curriculum.",
+                    HttpStatus.CONFLICT);
+        }
+
         curriculumSubjectRepository.delete(cs);
         curriculumSubjectRepository.flush();
         Curriculum updatedCurriculum = tenantSupport.touchAndFlushCurriculum(curriculum);
@@ -400,6 +492,16 @@ public class AcademicCurriculumConfigService {
         tenantSupport.recordAudit(AuditEventType.ACADEMIC_CURRICULUM_STRUCTURE_UPDATED, college.getId(), httpRequest, meta);
 
         return new CurriculumMutationResponse<>(updatedCurriculum.getId(), updatedCurriculum.getVersion(), null, summary);
+    }
+
+    private static boolean decimalChanged(BigDecimal a, BigDecimal b) {
+        if (a == null && b == null) {
+            return false;
+        }
+        if (a == null || b == null) {
+            return true;
+        }
+        return a.compareTo(b) != 0;
     }
 
     private Curriculum lockEditableDraftCurriculum(Long curriculumId, Long collegeId, Long expectedVersion) {

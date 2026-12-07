@@ -16,6 +16,8 @@ public record CurriculumSummaryResponse(
         Integer durationSemesters,
         CurriculumStatus status,
         Long clonedFromCurriculumId,
+        Long sourceCentralCurriculumId,
+        String sourceSchemeLabel,
         Instant publishedAt,
         Instant archivedAt,
         Long version,

@@ -17,9 +17,12 @@ import com.acadlytic.modules.academic.entity.Curriculum;
 import com.acadlytic.modules.academic.entity.CurriculumRequirementType;
 import com.acadlytic.modules.academic.entity.CurriculumStatus;
 import com.acadlytic.modules.academic.entity.CurriculumSubject;
+import com.acadlytic.modules.academic.entity.CustomizationOrigin;
+import com.acadlytic.modules.academic.entity.DeviationAuthorizationStatus;
 import com.acadlytic.modules.academic.entity.ElectiveGroup;
 import com.acadlytic.modules.academic.entity.Semester;
 import com.acadlytic.modules.academic.entity.Subject;
+import com.acadlytic.modules.academic.repository.AcademicDeviationAuthorizationRepository;
 import com.acadlytic.modules.academic.repository.CourseRepository;
 import com.acadlytic.modules.academic.repository.CurriculumRepository;
 import com.acadlytic.modules.academic.repository.CurriculumSubjectRepository;
@@ -56,6 +59,7 @@ public class AcademicCurriculumService {
     private final ElectiveGroupRepository electiveGroupRepository;
     private final SubjectRepository subjectRepository;
     private final CurriculumSubjectRepository curriculumSubjectRepository;
+    private final AcademicDeviationAuthorizationRepository deviationAuthorizationRepository;
     private final ElectiveFeasibilityValidator feasibilityValidator;
     private final AcademicCreditCalculator creditCalculator;
     private final AcademicMapper mapper;
@@ -68,6 +72,7 @@ public class AcademicCurriculumService {
             ElectiveGroupRepository electiveGroupRepository,
             SubjectRepository subjectRepository,
             CurriculumSubjectRepository curriculumSubjectRepository,
+            AcademicDeviationAuthorizationRepository deviationAuthorizationRepository,
             ElectiveFeasibilityValidator feasibilityValidator,
             AcademicCreditCalculator creditCalculator,
             AcademicMapper mapper) {
@@ -78,6 +83,7 @@ public class AcademicCurriculumService {
         this.electiveGroupRepository = electiveGroupRepository;
         this.subjectRepository = subjectRepository;
         this.curriculumSubjectRepository = curriculumSubjectRepository;
+        this.deviationAuthorizationRepository = deviationAuthorizationRepository;
         this.feasibilityValidator = feasibilityValidator;
         this.creditCalculator = creditCalculator;
         this.mapper = mapper;
@@ -104,6 +110,12 @@ public class AcademicCurriculumService {
             throw new AppException(
                     "COURSE_INACTIVE",
                     "Cannot create a curriculum for an inactive course.",
+                    HttpStatus.CONFLICT);
+        }
+        if (course.getCentralCourseId() != null) {
+            throw new AppException(
+                    "CENTRAL_TEMPLATE_ADOPTION_REQUIRED",
+                    "Blank curriculum creation is not permitted for centrally adopted courses. Adopt an official university template or clone an existing curriculum version.",
                     HttpStatus.CONFLICT);
         }
 
@@ -153,6 +165,14 @@ public class AcademicCurriculumService {
                 request.expectedCurriculumVersion(),
                 "STALE_CURRICULUM_VERSION",
                 "Curriculum has been modified by another administrator. Please refresh and retry.");
+
+        if (curriculum.getSourceCentralCurriculumId() != null
+                && !curriculum.getDurationSemesters().equals(request.durationSemesters())) {
+            throw new AppException(
+                    "OFFICIAL_CURRICULUM_DURATION_LOCKED",
+                    "Duration semesters of an adopted central curriculum cannot be modified.",
+                    HttpStatus.CONFLICT);
+        }
 
         List<Semester> semesters = semesterRepository.findByCurriculumIdAndCollegeIdOrderBySemesterNumberAsc(
                 curriculum.getId(), college.getId());
@@ -232,6 +252,8 @@ public class AcademicCurriculumService {
         target.setDurationSemesters(source.getDurationSemesters());
         target.setStatus(CurriculumStatus.DRAFT);
         target.setClonedFromCurriculumId(source.getId());
+        target.setSourceCentralCurriculumId(source.getSourceCentralCurriculumId());
+        target.setSourceSchemeLabel(source.getSourceSchemeLabel());
         target = curriculumRepository.saveAndFlush(target);
 
         List<Semester> sourceSemesters = semesterRepository.findByCurriculumIdAndCollegeIdOrderBySemesterNumberAsc(
@@ -279,10 +301,29 @@ public class AcademicCurriculumService {
             clonedCs.setSnapshotSubjectName(srcCs.getSnapshotSubjectName());
             clonedCs.setUnitType(srcCs.getUnitType());
             clonedCs.setRequirementType(srcCs.getRequirementType());
-            clonedCs.setCredits(srcCs.getCredits());
-            clonedCs.setMaxMarks(srcCs.getMaxMarks());
-            clonedCs.setPassingMarks(srcCs.getPassingMarks());
+            if (srcCs.getSourceCentralCsId() != null
+                    && (srcCs.getCustomizationOrigin() == CustomizationOrigin.DEVIATION_AUTHORIZED
+                    || decimalChanged(srcCs.getOfficialCredits(), srcCs.getCredits())
+                    || decimalChanged(srcCs.getOfficialMaxMarks(), srcCs.getMaxMarks())
+                    || decimalChanged(srcCs.getOfficialPassingMarks(), srcCs.getPassingMarks()))) {
+                clonedCs.setCredits(srcCs.getOfficialCredits());
+                clonedCs.setMaxMarks(srcCs.getOfficialMaxMarks());
+                clonedCs.setPassingMarks(srcCs.getOfficialPassingMarks());
+                clonedCs.setCustomizationOrigin(CustomizationOrigin.OFFICIAL_ADOPTED);
+            } else {
+                clonedCs.setCredits(srcCs.getCredits());
+                clonedCs.setMaxMarks(srcCs.getMaxMarks());
+                clonedCs.setPassingMarks(srcCs.getPassingMarks());
+                clonedCs.setCustomizationOrigin(srcCs.getCustomizationOrigin());
+            }
             clonedCs.setDisplayOrder(srcCs.getDisplayOrder());
+            clonedCs.setSourceCentralCsId(srcCs.getSourceCentralCsId());
+            clonedCs.setOfficialSubjectCode(srcCs.getOfficialSubjectCode());
+            clonedCs.setOfficialSubjectName(srcCs.getOfficialSubjectName());
+            clonedCs.setOfficialCredits(srcCs.getOfficialCredits());
+            clonedCs.setOfficialMaxMarks(srcCs.getOfficialMaxMarks());
+            clonedCs.setOfficialPassingMarks(srcCs.getOfficialPassingMarks());
+            clonedCs.setIsMandatoryOfficial(srcCs.getIsMandatoryOfficial());
             curriculumSubjectRepository.saveAndFlush(clonedCs);
         }
 
@@ -558,6 +599,20 @@ public class AcademicCurriculumService {
         List<CurriculumSubject> subjects = curriculumSubjectRepository
                 .findByCurriculumIdAndCollegeIdOrderBySemesterIdAscDisplayOrderAscIdAsc(curriculum.getId(), collegeId);
 
+        List<Long> subjectIds = subjects.stream()
+                .map(CurriculumSubject::getSubjectId)
+                .filter(Objects::nonNull)
+                .distinct()
+                .toList();
+        Map<Long, Long> centralSubjectIdMap = new HashMap<>();
+        if (!subjectIds.isEmpty()) {
+            for (Subject s : subjectRepository.findAllById(subjectIds)) {
+                if (s.getCentralSubjectId() != null) {
+                    centralSubjectIdMap.put(s.getId(), s.getCentralSubjectId());
+                }
+            }
+        }
+
         Map<Long, List<ElectiveGroup>> groupsBySem = groups.stream()
                 .collect(Collectors.groupingBy(ElectiveGroup::getSemesterId));
         Map<Long, List<CurriculumSubject>> subjectsBySem = subjects.stream()
@@ -572,7 +627,9 @@ public class AcademicCurriculumService {
             semesterSummaries.add(semCredits);
 
             List<ElectiveGroupResponse> groupDtos = semGroups.stream().map(mapper::toElectiveGroupResponse).toList();
-            List<CurriculumSubjectResponse> subjectDtos = semSubjects.stream().map(mapper::toCurriculumSubjectResponse).toList();
+            List<CurriculumSubjectResponse> subjectDtos = semSubjects.stream()
+                    .map(cs -> mapper.toCurriculumSubjectResponse(cs, centralSubjectIdMap.get(cs.getSubjectId())))
+                    .toList();
             semesterDetails.add(new SemesterDetailResponse(
                     sem.getId(),
                     sem.getCurriculumId(),
@@ -658,6 +715,20 @@ public class AcademicCurriculumService {
                             "Semester " + sem.getSemesterNumber() + " non-elective subject " + eff + " cannot reference an elective group.",
                             HttpStatus.BAD_REQUEST);
                 }
+                if (cs.getSourceCentralCsId() != null
+                        && (decimalChanged(cs.getOfficialCredits(), cs.getCredits())
+                        || decimalChanged(cs.getOfficialMaxMarks(), cs.getMaxMarks())
+                        || decimalChanged(cs.getOfficialPassingMarks(), cs.getPassingMarks()))) {
+                    boolean hasProvenance = cs.getCustomizationOrigin() == CustomizationOrigin.DEVIATION_AUTHORIZED
+                            && deviationAuthorizationRepository.existsByCollegeIdAndCurriculumIdAndCurriculumSubjectIdAndStatus(
+                                    collegeId, curriculum.getId(), cs.getId(), DeviationAuthorizationStatus.CONSUMED);
+                    if (!hasProvenance) {
+                        throw new AppException(
+                                "UNSUPPORTED_OFFICIAL_DEVIATION",
+                                "Semester " + sem.getSemesterNumber() + " subject " + eff + " has official value deviations without valid authorization provenance.",
+                                HttpStatus.CONFLICT);
+                    }
+                }
             }
         }
 
@@ -678,5 +749,15 @@ public class AcademicCurriculumService {
                     optionCredits));
         }
         feasibilityValidator.validatePublicationGroups(checkInputs);
+    }
+
+    private static boolean decimalChanged(BigDecimal a, BigDecimal b) {
+        if (a == null && b == null) {
+            return false;
+        }
+        if (a == null || b == null) {
+            return true;
+        }
+        return a.compareTo(b) != 0;
     }
 }

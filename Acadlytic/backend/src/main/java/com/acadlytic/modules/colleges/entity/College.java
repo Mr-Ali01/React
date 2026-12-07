@@ -88,6 +88,18 @@ public class College {
     @Column(name = "affiliated_university_name", length = 255)
     private String affiliatedUniversityName;
 
+    @Column(name = "university_id")
+    private Long universityId;
+
+    @Column(name = "affiliation_reconciled_at")
+    private Instant affiliationReconciledAt;
+
+    @Column(name = "affiliation_reconciled_by")
+    private Long affiliationReconciledBy;
+
+    @Column(name = "affiliation_request_note", length = 255)
+    private String affiliationRequestNote;
+
     @Column(name = "established_year")
     private Integer establishedYear;
 
@@ -346,4 +358,13 @@ public class College {
     public void setPendingAdminUserId(Long pendingAdminUserId) {
         this.pendingAdminUserId = pendingAdminUserId;
     }
+
+    public Long getUniversityId() { return universityId; }
+    public void setUniversityId(Long universityId) { this.universityId = universityId; }
+    public Instant getAffiliationReconciledAt() { return affiliationReconciledAt; }
+    public void setAffiliationReconciledAt(Instant affiliationReconciledAt) { this.affiliationReconciledAt = affiliationReconciledAt; }
+    public Long getAffiliationReconciledBy() { return affiliationReconciledBy; }
+    public void setAffiliationReconciledBy(Long affiliationReconciledBy) { this.affiliationReconciledBy = affiliationReconciledBy; }
+    public String getAffiliationRequestNote() { return affiliationRequestNote; }
+    public void setAffiliationRequestNote(String affiliationRequestNote) { this.affiliationRequestNote = affiliationRequestNote; }
 }

@@ -41,4 +41,8 @@ public interface CurriculumSubjectRepository extends JpaRepository<CurriculumSub
     @Modifying(clearAutomatically = true, flushAutomatically = true)
     @Query("DELETE FROM CurriculumSubject cs WHERE cs.curriculumId = :curriculumId AND cs.collegeId = :collegeId")
     void deleteAllByCurriculumIdAndCollegeId(@Param("curriculumId") Long curriculumId, @Param("collegeId") Long collegeId);
+
+    boolean existsBySemesterIdAndCollegeIdAndIsMandatoryOfficialTrue(Long semesterId, Long collegeId);
+
+    List<CurriculumSubject> findByCurriculumIdAndCollegeIdAndIsMandatoryOfficialTrue(Long curriculumId, Long collegeId);
 }

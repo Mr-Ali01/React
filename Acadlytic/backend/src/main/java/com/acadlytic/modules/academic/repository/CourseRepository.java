@@ -29,4 +29,14 @@ public interface CourseRepository extends JpaRepository<Course, Long>, JpaSpecif
     long countByCollegeIdAndStatus(Long collegeId, AcademicRecordStatus status);
 
     long countByCollegeId(Long collegeId);
+
+    boolean existsByCollegeIdAndCentralCourseId(Long collegeId, Long centralCourseId);
+
+    boolean existsByCollegeIdAndCentralCourseIdIsNotNull(Long collegeId);
+
+    boolean existsByCentralCourseId(Long centralCourseId);
+
+    java.util.List<Course> findAllByCollegeIdAndCentralCourseIdIsNotNull(Long collegeId);
+
+    java.util.Optional<Course> findByCollegeIdAndCentralCourseId(Long collegeId, Long centralCourseId);
 }

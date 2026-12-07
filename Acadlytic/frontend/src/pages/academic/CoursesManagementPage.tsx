@@ -4,11 +4,10 @@ import { CheckCircle2, Clock, Eye, FileText, GraduationCap, Plus, RotateCcw, Sea
 import { PageContainer } from '@/components/layout/PageContainer';
 import { EmptyState, KpiCard, StatusBadge } from '@/components/dashboard';
 import { Alert, Button, Card, ErrorState, Input, LoadingSpinner, Select } from '@/components/ui';
-import { CourseFormModal } from '@/components/academic/CourseFormModal';
+import { AdoptCourseModal } from '@/components/academic/AdoptCourseModal';
 import {
   getAcademicErrorMessage,
   useAcademicSummary,
-  useCourseMutations,
   useCourses,
 } from '@/hooks/useAcademic';
 import type { AcademicRecordStatus, CourseDegreeType } from '@/types/academic';
@@ -59,8 +58,7 @@ export const CoursesManagementPage: React.FC = () => {
     refetch,
   } = useCourses({ search, degreeType, status, page, size: pageSize });
 
-  const { createCourse } = useCourseMutations();
-  const [createOpen, setCreateOpen] = useState(false);
+  const [adoptOpen, setAdoptOpen] = useState(false);
   const [bannerMsg, setBannerMsg] = useState<string | null>(null);
 
   const handleResetFilters = () => {
@@ -82,7 +80,7 @@ export const CoursesManagementPage: React.FC = () => {
         { label: 'Courses' },
       ]}
       actions={
-        <Button type="button" onClick={() => setCreateOpen(true)}>
+        <Button type="button" onClick={() => setAdoptOpen(true)}>
           <Plus className="h-4 w-4 mr-1.5" />
           Add Course
         </Button>
@@ -186,7 +184,7 @@ export const CoursesManagementPage: React.FC = () => {
               title="No courses found"
               description="Add a degree course to start configuring curriculum versions, semesters, and subjects."
               action={
-                <Button type="button" onClick={() => setCreateOpen(true)}>
+                <Button type="button" onClick={() => setAdoptOpen(true)}>
                   Add Course
                 </Button>
               }
@@ -273,16 +271,15 @@ export const CoursesManagementPage: React.FC = () => {
         </Card>
       </div>
 
-      <CourseFormModal
-        isOpen={createOpen}
-        onClose={() => setCreateOpen(false)}
-        course={null}
-        onSubmitCreate={async (values) => {
-          const created = await createCourse.mutateAsync(values);
-          setBannerMsg(`Course ${created.code} created.`);
+      <AdoptCourseModal
+        isOpen={adoptOpen}
+        onClose={() => setAdoptOpen(false)}
+        existingCourses={courses}
+        onAdopted={(adopted) => {
+          setBannerMsg(`Adopted ${adopted.code} — ${adopted.name} with an initial DRAFT curriculum.`);
+          navigate(`/college/academic/courses/${adopted.id}`);
         }}
-        onSubmitUpdate={async () => {}}
-        isPending={createCourse.isPending}
+        onManageExisting={(courseId) => navigate(`/college/academic/courses/${courseId}`)}
       />
     </PageContainer>
   );

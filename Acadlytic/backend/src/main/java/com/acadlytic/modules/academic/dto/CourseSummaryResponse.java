@@ -12,6 +12,11 @@ public record CourseSummaryResponse(
         CourseDegreeType degreeType,
         Integer durationSemesters,
         AcademicRecordStatus status,
+        Long centralCourseId,
+        Long sourceUniversityId,
+        String sourceUniversityCode,
+        String sourceUniversityName,
+        Instant adoptedAt,
         Long version,
         Instant createdAt,
         Instant updatedAt

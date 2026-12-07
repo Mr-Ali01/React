@@ -1,6 +1,9 @@
 package com.acadlytic.modules.colleges.service;
 
 import com.acadlytic.common.exception.AppException;
+import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
+import com.acadlytic.modules.academic.entity.University;
+import com.acadlytic.modules.academic.repository.UniversityRepository;
 import com.acadlytic.modules.auth.entity.AuditEventType;
 import com.acadlytic.modules.auth.entity.AuditOutcome;
 import com.acadlytic.modules.auth.entity.AuthTokenType;
@@ -60,6 +63,7 @@ public class CollegeRegistrationService {
     private final OutboxEmailService outboxEmailService;
     private final AuditEventService auditEventService;
     private final IpRateLimiter ipRateLimiter;
+    private final UniversityRepository universityRepository;
 
     public CollegeRegistrationService(
             CollegeRepository collegeRepository,
@@ -71,7 +75,8 @@ public class CollegeRegistrationService {
             AuthTokenService authTokenService,
             OutboxEmailService outboxEmailService,
             AuditEventService auditEventService,
-            IpRateLimiter ipRateLimiter) {
+            IpRateLimiter ipRateLimiter,
+            UniversityRepository universityRepository) {
         this.collegeRepository = collegeRepository;
         this.registrationRepository = registrationRepository;
         this.userRepository = userRepository;
@@ -82,6 +87,7 @@ public class CollegeRegistrationService {
         this.outboxEmailService = outboxEmailService;
         this.auditEventService = auditEventService;
         this.ipRateLimiter = ipRateLimiter;
+        this.universityRepository = universityRepository;
     }
 
     /**
@@ -136,6 +142,23 @@ public class CollegeRegistrationService {
         college.setPermanentlyRejected(false);
         college.setResubmissionCount(0);
         college.setActionRequiredCount(0);
+        if (request.universityId() != null) {
+            University university = universityRepository.findById(request.universityId())
+                    .orElseThrow(() -> new AppException(
+                            "VALIDATION_ERROR",
+                            "Selected university does not exist.",
+                            HttpStatus.BAD_REQUEST));
+            if (university.getStatus() != AcademicRecordStatus.ACTIVE) {
+                throw new AppException(
+                        "VALIDATION_ERROR",
+                        "Selected university is not active.",
+                        HttpStatus.BAD_REQUEST);
+            }
+            college.setUniversityId(university.getId());
+        }
+        if (request.affiliationRequestNote() != null && !request.affiliationRequestNote().isBlank()) {
+            college.setAffiliationRequestNote(request.affiliationRequestNote().trim());
+        }
         college = collegeRepository.save(college);
 
         // 4. Create Revision 1 CollegeRegistration record (submittedForReviewAt remains NULL)

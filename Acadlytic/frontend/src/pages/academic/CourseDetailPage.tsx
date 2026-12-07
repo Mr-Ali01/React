@@ -5,11 +5,13 @@ import { PageContainer } from '@/components/layout/PageContainer';
 import { EmptyState, StatusBadge } from '@/components/dashboard';
 import { Alert, Button, Card, ErrorState, LoadingSpinner } from '@/components/ui';
 import { AcademicConfirmModal } from '@/components/academic/AcademicConfirmModal';
+import { AdoptTemplateModal } from '@/components/academic/AdoptTemplateModal';
 import { CloneCurriculumModal } from '@/components/academic/CloneCurriculumModal';
 import { CourseFormModal } from '@/components/academic/CourseFormModal';
 import { CurriculumFormModal } from '@/components/academic/CurriculumFormModal';
 import {
   getAcademicErrorMessage,
+  useCentralCatalogCourses,
   useCourseDetail,
   useCourseMutations,
   useCurriculumCoordinator,
@@ -33,11 +35,13 @@ export const CourseDetailPage: React.FC = () => {
 
   const { updateCourse, updateCourseStatus, deleteCourse } = useCourseMutations();
   const curriculumOps = useCurriculumCoordinator(null);
+  const { data: centralCatalog } = useCentralCatalogCourses({}, Boolean(course));
 
   const [editCourseOpen, setEditCourseOpen] = useState(false);
   const [statusModalOpen, setStatusModalOpen] = useState(false);
   const [deleteCourseOpen, setDeleteCourseOpen] = useState(false);
   const [createCurrOpen, setCreateCurrOpen] = useState(false);
+  const [adoptTemplateOpen, setAdoptTemplateOpen] = useState(false);
   const [editingCurr, setEditingCurr] = useState<CurriculumSummaryResponse | null>(null);
   const [cloningCurr, setCloningCurr] = useState<CurriculumSummaryResponse | null>(null);
   const [archivingCurr, setArchivingCurr] = useState<CurriculumSummaryResponse | null>(null);
@@ -64,6 +68,17 @@ export const CourseDetailPage: React.FC = () => {
       </PageContainer>
     );
   }
+
+  const matchedCentralCourse = course
+    ? (centralCatalog ?? []).find(
+        (entry) =>
+          entry.course.adopted &&
+          entry.course.code.toUpperCase() === course.code.toUpperCase()
+      ) ?? null
+    : null;
+  const hasEligibleCentralTemplates = Boolean(
+    matchedCentralCourse && matchedCentralCourse.publishedTemplates.length > 0
+  );
 
   const isCourseActive = course.status === 'ACTIVE';
   const currentEditingCurr = editingCurr
@@ -131,6 +146,9 @@ export const CourseDetailPage: React.FC = () => {
                   label={course.status}
                   variant={isCourseActive ? 'success' : 'neutral'}
                 />
+                {matchedCentralCourse && (
+                  <StatusBadge label="Adopted from Central Catalog" variant="info" />
+                )}
               </div>
               <div className="flex flex-wrap items-center gap-4 text-xs text-content-secondary">
                 <span className="inline-flex items-center gap-1.5">
@@ -160,14 +178,27 @@ export const CourseDetailPage: React.FC = () => {
                   Delete Course
                 </Button>
               )}
-              <Button
-                type="button"
-                disabled={!isCourseActive}
-                onClick={() => setCreateCurrOpen(true)}
-              >
-                <Plus className="h-4 w-4 mr-1.5" />
-                Create Curriculum Version
-              </Button>
+              {hasEligibleCentralTemplates && (
+                <Button
+                  type="button"
+                  variant="secondary"
+                  disabled={!isCourseActive}
+                  onClick={() => setAdoptTemplateOpen(true)}
+                >
+                  <Plus className="h-4 w-4 mr-1.5" />
+                  Adopt New Template
+                </Button>
+              )}
+              {!matchedCentralCourse && (
+                <Button
+                  type="button"
+                  disabled={!isCourseActive}
+                  onClick={() => setCreateCurrOpen(true)}
+                >
+                  <Plus className="h-4 w-4 mr-1.5" />
+                  Create Curriculum Version
+                </Button>
+              )}
             </div>
           </div>
         </Card>
@@ -181,15 +212,31 @@ export const CourseDetailPage: React.FC = () => {
               {course.curricula.length === 0 ? (
                 <EmptyState
                   title="No curriculum versions yet"
-                  description="Create your first draft curriculum version to configure semesters, subjects, and credits."
+                  description={
+                    matchedCentralCourse
+                      ? 'Adopt an eligible verified central curriculum template to start configuring semesters and subjects.'
+                      : 'Create your first draft curriculum version to configure semesters, subjects, and credits.'
+                  }
                   action={
-                    <Button
-                      type="button"
-                      disabled={!isCourseActive}
-                      onClick={() => setCreateCurrOpen(true)}
-                    >
-                      Create Curriculum Version
-                    </Button>
+                    matchedCentralCourse ? (
+                      hasEligibleCentralTemplates ? (
+                        <Button
+                          type="button"
+                          disabled={!isCourseActive}
+                          onClick={() => setAdoptTemplateOpen(true)}
+                        >
+                          Adopt New Template
+                        </Button>
+                      ) : undefined
+                    ) : (
+                      <Button
+                        type="button"
+                        disabled={!isCourseActive}
+                        onClick={() => setCreateCurrOpen(true)}
+                      >
+                        Create Curriculum Version
+                      </Button>
+                    )
                   }
                 />
               ) : (
@@ -494,6 +541,18 @@ export const CourseDetailPage: React.FC = () => {
           isPending={curriculumOps.deleteDraftCurriculum.isPending}
         />
       )}
+
+      <AdoptTemplateModal
+        isOpen={adoptTemplateOpen}
+        onClose={() => setAdoptTemplateOpen(false)}
+        course={course}
+        onAdopted={(created) => {
+          setBannerMsg(
+            `Adopted template "${created.versionLabel}" as an independent DRAFT curriculum.`
+          );
+          navigate(`/college/academic/courses/${course.id}/curricula/${created.id}`);
+        }}
+      />
     </PageContainer>
   );
 };

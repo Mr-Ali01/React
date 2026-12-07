@@ -5,6 +5,8 @@ import axios from 'axios';
 import { router } from './routes';
 import { registerSessionPurgeHandler, isApiError } from '@/services/api';
 import { useThemeStore } from '@/stores/themeStore';
+import { useCentralCurriculumLockStore } from '@/hooks/useCentralAcademic';
+import { useAcademicMutationLockStore } from '@/hooks/useAcademic';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -28,9 +30,11 @@ const queryClient = new QueryClient({
   },
 });
 
-// Purge query cache when an authenticated session expires
+// Purge query cache and mutation locks when an authenticated session expires
 registerSessionPurgeHandler(() => {
   queryClient.clear();
+  useCentralCurriculumLockStore.getState().resetAll();
+  useAcademicMutationLockStore.getState().resetAll();
 });
 
 export const App: React.FC = () => {

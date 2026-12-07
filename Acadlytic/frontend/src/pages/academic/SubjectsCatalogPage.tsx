@@ -1,13 +1,16 @@
 import React, { useState } from 'react';
-import { BookOpen, FlaskConical, Plus, RotateCcw, Search } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { ArrowRight, BookOpen, FlaskConical, GraduationCap, Plus, RotateCcw, Search } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { EmptyState, KpiCard, StatusBadge } from '@/components/dashboard';
 import { Alert, Button, Card, ErrorState, Input, LoadingSpinner, Select } from '@/components/ui';
 import { AcademicConfirmModal } from '@/components/academic/AcademicConfirmModal';
 import { SubjectCatalogFormModal } from '@/components/academic/SubjectCatalogFormModal';
+import { isApiError } from '@/services/api';
 import {
   getAcademicErrorMessage,
   useAcademicSummary,
+  useCentralCatalogCourses,
   useSubjectCatalogMutations,
   useSubjectsCatalog,
 } from '@/hooks/useAcademic';
@@ -33,6 +36,7 @@ const STATUS_FILTER_OPTIONS = [
 ];
 
 export const SubjectsCatalogPage: React.FC = () => {
+  const navigate = useNavigate();
   const [search, setSearch] = useState('');
   const [unitType, setUnitType] = useState<AcademicUnitType | ''>('');
   const [status, setStatus] = useState<AcademicRecordStatus | ''>('');
@@ -41,12 +45,28 @@ export const SubjectsCatalogPage: React.FC = () => {
 
   const { data: summary } = useAcademicSummary();
   const {
+    data: centralCatalog,
+    isError: isCatalogError,
+    error: catalogError,
+  } = useCentralCatalogCourses({});
+  const {
     data: subjectsPage,
     isLoading,
     isError,
     error,
     refetch,
   } = useSubjectsCatalog({ search, unitType, status, page, size: pageSize });
+
+  const isUnreconciled =
+    isCatalogError &&
+    isApiError(catalogError) &&
+    (catalogError.errorCode === 'COLLEGE_UNIVERSITY_NOT_RECONCILED' ||
+      catalogError.errorCode === 'AFFILIATION_RECONCILIATION_REQUIRED');
+  const hasAdoptedCentralCourse = (centralCatalog ?? []).some((entry) =>
+    Boolean(entry.course.adopted)
+  );
+  const courseFirstBlocked =
+    isUnreconciled || (centralCatalog !== undefined && !hasAdoptedCentralCourse);
 
   const { createSubject, updateSubject, updateSubjectStatus, deleteSubject } =
     useSubjectCatalogMutations();
@@ -90,11 +110,20 @@ export const SubjectsCatalogPage: React.FC = () => {
       ]}
       actions={
         <div className="flex flex-wrap items-center gap-2">
-          <Button type="button" onClick={() => openCreate('THEORY')}>
+          <Button
+            type="button"
+            disabled={courseFirstBlocked}
+            onClick={() => openCreate('THEORY')}
+          >
             <Plus className="h-4 w-4 mr-1.5" />
             Add Subject
           </Button>
-          <Button type="button" variant="secondary" onClick={() => openCreate('LAB')}>
+          <Button
+            type="button"
+            variant="secondary"
+            disabled={courseFirstBlocked}
+            onClick={() => openCreate('LAB')}
+          >
             <FlaskConical className="h-4 w-4 mr-1.5" />
             Add Lab
           </Button>
@@ -102,6 +131,46 @@ export const SubjectsCatalogPage: React.FC = () => {
       }
     >
       <div className="space-y-6">
+        {courseFirstBlocked && (
+          <Card>
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="flex items-start gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary shrink-0">
+                  <GraduationCap className="h-5 w-5" />
+                </div>
+                <div className="space-y-1">
+                  <h2 className="text-sm font-semibold text-content-primary">
+                    {isUnreconciled
+                      ? 'University affiliation reconciliation required before adopting courses'
+                      : 'Adopt a course first to build your subject catalog'}
+                  </h2>
+                  <p className="text-xs text-content-secondary">
+                    {isUnreconciled
+                      ? 'Standalone subject and lab creation requires an adopted central course. Once your college affiliation is reconciled and you adopt a course, you can add local subjects and labs here. Existing historical subjects remain visible below.'
+                      : 'There are no adopted central courses yet. Adopt a course from the central university catalog first; then you can create and manage additional subjects and labs here. Existing historical subjects remain visible below.'}
+                  </p>
+                </div>
+              </div>
+              <Button
+                type="button"
+                size="sm"
+                className="shrink-0"
+                onClick={() => navigate('/college/academic/courses')}
+              >
+                Go to Courses
+                <ArrowRight className="h-3.5 w-3.5 ml-1.5" />
+              </Button>
+            </div>
+          </Card>
+        )}
+
+        <Alert variant="info">
+          <span className="text-xs">
+            Official subject identity is preserved even if your college uses a local assignment alias
+            in a curriculum. Credits and marks are configured per curriculum assignment rather than
+            at the catalog level.
+          </span>
+        </Alert>
         {bannerMsg && (
           <Alert variant="success">
             <div className="flex items-center justify-between gap-2">

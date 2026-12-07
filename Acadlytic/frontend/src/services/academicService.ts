@@ -2,6 +2,10 @@ import { apiClient } from './api';
 import type { ApiResponse, PageResponse } from '@/types';
 import type {
   AcademicSummaryResponse,
+  AdoptCourseRequest,
+  AdoptTemplateRequest,
+  CentralCatalogDiscoveryResponse,
+  CentralCatalogListParams,
   CloneCurriculumRequest,
   CourseDetailResponse,
   CourseListParams,
@@ -15,6 +19,7 @@ import type {
   CurriculumDetailResponse,
   CurriculumMutationResponse,
   CurriculumSubjectResponse,
+  CurriculumSummaryResponse,
   CurriculumVersionRequest,
   ElectiveGroupResponse,
   SemesterDetailResponse,
@@ -28,6 +33,10 @@ import type {
   UpdateSemesterRequest,
   UpdateSubjectRequest,
 } from '@/types/academic';
+import type {
+  CentralCurriculumDetailResponse,
+  DeviationAuthorizationResponse,
+} from '@/types/centralAcademic';
 
 export const academicService = {
   getSummary: async (): Promise<AcademicSummaryResponse> => {
@@ -326,5 +335,56 @@ export const academicService = {
     await apiClient.delete<ApiResponse<void>>(`/academic/subjects/${subjectId}`, {
       params: { expectedVersion },
     });
+  },
+
+  listCentralCatalogCourses: async (
+    params?: CentralCatalogListParams
+  ): Promise<CentralCatalogDiscoveryResponse[]> => {
+    const cleanParams: Record<string, unknown> = {};
+    if (params?.search?.trim()) cleanParams.search = params.search.trim();
+    if (params?.degreeType) cleanParams.degreeType = params.degreeType;
+    if (params?.courseFamily?.trim()) cleanParams.courseFamily = params.courseFamily.trim();
+    const response = await apiClient.get<ApiResponse<CentralCatalogDiscoveryResponse[]>>(
+      '/academic/central-catalog/courses',
+      { params: cleanParams }
+    );
+    return response.data.data ?? [];
+  },
+
+  adoptCourse: async (payload: AdoptCourseRequest): Promise<CourseDetailResponse> => {
+    const response = await apiClient.post<ApiResponse<CourseDetailResponse>>(
+      '/academic/courses/adopt',
+      payload
+    );
+    return response.data.data;
+  },
+
+  adoptTemplate: async (
+    courseId: number,
+    payload: AdoptTemplateRequest
+  ): Promise<CurriculumSummaryResponse> => {
+    const response = await apiClient.post<ApiResponse<CurriculumSummaryResponse>>(
+      `/academic/courses/${courseId}/adopt-template`,
+      payload
+    );
+    return response.data.data;
+  },
+
+  previewCentralCurriculum: async (
+    curriculumId: number
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.get<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/academic/central-catalog/curricula/${curriculumId}`
+    );
+    return response.data.data;
+  },
+
+  listActiveCurriculumDeviations: async (
+    curriculumId: number
+  ): Promise<DeviationAuthorizationResponse[]> => {
+    const response = await apiClient.get<ApiResponse<DeviationAuthorizationResponse[]>>(
+      `/academic/curricula/${curriculumId}/deviations`
+    );
+    return response.data.data ?? [];
   },
 };

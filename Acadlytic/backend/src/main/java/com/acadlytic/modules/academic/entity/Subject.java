@@ -39,6 +39,12 @@ public class Subject {
     @Column(name = "status", nullable = false, length = 20)
     private AcademicRecordStatus status = AcademicRecordStatus.ACTIVE;
 
+    @Column(name = "central_subject_id")
+    private Long centralSubjectId;
+
+    @Column(name = "official_subject_code", length = 32)
+    private String officialSubjectCode;
+
     @Version
     @Column(name = "version", nullable = false)
     private Long version = 0L;
@@ -134,4 +140,9 @@ public class Subject {
     public void setUpdatedAt(Instant updatedAt) {
         this.updatedAt = updatedAt;
     }
+
+    public Long getCentralSubjectId() { return centralSubjectId; }
+    public void setCentralSubjectId(Long centralSubjectId) { this.centralSubjectId = centralSubjectId; }
+    public String getOfficialSubjectCode() { return officialSubjectCode; }
+    public void setOfficialSubjectCode(String officialSubjectCode) { this.officialSubjectCode = officialSubjectCode; }
 }

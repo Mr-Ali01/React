@@ -2,6 +2,7 @@ package com.acadlytic.modules.colleges.service;
 
 import com.acadlytic.common.exception.AppException;
 import com.acadlytic.common.exception.RateLimitExceededException;
+import com.acadlytic.modules.academic.repository.UniversityRepository;
 import com.acadlytic.modules.auth.entity.AuditEventType;
 import com.acadlytic.modules.auth.entity.AuditOutcome;
 import com.acadlytic.modules.auth.entity.AuthTokenType;
@@ -69,6 +70,8 @@ class CollegeRegistrationServiceUnitTest {
     private AuditEventService auditEventService;
     @Mock
     private IpRateLimiter ipRateLimiter;
+    @Mock
+    private UniversityRepository universityRepository;
 
     private CollegeRegistrationService registrationService;
 
@@ -84,7 +87,8 @@ class CollegeRegistrationServiceUnitTest {
                 authTokenService,
                 outboxEmailService,
                 auditEventService,
-                ipRateLimiter
+                ipRateLimiter,
+                universityRepository
         );
     }
 
@@ -173,13 +177,13 @@ class CollegeRegistrationServiceUnitTest {
         College updatedCollege = collegeCaptor.getAllValues().get(1);
         assertThat(updatedCollege.getCurrentRegistrationId()).isEqualTo(501L);
 
-        // 6. Assert User saved with COLLEGE_ADMIN role and unverified email
+        // 6. Assert User saved with COLLEGE_OWNER role and unverified email
         ArgumentCaptor<User> userCaptor = ArgumentCaptor.forClass(User.class);
         verify(userRepository).save(userCaptor.capture());
         User savedUser = userCaptor.getValue();
         assertThat(savedUser.getCollegeId()).isEqualTo(101L);
         assertThat(savedUser.getEmail()).isEqualTo("admin@apex.edu");
-        assertThat(savedUser.getRole()).isEqualTo(Role.COLLEGE_ADMIN);
+        assertThat(savedUser.getRole()).isEqualTo(Role.COLLEGE_OWNER);
         assertThat(savedUser.getStatus()).isEqualTo(UserStatus.ACTIVE);
         assertThat(savedUser.getEmailVerifiedAt()).isNull();
         assertThat(savedUser.isEmailReleased()).isFalse();
@@ -200,7 +204,7 @@ class CollegeRegistrationServiceUnitTest {
         verify(auditEventService).record(
                 eq(AuditEventType.COLLEGE_REGISTRATION_CREATED),
                 eq(201L),
-                eq(Role.COLLEGE_ADMIN),
+                eq(Role.COLLEGE_OWNER),
                 eq(201L),
                 eq(101L),
                 eq(AuditOutcome.SUCCESS),

@@ -33,6 +33,13 @@ import { CollegeReviewDetailPage } from '@/pages/admin/CollegeReviewDetailPage';
 import { CollegeDirectoryPage } from '@/pages/admin/CollegeDirectoryPage';
 import { SuperAdminCollegeDetailPage } from '@/pages/admin/SuperAdminCollegeDetailPage';
 import { SuperAdminProfilePage } from '@/pages/admin/SuperAdminProfilePage';
+import { UniversitiesManagementPage } from '@/pages/admin/academic/UniversitiesManagementPage';
+import { UniversityDetailPage } from '@/pages/admin/academic/UniversityDetailPage';
+import { CentralCoursesCatalogPage } from '@/pages/admin/academic/CentralCoursesCatalogPage';
+import { CentralCourseDetailPage } from '@/pages/admin/academic/CentralCourseDetailPage';
+import { CentralCurriculumBuilderPage } from '@/pages/admin/academic/CentralCurriculumBuilderPage';
+import { CentralSubjectsCatalogPage } from '@/pages/admin/academic/CentralSubjectsCatalogPage';
+import { AcademicDeviationsPage } from '@/pages/admin/academic/AcademicDeviationsPage';
 import { CollegeProfilePage } from '@/pages/college/CollegeProfilePage';
 import { CollegeAccountProfilePage } from '@/pages/college/CollegeAccountProfilePage';
 import { CollegeAdministratorsPage } from '@/pages/college/CollegeAdministratorsPage';
@@ -177,6 +184,35 @@ export const router = createBrowserRouter([
                   {
                     path: 'colleges/:collegeId',
                     element: <SuperAdminCollegeDetailPage />,
+                  },
+                  // Module 5.6A Super Admin Central Academic Management Routes
+                  {
+                    path: 'universities',
+                    element: <UniversitiesManagementPage />,
+                  },
+                  {
+                    path: 'universities/:universityId',
+                    element: <UniversityDetailPage />,
+                  },
+                  {
+                    path: 'central-catalog/courses',
+                    element: <CentralCoursesCatalogPage />,
+                  },
+                  {
+                    path: 'central-catalog/courses/:courseId',
+                    element: <CentralCourseDetailPage />,
+                  },
+                  {
+                    path: 'central-catalog/curricula/:curriculumId',
+                    element: <CentralCurriculumBuilderPage />,
+                  },
+                  {
+                    path: 'central-catalog/subjects',
+                    element: <CentralSubjectsCatalogPage />,
+                  },
+                  {
+                    path: 'academic-deviations',
+                    element: <AcademicDeviationsPage />,
                   },
                   {
                     path: 'profile',

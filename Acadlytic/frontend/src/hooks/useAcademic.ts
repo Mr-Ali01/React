@@ -5,6 +5,9 @@ import { academicService } from '@/services/academicService';
 import { queryKeys } from '@/services/queryKeys';
 import { useAuthStore } from '@/stores/authStore';
 import type {
+  AdoptCourseRequest,
+  AdoptTemplateRequest,
+  CentralCatalogListParams,
   CloneCurriculumRequest,
   CourseDetailResponse,
   CourseListParams,
@@ -111,9 +114,55 @@ export function isStaleVersionConflict(error: unknown): boolean {
   );
 }
 
+export class AcademicRefreshError extends Error {
+  readonly committedResult: unknown;
+  readonly causeError: unknown;
+
+  constructor(message: string, committedResult: unknown, causeError: unknown) {
+    super(message);
+    this.name = 'AcademicRefreshError';
+    this.committedResult = committedResult;
+    this.causeError = causeError;
+  }
+}
+
+export const isAcademicRefreshError = (err: unknown): err is AcademicRefreshError =>
+  err instanceof AcademicRefreshError;
+
+const ACADEMIC_ERROR_HINTS: Record<string, string> = {
+  COLLEGE_UNIVERSITY_NOT_RECONCILED:
+    'Your college is not yet reconciled to an official university. Contact Acadlytic support to complete university affiliation reconciliation.',
+  AFFILIATION_RECONCILIATION_REQUIRED:
+    'University affiliation reconciliation is required before adopting central courses.',
+  CENTRAL_COURSE_ADOPTION_REQUIRED:
+    'Adopt an eligible central course from your affiliated university before performing this action.',
+  COLLEGE_COURSE_ADOPTION_REQUIRED:
+    'Adopt a central course first before creating standalone subjects or labs.',
+  CENTRAL_TEMPLATE_ADOPTION_REQUIRED:
+    'Adopt an eligible verified central curriculum template for this course.',
+  COURSE_ALREADY_ADOPTED:
+    'This central course has already been adopted by your college. Manage its curriculum versions directly.',
+  CENTRAL_COURSE_IDENTITY_LOCKED:
+    'Official course code, degree level, and duration are locked for centrally adopted courses.',
+  OFFICIAL_CURRICULUM_DURATION_LOCKED:
+    'Semester duration is locked to the official central template for adopted curricula.',
+  OFFICIAL_VALUE_LOCKED:
+    'Official credits and marks cannot be modified without an active Super Admin deviation authorization.',
+  MANDATORY_OFFICIAL_REQUIREMENT:
+    'Mandatory official subject assignments and requirement types cannot be removed or downgraded.',
+  UNSUPPORTED_OFFICIAL_DEVIATION:
+    'This change is not eligible for deviation authorization.',
+  LOCK_CONFLICT:
+    'Another operation is currently modifying this academic record. Please refresh and try again.',
+};
+
 export function getAcademicErrorMessage(error: unknown, fallback = 'Operation failed.'): string {
   if (isApiError(error)) {
-    return error.message || fallback;
+    if (error.message) return error.message;
+    if (error.errorCode && ACADEMIC_ERROR_HINTS[error.errorCode]) {
+      return ACADEMIC_ERROR_HINTS[error.errorCode];
+    }
+    return fallback;
   }
   if (error instanceof Error) {
     return error.message || fallback;
@@ -343,6 +392,9 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
       queryClient.invalidateQueries({
         queryKey: queryKeys.academic.courseDetail(collegeId, detail.courseId),
       }),
+      queryClient.invalidateQueries({
+        queryKey: queryKeys.academic.curriculumDeviations(collegeId, detail.id),
+      }),
       queryClient.invalidateQueries({ queryKey: queryKeys.academic.summary(collegeId) }),
     ]);
   };
@@ -365,6 +417,9 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
       throw new CurriculumRefreshError(res.curriculumVersion, err);
     }
     await Promise.all([
+      queryClient.invalidateQueries({
+        queryKey: queryKeys.academic.curriculumDeviations(collegeId, res.curriculumId),
+      }),
       queryClient.invalidateQueries({ queryKey: queryKeys.academic.summary(collegeId) }),
     ]);
   };
@@ -646,4 +701,124 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
     updateAssignment,
     removeAssignment,
   };
+};
+
+export const useCentralCatalogCourses = (params: CentralCatalogListParams, enabled = true) => {
+  const { collegeId, enabled: accessEnabled, authGeneration } = useAcademicAccess();
+  return useQuery({
+    queryKey: queryKeys.academic.centralCatalog(collegeId, params),
+    queryFn: () =>
+      runGuardedQuery(collegeId, authGeneration, () =>
+        academicService.listCentralCatalogCourses(params)
+      ),
+    enabled: accessEnabled && enabled,
+    retry: (failureCount, error) => {
+      if (
+        isApiError(error) &&
+        (error.status === 401 || error.status === 403 || error.status === 404 || error.status === 409)
+      ) {
+        return false;
+      }
+      return failureCount < 2;
+    },
+  });
+};
+
+export const useAdoptionMutations = () => {
+  const queryClient = useQueryClient();
+  const { collegeId } = useAcademicAccess();
+
+  const refreshAfterAdoption = async (
+    detailId: number,
+    capturedGen: number,
+    committedResult: unknown
+  ) => {
+    if (!isSameAuthContext(collegeId, capturedGen)) return;
+    try {
+      await Promise.all([
+        queryClient.invalidateQueries({ queryKey: queryKeys.academic.coursesRoot(collegeId) }),
+        queryClient.invalidateQueries({ queryKey: queryKeys.academic.summary(collegeId) }),
+        queryClient.invalidateQueries({ queryKey: queryKeys.academic.subjectsRoot(collegeId) }),
+        queryClient.invalidateQueries({
+          queryKey: queryKeys.academic.centralCatalogRoot(collegeId),
+        }),
+        queryClient.refetchQueries(
+          { queryKey: queryKeys.academic.courseDetail(collegeId, detailId), type: 'active' },
+          { throwOnError: true }
+        ),
+      ]);
+    } catch (err) {
+      throw new AcademicRefreshError(
+        'Adoption succeeded, but refreshing the latest academic data failed. Click Refresh to sync.',
+        committedResult,
+        err
+      );
+    }
+  };
+
+  const adoptCourse = useMutation({
+    mutationFn: async (payload: AdoptCourseRequest) => {
+      const capturedGen = useAuthStore.getState().authGeneration;
+      const detail = await academicService.adoptCourse(payload);
+      if (!isSameAuthContext(collegeId, capturedGen)) {
+        throw new Error('AUTH_CONTEXT_CHANGED');
+      }
+      queryClient.setQueryData(queryKeys.academic.courseDetail(collegeId, detail.id), detail);
+      await refreshAfterAdoption(detail.id, capturedGen, detail);
+      return detail;
+    },
+  });
+
+  const adoptTemplate = useMutation({
+    mutationFn: async ({
+      courseId,
+      payload,
+    }: {
+      courseId: number;
+      payload: AdoptTemplateRequest;
+    }) => {
+      const capturedGen = useAuthStore.getState().authGeneration;
+      const created = await academicService.adoptTemplate(courseId, payload);
+      if (!isSameAuthContext(collegeId, capturedGen)) {
+        throw new Error('AUTH_CONTEXT_CHANGED');
+      }
+      await refreshAfterAdoption(courseId, capturedGen, created);
+      return created;
+    },
+  });
+
+  return { adoptCourse, adoptTemplate };
+};
+
+export const useCentralCurriculumPreview = (curriculumId: number | null, enabled = true) => {
+  const { collegeId, enabled: accessEnabled, authGeneration } = useAcademicAccess();
+  return useQuery({
+    queryKey: queryKeys.academic.centralCurriculumPreview(collegeId, curriculumId ?? 0),
+    queryFn: () =>
+      runGuardedQuery(collegeId, authGeneration, () =>
+        academicService.previewCentralCurriculum(curriculumId as number)
+      ),
+    enabled: accessEnabled && enabled && Boolean(curriculumId && curriculumId > 0),
+    retry: (failureCount, error) => {
+      if (
+        isApiError(error) &&
+        (error.status === 401 || error.status === 403 || error.status === 404 || error.status === 409)
+      ) {
+        return false;
+      }
+      return failureCount < 2;
+    },
+  });
+};
+
+export const useCollegeCurriculumDeviations = (curriculumId: number | null, enabled = true) => {
+  const { collegeId, enabled: accessEnabled, authGeneration } = useAcademicAccess();
+  return useQuery({
+    queryKey: queryKeys.academic.curriculumDeviations(collegeId, curriculumId ?? 0),
+    queryFn: () =>
+      runGuardedQuery(collegeId, authGeneration, () =>
+        academicService.listActiveCurriculumDeviations(curriculumId as number)
+      ),
+    enabled: accessEnabled && enabled && Boolean(curriculumId && curriculumId > 0),
+  });
 };

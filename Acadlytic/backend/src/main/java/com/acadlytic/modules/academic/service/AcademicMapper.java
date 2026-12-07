@@ -13,8 +13,8 @@ import com.acadlytic.modules.academic.entity.Course;
 import com.acadlytic.modules.academic.entity.Curriculum;
 import com.acadlytic.modules.academic.entity.CurriculumSubject;
 import com.acadlytic.modules.academic.entity.ElectiveGroup;
-import com.acadlytic.modules.academic.entity.Semester;
 import com.acadlytic.modules.academic.entity.Subject;
+import com.acadlytic.modules.academic.entity.University;
 import org.springframework.stereotype.Component;
 
 import java.util.List;
@@ -23,6 +23,10 @@ import java.util.List;
 public class AcademicMapper {
 
     public CourseSummaryResponse toCourseSummary(Course c) {
+        return toCourseSummary(c, null);
+    }
+
+    public CourseSummaryResponse toCourseSummary(Course c, University sourceUniversity) {
         return new CourseSummaryResponse(
                 c.getId(),
                 c.getCode(),
@@ -30,12 +34,22 @@ public class AcademicMapper {
                 c.getDegreeType(),
                 c.getDurationSemesters(),
                 c.getStatus(),
+                c.getCentralCourseId(),
+                c.getSourceUniversityId(),
+                sourceUniversity != null ? sourceUniversity.getCode() : null,
+                sourceUniversity != null ? sourceUniversity.getName() : null,
+                c.getAdoptedAt(),
                 c.getVersion(),
                 c.getCreatedAt(),
                 c.getUpdatedAt());
     }
 
     public CourseDetailResponse toCourseDetail(Course c, List<Curriculum> curricula) {
+        return toCourseDetail(c, null, curricula);
+    }
+
+    public CourseDetailResponse toCourseDetail(
+            Course c, University sourceUniversity, List<Curriculum> curricula) {
         return new CourseDetailResponse(
                 c.getId(),
                 c.getCode(),
@@ -43,6 +57,11 @@ public class AcademicMapper {
                 c.getDegreeType(),
                 c.getDurationSemesters(),
                 c.getStatus(),
+                c.getCentralCourseId(),
+                c.getSourceUniversityId(),
+                sourceUniversity != null ? sourceUniversity.getCode() : null,
+                sourceUniversity != null ? sourceUniversity.getName() : null,
+                c.getAdoptedAt(),
                 c.getVersion(),
                 c.getCreatedAt(),
                 c.getUpdatedAt(),
@@ -61,6 +80,8 @@ public class AcademicMapper {
                 cur.getDurationSemesters(),
                 cur.getStatus(),
                 cur.getClonedFromCurriculumId(),
+                cur.getSourceCentralCurriculumId(),
+                cur.getSourceSchemeLabel(),
                 cur.getPublishedAt(),
                 cur.getArchivedAt(),
                 cur.getVersion(),
@@ -75,6 +96,8 @@ public class AcademicMapper {
                 s.getName(),
                 s.getDefaultUnitType(),
                 s.getStatus(),
+                s.getCentralSubjectId(),
+                s.getOfficialSubjectCode(),
                 s.getVersion(),
                 s.getCreatedAt(),
                 s.getUpdatedAt());
@@ -95,6 +118,11 @@ public class AcademicMapper {
     }
 
     public CurriculumSubjectResponse toCurriculumSubjectResponse(CurriculumSubject cs) {
+        return toCurriculumSubjectResponse(cs, null);
+    }
+
+    public CurriculumSubjectResponse toCurriculumSubjectResponse(
+            CurriculumSubject cs, Long centralSubjectId) {
         return new CurriculumSubjectResponse(
                 cs.getId(),
                 cs.getSemesterId(),
@@ -110,6 +138,15 @@ public class AcademicMapper {
                 cs.getMaxMarks(),
                 cs.getPassingMarks(),
                 cs.getDisplayOrder(),
+                cs.getSourceCentralCsId(),
+                centralSubjectId,
+                cs.getOfficialSubjectCode(),
+                cs.getOfficialSubjectName(),
+                cs.getOfficialCredits(),
+                cs.getOfficialMaxMarks(),
+                cs.getOfficialPassingMarks(),
+                Boolean.TRUE.equals(cs.getIsMandatoryOfficial()),
+                cs.getCustomizationOrigin(),
                 cs.getVersion(),
                 cs.getCreatedAt(),
                 cs.getUpdatedAt());
@@ -130,6 +167,8 @@ public class AcademicMapper {
                 cur.getDurationSemesters(),
                 cur.getStatus(),
                 cur.getClonedFromCurriculumId(),
+                cur.getSourceCentralCurriculumId(),
+                cur.getSourceSchemeLabel(),
                 cur.getPublishedAt(),
                 cur.getArchivedAt(),
                 cur.getVersion(),

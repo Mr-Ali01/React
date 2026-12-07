@@ -1,5 +1,10 @@
 import type { CollegeListParams, ReviewQueueParams } from '@/types';
 import type { CourseListParams, SubjectListParams } from '@/types/academic';
+import type {
+  CentralCourseListParams,
+  CentralSubjectListParams,
+  UniversityListParams,
+} from '@/types/centralAcademic';
 
 /**
  * Centralized TanStack Query Keys Factory.
@@ -62,6 +67,40 @@ export const queryKeys = {
       [...queryKeys.academic.tenant(collegeId), 'subjects'] as const,
     subjects: (collegeId: number | null | undefined, params?: SubjectListParams) =>
       [...queryKeys.academic.subjectsRoot(collegeId), params] as const,
+    centralCatalogRoot: (collegeId: number | null | undefined) =>
+      [...queryKeys.academic.tenant(collegeId), 'centralCatalog'] as const,
+    centralCatalog: (
+      collegeId: number | null | undefined,
+      params?: { search?: string; degreeType?: string; courseFamily?: string }
+    ) => [...queryKeys.academic.centralCatalogRoot(collegeId), params] as const,
+    centralCurriculumPreview: (collegeId: number | null | undefined, curriculumId: number) =>
+      [...queryKeys.academic.centralCatalogRoot(collegeId), 'preview', curriculumId] as const,
+    curriculumDeviations: (collegeId: number | null | undefined, curriculumId: number) =>
+      [...queryKeys.academic.tenant(collegeId), 'curriculumDeviations', curriculumId] as const,
+  },
+  centralAcademic: {
+    all: ['centralAcademic'] as const,
+    universitiesRoot: () => [...queryKeys.centralAcademic.all, 'universities'] as const,
+    universities: (params?: UniversityListParams) =>
+      [...queryKeys.centralAcademic.universitiesRoot(), params] as const,
+    universityDetail: (id: number) =>
+      [...queryKeys.centralAcademic.universitiesRoot(), 'detail', id] as const,
+    coursesRoot: () => [...queryKeys.centralAcademic.all, 'courses'] as const,
+    courses: (params?: CentralCourseListParams) =>
+      [...queryKeys.centralAcademic.coursesRoot(), params] as const,
+    subjectsRoot: () => [...queryKeys.centralAcademic.all, 'subjects'] as const,
+    subjects: (params?: CentralSubjectListParams) =>
+      [...queryKeys.centralAcademic.subjectsRoot(), params] as const,
+    courseCurricula: (centralCourseId: number) =>
+      [...queryKeys.centralAcademic.all, 'courseCurricula', centralCourseId] as const,
+    curriculumDetail: (curriculumId: number) =>
+      [...queryKeys.centralAcademic.all, 'curriculum', curriculumId] as const,
+    deviationCurricula: (collegeId: number) =>
+      [...queryKeys.centralAcademic.all, 'deviationCurricula', collegeId] as const,
+    deviationSubjects: (collegeId: number, curriculumId: number) =>
+      [...queryKeys.centralAcademic.all, 'deviationSubjects', collegeId, curriculumId] as const,
+    deviations: (collegeId: number, curriculumId: number) =>
+      [...queryKeys.centralAcademic.all, 'deviations', collegeId, curriculumId] as const,
   },
 };
 

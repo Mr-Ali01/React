@@ -54,6 +54,12 @@ public class Curriculum {
     @Column(name = "cloned_from_curriculum_id")
     private Long clonedFromCurriculumId;
 
+    @Column(name = "source_central_curriculum_id")
+    private Long sourceCentralCurriculumId;
+
+    @Column(name = "source_scheme_label", length = 64)
+    private String sourceSchemeLabel;
+
     @Column(name = "published_at")
     private Instant publishedAt;
 
@@ -211,4 +217,9 @@ public class Curriculum {
     public void setUpdatedAt(Instant updatedAt) {
         this.updatedAt = updatedAt;
     }
+
+    public Long getSourceCentralCurriculumId() { return sourceCentralCurriculumId; }
+    public void setSourceCentralCurriculumId(Long sourceCentralCurriculumId) { this.sourceCentralCurriculumId = sourceCentralCurriculumId; }
+    public String getSourceSchemeLabel() { return sourceSchemeLabel; }
+    public void setSourceSchemeLabel(String sourceSchemeLabel) { this.sourceSchemeLabel = sourceSchemeLabel; }
 }

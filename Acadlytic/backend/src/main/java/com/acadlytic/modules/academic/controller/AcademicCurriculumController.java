@@ -9,6 +9,7 @@ import com.acadlytic.modules.academic.dto.CurriculumDetailResponse;
 import com.acadlytic.modules.academic.dto.CurriculumMutationResponse;
 import com.acadlytic.modules.academic.dto.CurriculumSubjectResponse;
 import com.acadlytic.modules.academic.dto.CurriculumVersionRequest;
+import com.acadlytic.modules.academic.dto.DeviationAuthorizationResponse;
 import com.acadlytic.modules.academic.dto.ElectiveGroupResponse;
 import com.acadlytic.modules.academic.dto.SemesterDetailResponse;
 import com.acadlytic.modules.academic.dto.UpdateCurriculumRequest;
@@ -17,6 +18,7 @@ import com.acadlytic.modules.academic.dto.UpdateElectiveGroupRequest;
 import com.acadlytic.modules.academic.dto.UpdateSemesterRequest;
 import com.acadlytic.modules.academic.service.AcademicCurriculumConfigService;
 import com.acadlytic.modules.academic.service.AcademicCurriculumService;
+import com.acadlytic.modules.academic.service.AcademicDeviationService;
 import com.acadlytic.modules.academic.service.AcademicSemesterService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -44,14 +46,26 @@ public class AcademicCurriculumController {
     private final AcademicCurriculumService curriculumService;
     private final AcademicSemesterService semesterService;
     private final AcademicCurriculumConfigService configService;
+    private final AcademicDeviationService deviationService;
 
     public AcademicCurriculumController(
             AcademicCurriculumService curriculumService,
             AcademicSemesterService semesterService,
-            AcademicCurriculumConfigService configService) {
+            AcademicCurriculumConfigService configService,
+            AcademicDeviationService deviationService) {
         this.curriculumService = curriculumService;
         this.semesterService = semesterService;
         this.configService = configService;
+        this.deviationService = deviationService;
+    }
+
+    @GetMapping("/curricula/{curriculumId}/deviations")
+    @Operation(summary = "List active scoped deviation authorizations usable for a college curriculum")
+    public ApiResponse<java.util.List<DeviationAuthorizationResponse>> listActiveDeviations(
+            @PathVariable Long curriculumId) {
+        return ApiResponse.success(
+                "Active deviation authorizations retrieved successfully.",
+                deviationService.listActiveForCollegeCurriculum(curriculumId));
     }
 
     @GetMapping("/curricula/{curriculumId}")

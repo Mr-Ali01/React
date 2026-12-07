@@ -183,6 +183,13 @@ public class AcademicSemesterService {
                 "STALE_ACADEMIC_VERSION",
                 "Semester has been modified. Please refresh and retry.");
 
+        if (curriculum.getSourceCentralCurriculumId() != null) {
+            throw new AppException(
+                    "MANDATORY_OFFICIAL_REQUIREMENT",
+                    "Semesters of a centrally adopted curriculum cannot be deleted.",
+                    HttpStatus.CONFLICT);
+        }
+
         if (curriculumSubjectRepository.existsBySemesterIdAndCollegeId(semester.getId(), college.getId())
                 || electiveGroupRepository.existsBySemesterIdAndCollegeId(semester.getId(), college.getId())) {
             throw new AppException(

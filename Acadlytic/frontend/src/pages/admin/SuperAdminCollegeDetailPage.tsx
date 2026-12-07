@@ -26,6 +26,7 @@ import {
   CollegeStatusTransitionModal,
   getAllowedTargetStatuses,
 } from '@/components/colleges';
+import { CollegeUniversityReconciliationCard } from '@/components/central-academic/CollegeUniversityReconciliationCard';
 import { useCollegeDetail } from '@/hooks/useCollegeManagement';
 
 const OPERATIONAL_STATUS_LABELS: Record<string, string> = {
@@ -590,6 +591,9 @@ export const SuperAdminCollegeDetailPage: React.FC = () => {
                 </div>
               </div>
             )}
+
+            {/* A7. University Affiliation Reconciliation */}
+            <CollegeUniversityReconciliationCard college={college} />
 
             {/* Governance Information Banner */}
             <div className="rounded-xl border border-blue-200/80 dark:border-blue-800/60 bg-blue-50/70 dark:bg-blue-950/30 p-3.5 flex items-start gap-3">

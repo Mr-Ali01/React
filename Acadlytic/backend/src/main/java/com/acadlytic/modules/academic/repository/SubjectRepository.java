@@ -34,4 +34,8 @@ public interface SubjectRepository extends JpaRepository<Subject, Long>, JpaSpec
     @QueryHints({@QueryHint(name = "jakarta.persistence.lock.timeout", value = "3000")})
     @Query("SELECT s FROM Subject s WHERE s.id IN :ids AND s.collegeId = :collegeId ORDER BY s.id ASC")
     List<Subject> findAllByIdInAndCollegeIdWithLock(@Param("ids") Collection<Long> ids, @Param("collegeId") Long collegeId);
+
+    Optional<Subject> findByCollegeIdAndCentralSubjectId(Long collegeId, Long centralSubjectId);
+
+    boolean existsByCollegeIdAndCodeIgnoreCase(Long collegeId, String code);
 }

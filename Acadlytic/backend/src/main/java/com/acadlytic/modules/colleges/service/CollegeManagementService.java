@@ -2,6 +2,9 @@ package com.acadlytic.modules.colleges.service;
 
 import com.acadlytic.common.dto.PageResponse;
 import com.acadlytic.common.exception.AppException;
+import com.acadlytic.modules.academic.entity.University;
+import com.acadlytic.modules.academic.repository.CourseRepository;
+import com.acadlytic.modules.academic.repository.UniversityRepository;
 import com.acadlytic.modules.auth.entity.AuditEventType;
 import com.acadlytic.modules.auth.entity.AuditOutcome;
 import com.acadlytic.modules.auth.entity.Role;
@@ -67,6 +70,8 @@ public class CollegeManagementService {
     private final CollegeRepository collegeRepository;
     private final CollegeRegistrationRepository registrationRepository;
     private final UserRepository userRepository;
+    private final UniversityRepository universityRepository;
+    private final CourseRepository courseRepository;
     private final AuditEventService auditEventService;
     private final OutboxEmailService outboxEmailService;
     private final SessionRevocationService sessionRevocationService;
@@ -78,6 +83,8 @@ public class CollegeManagementService {
             CollegeRepository collegeRepository,
             CollegeRegistrationRepository registrationRepository,
             UserRepository userRepository,
+            UniversityRepository universityRepository,
+            CourseRepository courseRepository,
             AuditEventService auditEventService,
             OutboxEmailService outboxEmailService,
             SessionRevocationService sessionRevocationService,
@@ -87,6 +94,8 @@ public class CollegeManagementService {
         this.collegeRepository = collegeRepository;
         this.registrationRepository = registrationRepository;
         this.userRepository = userRepository;
+        this.universityRepository = universityRepository;
+        this.courseRepository = courseRepository;
         this.auditEventService = auditEventService;
         this.outboxEmailService = outboxEmailService;
         this.sessionRevocationService = sessionRevocationService;
@@ -557,6 +566,12 @@ public class CollegeManagementService {
 
         boolean hasLogo = college.getLogoStorageKey() != null && !college.getLogoStorageKey().isBlank();
 
+        University reconciledUniversity = college.getUniversityId() != null
+                ? universityRepository.findById(college.getUniversityId()).orElse(null)
+                : null;
+        boolean affiliationLockedByAdoptedCourses =
+                courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(college.getId());
+
         return new SuperAdminCollegeDetailResponse(
                 college.getId(),
                 college.getName(),
@@ -578,6 +593,12 @@ public class CollegeManagementService {
                 college.getContactEmail(),
                 college.getWebsiteUrl(),
                 college.getAffiliatedUniversityName(),
+                college.getUniversityId(),
+                reconciledUniversity != null ? reconciledUniversity.getCode() : null,
+                reconciledUniversity != null ? reconciledUniversity.getName() : null,
+                college.getAffiliationReconciledAt(),
+                college.getAffiliationReconciledBy(),
+                affiliationLockedByAdoptedCourses,
                 college.getEstablishedYear(),
                 college.getAccreditationDetails(),
                 hasLogo,

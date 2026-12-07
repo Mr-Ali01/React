@@ -30,6 +30,9 @@ vi.mock('@/services/academicService', () => ({
     updateSubjectStatus: vi.fn(),
     deleteSubject: vi.fn(),
     createCurriculum: vi.fn(),
+    listCentralCatalogCourses: vi.fn(),
+    adoptCourse: vi.fn(),
+    adoptTemplate: vi.fn(),
   },
 }));
 
@@ -258,8 +261,44 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
   });
 
   it('prevents stale account A query or mutation responses from repopulating cache after account switch', async () => {
+    vi.mocked(academicService.listCentralCatalogCourses).mockResolvedValue([
+      {
+        course: {
+          id: 101,
+          universityId: 1,
+          code: 'NEW1',
+          name: 'New Course',
+          degreeType: 'UG',
+          courseFamily: 'NEW',
+          variantName: null,
+          offeringScope: 'AFFILIATED_COLLEGE',
+          durationSemesters: 6,
+          status: 'ACTIVE',
+          curriculumReady: true,
+          adopted: false,
+          version: 0,
+        },
+        publishedTemplates: [
+          {
+            id: 301,
+            universityId: 1,
+            centralCourseId: 101,
+            versionNumber: 1,
+            versionLabel: 'CBCS 2026',
+            schemeLabel: 'CBCS',
+            academicYearRef: '2026-27',
+            durationSemesters: 6,
+            verificationStatus: 'VERIFIED_OFFICIAL',
+            status: 'PUBLISHED',
+            syllabusSourceTitle: null,
+            syllabusSourceUrl: null,
+            version: 0,
+          },
+        ],
+      },
+    ]);
     let resolveDelayedCourse!: (val: import('@/types/academic').CourseDetailResponse) => void;
-    vi.mocked(academicService.createCourse).mockImplementationOnce(
+    vi.mocked(academicService.adoptCourse).mockImplementationOnce(
       () =>
         new Promise((resolve) => {
           resolveDelayedCourse = resolve;
@@ -272,15 +311,14 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
     });
 
     fireEvent.click(screen.getByRole('button', { name: /Add Course/i }));
-    fireEvent.change(screen.getByLabelText(/Course Code/i), { target: { value: 'NEW1' } });
-    fireEvent.change(screen.getByLabelText(/Course Name/i), { target: { value: 'New Course' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Create Course' }));
+    fireEvent.click(await screen.findByRole('button', { name: /Preview & Adopt/i }));
+    fireEvent.click(await screen.findByRole('button', { name: /Adopt Course & Template/i }));
 
     await waitFor(() => {
-      expect(academicService.createCourse).toHaveBeenCalledTimes(1);
+      expect(academicService.adoptCourse).toHaveBeenCalledTimes(1);
     });
 
-    // Account switches from college 101 to college 202 while createCourse is in flight
+    // Account switches from college 101 to college 202 while adoptCourse is in flight
     useAuthStore.getState().setUser({ ...collegeOwner, id: 99, collegeId: 202 });
     queryClient.removeQueries({ queryKey: queryKeys.academic.all });
 
@@ -304,8 +342,44 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
   });
 
   it('isolates same-college role switch and same-user logout/re-login from delayed query and mutation responses (FV-01)', async () => {
+    vi.mocked(academicService.listCentralCatalogCourses).mockResolvedValue([
+      {
+        course: {
+          id: 102,
+          universityId: 1,
+          code: 'SAME1',
+          name: 'Same College Course',
+          degreeType: 'UG',
+          courseFamily: 'SAME',
+          variantName: null,
+          offeringScope: 'AFFILIATED_COLLEGE',
+          durationSemesters: 6,
+          status: 'ACTIVE',
+          curriculumReady: true,
+          adopted: false,
+          version: 0,
+        },
+        publishedTemplates: [
+          {
+            id: 302,
+            universityId: 1,
+            centralCourseId: 102,
+            versionNumber: 1,
+            versionLabel: 'CBCS 2026',
+            schemeLabel: 'CBCS',
+            academicYearRef: '2026-27',
+            durationSemesters: 6,
+            verificationStatus: 'VERIFIED_OFFICIAL',
+            status: 'PUBLISHED',
+            syllabusSourceTitle: null,
+            syllabusSourceUrl: null,
+            version: 0,
+          },
+        ],
+      },
+    ]);
     let resolveOwnerCourse!: (val: import('@/types/academic').CourseDetailResponse) => void;
-    vi.mocked(academicService.createCourse).mockImplementationOnce(
+    vi.mocked(academicService.adoptCourse).mockImplementationOnce(
       () =>
         new Promise((resolve) => {
           resolveOwnerCourse = resolve;
@@ -319,12 +393,11 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
 
     // 1. Same-college switch: COLLEGE_OWNER (id=10, collegeId=101) -> COLLEGE_ADMIN (id=20, collegeId=101)
     fireEvent.click(screen.getByRole('button', { name: /Add Course/i }));
-    fireEvent.change(screen.getByLabelText(/Course Code/i), { target: { value: 'SAME1' } });
-    fireEvent.change(screen.getByLabelText(/Course Name/i), { target: { value: 'Same College Course' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Create Course' }));
+    fireEvent.click(await screen.findByRole('button', { name: /Preview & Adopt/i }));
+    fireEvent.click(await screen.findByRole('button', { name: /Adopt Course & Template/i }));
 
     await waitFor(() => {
-      expect(academicService.createCourse).toHaveBeenCalledTimes(1);
+      expect(academicService.adoptCourse).toHaveBeenCalledTimes(1);
     });
 
     useAuthStore.getState().setUser({

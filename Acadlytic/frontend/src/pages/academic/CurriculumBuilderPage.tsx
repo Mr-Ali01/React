@@ -233,6 +233,17 @@ export const CurriculumBuilderPage: React.FC = () => {
           </Alert>
         )}
 
+        <Alert variant="info">
+          <span className="text-xs">
+            <strong>Official Value &amp; Deviation Protection:</strong> For centrally adopted curricula,
+            official subject identity, mandatory requirements, duration, and official credits/marks are
+            protected by the server. Only authorized <strong>CREDITS</strong>,{' '}
+            <strong>MAX_MARKS</strong>, or <strong>PASSING_MARKS</strong> deviations (granted by Super
+            Admin) may override official values; cloning an adopted curriculum resets deviated values
+            back to official values.
+          </span>
+        </Alert>
+
         {/* Header Summary & Actions */}
         <Card>
           <div className="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-4">

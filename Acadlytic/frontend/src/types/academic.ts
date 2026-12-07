@@ -1,4 +1,8 @@
 import type { PageResponse } from './index';
+import type {
+  CentralCourseResponse,
+  CentralCurriculumSummaryResponse,
+} from './centralAcademic';
 
 export type CourseDegreeType = 'UG' | 'PG' | 'DIPLOMA' | 'CERTIFICATE';
 export type AcademicRecordStatus = 'ACTIVE' | 'INACTIVE';
@@ -11,6 +15,9 @@ export interface AcademicSummaryResponse {
   draftCurriculaCount: number;
   publishedCurriculaCount: number;
   activeSubjectsCount: number;
+  universityReconciled?: boolean;
+  manualSubjectCreationAllowed?: boolean;
+  manualSubjectCreationBlockedReason?: string | null;
 }
 
 export interface CurriculumSummaryResponse {
@@ -24,6 +31,8 @@ export interface CurriculumSummaryResponse {
   durationSemesters: number;
   status: CurriculumStatus;
   clonedFromCurriculumId: number | null;
+  sourceCentralCurriculumId?: number | null;
+  sourceSchemeLabel?: string | null;
   publishedAt: string | null;
   archivedAt: string | null;
   version: number;
@@ -38,6 +47,11 @@ export interface CourseSummaryResponse {
   degreeType: CourseDegreeType;
   durationSemesters: number;
   status: AcademicRecordStatus;
+  centralCourseId?: number | null;
+  sourceUniversityId?: number | null;
+  sourceUniversityCode?: string | null;
+  sourceUniversityName?: string | null;
+  adoptedAt?: string | null;
   version: number;
   createdAt: string;
   updatedAt: string;
@@ -53,6 +67,8 @@ export interface SubjectResponse {
   name: string;
   defaultUnitType: AcademicUnitType;
   status: AcademicRecordStatus;
+  centralSubjectId?: number | null;
+  officialSubjectCode?: string | null;
   version: number;
   createdAt: string;
   updatedAt: string;
@@ -71,6 +87,8 @@ export interface ElectiveGroupResponse {
   updatedAt: string;
 }
 
+export type CustomizationOrigin = 'OFFICIAL_ADOPTED' | 'LOCAL_CUSTOM' | 'DEVIATION_AUTHORIZED';
+
 export interface CurriculumSubjectResponse {
   id: number;
   semesterId: number;
@@ -86,6 +104,15 @@ export interface CurriculumSubjectResponse {
   maxMarks: number | null;
   passingMarks: number | null;
   displayOrder: number;
+  sourceCentralCsId?: number | null;
+  centralSubjectId?: number | null;
+  officialSubjectCode?: string | null;
+  officialSubjectName?: string | null;
+  officialCredits?: number | null;
+  officialMaxMarks?: number | null;
+  officialPassingMarks?: number | null;
+  isMandatoryOfficial?: boolean;
+  customizationOrigin?: CustomizationOrigin;
   version: number;
   createdAt: string;
   updatedAt: string;
@@ -129,6 +156,8 @@ export interface CurriculumDetailResponse {
   durationSemesters: number;
   status: CurriculumStatus;
   clonedFromCurriculumId: number | null;
+  sourceCentralCurriculumId?: number | null;
+  sourceSchemeLabel?: string | null;
   publishedAt: string | null;
   archivedAt: string | null;
   version: number;
@@ -256,4 +285,25 @@ export interface UpdateCurriculumSubjectRequest {
   displayOrder: number;
   expectedCurriculumVersion: number;
   expectedVersion: number;
+}
+
+export interface CentralCatalogListParams {
+  search?: string;
+  degreeType?: CourseDegreeType | '';
+  courseFamily?: string;
+}
+
+export interface CentralCatalogDiscoveryResponse {
+  course: CentralCourseResponse;
+  publishedTemplates: CentralCurriculumSummaryResponse[];
+}
+
+export interface AdoptCourseRequest {
+  centralCourseId: number;
+  centralCurriculumId: number;
+}
+
+export interface AdoptTemplateRequest {
+  centralCurriculumId: number;
+  versionLabel?: string | null;
 }

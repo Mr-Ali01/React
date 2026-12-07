@@ -674,6 +674,12 @@ export interface SuperAdminCollegeDetailResponse {
   contactEmail?: string | null;
   websiteUrl?: string | null;
   affiliatedUniversityName?: string | null;
+  universityId?: number | null;
+  universityCode?: string | null;
+  universityName?: string | null;
+  affiliationReconciledAt?: string | null;
+  affiliationReconciledBy?: number | null;
+  affiliationLockedByAdoptedCourses?: boolean;
   establishedYear?: number | null;
   accreditationDetails?: string | null;
   hasLogo: boolean;
@@ -726,6 +732,12 @@ export interface UpdateCollegeProfileRequest {
   contactEmail?: string | null;
   websiteUrl?: string | null;
   affiliatedUniversityName?: string | null;
+  universityId?: number | null;
+  universityCode?: string | null;
+  universityName?: string | null;
+  affiliationReconciledAt?: string | null;
+  affiliationReconciledBy?: number | null;
+  affiliationLockedByAdoptedCourses?: boolean;
   establishedYear?: number | null;
   accreditationDetails?: string | null;
   version: number;
@@ -792,6 +804,12 @@ export interface CollegeAdminProfileResponse {
   contactEmail?: string | null;
   websiteUrl?: string | null;
   affiliatedUniversityName?: string | null;
+  universityId?: number | null;
+  universityCode?: string | null;
+  universityName?: string | null;
+  affiliationReconciledAt?: string | null;
+  affiliationReconciledBy?: number | null;
+  affiliationLockedByAdoptedCourses?: boolean;
   establishedYear?: number | null;
   accreditationDetails?: string | null;
   hasLogo: boolean;

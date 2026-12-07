@@ -63,6 +63,31 @@ public record RegisterCollegeRequest(
         String adminEmail,
 
         @NotBlank(message = "Password is required")
-        String password
+        String password,
+
+        Long universityId,
+
+        @Size(max = 500, message = "Affiliation request note must not exceed 500 characters")
+        String affiliationRequestNote
 ) {
+    public RegisterCollegeRequest(
+            String legalName,
+            String code,
+            String affiliatedUniversityName,
+            String addressLine1,
+            String addressLine2,
+            String city,
+            String state,
+            String country,
+            String postalCode,
+            String websiteUrl,
+            String contactPhone,
+            String adminFirstName,
+            String adminLastName,
+            String adminEmail,
+            String password) {
+        this(legalName, code, affiliatedUniversityName, addressLine1, addressLine2,
+                city, state, country, postalCode, websiteUrl, contactPhone,
+                adminFirstName, adminLastName, adminEmail, password, null, null);
+    }
 }

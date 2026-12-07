@@ -1,6 +1,11 @@
 package com.acadlytic.modules.colleges.service;
 
 import com.acadlytic.common.exception.AppException;
+import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
+import com.acadlytic.modules.academic.entity.University;
+import com.acadlytic.modules.academic.entity.UniversityType;
+import com.acadlytic.modules.academic.repository.CourseRepository;
+import com.acadlytic.modules.academic.repository.UniversityRepository;
 import com.acadlytic.modules.auth.entity.AuditEventType;
 import com.acadlytic.modules.auth.entity.AuditOutcome;
 import com.acadlytic.modules.auth.entity.Role;
@@ -54,6 +59,10 @@ class CollegeManagementServiceUnitTest {
     @Mock
     private UserRepository userRepository;
     @Mock
+    private UniversityRepository universityRepository;
+    @Mock
+    private CourseRepository courseRepository;
+    @Mock
     private AuditEventService auditEventService;
     @Mock
     private OutboxEmailService outboxEmailService;
@@ -76,6 +85,8 @@ class CollegeManagementServiceUnitTest {
                 collegeRepository,
                 registrationRepository,
                 userRepository,
+                universityRepository,
+                courseRepository,
                 auditEventService,
                 outboxEmailService,
                 sessionRevocationService,
@@ -355,5 +366,69 @@ class CollegeManagementServiceUnitTest {
                 any(),
                 any()
         );
+    }
+
+    @Test
+    @DisplayName("CF-A01: getCollegeById exposes structured affiliation readback, lock indicator, and nullable unreconciled fields")
+    void testGetCollegeById_StructuredAffiliationReadback() {
+        College reconciled = new College();
+        reconciled.setId(10L);
+        reconciled.setName("Verification College");
+        reconciled.setCode("VERIF-10");
+        reconciled.setApprovalStatus(CollegeApprovalStatus.APPROVED);
+        reconciled.setStatus(CollegeStatus.ACTIVE);
+        reconciled.setAffiliatedUniversityName("Legacy Osmania Text");
+        reconciled.setUniversityId(1L);
+        reconciled.setAffiliationReconciledAt(java.time.Instant.parse("2026-12-06T10:00:00Z"));
+        reconciled.setAffiliationReconciledBy(999L);
+        reconciled.setVersion(3L);
+
+        University ou = new University();
+        ou.setId(1L);
+        ou.setCode("OU");
+        ou.setName("Osmania University");
+        ou.setUniversityType(UniversityType.STATE);
+        ou.setStatus(AcademicRecordStatus.ACTIVE);
+
+        when(collegeRepository.findById(10L)).thenReturn(Optional.of(reconciled));
+        when(universityRepository.findById(1L)).thenReturn(Optional.of(ou));
+        when(courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(10L)).thenReturn(true);
+        when(userRepository.findByCollegeIdAndRoleAndStatus(10L, Role.COLLEGE_OWNER, UserStatus.ACTIVE))
+                .thenReturn(Optional.empty());
+        when(userRepository.findByCollegeId(10L)).thenReturn(java.util.List.of());
+
+        SuperAdminCollegeDetailResponse detail = service.getCollegeById(10L);
+        assertThat(detail.affiliatedUniversityName()).isEqualTo("Legacy Osmania Text");
+        assertThat(detail.universityId()).isEqualTo(1L);
+        assertThat(detail.universityCode()).isEqualTo("OU");
+        assertThat(detail.universityName()).isEqualTo("Osmania University");
+        assertThat(detail.affiliationReconciledAt()).isEqualTo(java.time.Instant.parse("2026-12-06T10:00:00Z"));
+        assertThat(detail.affiliationReconciledBy()).isEqualTo(999L);
+        assertThat(detail.affiliationLockedByAdoptedCourses()).isTrue();
+
+        // Unreconciled college returns nullable structured fields and unlocked indicator
+        College unreconciled = new College();
+        unreconciled.setId(11L);
+        unreconciled.setName("Unreconciled College");
+        unreconciled.setCode("UNREC-11");
+        unreconciled.setApprovalStatus(CollegeApprovalStatus.APPROVED);
+        unreconciled.setStatus(CollegeStatus.ACTIVE);
+        unreconciled.setAffiliatedUniversityName("Some Unmapped Univ");
+        unreconciled.setVersion(0L);
+
+        when(collegeRepository.findById(11L)).thenReturn(Optional.of(unreconciled));
+        when(courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(11L)).thenReturn(false);
+        when(userRepository.findByCollegeIdAndRoleAndStatus(11L, Role.COLLEGE_OWNER, UserStatus.ACTIVE))
+                .thenReturn(Optional.empty());
+        when(userRepository.findByCollegeId(11L)).thenReturn(java.util.List.of());
+
+        SuperAdminCollegeDetailResponse unreconciledDetail = service.getCollegeById(11L);
+        assertThat(unreconciledDetail.affiliatedUniversityName()).isEqualTo("Some Unmapped Univ");
+        assertThat(unreconciledDetail.universityId()).isNull();
+        assertThat(unreconciledDetail.universityCode()).isNull();
+        assertThat(unreconciledDetail.universityName()).isNull();
+        assertThat(unreconciledDetail.affiliationReconciledAt()).isNull();
+        assertThat(unreconciledDetail.affiliationReconciledBy()).isNull();
+        assertThat(unreconciledDetail.affiliationLockedByAdoptedCourses()).isFalse();
     }
 }
