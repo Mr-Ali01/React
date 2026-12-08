@@ -35,6 +35,8 @@ vi.mock('@/services/academicService', () => ({
     createCurriculum: vi.fn(),
     getCurriculumDetail: vi.fn(),
     listCentralCatalogCourses: vi.fn(),
+    previewCentralCurriculum: vi.fn(),
+    listActiveCurriculumDeviations: vi.fn(),
     adoptCourse: vi.fn(),
     adoptTemplate: vi.fn(),
   },
@@ -207,6 +209,56 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
       pendingDiscoveryEntry,
       adoptedDiscoveryEntry,
     ]);
+    vi.mocked(academicService.previewCentralCurriculum).mockResolvedValue({
+      id: 301,
+      universityId: 1,
+      centralCourseId: 101,
+      versionNumber: 1,
+      versionLabel: 'CBCS 2026',
+      schemeLabel: 'CBCS',
+      academicYearRef: '2026-27',
+      durationSemesters: 6,
+      syllabusSourceTitle: null,
+      syllabusSourceUrl: null,
+      verificationStatus: 'VERIFIED_OFFICIAL',
+      status: 'PUBLISHED',
+      version: 0,
+      semesters: [
+        {
+          id: 401,
+          semesterNumber: 1,
+          name: 'Semester 1',
+          electiveGroups: [
+            {
+              id: 501,
+              code: 'EG1',
+              name: 'Open Elective',
+              minSelectCount: 1,
+              maxSelectCount: 1,
+              requiredCredits: 3,
+            },
+          ],
+          subjects: [
+            {
+              id: 601,
+              centralSubjectId: 901,
+              officialAssignmentCode: 'BCA101',
+              officialSubjectCode: 'BCA101',
+              officialSubjectName: 'Mathematics I',
+              effectiveCode: 'BCA101',
+              unitType: 'THEORY',
+              requirementType: 'CORE',
+              isMandatoryOfficial: true,
+              credits: 4,
+              maxMarks: 100,
+              passingMarks: 40,
+              displayOrder: 1,
+            },
+          ],
+        },
+      ],
+    });
+    vi.mocked(academicService.listActiveCurriculumDeviations).mockResolvedValue([]);
   });
 
   it('B1/B2/B3: replaces free-text create with searchable central adoption selector, enforces template preview, and navigates on adopt', async () => {
@@ -263,6 +315,8 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
     fireEvent.click(screen.getByRole('button', { name: /Preview & Adopt/i }));
     expect(await screen.findByText('Curriculum Preview & Adoption')).toBeInTheDocument();
     expect(screen.getByText(/Template Summary: CBCS 2026/i)).toBeInTheDocument();
+    expect(await screen.findByText('Mathematics I')).toBeInTheDocument();
+    expect(screen.getByText(/EG1: Open Elective/i)).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: /Adopt Course & Template/i }));
     await waitFor(() => {
@@ -307,6 +361,11 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
       degreeType: 'UG',
       durationSemesters: 6,
       status: 'ACTIVE',
+      centralCourseId: 103,
+      sourceUniversityId: 1,
+      sourceUniversityCode: 'OU',
+      sourceUniversityName: 'Osmania University',
+      adoptedAt: '2026-12-06T00:00:00Z',
       version: 0,
       createdAt: '2026-12-06T00:00:00Z',
       updatedAt: '2026-12-06T00:00:00Z',
@@ -349,6 +408,9 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
       screen.queryByRole('button', { name: /Create Curriculum Version/i })
     ).not.toBeInTheDocument();
 
+    await waitFor(() =>
+      expect(screen.getAllByRole('button', { name: /Adopt New Template/i })[0]).toBeEnabled()
+    );
     fireEvent.click(screen.getAllByRole('button', { name: /Adopt New Template/i })[0]);
     expect(await screen.findByText('Adopt New Central Curriculum Template')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /Adopt Template as DRAFT/i }));
@@ -361,8 +423,24 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
     });
     expect(await screen.findByText('Builder Route')).toBeInTheDocument();
 
-    // B5 Builder governance notice
+    // B5 Builder governance notice, official values, mandatory protection, & active deviation
     cleanup();
+    vi.mocked(academicService.listActiveCurriculumDeviations).mockResolvedValue([
+      {
+        id: 700,
+        collegeId: 10,
+        curriculumId: 88,
+        curriculumSubjectId: 300,
+        targetField: 'CREDITS',
+        authorizedValue: '5.00',
+        reason: 'BOS Circular',
+        provenanceRef: 'OU-BOS-2026',
+        authorizedByUserId: 1,
+        authorizedAt: '2026-12-07T00:00:00Z',
+        consumedAt: null,
+        status: 'ACTIVE',
+      },
+    ]);
     const draftDetail: CurriculumDetailResponse = {
       id: 88,
       courseId: 50,
@@ -374,17 +452,66 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
       durationSemesters: 6,
       status: 'DRAFT',
       clonedFromCurriculumId: null,
+      sourceCentralCurriculumId: 302,
+      sourceSchemeLabel: 'CBCS',
       publishedAt: null,
       archivedAt: null,
       version: 0,
       createdAt: '2026-12-07T00:00:00Z',
       updatedAt: '2026-12-07T00:00:00Z',
-      semesters: [],
+      semesters: [
+        {
+          id: 200,
+          curriculumId: 88,
+          semesterNumber: 1,
+          name: 'Semester 1',
+          version: 0,
+          createdAt: '2026-12-07T00:00:00Z',
+          updatedAt: '2026-12-07T00:00:00Z',
+          electiveGroups: [],
+          subjects: [
+            {
+              id: 300,
+              semesterId: 200,
+              subjectId: 400,
+              electiveGroupId: null,
+              assignmentCode: 'CS101',
+              snapshotSubjectCode: 'CS101',
+              snapshotSubjectName: 'Programming in C',
+              effectiveCode: 'CS101',
+              unitType: 'THEORY',
+              requirementType: 'CORE',
+              credits: 4,
+              maxMarks: 100,
+              passingMarks: 40,
+              displayOrder: 1,
+              sourceCentralCsId: 500,
+              centralSubjectId: 900,
+              officialSubjectCode: 'OU-CS101',
+              officialSubjectName: 'Programming in C',
+              officialCredits: 4,
+              officialMaxMarks: 100,
+              officialPassingMarks: 40,
+              isMandatoryOfficial: true,
+              customizationOrigin: 'OFFICIAL_ADOPTED',
+              version: 0,
+              createdAt: '2026-12-07T00:00:00Z',
+              updatedAt: '2026-12-07T00:00:00Z',
+            },
+          ],
+          creditSummary: {
+            coreCredits: 4,
+            requiredElectiveCredits: 0,
+            availableElectiveCredits: 0,
+            totalRequiredCredits: 4,
+          },
+        },
+      ],
       creditSummary: {
-        totalCoreCredits: 0,
+        totalCoreCredits: 4,
         totalRequiredElectiveCredits: 0,
         totalAvailableElectiveCredits: 0,
-        totalRequiredCredits: 0,
+        totalRequiredCredits: 4,
       },
     };
     vi.mocked(academicService.getCurriculumDetail).mockResolvedValue(draftDetail);
@@ -398,18 +525,31 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
       ['/college/academic/courses/50/curricula/88']
     );
     expect(await screen.findByText(/Official Value & Deviation Protection:/i)).toBeInTheDocument();
+    expect(await screen.findByText('Mandatory Official')).toBeInTheDocument();
+    expect(screen.getByText(/Active Auth \(CREDITS\): 5\.00/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Remove' })).toBeDisabled();
   });
 
-  it('B6/B7: SubjectsCatalogPage disables standalone creation until a course is adopted while keeping historical records visible', async () => {
-    vi.mocked(academicService.listCentralCatalogCourses).mockResolvedValue([readyDiscoveryEntry]);
+  it('B6/B7: SubjectsCatalogPage uses authoritative manualSubjectCreationAllowed and displays Official/Local origin', async () => {
+    vi.mocked(academicService.getSummary).mockResolvedValue({
+      activeCoursesCount: 0,
+      draftCurriculaCount: 0,
+      publishedCurriculaCount: 0,
+      activeSubjectsCount: 1,
+      universityReconciled: true,
+      manualSubjectCreationAllowed: false,
+      manualSubjectCreationBlockedReason: 'COLLEGE_COURSE_ADOPTION_REQUIRED',
+    });
     vi.mocked(academicService.listSubjects).mockResolvedValue({
       content: [
         {
           id: 90,
-          code: 'HIST-101',
-          name: 'Legacy Subject',
+          code: 'CS101',
+          name: 'Programming in C',
           defaultUnitType: 'THEORY',
           status: 'ACTIVE',
+          centralSubjectId: 900,
+          officialSubjectCode: 'OU-CS101',
           version: 0,
           createdAt: '2026-12-05T00:00:00Z',
           updatedAt: '2026-12-05T00:00:00Z',
@@ -427,16 +567,25 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
     expect(
       await screen.findByText(/Adopt a course first to build your subject catalog/i)
     ).toBeInTheDocument();
-    expect(screen.getByText('Legacy Subject')).toBeInTheDocument();
+    expect(screen.getByText('Programming in C')).toBeInTheDocument();
+    expect(screen.getByText('Official: OU-CS101')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Add Subject/i })).toBeDisabled();
     expect(screen.getByRole('button', { name: /Add Lab/i })).toBeDisabled();
     expect(screen.getByRole('button', { name: /Go to Courses/i })).toBeInTheDocument();
 
-    // Once a course is adopted, Add Subject / Add Lab are enabled
+    // Once manualSubjectCreationAllowed is true, Add Subject / Add Lab are enabled
     cleanup();
-    vi.mocked(academicService.listCentralCatalogCourses).mockResolvedValue([adoptedDiscoveryEntry]);
+    vi.mocked(academicService.getSummary).mockResolvedValue({
+      activeCoursesCount: 1,
+      draftCurriculaCount: 1,
+      publishedCurriculaCount: 0,
+      activeSubjectsCount: 1,
+      universityReconciled: true,
+      manualSubjectCreationAllowed: true,
+      manualSubjectCreationBlockedReason: null,
+    });
     renderWithQuery(<SubjectsCatalogPage />);
-    expect(await screen.findByText('Legacy Subject')).toBeInTheDocument();
+    expect(await screen.findByText('Programming in C')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Add Subject/i })).toBeEnabled();
     expect(screen.getByRole('button', { name: /Add Lab/i })).toBeEnabled();
   });

@@ -1,0 +1,18 @@
+{
+  "rowCount": 115,
+  "courseCount": 14,
+  "coursesWithRows": 5,
+  "counts": {
+    "OU-BED-REG": 27,
+    "OU-LLB-3Y": 30,
+    "OU-BALLB-5Y": 50,
+    "OU-MSW-REG": 4,
+    "OU-MLISC-REG": 4
+  },
+  "uniqueRowIds": true,
+  "bedCredits": 80,
+  "bedMarks": 2000,
+  "originalPdfVisualVerification": "FAILED",
+  "importReadyCurricula": 0,
+  "classification": "RESEARCH_ONLY"
+}

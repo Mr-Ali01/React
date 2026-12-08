@@ -1,0 +1,25 @@
+{
+  "package": "Acadlytic_OU_Research_Part06",
+  "status": "RESEARCH_ONLY",
+  "sourceSets": 9,
+  "sourceRows": 98,
+  "courseRecordsReconciled": 11,
+  "completeCurricula": 0,
+  "sha256": {
+    "README.md": "b7e8570123080efa5c150718765a614e72bdc3856aa600744be8d007bbf4ded8",
+    "reports/combination-readiness.json": "5c815dd0988fa1c3dd5e7ad831d1b529a9ecf81ef40ef09844e949f6d55de22a",
+    "reports/findings.json": "76d12f3a3ae8be826c9c306d185d96e5650c3a579aea09f49b2405ec23a4bda2",
+    "reports/validation.json": "b2d480cd29719cb6e5809c64e06de4c8ad28ea1ef0c3d432f86b4a9efbffb32d",
+    "research/discipline-components/CA-NONMATH-2026.json": "97ee57f4d5a25427170e165d547842d35ea6ab21c3753690d2f2a4f31f2105e7",
+    "research/discipline-components/CS-2025.json": "8bb2afb06ef95a9fb90759d664cb9b40fe1e3912a277a128886a9f3f29956f44",
+    "research/discipline-components/ECON-2025.json": "2a33f59367ce55d56e091598c67b5f2b155c6543dc04240135dae351e5797a47",
+    "research/discipline-components/ENG-2025-FOUR.json": "67e365c807f6d398dad944aa080f8a858fc4f0bd8f387474fac7aa014ae35ddd",
+    "research/discipline-components/ENG-2025-SIX.json": "a9306ec80647a2511d45ededfe1c1b6bc9ecf4e19005f587cf144bd2d6817c06",
+    "research/discipline-components/MATH-2025.json": "b17d73dca2dff02512dc7475a8e15f9dd105e280d043f92537dd86a70975e8ff",
+    "research/discipline-components/MICRO-2025-PROPOSED.json": "8fdc5446244974ec978c2071297fca8c8cc8e403b8e631e56f4a4c50d2c0fb1f",
+    "research/discipline-components/POL-2025.json": "bc596641a8664ccd38e1375629955bd5ec780418cc0ca7e65086f0aa483d3bde",
+    "research/discipline-components/ZOO-2025.json": "531dad44f8c45d803fd109553981f7d1a05eac2a74d71fb7e9da7b791839a58e",
+    "research/proposed-bsc-framework.json": "8f8a667ac607adfdc69841a6395fa12870ec901f817a204a436c5f7cb80958ec",
+    "research/sources-additions.json": "dbef939f24e03bff9b182ac183b5a5662b95d46e09f4cb9e29a12412654579ba"
+  }
+}

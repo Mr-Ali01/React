@@ -33,6 +33,7 @@ export const queryKeys = {
     ownProfile: () => [...queryKeys.colleges.all, 'ownProfile'] as const,
     dashboardSummary: () => [...queryKeys.colleges.all, 'dashboardSummary'] as const,
     registration: () => [...queryKeys.colleges.all, 'registration'] as const,
+    publicUniversities: () => [...queryKeys.colleges.all, 'publicUniversities'] as const,
   },
   onboarding: {
     all: ['onboarding'] as const,

@@ -1,0 +1,51 @@
+[
+  {
+    "sourceId": "P08-GROUP-A",
+    "url": "https://www.osmania.ac.in/Syllabua2024-2025/Engg/BE-Group%20A%20-I%20Year%20Syllabus.pdf",
+    "access": "INDEXED_TEXT",
+    "visualVerification": "BLOCKED",
+    "classification": "RESEARCH_ONLY"
+  },
+  {
+    "sourceId": "P08-CIVIL",
+    "url": "https://www.osmania.ac.in/syllabus2026-27/Engg/B.E%20%28Civil%29%20V%20%26%20VI%20SEM%2C%202026-27.pdf",
+    "access": "INDEXED_TEXT",
+    "visualVerification": "BLOCKED",
+    "classification": "RESEARCH_ONLY"
+  },
+  {
+    "sourceId": "P08-ME",
+    "url": "https://www.osmania.ac.in/Syllabus_2019/EngineeringNew/ME_Syllabus_19/1.%20ME%20AMC%20Civil-SE_Final.pdf",
+    "access": "INDEXED_TEXT",
+    "visualVerification": "BLOCKED",
+    "classification": "RESEARCH_ONLY"
+  },
+  {
+    "sourceId": "P08-COMMON",
+    "url": "https://www.osmania.ac.in/syllabus2025-26/ug/Engg/B.E%20%28ECE%29/B.E%20%28ECE%29%20III%20%26%20IV%20Smester%202025-26.pdf",
+    "access": "INDEXED_TEXT",
+    "visualVerification": "NOT_EXECUTED",
+    "classification": "RESEARCH_ONLY"
+  },
+  {
+    "sourceId": "P08-UG",
+    "url": "https://osmania.ac.in/syllabus-ug.php",
+    "access": "INDEX_LISTING",
+    "visualVerification": "NOT_EXECUTED",
+    "classification": "RESEARCH_ONLY"
+  },
+  {
+    "sourceId": "P08-ENG",
+    "url": "https://osmania.ac.in/EngineeringSyllabus.php",
+    "access": "INDEX_LISTING",
+    "visualVerification": "NOT_EXECUTED",
+    "classification": "RESEARCH_ONLY"
+  },
+  {
+    "sourceId": "P08-EEE-2025",
+    "url": "https://www.osmania.ac.in/syllabus2025-26/Engg/B.E%20%28EEE%29/BE%20%28EEE%29%2C%20III%20%26%20IV%20Semesters%20202526.pdf",
+    "access": "INDEXED_TEXT",
+    "visualVerification": "BLOCKED",
+    "classification": "RESEARCH_ONLY"
+  }
+]

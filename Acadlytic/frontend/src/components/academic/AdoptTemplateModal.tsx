@@ -41,15 +41,29 @@ export const AdoptTemplateModal: React.FC<AdoptTemplateModalProps> = ({
   const matchedEntry = useMemo(() => {
     const list = catalogEntries ?? [];
     return (
-      list.find(
-        (entry) =>
-          entry.course.adopted &&
-          entry.course.code.toUpperCase() === course.code.toUpperCase()
+      list.find((entry) =>
+        course.centralCourseId != null
+          ? entry.course.id === course.centralCourseId
+          : entry.course.adopted && entry.course.code.toUpperCase() === course.code.toUpperCase()
       ) ?? null
     );
-  }, [catalogEntries, course.code]);
+  }, [catalogEntries, course.centralCourseId, course.code]);
+
+  const directlyAdoptedTemplateIds = useMemo(
+    () =>
+      new Set(
+        course.curricula
+          .filter((c) => c.sourceCentralCurriculumId != null && c.clonedFromCurriculumId == null)
+          .map((c) => c.sourceCentralCurriculumId as number)
+      ),
+    [course.curricula]
+  );
 
   const templates = matchedEntry?.publishedTemplates ?? [];
+  const availableTemplates = useMemo(
+    () => templates.filter((t) => !directlyAdoptedTemplateIds.has(t.id)),
+    [templates, directlyAdoptedTemplateIds]
+  );
 
   useEffect(() => {
     if (!isOpen) {
@@ -57,14 +71,17 @@ export const AdoptTemplateModal: React.FC<AdoptTemplateModalProps> = ({
       setVersionLabel('');
       setSubmitError(null);
       setCommittedRefreshPending(null);
-    } else if (templates.length > 0 && !selectedTemplateId) {
-      setSelectedTemplateId(String(templates[0].id));
+    } else if (availableTemplates.length > 0 && !selectedTemplateId) {
+      setSelectedTemplateId(String(availableTemplates[0].id));
     }
-  }, [isOpen, templates, selectedTemplateId]);
+  }, [isOpen, availableTemplates, selectedTemplateId]);
 
   const selectedTemplate = useMemo(
-    () => templates.find((t) => String(t.id) === selectedTemplateId) ?? templates[0] ?? null,
-    [templates, selectedTemplateId]
+    () =>
+      availableTemplates.find((t) => String(t.id) === selectedTemplateId) ??
+      availableTemplates[0] ??
+      null,
+    [availableTemplates, selectedTemplateId]
   );
 
   const handleConfirm = async (e: React.FormEvent) => {
@@ -132,10 +149,11 @@ export const AdoptTemplateModal: React.FC<AdoptTemplateModalProps> = ({
           message={getAcademicErrorMessage(error, 'Failed to load central templates.')}
           onRetry={() => refetch()}
         />
-      ) : !matchedEntry || templates.length === 0 ? (
+      ) : !matchedEntry || availableTemplates.length === 0 ? (
         <Alert variant="info">
-          No eligible central curriculum templates are currently available for {course.code}. Legacy
-          courses without a central link continue to use standard curriculum creation and cloning.
+          {templates.length > 0
+            ? `All currently available verified central templates for ${course.code} have already been adopted directly. You can clone an existing curriculum version instead.`
+            : `No eligible central curriculum templates are currently available for ${course.code}. Legacy courses without a central link continue to use standard curriculum creation and cloning.`}
         </Alert>
       ) : (
         <form onSubmit={handleConfirm} className="space-y-4">
@@ -145,7 +163,7 @@ export const AdoptTemplateModal: React.FC<AdoptTemplateModalProps> = ({
             label="Eligible Verified Central Template *"
             value={String(selectedTemplate?.id ?? '')}
             disabled={adoptTemplate.isPending}
-            options={templates.map((t) => ({
+            options={availableTemplates.map((t) => ({
               value: String(t.id),
               label: `${t.versionLabel} (v${t.versionNumber}) · ${t.schemeLabel}${t.academicYearRef ? ` · AY ${t.academicYearRef}` : ''}`,
             }))}

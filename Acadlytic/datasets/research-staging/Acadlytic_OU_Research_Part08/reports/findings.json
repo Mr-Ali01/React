@@ -1,0 +1,62 @@
+[
+  {
+    "id": "RF-08-01",
+    "finding": "Civil Semester III total 21 vs summary 22; overall table totals 165.5 vs summary 166.5",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-02",
+    "finding": "Group A BS203MT title differs from Civil compilation",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-03",
+    "finding": "Group A cannot be automatically mapped to plain CSE/EEE",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-04",
+    "finding": "ME historical applicability unresolved; slot identities need mapping",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-05",
+    "finding": "ME MOOCs substitution and civil open elective exclusion",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-06",
+    "finding": "Common R24 duplicate ES401EC code",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-07",
+    "finding": "Civil survey camp and internship span semesters; internship CIE ambiguous",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-08",
+    "finding": "Future 2027-28 VII/VIII applicability",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-09",
+    "finding": "Passing marks unknown; blank assessment values retained",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-10",
+    "finding": "Original PDF visuals unavailable; no verified import eligibility",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-11",
+    "finding": "Other branch structures still partial or index-only",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-08-12",
+    "finding": "EEE Semester IV printed CIE 330 versus extracted row sum 255; original visual verification blocked.",
+    "status": "OPEN"
+  }
+]

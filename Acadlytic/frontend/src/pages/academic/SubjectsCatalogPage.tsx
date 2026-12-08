@@ -58,15 +58,18 @@ export const SubjectsCatalogPage: React.FC = () => {
   } = useSubjectsCatalog({ search, unitType, status, page, size: pageSize });
 
   const isUnreconciled =
-    isCatalogError &&
-    isApiError(catalogError) &&
-    (catalogError.errorCode === 'COLLEGE_UNIVERSITY_NOT_RECONCILED' ||
-      catalogError.errorCode === 'AFFILIATION_RECONCILIATION_REQUIRED');
+    summary?.manualSubjectCreationBlockedReason === 'COLLEGE_UNIVERSITY_NOT_RECONCILED' ||
+    (isCatalogError &&
+      isApiError(catalogError) &&
+      (catalogError.errorCode === 'COLLEGE_UNIVERSITY_NOT_RECONCILED' ||
+        catalogError.errorCode === 'AFFILIATION_RECONCILIATION_REQUIRED'));
   const hasAdoptedCentralCourse = (centralCatalog ?? []).some((entry) =>
     Boolean(entry.course.adopted)
   );
   const courseFirstBlocked =
-    isUnreconciled || (centralCatalog !== undefined && !hasAdoptedCentralCourse);
+    summary?.manualSubjectCreationAllowed !== undefined
+      ? !summary.manualSubjectCreationAllowed
+      : isUnreconciled || (centralCatalog !== undefined && !hasAdoptedCentralCourse);
 
   const { createSubject, updateSubject, updateSubjectStatus, deleteSubject } =
     useSubjectCatalogMutations();
@@ -278,6 +281,7 @@ export const SubjectsCatalogPage: React.FC = () => {
                     <tr>
                       <th className="py-3 pr-4">Subject / Lab</th>
                       <th className="py-3 pr-4">Code</th>
+                      <th className="py-3 pr-4">Origin</th>
                       <th className="py-3 pr-4">Academic Unit Type</th>
                       <th className="py-3 pr-4">Status</th>
                       <th className="py-3 text-right">Actions</th>
@@ -289,6 +293,20 @@ export const SubjectsCatalogPage: React.FC = () => {
                         <td className="py-3 pr-4 font-medium text-content-primary">{item.name}</td>
                         <td className="py-3 pr-4 font-mono text-xs text-content-secondary">
                           {item.code}
+                        </td>
+                        <td className="py-3 pr-4">
+                          {item.centralSubjectId != null ? (
+                            <div className="space-y-0.5">
+                              <StatusBadge label="Official" variant="info" />
+                              {item.officialSubjectCode && (
+                                <div className="font-mono text-[11px] text-content-secondary">
+                                  Official: {item.officialSubjectCode}
+                                </div>
+                              )}
+                            </div>
+                          ) : (
+                            <StatusBadge label="Local" variant="neutral" />
+                          )}
                         </td>
                         <td className="py-3 pr-4">
                           <StatusBadge label={item.defaultUnitType} variant="info" />

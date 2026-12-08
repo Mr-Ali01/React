@@ -1,0 +1,431 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-BCOM-GEN",
+  "sourceScheme": "CBCS-2026-27",
+  "sourceRefs": [
+    "SRC-OU-BCOM-GEN-2026-STRUCTURE"
+  ],
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC1",
+          "sourceTitle": "English (First Language)",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS1",
+          "sourceTitle": "Second Language",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR101",
+          "sourceTitle": "Financial Accounting-I",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR102",
+          "sourceTitle": "Business Organization and Management",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR103",
+          "sourceTitle": "Business Economics",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 23,
+      "notes": []
+    },
+    {
+      "semesterNumber": 2,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC2",
+          "sourceTitle": "English (First Language)",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS2",
+          "sourceTitle": "Second Language",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR201",
+          "sourceTitle": "Financial Accounting-II",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR202",
+          "sourceTitle": "Business Laws",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR203",
+          "sourceTitle": "Banking and Financial Services",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 23,
+      "notes": []
+    },
+    {
+      "semesterNumber": 3,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC3",
+          "sourceTitle": "English (First Language)",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS3",
+          "sourceTitle": "Second Language",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR301",
+          "sourceTitle": "Advanced Accounting",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR302",
+          "sourceTitle": "Business Statistics-I",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR303",
+          "sourceTitle": "Auditing",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 23,
+      "notes": []
+    },
+    {
+      "semesterNumber": 4,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC4",
+          "sourceTitle": "English (First Language)",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS4",
+          "sourceTitle": "Second Language",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR401",
+          "sourceTitle": "Corporate Accounting",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR402",
+          "sourceTitle": "Business Statistics-II",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR403",
+          "sourceTitle": "Income Tax",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 23,
+      "notes": []
+    },
+    {
+      "semesterNumber": 5,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "MJR501",
+          "sourceTitle": "Major elective slot",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Cost Accounting",
+            "Financial Planning & Performance",
+            "International Financial Reporting-I"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR502",
+          "sourceTitle": "Major elective slot",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Business Ethics & Corporate Governance",
+            "Advanced Corporate Accounting",
+            "Financial Management"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "MDC503",
+          "sourceTitle": "MDC offered to other students",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Introduction to Accounting",
+            "Principles of Management"
+          ],
+          "notes": [],
+          "sourcePageOverride": 3
+        },
+        {
+          "sourceCode": "SEC1",
+          "sourceTitle": "SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Communication Skills",
+            "Professional Development Skills",
+            "Entrepreneurship & Startups"
+          ],
+          "notes": [],
+          "sourcePageOverride": 3
+        },
+        {
+          "sourceCode": "SEC2",
+          "sourceTitle": "SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Professional Development Skills",
+            "Communication Skills",
+            "Entrepreneurship & Startups"
+          ],
+          "notes": [],
+          "sourcePageOverride": 3
+        },
+        {
+          "sourceCode": "VAC1",
+          "sourceTitle": "VAC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Environmental Science",
+            "Cyber Security & Laws"
+          ],
+          "notes": [],
+          "sourcePageOverride": 3
+        }
+      ],
+      "reportedCredits": 20,
+      "notes": [
+        "First two rows on p2; remaining rows on p3 (see additional row page overrides)."
+      ]
+    },
+    {
+      "semesterNumber": 6,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR601",
+          "sourceTitle": "Major elective slot",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Management Accounting",
+            "Financial Control",
+            "International Financial Reporting-II"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR602",
+          "sourceTitle": "Major elective slot",
+          "credits": 5,
+          "sourceAssessment": "50T+35P+15I / 80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Theory and Practice of GST",
+            "International Auditing",
+            "Financial Decision Making"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "RMP603",
+          "sourceTitle": "Research Methodology and Project Report Writing",
+          "credits": 4,
+          "sourceAssessment": "40U+10I;25PR+15IS+10VV",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SEC3",
+          "sourceTitle": "SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Fundamentals of AI Tools",
+            "Ability Skills (Competitive Mathematics)"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "SEC4",
+          "sourceTitle": "Department specified SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Computerized Accounting",
+            "E-filing of Tax Returns and Digital Tax Compliance"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "VAC2",
+          "sourceTitle": "VAC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Cyber Security & Laws",
+            "Environmental Science"
+          ],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 20,
+      "notes": []
+    }
+  ],
+  "blockingFindings": [
+    "MDC503 explicitly offered to other students; verify incoming/outgoing MDC rules before assigning",
+    "Elective option-level codes and selection conditions need verification",
+    "Second language options and project component mapping unresolved",
+    "Passing marks and original PDF visual confirmation pending"
+  ]
+}

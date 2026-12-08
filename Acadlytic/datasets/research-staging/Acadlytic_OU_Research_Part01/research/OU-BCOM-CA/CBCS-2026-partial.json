@@ -1,0 +1,354 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-BCOM-CA",
+  "academicYearRef": "2026-27",
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "durationSemesters": 6,
+  "sourceRefs": [
+    "SRC-OU-BCOMCA-2026"
+  ],
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "assignments": [
+        {
+          "officialSubjectCode": "AEC1",
+          "officialSubjectName": "English (First Language)",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 1,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "SLS1",
+          "officialSubjectName": "Second Language",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 2,
+          "mappingStatus": "HOLD_LANGUAGE_OPTIONS"
+        },
+        {
+          "officialSubjectCode": "MJR101",
+          "officialSubjectName": "Financial Accounting–I",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 3,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR102",
+          "officialSubjectName": "Business Organization and Management",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 4,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR103",
+          "officialSubjectName": "Fundamentals of Information Technology",
+          "credits": 5,
+          "sourceUnit": "COMBINED_THEORY_PRACTICAL",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "theory": 50,
+            "practical": 35,
+            "internal": 15
+          },
+          "sourcePage": 2,
+          "displayOrder": 5,
+          "mappingStatus": "HOLD_MIXED_UNIT"
+        }
+      ],
+      "sourceReportedCredits": 23,
+      "calculatedCredits": 23
+    },
+    {
+      "semesterNumber": 2,
+      "assignments": [
+        {
+          "officialSubjectCode": "AEC2",
+          "officialSubjectName": "English (First Language)",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 1,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "SLS2",
+          "officialSubjectName": "Second Language",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 2,
+          "mappingStatus": "HOLD_LANGUAGE_OPTIONS"
+        },
+        {
+          "officialSubjectCode": "MJR201",
+          "officialSubjectName": "Financial Accounting–II",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 3,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR202",
+          "officialSubjectName": "Business Laws",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 4,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR203",
+          "officialSubjectName": "Programming with C & C++",
+          "credits": 5,
+          "sourceUnit": "COMBINED_THEORY_PRACTICAL",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "theory": 50,
+            "practical": 35,
+            "internal": 15
+          },
+          "sourcePage": 2,
+          "displayOrder": 5,
+          "mappingStatus": "HOLD_MIXED_UNIT"
+        }
+      ],
+      "sourceReportedCredits": 23,
+      "calculatedCredits": 23
+    },
+    {
+      "semesterNumber": 3,
+      "assignments": [
+        {
+          "officialSubjectCode": "AEC3",
+          "officialSubjectName": "English (First Language)",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 1,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "SLS3",
+          "officialSubjectName": "Second Language",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 2,
+          "mappingStatus": "HOLD_LANGUAGE_OPTIONS"
+        },
+        {
+          "officialSubjectCode": "MJR301",
+          "officialSubjectName": "Advanced Accounting",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 3,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR302",
+          "officialSubjectName": "Business Statistics-I",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 4,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR303",
+          "officialSubjectName": "Relational Database Management System",
+          "credits": 5,
+          "sourceUnit": "COMBINED_THEORY_PRACTICAL",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "theory": 50,
+            "practical": 35,
+            "internal": 15
+          },
+          "sourcePage": 2,
+          "displayOrder": 5,
+          "mappingStatus": "HOLD_MIXED_UNIT"
+        }
+      ],
+      "sourceReportedCredits": 23,
+      "calculatedCredits": 23
+    },
+    {
+      "semesterNumber": 4,
+      "assignments": [
+        {
+          "officialSubjectCode": "AEC4",
+          "officialSubjectName": "English (First Language)",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 1,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "SLS4",
+          "officialSubjectName": "Second Language",
+          "credits": 4,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 2,
+          "mappingStatus": "HOLD_LANGUAGE_OPTIONS"
+        },
+        {
+          "officialSubjectCode": "MJR401",
+          "officialSubjectName": "Income Tax",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 3,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR402",
+          "officialSubjectName": "Business Statistics-II",
+          "credits": 5,
+          "sourceUnit": "THEORY",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "university": 80,
+            "internal": 20
+          },
+          "sourcePage": 2,
+          "displayOrder": 4,
+          "mappingStatus": "PENDING_VALIDATION"
+        },
+        {
+          "officialSubjectCode": "MJR403",
+          "officialSubjectName": "Web Technologies",
+          "credits": 5,
+          "sourceUnit": "COMBINED_THEORY_PRACTICAL",
+          "maxMarks": 100,
+          "passingMarks": null,
+          "sourceAssessment": {
+            "theory": 50,
+            "practical": 35,
+            "internal": 15
+          },
+          "sourcePage": 2,
+          "displayOrder": 5,
+          "mappingStatus": "HOLD_MIXED_UNIT"
+        }
+      ],
+      "sourceReportedCredits": 23,
+      "calculatedCredits": 23
+    }
+  ],
+  "missingSemesters": [
+    5,
+    6
+  ],
+  "notes": [
+    "No invented separate lab codes or credit split for integrated papers.",
+    "Semester V first slot MJR501 lists alternatives; full elective rules not retrieved.",
+    "Second language options and actual assignment mapping require official evidence."
+  ]
+}

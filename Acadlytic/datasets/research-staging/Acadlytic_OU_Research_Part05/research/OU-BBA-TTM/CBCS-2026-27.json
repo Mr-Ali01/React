@@ -1,0 +1,101 @@
+{
+  "courseCode": "OU-BBA-TTM",
+  "scheme": "CBCS-2026-27",
+  "sourceId": "P05-TTM-26",
+  "status": "RESEARCH_ONLY",
+  "importable": false,
+  "semesters": [
+    {
+      "number": 1,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR101",
+          "title": "Introduction to Tourism & Hospitality",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR102",
+          "title": "Tourism Concepts and Principles",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MNR103",
+          "title": "Tourism Products of India",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "AEC-I",
+          "title": "English –I",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SLS-I",
+          "title": "Telugu/Hindi/Urdu –I",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        }
+      ],
+      "calculatedCredits": 23
+    },
+    {
+      "number": 2,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR201",
+          "title": "Introduction to Front Office Management and Operations",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR202",
+          "title": "Principles of Management",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MNR203",
+          "title": "Tourism Geography & Destination Studies",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "AEC-II",
+          "title": "English –II",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SLS-II",
+          "title": "Telugu/Hindi/Urdu –II",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        }
+      ],
+      "calculatedCredits": 23
+    }
+  ],
+  "printedProgramCredits": null,
+  "limitations": [
+    "First two semesters only; III–VI pending.",
+    "Language selection and passing marks unresolved.",
+    "Affiliated-college applicability not established by syllabus alone."
+  ]
+}

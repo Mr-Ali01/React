@@ -1,0 +1,23 @@
+{
+  "package": "Acadlytic_OU_Research_Part09",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "payloadSha256": {
+    "README.md": "b2c7cee82c471f13a37c90b48299b935725623435efeada2fda01ac9fec58f6f",
+    "reports/findings.json": "2a13dc93b7a8cd98db3998afde48cb4bd96892adc0e1f66307c5cb8c9cdce7fb",
+    "reports/professional-readiness.json": "95af267f7f8afa3591f225eeaf6da41c15ee481cc7166e1472204355e8baab82",
+    "reports/validation.json": "b31cf8cd5ba3d573f88506882f58b14af76b6239aa7a591398b5d03af5cc91d6",
+    "research/bed-elective-options.json": "a712329bf175828a85e14939d6ca8ad0f8fb126aee4c60d76dacb26126d213d9",
+    "research/curriculum-evidence/BALLB.json": "b827c0223923dd6315f6356c0c62360b105bef96ade757dba8e6d3d61402e1da",
+    "research/curriculum-evidence/BED.json": "6f770410da239d62f59b1cc5d78bdc3999d7c72ed8000ab433473045f0b9edf7",
+    "research/curriculum-evidence/LLB.json": "b2d0b3eebc97783843af36e8ba5d89c87ddf4fd335b719b12134b4da996281ff",
+    "research/curriculum-evidence/MLISC.json": "1489fc14ca39a07421a184e76024864f1f3af831a29c2f916c3410c228df3e5b",
+    "research/curriculum-evidence/MSW.json": "d2500526cfae13e86ee4869738f9828fcc21742d5edf5de04888bcc6802bf689",
+    "research/sources-additions.json": "c1bc4518330a5261df93a88a5383c4f42faf8dd23676f25ef2810fe0144f4baf"
+  },
+  "counts": {
+    "rowCount": 115,
+    "directoryRecordsAccountedFor": 14,
+    "importReadyCurricula": 0
+  }
+}

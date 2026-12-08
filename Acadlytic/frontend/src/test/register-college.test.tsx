@@ -63,6 +63,10 @@ async function fillRegistrationForm(overrides?: Partial<Record<string, string>>)
   fireEvent.change(screen.getByLabelText(/college code/i), {
     target: { value: values.code },
   });
+  const notListedBtn = screen.queryByRole('button', { name: /university not listed/i });
+  if (notListedBtn) {
+    fireEvent.click(notListedBtn);
+  }
   fireEvent.change(screen.getByLabelText(/affiliated university name/i), {
     target: { value: values.affiliatedUniversityName },
   });
@@ -140,7 +144,7 @@ describe('Module 3.1B — Public College Registration Portal', () => {
     expect(screen.getByLabelText(/college legal name/i)).toBeInTheDocument();
     expect(screen.getByLabelText(/college code/i)).toBeInTheDocument();
     expect(
-      screen.getByLabelText(/affiliated university name/i)
+      screen.getByLabelText(/affiliated university/i)
     ).toBeInTheDocument();
     expect(
       screen.getByLabelText(/official website url/i)
@@ -314,11 +318,13 @@ describe('Module 3.1B — Public College Registration Portal', () => {
     const payload = toRegisterCollegeRequest(formValues);
 
     expect(payload).not.toHaveProperty('confirmPassword');
-    expect(Object.keys(payload)).toHaveLength(15);
+    expect(Object.keys(payload)).toHaveLength(17);
     expect(payload).toEqual({
       legalName: 'Horizon Institute of Science & Technology',
       code: 'HORIZON-TECH',
       affiliatedUniversityName: 'State Technological University',
+      universityId: null,
+      affiliationRequestNote: null,
       websiteUrl: 'https://www.horizon.edu',
       contactPhone: '+1-555-0199',
       addressLine1: '100 Innovation Way',

@@ -15,6 +15,8 @@ import {
   Mail,
   MapPin,
   Phone,
+  RefreshCw,
+  Search,
   Send,
   User,
   UserCheck,
@@ -23,6 +25,7 @@ import { Input } from '@/components/ui/Input';
 import { PasswordInput } from '@/components/ui/PasswordInput';
 import { Button } from '@/components/ui/Button';
 import { Alert } from '@/components/ui/Alert';
+import { Select } from '@/components/ui/Select';
 import {
   RegisterCollegeFormValues,
   STEP_1_FIELDS,
@@ -33,6 +36,7 @@ import {
 } from '@/schemas/registrationSchema';
 import {
   useCollegeRegistration,
+  usePublicUniversities,
   extractRetryAfter,
 } from '@/hooks/useCollegeRegistration';
 import {
@@ -64,6 +68,7 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
     register,
     handleSubmit,
     watch,
+    setValue,
     trigger,
     setError,
     setFocus,
@@ -75,7 +80,10 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
     defaultValues: {
       legalName: '',
       code: '',
+      universitySelectionMode: 'listed',
+      universityId: null,
       affiliatedUniversityName: '',
+      affiliationRequestNote: '',
       websiteUrl: '',
       contactPhone: '',
       addressLine1: '',
@@ -93,10 +101,31 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
   });
 
   const registrationMutation = useCollegeRegistration();
+  const {
+    data: publicUniversities,
+    isLoading: universitiesLoading,
+    isError: universitiesError,
+    refetch: refetchUniversities,
+  } = usePublicUniversities();
+  const [universitySearch, setUniversitySearch] = useState('');
 
   const watchedPassword = watch('password');
   const watchedEmail = watch('adminEmail');
+  const watchedSelectionMode = watch('universitySelectionMode') ?? 'listed';
+  const watchedUniversityId = watch('universityId');
   const allValues = watch();
+
+  const filteredUniversities = React.useMemo(() => {
+    const list = publicUniversities ?? [];
+    if (!universitySearch.trim()) return list;
+    const q = universitySearch.trim().toLowerCase();
+    return list.filter(
+      (u) =>
+        u.name.toLowerCase().includes(q) ||
+        u.code.toLowerCase().includes(q) ||
+        (u.shortName && u.shortName.toLowerCase().includes(q))
+    );
+  }, [publicUniversities, universitySearch]);
 
   useEffect(() => {
     if (retryCountdown === null || retryCountdown <= 0) return;
@@ -308,6 +337,12 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
             err.message ||
             'An error occurred while submitting your application.',
         });
+        if (
+          err.message?.toLowerCase().includes('university') ||
+          errorCode === 'VALIDATION_ERROR'
+        ) {
+          void refetchUniversities();
+        }
         return;
       }
 
@@ -405,15 +440,156 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
             />
           </div>
 
-          <Input
-            label="Affiliated University Name"
-            placeholder="e.g. State Technological University"
-            leadingIcon={<GraduationCap className="h-4 w-4" />}
-            error={errors.affiliatedUniversityName?.message}
-            disabled={isPending}
-            required
-            {...register('affiliatedUniversityName')}
-          />
+          <div className="space-y-3 rounded-xl border border-line/80 bg-subtle/30 p-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-xs font-semibold text-content-primary flex items-center gap-1.5">
+                <GraduationCap className="h-4 w-4 text-primary" />
+                University Affiliation *
+              </span>
+              <div className="flex items-center gap-2 text-xs">
+                <button
+                  type="button"
+                  disabled={isPending}
+                  onClick={() => {
+                    setValue('universitySelectionMode', 'listed', { shouldValidate: false });
+                    setValue('affiliationRequestNote', '', { shouldValidate: false });
+                    if (!watchedUniversityId) {
+                      setValue('affiliatedUniversityName', '', { shouldValidate: false });
+                    }
+                  }}
+                  className={`rounded-md px-2.5 py-1 font-medium transition-colors ${
+                    watchedSelectionMode === 'listed'
+                      ? 'bg-primary text-white'
+                      : 'bg-surface border border-line text-content-secondary hover:text-content-primary'
+                  }`}
+                >
+                  Select Listed University
+                </button>
+                <button
+                  type="button"
+                  disabled={isPending}
+                  onClick={() => {
+                    setValue('universitySelectionMode', 'not_listed', { shouldValidate: false });
+                    setValue('universityId', null, { shouldValidate: false });
+                    setValue('affiliatedUniversityName', '', { shouldValidate: false });
+                  }}
+                  className={`rounded-md px-2.5 py-1 font-medium transition-colors ${
+                    watchedSelectionMode === 'not_listed'
+                      ? 'bg-primary text-white'
+                      : 'bg-surface border border-line text-content-secondary hover:text-content-primary'
+                  }`}
+                >
+                  University not listed
+                </button>
+              </div>
+            </div>
+
+            {watchedSelectionMode === 'listed' ? (
+              <div className="space-y-2.5">
+                {universitiesError ? (
+                  <Alert variant="error">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <span>
+                        Failed to load active universities. Retry or choose &quot;University not
+                        listed&quot; if your university is unavailable.
+                      </span>
+                      <Button
+                        type="button"
+                        size="sm"
+                        variant="outline"
+                        onClick={() => refetchUniversities()}
+                      >
+                        <RefreshCw className="h-3.5 w-3.5 mr-1" />
+                        Retry
+                      </Button>
+                    </div>
+                  </Alert>
+                ) : (
+                  <>
+                    <Input
+                      label="Search University"
+                      placeholder="Search by university name, short name, or code..."
+                      value={universitySearch}
+                      onChange={(e) => setUniversitySearch(e.target.value)}
+                      leadingIcon={<Search className="h-4 w-4" />}
+                      disabled={isPending || universitiesLoading}
+                    />
+                    <Select
+                      label="Affiliated University"
+                      value={watchedUniversityId ? String(watchedUniversityId) : ''}
+                      disabled={isPending || universitiesLoading}
+                      error={errors.affiliatedUniversityName?.message || errors.universityId?.message}
+                      options={[
+                        {
+                          value: '',
+                          label: universitiesLoading
+                            ? 'Loading active universities...'
+                            : (publicUniversities?.length ?? 0) === 0
+                              ? 'No universities listed in catalog'
+                              : filteredUniversities.length === 0
+                                ? 'No matching universities found'
+                                : 'Select an active university...',
+                        },
+                        ...filteredUniversities.map((u) => ({
+                          value: String(u.id),
+                          label: `${u.name} (${u.code})${u.location ? ` — ${u.location}` : ''}`,
+                        })),
+                      ]}
+                      onChange={(e) => {
+                        const raw = e.target.value;
+                        if (!raw) {
+                          setValue('universityId', null, { shouldValidate: true });
+                          setValue('affiliatedUniversityName', '', { shouldValidate: true });
+                          return;
+                        }
+                        const id = Number(raw);
+                        const match = (publicUniversities ?? []).find((u) => u.id === id);
+                        setValue('universityId', id, { shouldValidate: true });
+                        setValue('affiliatedUniversityName', match?.name ?? '', {
+                          shouldValidate: true,
+                        });
+                        setValue('affiliationRequestNote', '', { shouldValidate: false });
+                      }}
+                    />
+                    {!universitiesLoading && (publicUniversities?.length ?? 0) === 0 && (
+                      <p className="text-xs text-content-secondary">
+                        The central university catalog is currently empty. Click{' '}
+                        <strong>University not listed</strong> above to enter your affiliation
+                        details manually.
+                      </p>
+                    )}
+                  </>
+                )}
+              </div>
+            ) : (
+              <div className="space-y-3">
+                <Alert variant="info">
+                  <span className="text-xs">
+                    Your university is not currently available in the academic catalog. Provide its
+                    correct affiliation details. Your college can continue the registration process,
+                    but central course adoption will require university affiliation reconciliation.
+                  </span>
+                </Alert>
+                <Input
+                  label="Affiliated University Name"
+                  placeholder="e.g. State Technological University"
+                  leadingIcon={<GraduationCap className="h-4 w-4" />}
+                  error={errors.affiliatedUniversityName?.message}
+                  disabled={isPending}
+                  required
+                  {...register('affiliatedUniversityName')}
+                />
+                <Input
+                  label="Affiliation Request Note (Optional)"
+                  placeholder="e.g. University code, state, or official affiliation reference"
+                  error={errors.affiliationRequestNote?.message}
+                  disabled={isPending}
+                  maxLength={500}
+                  {...register('affiliationRequestNote')}
+                />
+              </div>
+            )}
+          </div>
 
           <Input
             label="Official Website URL"

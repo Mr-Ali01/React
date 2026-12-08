@@ -1,0 +1,27 @@
+{
+  "status": "RESEARCH_ONLY",
+  "importAuthorized": false,
+  "baselineCourseCount": 64,
+  "baselineChecksPassed": 13,
+  "researchPackages": 9,
+  "researchPayloadChecksPassed": 88,
+  "rowCount": 824,
+  "evidenceSets": 43,
+  "coverageCounts": {
+    "COMPONENT_CANDIDATES_ONLY": 10,
+    "NO_LINKED_ROWS": 22,
+    "DIRECT_OR_SHARED_ROWS": 32
+  },
+  "sourceRecords": 61,
+  "uniqueSourceIds": 61,
+  "uniqueSourceUrls": 56,
+  "rowsWithNullCodeCandidate": 270,
+  "rowsWithNullCredits": 95,
+  "rowsWithNullPassingMarks": 824,
+  "withinSetRepeatedCodeGroups": 3,
+  "referenceFlags": [],
+  "importReadyCurricula": 0,
+  "academicVerification": "NOT_COMPLETED",
+  "originalPdfVerification": "NOT_PERFORMED_IN_CONSOLIDATION",
+  "databaseMutation": false
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "sourceId": "P09-BED",
+    "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.Ed%20Curriculum%202026-2027.pdf",
+    "academicYear": "2026-27",
+    "locator": "Semester structure and OBE table, indexed lines 164–422",
+    "access": "INDEXED_TEXT",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-LLB",
+    "url": "https://www.osmania.ac.in/lawcollege/syllabus/LLB%203YDC%20Syllabus%202024-2025.pdf",
+    "academicYear": "2024-25",
+    "locator": "Printed pages 49–50",
+    "access": "INDEXED_TEXT",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-BALLB",
+    "url": "https://www.osmania.ac.in/lawcollege/syllabus/B.A.%20LL.B.%20Syllabus%202024-2025.pdf",
+    "academicYear": "2024-25",
+    "locator": "Printed pages 81–82",
+    "access": "INDEXED_TEXT",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-MSW",
+    "url": "https://www.osmania.ac.in/oldsite/Syllabus2022-23/PG/Faculty%20OF%20SOCIAL%20SCIENCE/9.%20M.A.%20Social%20Work.pdf",
+    "academicYear": "2022-23 portal directory",
+    "locator": "Semester I headings; year not explicitly confirmed",
+    "access": "INDEXED_TEXT",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-MLISC",
+    "url": "https://www.osmania.ac.in/oldsite/Syllabus2022-23/PG/Faculty%20OF%20SOCIAL%20SCIENCE/4.%20M%20Library%20%26%20Information%20Science.pdf",
+    "academicYear": "2022-23",
+    "locator": "Semester I table and detailed headings",
+    "access": "INDEXED_TEXT",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-LAW-INDEX",
+    "url": "https://www.osmania.ac.in/LawSyllabus2023.php",
+    "academicYear": "2022-23",
+    "locator": "Law syllabus index",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-LAW-OLD",
+    "url": "https://www.osmania.ac.in/Syllabus/LawSyllabus.php",
+    "academicYear": "2017-18",
+    "locator": "Historical syllabus index",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-EDU",
+    "url": "https://www.osmania.ac.in/Syllabus/EducationSyllabus.php",
+    "academicYear": "2018-20",
+    "locator": "Education index",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-PE",
+    "url": "https://www.osmania.ac.in/Syllabus/academics-syllabi.htm",
+    "academicYear": "2015-16",
+    "locator": "Historical physical education listings",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-PHARM",
+    "url": "https://library.osmania.ac.in/oldsite/syllabi.php",
+    "academicYear": null,
+    "locator": "Pharmacy syllabus categories",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-CAL",
+    "url": "https://library.osmania.ac.in/academic-calender.php",
+    "academicYear": "2025-26",
+    "locator": "Program almanac index",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-AFF",
+    "url": "https://library.osmania.ac.in/academic-information.php",
+    "academicYear": "2026-27",
+    "locator": "Affiliation notices; no curriculum proof",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-UG",
+    "url": "https://osmania.ac.in/syllabus-ug.php",
+    "academicYear": "2026-27",
+    "locator": "UG index; additional commerce variants outside baseline",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  },
+  {
+    "sourceId": "P09-PG",
+    "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+    "academicYear": null,
+    "locator": "PG syllabus index",
+    "access": "PORTAL_LISTING",
+    "originalPdfVerified": false
+  }
+]

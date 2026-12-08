@@ -1,0 +1,960 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "generatedDate": "2026-12-08",
+  "totalCourses": 64,
+  "batchCounts": {
+    "BATCH_1": 6,
+    "BATCH_2": 31,
+    "BATCH_3": 21,
+    "UNCOVERED_BCOM_BBA": 6
+  },
+  "courses": [
+    {
+      "courseCode": "OU-BA-HEP",
+      "courseFamily": "B.A.",
+      "variantName": "History - Economics - Political Science (HEP)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BA-EPP",
+      "courseFamily": "B.A.",
+      "variantName": "Economics - Political Science - Public Administration (EPP)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BA-HPS",
+      "courseFamily": "B.A.",
+      "variantName": "History - Political Science - Sociology",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BA-MSE",
+      "courseFamily": "B.A.",
+      "variantName": "Mathematics - Statistics - Economics",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BSC-MPC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Physics - Chemistry (MPC)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BSC-MPCS",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Physics - Computer Science (MPCs)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BSC-MSCS",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Statistics - Computer Science (MSCs)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BSC-MECS",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Electronics - Computer Science (MECs)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BSC-BZC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Botany - Zoology - Chemistry (BZC)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BSC-BBC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Biotechnology - Botany - Chemistry",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BSC-BMC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Biochemistry - Microbiology - Chemistry",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "courseFamily": "B.Com.",
+      "variantName": "General",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_1",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BCOM-CA",
+      "courseFamily": "B.Com.",
+      "variantName": "Computer Applications",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_1",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BCOM-HONS",
+      "courseFamily": "B.Com.",
+      "variantName": "Honours",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "UNCOVERED_BCOM_BBA",
+      "readinessStatus": "NOT_INVESTIGATED",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BCOM-BA",
+      "courseFamily": "B.Com.",
+      "variantName": "Business Analytics",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "UNCOVERED_BCOM_BBA",
+      "readinessStatus": "NOT_INVESTIGATED",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BCOM-BFSI",
+      "courseFamily": "B.Com.",
+      "variantName": "BFSI",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "UNCOVERED_BCOM_BBA",
+      "readinessStatus": "NOT_INVESTIGATED",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "courseFamily": "BBA",
+      "variantName": "Regular",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_1",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BBA-BA",
+      "courseFamily": "BBA",
+      "variantName": "Business Analytics",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "UNCOVERED_BCOM_BBA",
+      "readinessStatus": "NOT_INVESTIGATED",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BBA-RET",
+      "courseFamily": "BBA",
+      "variantName": "Retail Operations (AEDP)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "UNCOVERED_BCOM_BBA",
+      "readinessStatus": "NOT_INVESTIGATED",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BBA-TTM",
+      "courseFamily": "BBA",
+      "variantName": "Tourism and Travel Management",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "UNCOVERED_BCOM_BBA",
+      "readinessStatus": "NOT_INVESTIGATED",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BCA-REG",
+      "courseFamily": "BCA",
+      "variantName": "Regular",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_1",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-ENG",
+      "courseFamily": "M.A.",
+      "variantName": "English",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-ECO",
+      "courseFamily": "M.A.",
+      "variantName": "Economics",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-HIS",
+      "courseFamily": "M.A.",
+      "variantName": "History",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-POL",
+      "courseFamily": "M.A.",
+      "variantName": "Political Science",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-JMC",
+      "courseFamily": "M.A.",
+      "variantName": "Journalism and Mass Communication",
+      "degreeType": "PG",
+      "offeringScope": "CAMPUS_ONLY",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-CS",
+      "courseFamily": "M.Sc.",
+      "variantName": "Computer Science",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-DS",
+      "courseFamily": "M.Sc.",
+      "variantName": "Data Science",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-MATH",
+      "courseFamily": "M.Sc.",
+      "variantName": "Mathematics",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-PHY",
+      "courseFamily": "M.Sc.",
+      "variantName": "Physics",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-CHEM",
+      "courseFamily": "M.Sc.",
+      "variantName": "Chemistry",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MCOM-REG",
+      "courseFamily": "M.Com.",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "courseFamily": "MCA",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_1",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MBA-DAY",
+      "courseFamily": "MBA",
+      "variantName": "Day",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_1",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BE-CSE",
+      "courseFamily": "B.E.",
+      "variantName": "Computer Science and Engineering",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BE-ECE",
+      "courseFamily": "B.E.",
+      "variantName": "Electronics and Communication Engineering",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BE-EEE",
+      "courseFamily": "B.E.",
+      "variantName": "Electrical and Electronics Engineering",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BE-MECH",
+      "courseFamily": "B.E.",
+      "variantName": "Mechanical Engineering",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "courseFamily": "B.E.",
+      "variantName": "Civil Engineering",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-ME-STR",
+      "courseFamily": "M.E.",
+      "variantName": "Structural Engineering",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-LLB-3Y",
+      "courseFamily": "LL.B.",
+      "variantName": "3-Year LL.B.",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BALLB-5Y",
+      "courseFamily": "LL.B.",
+      "variantName": "B.A. LL.B. (5-Year Integrated)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 10,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BED-REG",
+      "courseFamily": "B.Ed.",
+      "variantName": "Regular",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BPHARM-REG",
+      "courseFamily": "B.Pharm.",
+      "variantName": "Regular",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BHMCT-REG",
+      "courseFamily": "BHMCT",
+      "variantName": "Regular",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSW-REG",
+      "courseFamily": "MSW",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MLISC-REG",
+      "courseFamily": "M.Li.Sc.",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "CAMPUS_ONLY",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-TEL",
+      "courseFamily": "M.A.",
+      "variantName": "Telugu",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-HIN",
+      "courseFamily": "M.A.",
+      "variantName": "Hindi",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-PUB",
+      "courseFamily": "M.A.",
+      "variantName": "Public Administration",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-PSY",
+      "courseFamily": "M.A.",
+      "variantName": "Psychology",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MA-SOC",
+      "courseFamily": "M.A.",
+      "variantName": "Sociology",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-BOT",
+      "courseFamily": "M.Sc.",
+      "variantName": "Botany",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-ZOO",
+      "courseFamily": "M.Sc.",
+      "variantName": "Zoology",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-MIC",
+      "courseFamily": "M.Sc.",
+      "variantName": "Microbiology",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MSC-ELE",
+      "courseFamily": "M.Sc.",
+      "variantName": "Electronics",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_2",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BE-IT",
+      "courseFamily": "B.E.",
+      "variantName": "Information Technology",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BCOMLLB-5Y",
+      "courseFamily": "LL.B.",
+      "variantName": "B.Com. LL.B. (5-Year Integrated)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 10,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BBALLB-5Y",
+      "courseFamily": "LL.B.",
+      "variantName": "B.B.A. LL.B. (5-Year Integrated)",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 10,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-LLM-REG",
+      "courseFamily": "LL.M.",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MED-REG",
+      "courseFamily": "M.Ed.",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-BPED-REG",
+      "courseFamily": "B.P.Ed.",
+      "variantName": "Regular",
+      "degreeType": "UG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MPED-REG",
+      "courseFamily": "M.P.Ed.",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    },
+    {
+      "courseCode": "OU-MPHARM-REG",
+      "courseFamily": "M.Pharm.",
+      "variantName": "Regular",
+      "degreeType": "PG",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "batch": "BATCH_3",
+      "readinessStatus": "SOURCE_PARTIAL",
+      "completeCurriculum": false,
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ]
+    }
+  ]
+}

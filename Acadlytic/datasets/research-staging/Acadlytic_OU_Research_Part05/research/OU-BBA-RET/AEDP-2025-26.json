@@ -1,0 +1,280 @@
+{
+  "courseCode": "OU-BBA-RET",
+  "scheme": "AEDP-2025-26",
+  "sourceId": "P05-RET-25",
+  "status": "RESEARCH_ONLY",
+  "importable": false,
+  "semesters": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "MJ101",
+          "title": "Principles & Practices of Management",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75,
+          "alternatePrintedSubjectCode": "BBA25101"
+        },
+        {
+          "sourceCode": null,
+          "title": "Introduction to Retail Operations",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "In Store Cashiering and Merchandising Operations",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Financial Accounting",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "English",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": null,
+          "title": "Organizational Behaviour",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Retail Business Environment",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "In Store Cashiering & Merchandising Operations – II",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Business Statistics",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "English",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": null,
+          "title": "Managerial Economics",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Retail Sales Management",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Basics of Labour Laws",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "English",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Omni Channel Retailing",
+          "credits": 3,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 45
+        },
+        {
+          "sourceCode": null,
+          "title": "Universal Human Values",
+          "credits": 2,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 30
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 4,
+      "sourcePage": [
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "sourceCode": null,
+          "title": "Human Resource Mgt.",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Retail Team Management",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Customer Relationship & Service Management",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "Entrepreneurship Development",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        },
+        {
+          "sourceCode": null,
+          "title": "English",
+          "credits": 5,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 75
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 5,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": null,
+          "title": "Business Communication Skills",
+          "credits": 3,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 45
+        },
+        {
+          "sourceCode": null,
+          "title": "Environmental Science",
+          "credits": 2,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 30
+        },
+        {
+          "sourceCode": null,
+          "title": "Apprenticeship",
+          "credits": 16,
+          "assessment": null,
+          "passingMarks": null,
+          "kind": "APPRENTICESHIP",
+          "sourceHours": 18
+        }
+      ],
+      "calculatedCredits": 21
+    },
+    {
+      "number": 6,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": null,
+          "title": "Introduction to FMCG/FMCD Sales & Distribution",
+          "credits": 3,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 45
+        },
+        {
+          "sourceCode": null,
+          "title": "Cyber Security & Cyber laws",
+          "credits": 2,
+          "assessment": null,
+          "passingMarks": null,
+          "sourceHours": 30
+        },
+        {
+          "sourceCode": null,
+          "title": "Apprenticeship",
+          "credits": 16,
+          "assessment": null,
+          "passingMarks": null,
+          "kind": "APPRENTICESHIP",
+          "sourceHours": 18
+        }
+      ],
+      "calculatedCredits": 21
+    }
+  ],
+  "printedProgramCredits": 142,
+  "limitations": [
+    "Six-semester structure, but individual detailed syllabus and codes incomplete.",
+    "Table has no official codes except separately retrieved first paper; two printed identifiers need reconciliation.",
+    "Apprenticeship/project alternative assessment 250 report + 50 viva; applicability per semester unresolved.",
+    "General evaluation pattern 80 external +20 internal; no row-specific marks inferred."
+  ]
+}

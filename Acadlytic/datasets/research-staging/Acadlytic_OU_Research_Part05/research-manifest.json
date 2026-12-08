@@ -1,0 +1,15 @@
+{
+  "status": "RESEARCH_ONLY",
+  "files": {
+    "README.md": "dd9cdadbec6ee85903041b43379074d24927187a44333bdeacc3e0a65fc104b2",
+    "reports/next-actions.json": "4396aaa5f1ee20e9d353896a967d08a75d3be1d20bda8ced575e7f8c8a016395",
+    "reports/validation.json": "12ab689299d782f3bc7531d3d9fbcd1f9780d7c53e34fe96ce2f330df1b3eef7",
+    "research/OU-BBA-BA/CBCS-2021-22.json": "baa27b64c7efeaa40ce35ee4478154d2ae0d47de232ac59e02c459ca92504218",
+    "research/OU-BBA-RET/AEDP-2025-26.json": "89fda885abc6a5071237b62235ec6ebdcc2ce9ee29c5d683c9cf1e6b7161952b",
+    "research/OU-BBA-TTM/CBCS-2026-27.json": "e68f68981b878822c373339fa651b18470766577e8fe68d08f290768873ed330",
+    "research/sources-additions.json": "98816263df85f2de64059465c3e6260775d95b1412a2c2c2409eb8f2159d5050"
+  },
+  "rows": 76,
+  "semesterTables": 14,
+  "importReadyCurricula": 0
+}

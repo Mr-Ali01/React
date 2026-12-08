@@ -21,6 +21,7 @@ import {
   isAcademicRefreshError,
   useAdoptionMutations,
   useCentralCatalogCourses,
+  useCentralCurriculumPreview,
 } from '@/hooks/useAcademic';
 import { useOwnCollegeProfile } from '@/hooks/useCollegeProfile';
 import type {
@@ -120,6 +121,17 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
     }
     return list[0] ?? null;
   }, [selectedEntry, selectedTemplateId]);
+
+  const {
+    data: curriculumPreview,
+    isLoading: previewLoading,
+    isError: previewIsError,
+    error: previewError,
+    refetch: refetchPreview,
+  } = useCentralCurriculumPreview(
+    selectedTemplate?.id ?? null,
+    isOpen && step === 'preview' && Boolean(selectedTemplate)
+  );
 
   const handleChooseCourse = (entry: CentralCatalogDiscoveryResponse) => {
     if (entry.course.adopted || !entry.course.curriculumReady || entry.publishedTemplates.length === 0) {
@@ -279,8 +291,10 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
                     const isAdopted = Boolean(course.adopted);
                     const isReady = Boolean(course.curriculumReady) && publishedTemplates.length > 0;
                     const matchedLocal = isAdopted
-                      ? existingCourses.find(
-                          (c) => c.code.toUpperCase() === course.code.toUpperCase()
+                      ? existingCourses.find((c) =>
+                          c.centralCourseId != null
+                            ? c.centralCourseId === course.id
+                            : c.code.toUpperCase() === course.code.toUpperCase()
                         )
                       : undefined;
 
@@ -493,12 +507,100 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
                 <li>Creates an independent DRAFT College Curriculum populated with official semesters, subjects, labs, and elective groups.</li>
                 <li>Preserves official university source identity without modifying the central university template.</li>
               </ul>
-              <p className="pt-1 text-content-secondary flex items-center gap-1">
-                <AlertTriangle className="h-3.5 w-3.5 text-warning shrink-0" />
-                Pre-adoption semester subject-tree inspection is not yet exposed by a College-authorized preview endpoint; full semester structure becomes immediately inspectable in the DRAFT Curriculum Builder after adoption.
-              </p>
             </div>
           </Alert>
+
+          {/* Authoritative Semester / Subject / Lab / Elective Group Preview Tree */}
+          <div className="rounded-xl border border-line bg-surface p-4 space-y-3">
+            <div className="flex items-center justify-between">
+              <h4 className="text-xs font-semibold uppercase tracking-wide text-content-secondary">
+                Official Semester &amp; Subject Structure Preview
+              </h4>
+              {curriculumPreview && (
+                <span className="text-xs text-content-secondary">
+                  {curriculumPreview.semesters.length} Semesters ·{' '}
+                  {curriculumPreview.semesters.reduce((sum, s) => sum + s.subjects.length, 0)} Official
+                  Assignments
+                </span>
+              )}
+            </div>
+
+            {previewLoading ? (
+              <div className="py-6 flex justify-center">
+                <LoadingSpinner text="Loading official curriculum structure..." />
+              </div>
+            ) : previewIsError ? (
+              <ErrorState
+                message={getAcademicErrorMessage(
+                  previewError,
+                  'Failed to load official curriculum preview. Adoption is disabled until preview succeeds.'
+                )}
+                onRetry={() => refetchPreview()}
+              />
+            ) : !curriculumPreview ? (
+              <div className="text-xs text-content-secondary flex items-center gap-1.5">
+                <AlertTriangle className="h-3.5 w-3.5 text-warning shrink-0" />
+                Select a template to preview its official curriculum structure.
+              </div>
+            ) : (
+              <div className="space-y-3 max-h-64 overflow-y-auto pr-1">
+                {curriculumPreview.semesters.map((sem) => (
+                  <div
+                    key={sem.id}
+                    className="rounded-lg border border-line bg-subtle/30 p-3 space-y-2 text-xs"
+                  >
+                    <div className="flex items-center justify-between font-semibold text-content-primary">
+                      <span>
+                        Semester {sem.semesterNumber}: {sem.name}
+                      </span>
+                      <span className="text-content-secondary">
+                        {sem.subjects.length} items · {sem.electiveGroups.length} elective groups
+                      </span>
+                    </div>
+                    {sem.electiveGroups.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5">
+                        {sem.electiveGroups.map((eg) => (
+                          <span
+                            key={eg.id}
+                            className="inline-flex items-center rounded-md border border-line bg-surface px-2 py-0.5 text-[11px] text-content-secondary"
+                          >
+                            {eg.code}: {eg.name} (Select {eg.minSelectCount}–{eg.maxSelectCount},{' '}
+                            {Number(eg.requiredCredits).toFixed(2)} cr)
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                    <div className="divide-y divide-line/60">
+                      {sem.subjects.map((sub) => (
+                        <div
+                          key={sub.id}
+                          className="py-1.5 flex flex-wrap items-center justify-between gap-2"
+                        >
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <span className="font-mono font-semibold text-primary">
+                              {sub.officialSubjectCode}
+                            </span>
+                            <span className="text-content-primary">{sub.officialSubjectName}</span>
+                            <StatusBadge label={sub.unitType} variant="info" />
+                            <StatusBadge label={sub.requirementType} variant="neutral" />
+                            {sub.isMandatoryOfficial && (
+                              <StatusBadge label="Mandatory" variant="warning" />
+                            )}
+                          </div>
+                          <div className="font-mono text-content-secondary">
+                            {Number(sub.credits).toFixed(2)} cr
+                            {sub.maxMarks !== null
+                              ? ` · ${sub.passingMarks ?? '—'}/${sub.maxMarks} marks`
+                              : ''}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
 
           <div className="flex justify-end gap-2 pt-2 border-t border-line">
             <Button
@@ -512,7 +614,12 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
             <Button
               type="button"
               isLoading={adoptCourse.isPending}
-              disabled={adoptCourse.isPending}
+              disabled={
+                adoptCourse.isPending ||
+                previewLoading ||
+                previewIsError ||
+                !curriculumPreview
+              }
               onClick={handleConfirmAdoption}
             >
               <ShieldCheck className="h-4 w-4 mr-1.5" />

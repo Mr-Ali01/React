@@ -1,0 +1,189 @@
+[
+  {
+    "package": 1,
+    "archive": "Acadlytic_OU_Research_Part01.zip",
+    "archiveSha256": "6a8b271c1aeeaccca75dc85aaaae88fbc3b5834a819c0c5780752007401baa61",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/next-source-acquisition.json": true,
+      "reports/validation.json": true,
+      "research/OU-BCA-REG/R25-2025-partial.json": true,
+      "research/OU-BCOM-CA/CBCS-2026-partial.json": true,
+      "research/sources-additions.json": true,
+      "research/subject-candidates.json": true
+    },
+    "payloadCount": 7,
+    "rowCount": 36,
+    "evidenceSets": 2
+  },
+  {
+    "package": 2,
+    "archive": "Acadlytic_OU_Research_Part02.zip",
+    "archiveSha256": "2bdea67a3b680c1d81858ba498449f050f2630f7aa0090bdb5a66d0e9bc69669",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/coverage-and-next-actions.json": true,
+      "reports/validation.json": true,
+      "research/OU-BBA-REG/CBCS-2025-26.json": true,
+      "research/OU-BCOM-GEN/CBCS-2026-27.json": true,
+      "research/OU-MBA-DAY/AICTE-2025-26-I-II.json": true,
+      "research/OU-MCA-REG/2022-23-I-II.json": true,
+      "research/OU-MCA-REG/2023-24-III-IV.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 9,
+    "rowCount": 109,
+    "evidenceSets": 5
+  },
+  {
+    "package": 3,
+    "archive": "Acadlytic_OU_Research_Part03.zip",
+    "archiveSha256": "3dc71326d59ad42e7b09f41c90ab7cd79d4440ced9a817d933e435bdae60a52a",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/next-actions.json": true,
+      "reports/validation.json": true,
+      "research/OU-BCOM-CA/CBCS-2026-27-V-VI.json": true,
+      "research/OU-MBA-DAY/AICTE-2026-27-III-IV.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 6,
+    "rowCount": 42,
+    "evidenceSets": 2
+  },
+  {
+    "package": 4,
+    "archive": "Acadlytic_OU_Research_Part04.zip",
+    "archiveSha256": "75c01c16b233e5c47cf2d90390da115f88cac93b5d8b3052a98724b00cc3b20f",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/next-actions.json": true,
+      "reports/validation.json": true,
+      "research/OU-BCOM-BA/CBCS-2026-27.json": true,
+      "research/OU-BCOM-BFSI/CBCS-2026-27.json": true,
+      "research/OU-BCOM-HONS/CBCS-2026-27.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 7,
+    "rowCount": 90,
+    "evidenceSets": 3
+  },
+  {
+    "package": 5,
+    "archive": "Acadlytic_OU_Research_Part05.zip",
+    "archiveSha256": "16164672093879f286157e3f29e553710f48900e68a757cdfca6dcbab43776d2",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/next-actions.json": true,
+      "reports/validation.json": true,
+      "research/OU-BBA-BA/CBCS-2021-22.json": true,
+      "research/OU-BBA-RET/AEDP-2025-26.json": true,
+      "research/OU-BBA-TTM/CBCS-2026-27.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 7,
+    "rowCount": 76,
+    "evidenceSets": 3
+  },
+  {
+    "package": 6,
+    "archive": "Acadlytic_OU_Research_Part06.zip",
+    "archiveSha256": "f922da77897c3890b782499b2a6ba51a8d211a20b9e9d01c8d907235c1648581",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/combination-readiness.json": true,
+      "reports/findings.json": true,
+      "reports/validation.json": true,
+      "research/discipline-components/CA-NONMATH-2026.json": true,
+      "research/discipline-components/CS-2025.json": true,
+      "research/discipline-components/ECON-2025.json": true,
+      "research/discipline-components/ENG-2025-FOUR.json": true,
+      "research/discipline-components/ENG-2025-SIX.json": true,
+      "research/discipline-components/MATH-2025.json": true,
+      "research/discipline-components/MICRO-2025-PROPOSED.json": true,
+      "research/discipline-components/POL-2025.json": true,
+      "research/discipline-components/ZOO-2025.json": true,
+      "research/proposed-bsc-framework.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 15,
+    "rowCount": 98,
+    "evidenceSets": 9
+  },
+  {
+    "package": 7,
+    "archive": "Acadlytic_OU_Research_Part07.zip",
+    "archiveSha256": "66c6cd817c1029e7def24a6eafa354b5bf95b309a4317cf0061282210d739845",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/findings.json": true,
+      "reports/pg-readiness.json": true,
+      "reports/validation.json": true,
+      "research/curriculum-evidence/MA-ECO-2022-EXCERPT.json": true,
+      "research/curriculum-evidence/MA-ENG-2025.json": true,
+      "research/curriculum-evidence/MA-TEL-UNDATED.json": true,
+      "research/curriculum-evidence/MCOM-2025.json": true,
+      "research/curriculum-evidence/MSC-CS-2025-I-II.json": true,
+      "research/curriculum-evidence/MSC-CS-2025-III-IV.json": true,
+      "research/curriculum-evidence/MSC-ELE-2025.json": true,
+      "research/curriculum-evidence/MSC-MATH-2025.json": true,
+      "research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json": true,
+      "research/mcom-specialization-paths.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 15,
+    "rowCount": 146,
+    "evidenceSets": 9
+  },
+  {
+    "package": 8,
+    "archive": "Acadlytic_OU_Research_Part08.zip",
+    "archiveSha256": "d485e0b50436dbb46e916b6046e377c1e782253debf87fcf1e9ae2455fd288da",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/engineering-readiness.json": true,
+      "reports/findings.json": true,
+      "reports/validation.json": true,
+      "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json": true,
+      "research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json": true,
+      "research/curriculum-evidence/BE-EEE-2025-III-IV.json": true,
+      "research/curriculum-evidence/BE-GROUP-A-2024.json": true,
+      "research/curriculum-evidence/ME-STR-2019.json": true,
+      "research/elective-options-excerpt.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 11,
+    "rowCount": 112,
+    "evidenceSets": 5
+  },
+  {
+    "package": 9,
+    "archive": "Acadlytic_OU_Research_Part09.zip",
+    "archiveSha256": "421085dae489b9e35b40c76dcbeb0b64230a0f739cd124a344d690e6c21bb634",
+    "zipIntegrity": "PASS",
+    "manifestChecks": {
+      "README.md": true,
+      "reports/findings.json": true,
+      "reports/professional-readiness.json": true,
+      "reports/validation.json": true,
+      "research/bed-elective-options.json": true,
+      "research/curriculum-evidence/BALLB.json": true,
+      "research/curriculum-evidence/BED.json": true,
+      "research/curriculum-evidence/LLB.json": true,
+      "research/curriculum-evidence/MLISC.json": true,
+      "research/curriculum-evidence/MSW.json": true,
+      "research/sources-additions.json": true
+    },
+    "payloadCount": 11,
+    "rowCount": 115,
+    "evidenceSets": 5
+  }
+]

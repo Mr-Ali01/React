@@ -1,0 +1,414 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-MBA-DAY",
+  "sourceScheme": "AICTE-2026-27-III-IV",
+  "sourceRefs": [
+    "SRC-OU-MBA-DAY-2026-YEAR2-STRUCTURE"
+  ],
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "semesters": [
+    {
+      "semesterNumber": 3,
+      "sourcePage": 2,
+      "pageNumbering": "printed Year-II section",
+      "rows": [
+        {
+          "sourceCode": "MB301",
+          "sourceTitle": "Operations Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [],
+          "sourceNature": "Core"
+        },
+        {
+          "sourceCode": "MB302",
+          "sourceTitle": "E- Global Business",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [],
+          "sourceNature": "Core"
+        },
+        {
+          "sourceCode": "MB303",
+          "sourceTitle": "Total Quality Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [],
+          "sourceNature": "Core"
+        },
+        {
+          "sourceCode": "MB304-F-I",
+          "sourceTitle": "Investment Analysis & Portfolio Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Finance"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-F-II",
+          "sourceTitle": "Financial System & Services",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Finance"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-M-I",
+          "sourceTitle": "Product and Brand Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Marketing"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-M-II",
+          "sourceTitle": "Advertisement and Retail Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Marketing"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-HR-I",
+          "sourceTitle": "Compensation Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Human Resources"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-HR-II",
+          "sourceTitle": "Industrial Relations and Labour Laws",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Human Resources"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB-304-E-I",
+          "sourceTitle": "Project Management & Business Plan",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Entrepreneurship"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-E-II",
+          "sourceTitle": "Innovation & Design Thinking",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Entrepreneurship"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-S-I",
+          "sourceTitle": "Data Base Management Systems",
+          "credits": 5,
+          "sourceAssessment": "40+40+20P",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Systems with Business Analytics",
+            "Combined theory and practical; do not split code"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB304-S-II",
+          "sourceTitle": "Business Analytics",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Systems with Business Analytics"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB305",
+          "sourceTitle": "Case Study",
+          "credits": 2,
+          "sourceAssessment": "50",
+          "unitTypeCandidate": "PRACTICAL",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Two case studies, 25 marks each"
+          ],
+          "sourceNature": null
+        },
+        {
+          "sourceCode": "MB306",
+          "sourceTitle": "Research Design",
+          "credits": 2,
+          "sourceAssessment": "50",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Evaluation converted to grade; exact V14 mapping pending"
+          ],
+          "sourceNature": null
+        }
+      ],
+      "reportedCredits": 29,
+      "notes": [
+        "All 10 elective alternatives shown; official total implies two 5-credit electives, exact selection and cross-semester track rule must be confirmed."
+      ]
+    },
+    {
+      "semesterNumber": 4,
+      "sourcePage": 35,
+      "pageNumbering": "printed Year-II section",
+      "rows": [
+        {
+          "sourceCode": "MB401",
+          "sourceTitle": "Business Policy and Strategy",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [],
+          "sourceNature": "Core"
+        },
+        {
+          "sourceCode": "MB402",
+          "sourceTitle": "Logistics and Supply Chain Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [],
+          "sourceNature": "Core"
+        },
+        {
+          "sourceCode": "MB403",
+          "sourceTitle": "Business Intelligence",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [],
+          "sourceNature": "Core"
+        },
+        {
+          "sourceCode": "MB404-F-III",
+          "sourceTitle": "Financial Risk Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Finance"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-F-IV",
+          "sourceTitle": "International Finance",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Finance"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-M-III",
+          "sourceTitle": "Buyer Behaviour",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Marketing"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB-404-M-IV",
+          "sourceTitle": "Services and Digital Marketing",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Marketing"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-HR-III",
+          "sourceTitle": "Leadership and Change Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Human Resources"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-HR-IV",
+          "sourceTitle": "Performance Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Human Resources"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-E-III",
+          "sourceTitle": "Technology for Entrepreneurs",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Entrepreneurship"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-E-IV",
+          "sourceTitle": "Social Entrepreneurship",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Entrepreneurship"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-S-III",
+          "sourceTitle": "Data Visualization",
+          "credits": 5,
+          "sourceAssessment": "40+40+20P",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Systems with Business Analytics",
+            "Combined theory and practical; do not split code"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB404-S-IV",
+          "sourceTitle": "Data Mining for Business",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Official elective track: Systems with Business Analytics"
+          ],
+          "sourceNature": "Elective"
+        },
+        {
+          "sourceCode": "MB405",
+          "sourceTitle": "Dissertation",
+          "credits": 2,
+          "sourceAssessment": "50",
+          "unitTypeCandidate": "PROJECT",
+          "passingMarks": null,
+          "options": [],
+          "notes": [],
+          "sourceNature": null
+        },
+        {
+          "sourceCode": "MB406",
+          "sourceTitle": "Viva Voce",
+          "credits": 2,
+          "sourceAssessment": "50",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Viva mapping pending"
+          ],
+          "sourceNature": null
+        }
+      ],
+      "reportedCredits": 29,
+      "notes": [
+        "Do not combine automatically with Part02 Year-I source; confirm cohort and rules."
+      ]
+    }
+  ],
+  "reportedProgramCredits": 120,
+  "reportedProgramMarks": 2400
+}

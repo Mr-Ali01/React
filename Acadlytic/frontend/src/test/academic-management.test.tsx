@@ -31,6 +31,8 @@ vi.mock('@/services/academicService', () => ({
     deleteSubject: vi.fn(),
     createCurriculum: vi.fn(),
     listCentralCatalogCourses: vi.fn(),
+    previewCentralCurriculum: vi.fn(),
+    listActiveCurriculumDeviations: vi.fn(),
     adoptCourse: vi.fn(),
     adoptTemplate: vi.fn(),
   },
@@ -297,6 +299,22 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
         ],
       },
     ]);
+    vi.mocked(academicService.previewCentralCurriculum).mockResolvedValue({
+      id: 301,
+      universityId: 1,
+      centralCourseId: 101,
+      versionNumber: 1,
+      versionLabel: 'CBCS 2026',
+      schemeLabel: 'CBCS',
+      academicYearRef: '2026-27',
+      durationSemesters: 6,
+      syllabusSourceTitle: null,
+      syllabusSourceUrl: null,
+      verificationStatus: 'VERIFIED_OFFICIAL',
+      status: 'PUBLISHED',
+      version: 0,
+      semesters: [],
+    });
     let resolveDelayedCourse!: (val: import('@/types/academic').CourseDetailResponse) => void;
     vi.mocked(academicService.adoptCourse).mockImplementationOnce(
       () =>
@@ -312,7 +330,10 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
 
     fireEvent.click(screen.getByRole('button', { name: /Add Course/i }));
     fireEvent.click(await screen.findByRole('button', { name: /Preview & Adopt/i }));
-    fireEvent.click(await screen.findByRole('button', { name: /Adopt Course & Template/i }));
+    await waitFor(() =>
+      expect(screen.getByRole('button', { name: /Adopt Course & Template/i })).toBeEnabled()
+    );
+    fireEvent.click(screen.getByRole('button', { name: /Adopt Course & Template/i }));
 
     await waitFor(() => {
       expect(academicService.adoptCourse).toHaveBeenCalledTimes(1);
@@ -378,6 +399,22 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
         ],
       },
     ]);
+    vi.mocked(academicService.previewCentralCurriculum).mockResolvedValue({
+      id: 302,
+      universityId: 1,
+      centralCourseId: 102,
+      versionNumber: 1,
+      versionLabel: 'CBCS 2026',
+      schemeLabel: 'CBCS',
+      academicYearRef: '2026-27',
+      durationSemesters: 6,
+      syllabusSourceTitle: null,
+      syllabusSourceUrl: null,
+      verificationStatus: 'VERIFIED_OFFICIAL',
+      status: 'PUBLISHED',
+      version: 0,
+      semesters: [],
+    });
     let resolveOwnerCourse!: (val: import('@/types/academic').CourseDetailResponse) => void;
     vi.mocked(academicService.adoptCourse).mockImplementationOnce(
       () =>
@@ -394,7 +431,10 @@ describe('Module 5.3 — Academic Management & Access Control', () => {
     // 1. Same-college switch: COLLEGE_OWNER (id=10, collegeId=101) -> COLLEGE_ADMIN (id=20, collegeId=101)
     fireEvent.click(screen.getByRole('button', { name: /Add Course/i }));
     fireEvent.click(await screen.findByRole('button', { name: /Preview & Adopt/i }));
-    fireEvent.click(await screen.findByRole('button', { name: /Adopt Course & Template/i }));
+    await waitFor(() =>
+      expect(screen.getByRole('button', { name: /Adopt Course & Template/i })).toBeEnabled()
+    );
+    fireEvent.click(screen.getByRole('button', { name: /Adopt Course & Template/i }));
 
     await waitFor(() => {
       expect(academicService.adoptCourse).toHaveBeenCalledTimes(1);

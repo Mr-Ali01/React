@@ -1,0 +1,40 @@
+{
+  "researchId": "POL-2025",
+  "universityCode": "OU",
+  "discipline": "Political Science",
+  "academicYear": "2025-26",
+  "sourceRef": "P06-POL-2025",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "notes": [
+    "Credits, marks and subject codes not demonstrated by retrieved headings. Do not fill from older scheme."
+  ],
+  "rows": [
+    {
+      "rowId": "POL-2025-01",
+      "semester": 1,
+      "printedPaperLabel": "Paper-I",
+      "title": "Understanding Political Theory",
+      "credits": null,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-POL-2025"
+    },
+    {
+      "rowId": "POL-2025-02",
+      "semester": 2,
+      "printedPaperLabel": "Paper-II",
+      "title": "Western Political Thought",
+      "credits": null,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-POL-2025"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "courseCode": "OU-BCA-REG",
+    "status": "INDEX_ONLY",
+    "required": "Acquire 2026-27 III–IV and approved V–VI for applicable R25 cohort",
+    "sourceId": "P05-INDEX"
+  },
+  {
+    "courseCode": "OU-BBA-BA",
+    "status": "INDEX_ONLY_NEWER_SCHEME",
+    "required": "Acquire 2025-26 and 2026-27 I–IV documents and applicable V–VI; do not merge with 2021-22",
+    "sourceId": "P05-INDEX"
+  },
+  {
+    "courseCode": "OU-BBA-RET",
+    "status": "INDEX_ONLY_NEWER_SCHEME",
+    "required": "Acquire 2026-27 AEDP I–VI and detailed paper codes/assessment",
+    "sourceId": "P05-INDEX"
+  },
+  {
+    "courseCode": "OU-BBA-TTM",
+    "status": "PARTIAL",
+    "required": "Acquire applicable III–VI and affiliation evidence",
+    "sourceId": "P05-TTM-26"
+  }
+]

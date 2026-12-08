@@ -1,0 +1,67 @@
+{
+  "researchId": "ENG-2025-FOUR",
+  "universityCode": "OU",
+  "discipline": "General English",
+  "academicYear": "2025-26",
+  "sourceRef": "P06-ENG-2025-FOUR",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "notes": [
+    "Four-semester distribution",
+    "Conflicting documents share stated effective year; verify supersession and program applicability before assigning either."
+  ],
+  "rows": [
+    {
+      "rowId": "ENG-2025-FOUR-01",
+      "semester": 1,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-FOUR"
+    },
+    {
+      "rowId": "ENG-2025-FOUR-02",
+      "semester": 2,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-FOUR"
+    },
+    {
+      "rowId": "ENG-2025-FOUR-03",
+      "semester": 3,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-FOUR"
+    },
+    {
+      "rowId": "ENG-2025-FOUR-04",
+      "semester": 4,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-FOUR"
+    }
+  ]
+}

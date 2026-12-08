@@ -69,11 +69,12 @@ export const CourseDetailPage: React.FC = () => {
     );
   }
 
+  const isAdoptedCourse = Boolean(course?.centralCourseId != null);
   const matchedCentralCourse = course
-    ? (centralCatalog ?? []).find(
-        (entry) =>
-          entry.course.adopted &&
-          entry.course.code.toUpperCase() === course.code.toUpperCase()
+    ? (centralCatalog ?? []).find((entry) =>
+        course.centralCourseId != null
+          ? entry.course.id === course.centralCourseId
+          : entry.course.adopted && entry.course.code.toUpperCase() === course.code.toUpperCase()
       ) ?? null
     : null;
   const hasEligibleCentralTemplates = Boolean(
@@ -146,8 +147,10 @@ export const CourseDetailPage: React.FC = () => {
                   label={course.status}
                   variant={isCourseActive ? 'success' : 'neutral'}
                 />
-                {matchedCentralCourse && (
+                {isAdoptedCourse ? (
                   <StatusBadge label="Adopted from Central Catalog" variant="info" />
+                ) : (
+                  <StatusBadge label="Legacy Course" variant="neutral" />
                 )}
               </div>
               <div className="flex flex-wrap items-center gap-4 text-xs text-content-secondary">
@@ -155,10 +158,12 @@ export const CourseDetailPage: React.FC = () => {
                   <Clock className="h-3.5 w-3.5" />
                   {course.durationSemesters} Semesters
                 </span>
-                {collegeProfile?.affiliatedUniversityName && (
+                {(course.sourceUniversityName || collegeProfile?.affiliatedUniversityName) && (
                   <span className="inline-flex items-center gap-1.5">
                     <Building2 className="h-3.5 w-3.5" />
-                    Affiliated University: {collegeProfile.affiliatedUniversityName}
+                    {course.sourceUniversityName
+                      ? `Source University: ${course.sourceUniversityName}${course.sourceUniversityCode ? ` (${course.sourceUniversityCode})` : ''}`
+                      : `Affiliated University: ${collegeProfile?.affiliatedUniversityName}`}
                   </span>
                 )}
               </div>
@@ -178,18 +183,18 @@ export const CourseDetailPage: React.FC = () => {
                   Delete Course
                 </Button>
               )}
-              {hasEligibleCentralTemplates && (
+              {isAdoptedCourse && (
                 <Button
                   type="button"
                   variant="secondary"
-                  disabled={!isCourseActive}
+                  disabled={!isCourseActive || !hasEligibleCentralTemplates}
                   onClick={() => setAdoptTemplateOpen(true)}
                 >
                   <Plus className="h-4 w-4 mr-1.5" />
                   Adopt New Template
                 </Button>
               )}
-              {!matchedCentralCourse && (
+              {!isAdoptedCourse && (
                 <Button
                   type="button"
                   disabled={!isCourseActive}
@@ -213,12 +218,12 @@ export const CourseDetailPage: React.FC = () => {
                 <EmptyState
                   title="No curriculum versions yet"
                   description={
-                    matchedCentralCourse
+                    isAdoptedCourse
                       ? 'Adopt an eligible verified central curriculum template to start configuring semesters and subjects.'
                       : 'Create your first draft curriculum version to configure semesters, subjects, and credits.'
                   }
                   action={
-                    matchedCentralCourse ? (
+                    isAdoptedCourse ? (
                       hasEligibleCentralTemplates ? (
                         <Button
                           type="button"
@@ -260,6 +265,13 @@ export const CourseDetailPage: React.FC = () => {
                             </div>
                             <div className="font-mono text-xs text-content-secondary">
                               v{curr.versionNumber}
+                              {curr.sourceCentralCurriculumId != null && (
+                                <span>
+                                  {' '}
+                                  · Central Template #{curr.sourceCentralCurriculumId}
+                                  {curr.sourceSchemeLabel ? ` (${curr.sourceSchemeLabel})` : ''}
+                                </span>
+                              )}
                             </div>
                           </td>
                           <td className="py-3 pr-4">

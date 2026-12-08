@@ -11,7 +11,10 @@ import {
 export interface RegisterCollegeFormValues {
   legalName: string;
   code: string;
+  universitySelectionMode?: 'listed' | 'not_listed';
+  universityId?: number | null;
   affiliatedUniversityName: string;
+  affiliationRequestNote?: string;
   websiteUrl?: string;
   contactPhone: string;
   addressLine1: string;
@@ -35,6 +38,8 @@ export interface RegisterCollegeRequest {
   legalName: string;
   code: string;
   affiliatedUniversityName: string;
+  universityId?: number | null;
+  affiliationRequestNote?: string | null;
   addressLine1: string;
   addressLine2?: string | null;
   city: string;
@@ -53,7 +58,9 @@ export const STEP_1_FIELDS: (keyof RegisterCollegeFormValues)[] = [
   'legalName',
   'code',
   'contactPhone',
+  'universityId',
   'affiliatedUniversityName',
+  'affiliationRequestNote',
   'websiteUrl',
 ];
 
@@ -94,13 +101,31 @@ export function getStepForField(
 export function toRegisterCollegeRequest(
   values: RegisterCollegeFormValues
 ): RegisterCollegeRequest {
-  const { confirmPassword: _confirmPassword, ...rest } = values;
+  const {
+    confirmPassword: _confirmPassword,
+    universitySelectionMode,
+    universityId,
+    affiliationRequestNote,
+    ...rest
+  } = values;
+
+  const isNotListed = universitySelectionMode === 'not_listed';
+  const resolvedUniversityId =
+    !isNotListed && typeof universityId === 'number' && universityId > 0
+      ? universityId
+      : null;
+  const resolvedNote =
+    isNotListed && affiliationRequestNote && affiliationRequestNote.trim().length > 0
+      ? affiliationRequestNote.trim()
+      : null;
 
   return {
     ...rest,
     code: rest.code.trim().toUpperCase(),
     legalName: rest.legalName.trim(),
     affiliatedUniversityName: rest.affiliatedUniversityName.trim(),
+    universityId: resolvedUniversityId,
+    affiliationRequestNote: resolvedNote,
     addressLine1: rest.addressLine1.trim(),
     addressLine2:
       rest.addressLine2 && rest.addressLine2.trim().length > 0
@@ -143,11 +168,19 @@ export const registerCollegeSchema = z
         /^[A-Za-z0-9_-]+$/,
         'College code must contain only letters, numbers, underscores, and hyphens'
       ),
+    universitySelectionMode: z.enum(['listed', 'not_listed']).optional(),
+    universityId: z.number().int().positive().nullable().optional(),
     affiliatedUniversityName: z
       .string()
       .trim()
       .min(1, 'Affiliated university name is required')
       .max(255, 'Affiliated university name must not exceed 255 characters'),
+    affiliationRequestNote: z
+      .string()
+      .trim()
+      .max(500, 'Affiliation request note must not exceed 500 characters')
+      .optional()
+      .or(z.literal('')),
     websiteUrl: z
       .string()
       .trim()

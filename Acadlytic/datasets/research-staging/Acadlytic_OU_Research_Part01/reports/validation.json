@@ -1,0 +1,33 @@
+{
+  "baselineCourseCount": 64,
+  "baselineDegreeCounts": {
+    "UG": 35,
+    "PG": 29
+  },
+  "baselineHashChecks": {
+    "university.json": true,
+    "courses.json": true,
+    "subjects.json": true,
+    "sources.json": true,
+    "reports/coverage-report.json": true,
+    "reports/validation-report.json": true,
+    "reports/unresolved-sources.json": true,
+    "reports/curriculum-batch-1-readiness.json": true,
+    "reports/curriculum-batch-2-readiness.json": true,
+    "reports/curriculum-batch-3-readiness.json": true,
+    "reports/consolidated-curriculum-readiness.json": true,
+    "reports/consolidated-findings-register.json": true,
+    "reports/official-source-acquisition-backlog.json": true
+  },
+  "baselineHashStatus": "PASS",
+  "researchRows": 36,
+  "bcaSubjectCandidates": 16,
+  "bcaSemestersExtracted": 2,
+  "bcomCaSemestersExtracted": 4,
+  "completeCurricula": 0,
+  "importableNewRecords": 0,
+  "academicCompleteness": "PARTIAL",
+  "serviceValidation": "NOT_EXECUTED",
+  "originalPdfVisualVerification": "BLOCKED",
+  "importReadiness": "NOT_READY"
+}

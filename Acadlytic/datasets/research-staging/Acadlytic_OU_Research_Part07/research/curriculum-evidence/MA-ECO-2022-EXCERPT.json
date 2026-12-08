@@ -1,0 +1,62 @@
+{
+  "researchId": "MA-ECO-2022-EXCERPT",
+  "courseCode": "OU-MA-ECO",
+  "universityCode": "OU",
+  "academicYear": "2022-23",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "sourceRef": "P07-ECO",
+  "notes": [
+    "Only visible core excerpt; not full semester. Detailed heading ECO prefix differs from table numeric labels."
+  ],
+  "rows": [
+    {
+      "rowId": "MA-ECO-2022-EXCERPT-001",
+      "semester": 1,
+      "printedPaperCode": "101",
+      "officialSubjectCode": "101",
+      "title": "Micro Economics-I",
+      "credits": 5,
+      "maxMarks": null,
+      "passingMarks": null,
+      "sourceRef": "P07-ECO",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-ECO-2022-EXCERPT-002",
+      "semester": 1,
+      "printedPaperCode": "102",
+      "officialSubjectCode": "102",
+      "title": "Macro Economics-I",
+      "credits": 5,
+      "maxMarks": null,
+      "passingMarks": null,
+      "sourceRef": "P07-ECO",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-ECO-2022-EXCERPT-003",
+      "semester": 1,
+      "printedPaperCode": "103",
+      "officialSubjectCode": "103",
+      "title": "Quantative Methods-I",
+      "credits": 5,
+      "maxMarks": null,
+      "passingMarks": null,
+      "sourceRef": "P07-ECO",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-ECO-2022-EXCERPT-004",
+      "semester": 1,
+      "printedPaperCode": "104",
+      "officialSubjectCode": "104",
+      "title": "Agriculture Economics-I",
+      "credits": 5,
+      "maxMarks": null,
+      "passingMarks": null,
+      "sourceRef": "P07-ECO",
+      "rowKind": "PAPER"
+    }
+  ]
+}

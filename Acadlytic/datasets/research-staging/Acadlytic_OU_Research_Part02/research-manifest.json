@@ -1,0 +1,16 @@
+{
+  "package": "Acadlytic_OU_Research_Part02",
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "sha256": {
+    "README.md": "18cb95dc14d59f8f7c1e6975ec1a19eb39912c7b132602d6f647f09c7980eaff",
+    "reports/coverage-and-next-actions.json": "e5b90b4969e4fc2df8a41a7bebcb958a646b2253c09fa412d26d64a49f63da4c",
+    "reports/validation.json": "b3c8c143a54d4a39c9dd9d80da0f894afff78a8c89df457ced2e73fb3fcc3d21",
+    "research/OU-BBA-REG/CBCS-2025-26.json": "2ca51d74881f3d0c6ee04f6b98b9fb868e85d690ab2faa74216750da1fa0cb13",
+    "research/OU-BCOM-GEN/CBCS-2026-27.json": "ea39b9c244bc80749811fd29cf2e1c8a4c8c5f91f464db3eca0eb2f21ff6f239",
+    "research/OU-MBA-DAY/AICTE-2025-26-I-II.json": "275f96243da11471f0f614201a4737802778a2a6c3e81416d1efea4f8574cb99",
+    "research/OU-MCA-REG/2022-23-I-II.json": "13e834a43e8c650a388b8089638778352a170e6c43ad9d8dc900e819af2fa49b",
+    "research/OU-MCA-REG/2023-24-III-IV.json": "76ce62f6eaffc19c5f1ae3a18609bd640b0666050256aee1722ce30205c5fe81",
+    "research/sources-additions.json": "a9aaa3f32b8c3da23abcb272d33fd0d8e4e050477e77c265b12c5b0c0b198332"
+  }
+}

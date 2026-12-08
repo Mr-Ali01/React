@@ -1,0 +1,77 @@
+{
+  "researchId": "BE-CSE-IT-COMMON-R24",
+  "courseCodes": [
+    "OU-BE-CSE",
+    "OU-BE-IT"
+  ],
+  "universityCode": "OU",
+  "academicYear": "2025-26",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "sourceRef": "P08-COMMON",
+  "notes": [
+    "Partial common papers only; duplicate printed ES401EC code, do not silently reconcile. Screenshot not available."
+  ],
+  "rows": [
+    {
+      "rowId": "BE-CSE-IT-COMMON-R24-001",
+      "semester": 3,
+      "printedPaperCode": "ES301EC",
+      "officialSubjectCode": "ES301EC",
+      "title": "Basic Electronics",
+      "credits": 3,
+      "cie": 30,
+      "see": 70,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "rowKind": "PAPER",
+      "sourceRef": "P08-COMMON",
+      "printedPage": 39
+    },
+    {
+      "rowId": "BE-CSE-IT-COMMON-R24-002",
+      "semester": 3,
+      "printedPaperCode": "ES351EC",
+      "officialSubjectCode": "ES351EC",
+      "title": "Basic Electronics Lab",
+      "credits": 1,
+      "cie": 25,
+      "see": 50,
+      "maxMarks": 75,
+      "passingMarks": null,
+      "rowKind": "PAPER",
+      "sourceRef": "P08-COMMON",
+      "printedPage": 39
+    },
+    {
+      "rowId": "BE-CSE-IT-COMMON-R24-003",
+      "semester": 4,
+      "printedPaperCode": "ES401EC",
+      "officialSubjectCode": "ES401EC",
+      "title": "Digital Electronics",
+      "credits": 3,
+      "cie": 30,
+      "see": 70,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "rowKind": "PAPER",
+      "sourceRef": "P08-COMMON",
+      "printedPage": 39
+    },
+    {
+      "rowId": "BE-CSE-IT-COMMON-R24-004",
+      "semester": 4,
+      "printedPaperCode": "ES401EC",
+      "officialSubjectCode": "ES401EC",
+      "title": "Signals and Systems",
+      "credits": 3,
+      "cie": 30,
+      "see": 70,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "rowKind": "PAPER",
+      "sourceRef": "P08-COMMON",
+      "printedPage": 39
+    }
+  ]
+}

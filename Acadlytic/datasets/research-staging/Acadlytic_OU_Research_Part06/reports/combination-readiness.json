@@ -1,0 +1,224 @@
+{
+  "courses": [
+    {
+      "courseCode": "OU-BA-HEP",
+      "variantName": "History - Economics - Political Science (HEP)",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "ECON-2025",
+        "POL-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "History"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BA-EPP",
+      "variantName": "Economics - Political Science - Public Administration (EPP)",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "ECON-2025",
+        "POL-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "Public Administration"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BA-HPS",
+      "variantName": "History - Political Science - Sociology",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "POL-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "History",
+        "Sociology"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BA-MSE",
+      "variantName": "Mathematics - Statistics - Economics",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "ECON-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "Mathematics (BA applicability)",
+        "Statistics"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BSC-MPC",
+      "variantName": "Mathematics - Physics - Chemistry (MPC)",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "MATH-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "Physics",
+        "Chemistry"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BSC-MPCS",
+      "variantName": "Mathematics - Physics - Computer Science (MPCs)",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "MATH-2025",
+        "CS-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "Physics"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BSC-MSCS",
+      "variantName": "Mathematics - Statistics - Computer Science (MSCs)",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "MATH-2025",
+        "CS-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "Statistics"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BSC-MECS",
+      "variantName": "Mathematics - Electronics - Computer Science (MECs)",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "MATH-2025",
+        "CS-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "Electronics"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BSC-BZC",
+      "variantName": "Botany - Zoology - Chemistry (BZC)",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "ZOO-2025"
+      ],
+      "missingDisciplineEvidence": [
+        "Botany",
+        "Chemistry"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BSC-BBC",
+      "variantName": "Biotechnology - Botany - Chemistry",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [],
+      "missingDisciplineEvidence": [
+        "Biotechnology",
+        "Botany",
+        "Chemistry"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    },
+    {
+      "courseCode": "OU-BSC-BMC",
+      "variantName": "Biochemistry - Microbiology - Chemistry",
+      "durationSemesters": 6,
+      "candidateComponentRefs": [
+        "MICRO-2025-PROPOSED"
+      ],
+      "missingDisciplineEvidence": [
+        "Biochemistry",
+        "Chemistry"
+      ],
+      "commonLanguageCandidates": [
+        "ENG-2025-SIX",
+        "ENG-2025-FOUR"
+      ],
+      "combinationApproval": "UNVERIFIED",
+      "schemeLinkage": "UNVERIFIED",
+      "readiness": "RESEARCH_ONLY_INCOMPLETE",
+      "importEligible": false
+    }
+  ],
+  "note": "Candidate links inferred solely from baseline variant names; do not constitute official combination or cohort validation."
+}

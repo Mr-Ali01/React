@@ -1,0 +1,23 @@
+{
+  "classification": "RESEARCH_ONLY",
+  "rowCount": 112,
+  "rowsBySet": {
+    "BE-GROUP-A-2024": 19,
+    "BE-CIVIL-R24-III-VIII": 51,
+    "ME-STR-2019": 20,
+    "BE-CSE-IT-COMMON-R24": 4,
+    "BE-EEE-2025-III-IV": 18
+  },
+  "courseRecordsAccountedFor": 7,
+  "optionExcerptCount": 16,
+  "importReadyCurricula": 0,
+  "checks": {
+    "directoryReference": "PASS",
+    "uniqueRowIds": "PASS",
+    "academicVerification": "PENDING",
+    "visualVerification": "BLOCKED"
+  },
+  "notes": [
+    "Rows counted once per evidence set, not multiplied across branches. Credit sums use printed nonblank values; not certification."
+  ]
+}

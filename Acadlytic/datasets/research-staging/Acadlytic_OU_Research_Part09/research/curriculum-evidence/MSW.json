@@ -1,0 +1,62 @@
+{
+  "researchId": "P09-MSW",
+  "courseCodes": [
+    "OU-MSW-REG"
+  ],
+  "academicYear": "2022-23 portal directory",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "notes": [
+    "Only Semester I; model exam 70 marks does not establish total per paper."
+  ],
+  "rows": [
+    {
+      "semester": 1,
+      "printedPaperCode": "Paper I",
+      "officialSubjectCode": null,
+      "title": "Individual, Society and Social Work Profession",
+      "credits": null,
+      "maxMarks": null,
+      "rowKind": "PAPER",
+      "rowId": "P09-MSW-001",
+      "sourceRef": "P09-MSW",
+      "passingMarks": null
+    },
+    {
+      "semester": 1,
+      "printedPaperCode": "Paper II",
+      "officialSubjectCode": null,
+      "title": "Social Case Work",
+      "credits": null,
+      "maxMarks": null,
+      "rowKind": "PAPER",
+      "rowId": "P09-MSW-002",
+      "sourceRef": "P09-MSW",
+      "passingMarks": null
+    },
+    {
+      "semester": 1,
+      "printedPaperCode": "Paper III",
+      "officialSubjectCode": null,
+      "title": "Social Development & Sustainable Development",
+      "credits": null,
+      "maxMarks": null,
+      "rowKind": "PAPER",
+      "rowId": "P09-MSW-003",
+      "sourceRef": "P09-MSW",
+      "passingMarks": null
+    },
+    {
+      "semester": 1,
+      "printedPaperCode": "Paper IV",
+      "officialSubjectCode": null,
+      "title": "Social Work Practicals I",
+      "credits": null,
+      "maxMarks": null,
+      "rowKind": "PAPER",
+      "rowId": "P09-MSW-004",
+      "sourceRef": "P09-MSW",
+      "passingMarks": null
+    }
+  ]
+}

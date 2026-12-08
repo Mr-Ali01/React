@@ -1,0 +1,1003 @@
+{
+  "original": {
+    "schemaVersion": "1.0.0",
+    "universityCode": "OU",
+    "generatedDate": "2026-12-08",
+    "totalFindings": 31,
+    "workstreams": [
+      "WS-1: Official PDF Acquisition & Extraction (CF-57B-04,05,06,10,11-15,20,21-27)",
+      "WS-2: Scheme, Provenance & Scope Verification (CF-57B-01,02,03,07,16,17,18,28,30,31)",
+      "WS-3: Credits, Marks, Electives & V14 Validation (CF-57B-08,09,19,29)"
+    ],
+    "findings": [
+      {
+        "findingId": "CF-57B-01",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-02",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-03",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-04",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-05",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-06",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-07",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-08",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-09",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-10",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-11",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-12",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-13",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-14",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-15",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-16",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-17",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-18",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-19",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-20",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-21",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-22",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-23",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-24",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-25",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-26",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-27",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-28",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-29",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-30",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      {
+        "findingId": "CF-57B-31",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      }
+    ]
+  },
+  "researchReports": [
+    {
+      "package": 1,
+      "file": "reports/next-source-acquisition.json",
+      "record": {
+        "items": [
+          {
+            "courseCode": "OU-BCA-REG",
+            "needed": "Official R25 III-IV 2026-27 and approved V-VI; regulations on passing and scope",
+            "url": "https://www.osmania.ac.in/syllabus-ug.php"
+          },
+          {
+            "courseCode": "OU-BCOM-CA",
+            "needed": "Original PDF pp 2-3 and language/elective/combined assessment rules",
+            "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/2.B.Com.%20%28CA%29I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%281%29%20%281%29.pdf"
+          },
+          {
+            "courseCode": "OU-BCOM-GEN",
+            "needed": "Original PDF pp 2-3 and scheme rules",
+            "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/1.B.Com.%28Gen%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%282%29%20%282%29%20%281%29.pdf"
+          },
+          {
+            "courseCode": "OU-MCA-REG",
+            "needed": "Matching admitted-batch I-IV approved documents; do not mix 2026-27 I-II with 2025-26 III-IV without evidence",
+            "url": "https://osmania.ac.in/syllabus-Pg.php"
+          },
+          {
+            "courseCode": "OU-MBA-DAY",
+            "needed": "2025-26 I-IV syllabus listed",
+            "url": "https://osmania.ac.in/syllabus-Pg.php"
+          },
+          {
+            "courseCode": "OU-BBA-REG",
+            "needed": "Complete coherent BBA regular scheme",
+            "url": "https://www.osmania.ac.in/syllabus-ug.php"
+          }
+        ]
+      }
+    },
+    {
+      "package": 2,
+      "file": "reports/coverage-and-next-actions.json",
+      "record": {
+        "baselineCourseCount": 64,
+        "researchCoverage": [
+          {
+            "courseCode": "OU-BA-HEP",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BA-EPP",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BA-HPS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BA-MSE",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BSC-MPC",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BSC-MPCS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BSC-MSCS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BSC-MECS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BSC-BZC",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BSC-BBC",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BSC-BMC",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BCOM-GEN",
+            "status": "PART02_INDEXED_EVIDENCE",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BCOM-CA",
+            "status": "PART01_RESEARCH_ONLY",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BCOM-HONS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BCOM-BA",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BCOM-BFSI",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BBA-REG",
+            "status": "PART02_INDEXED_EVIDENCE",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BBA-BA",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BBA-RET",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BBA-TTM",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BCA-REG",
+            "status": "PART01_RESEARCH_ONLY",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-ENG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-ECO",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-HIS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-POL",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-JMC",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-CS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-DS",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-MATH",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-PHY",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-CHEM",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MCOM-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MCA-REG",
+            "status": "PART02_INDEXED_EVIDENCE",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MBA-DAY",
+            "status": "PART02_INDEXED_EVIDENCE",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BE-CSE",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BE-ECE",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BE-EEE",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BE-MECH",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BE-CIVIL",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-ME-STR",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-LLB-3Y",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BALLB-5Y",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BED-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BPHARM-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BHMCT-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSW-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MLISC-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-TEL",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-HIN",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-PUB",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-PSY",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MA-SOC",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-BOT",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-ZOO",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-MIC",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MSC-ELE",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BE-IT",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BCOMLLB-5Y",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BBALLB-5Y",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-LLM-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MED-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-BPED-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MPED-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          },
+          {
+            "courseCode": "OU-MPHARM-REG",
+            "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+            "importAllowed": false
+          }
+        ],
+        "nextActions": [
+          "Acquire originals for five Part02 documents and Part01 sources.",
+          "Confirm BCA R25 semesters III–VI approval and scope.",
+          "Complete B.Com CA semesters V–VI and mapping.",
+          "Verify MBA semesters III–IV cohort linkage.",
+          "Resolve MCA duplicate elective codes and cohort evidence.",
+          "Acquire official language and elective rules plus passing marks regulations.",
+          "Research remaining directory courses and provenance before any import."
+        ]
+      }
+    },
+    {
+      "package": 3,
+      "file": "reports/next-actions.json",
+      "record": {
+        "findings": [
+          {
+            "courseCode": "OU-MBA-DAY",
+            "issue": "Verify linkage of 2025-26 Year I and 2026-27 Year II, track selection and graded assessments."
+          },
+          {
+            "courseCode": "OU-BCOM-CA",
+            "issue": "Verify cross-semester linked electives, option codes, MDC503 applicability, combined assessment and non-CGPA credits."
+          },
+          {
+            "courseCode": "OU-BCA-REG",
+            "issue": "Official UG index lists III-IV 2026-27 and historical V-VI 2024-25; exact documents and cohort linkage not established. Do not combine historical V-VI with R25.",
+            "indexUrl": "https://library.osmania.ac.in/syllabus-ug.php"
+          }
+        ],
+        "originalPdfAcquisition": "Still required; screenshots failed",
+        "preImportProvenance": "All 64 directory records still require verification"
+      }
+    },
+    {
+      "package": 4,
+      "file": "reports/next-actions.json",
+      "record": {
+        "items": [
+          {
+            "courseCode": "OU-BCA-REG",
+            "action": "Locate exact approved III–IV PDF from current UG index; V–VI approval remains unverified. Do not reuse tentative tables."
+          },
+          {
+            "courseCode": "OU-BCOM-HONS",
+            "action": "Resolve printed 132 total vs row and semester sums and MDC offered-to-other-students note."
+          },
+          {
+            "courseCode": "OU-BCOM-BA",
+            "action": "Verify selection linkage, mixed assessment and language options."
+          },
+          {
+            "courseCode": "OU-BCOM-BFSI",
+            "action": "Keep 2025 and 2026 admission cohorts separate; verify apprenticeship pathway, outreach codes, assessment and repeated AEC identity."
+          }
+        ],
+        "databaseImportAuthorized": false
+      }
+    },
+    {
+      "package": 5,
+      "file": "reports/next-actions.json",
+      "record": [
+        {
+          "courseCode": "OU-BCA-REG",
+          "status": "INDEX_ONLY",
+          "required": "Acquire 2026-27 III–IV and approved V–VI for applicable R25 cohort",
+          "sourceId": "P05-INDEX"
+        },
+        {
+          "courseCode": "OU-BBA-BA",
+          "status": "INDEX_ONLY_NEWER_SCHEME",
+          "required": "Acquire 2025-26 and 2026-27 I–IV documents and applicable V–VI; do not merge with 2021-22",
+          "sourceId": "P05-INDEX"
+        },
+        {
+          "courseCode": "OU-BBA-RET",
+          "status": "INDEX_ONLY_NEWER_SCHEME",
+          "required": "Acquire 2026-27 AEDP I–VI and detailed paper codes/assessment",
+          "sourceId": "P05-INDEX"
+        },
+        {
+          "courseCode": "OU-BBA-TTM",
+          "status": "PARTIAL",
+          "required": "Acquire applicable III–VI and affiliation evidence",
+          "sourceId": "P05-TTM-26"
+        }
+      ]
+    },
+    {
+      "package": 6,
+      "file": "reports/findings.json",
+      "record": {
+        "findings": [
+          {
+            "id": "RF-06-01",
+            "finding": "Conflicting 2025-26 English distribution: 4+4+3+3+3+3 versus 5+5+5+5.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-02",
+            "finding": "Proposed B.Sc. framework 142 credits, 25 each semesters I–IV, 21 each V–VI; one minor dropped after IV; not final approval.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-03",
+            "finding": "Cross-semester major/minor role requires generic model review.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-04",
+            "finding": "Generic paper labels not confirmed official unique subject codes; do not fabricate.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-05",
+            "finding": "Linked Zoology theory/practical electives and alternative slots need faithful validation.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-06",
+            "finding": "Missing discipline-specific documents and second language selection; no combination-level approval established.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-07",
+            "finding": "Non-mathematics Computer Applications cannot substitute Computer Science.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-08",
+            "finding": "All original PDF screenshot attempts failed; indexed text only.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-09",
+            "finding": "Marks absent or incomplete for several sources; passing marks not established.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-06-10",
+            "finding": "Do not automatically merge historical and current versions or proposed frameworks.",
+            "status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "package": 7,
+      "file": "reports/findings.json",
+      "record": [
+        {
+          "id": "RF-07-01",
+          "finding": "CS elective slots require distinct option identity evidence; no fabricated codes.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-02",
+          "finding": "MA English heading 90 vs 96 calculated and later stated; uncoded mandatory non-credit, ECA, seminar and research methodology.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-03",
+          "finding": "MCom linked specialization paths and combined E-commerce assessment; printed marks component totals inconsistent.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-04",
+          "finding": "Microbiology scheme explicitly proposed; structure vs detailed paper credit mismatch and linked practicals.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-05",
+          "finding": "Mathematics and Economics table code labels differ from detailed headings.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-06",
+          "finding": "Electronics explicitly affiliated; remaining semesters unavailable in extracted data.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-07",
+          "finding": "Telugu department webpage undated and misleading introductory label; newer scheme listed separately.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-08",
+          "finding": "All PDF visual screenshot attempts failed; no originals bundled.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-09",
+          "finding": "Passing marks and full adoption eligibility remain unverified.",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-07-10",
+          "finding": "Twelve PG records have no extracted rows; index evidence is not curriculum evidence.",
+          "status": "OPEN"
+        }
+      ]
+    },
+    {
+      "package": 8,
+      "file": "reports/findings.json",
+      "record": [
+        {
+          "id": "RF-08-01",
+          "finding": "Civil Semester III total 21 vs summary 22; overall table totals 165.5 vs summary 166.5",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-02",
+          "finding": "Group A BS203MT title differs from Civil compilation",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-03",
+          "finding": "Group A cannot be automatically mapped to plain CSE/EEE",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-04",
+          "finding": "ME historical applicability unresolved; slot identities need mapping",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-05",
+          "finding": "ME MOOCs substitution and civil open elective exclusion",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-06",
+          "finding": "Common R24 duplicate ES401EC code",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-07",
+          "finding": "Civil survey camp and internship span semesters; internship CIE ambiguous",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-08",
+          "finding": "Future 2027-28 VII/VIII applicability",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-09",
+          "finding": "Passing marks unknown; blank assessment values retained",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-10",
+          "finding": "Original PDF visuals unavailable; no verified import eligibility",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-11",
+          "finding": "Other branch structures still partial or index-only",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-08-12",
+          "finding": "EEE Semester IV printed CIE 330 versus extracted row sum 255; original visual verification blocked.",
+          "status": "OPEN"
+        }
+      ]
+    },
+    {
+      "package": 9,
+      "file": "reports/findings.json",
+      "record": [
+        {
+          "id": "RF-09-01",
+          "finding": "B.Ed. pedagogy eligibility and linked choices",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-02",
+          "finding": "B.Ed. apparent printed option code collisions",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-03",
+          "finding": "Mandatory MOOC and internship milestones",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-04",
+          "finding": "Law paper ordinals not stable subject codes; missing credits",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-05",
+          "finding": "Law optional papers and practical assessment rules",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-06",
+          "finding": "MSW and MLISC incomplete; campus scope protection",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-07",
+          "finding": "Nine programs listing-only; acquire exact scheme PDFs",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-08",
+          "finding": "Original PDF screenshot access failed for five extracted sets",
+          "status": "OPEN"
+        },
+        {
+          "id": "RF-09-09",
+          "finding": "Additional B.Com Tax Pro, Ad & SP, Foreign Trade and Finance listed outside 64-record baseline; directory amendment requires approval",
+          "status": "OPEN"
+        }
+      ]
+    }
+  ],
+  "unresolvedBaseline": {
+    "schemaVersion": "1.0.0",
+    "universityCode": "OU",
+    "generatedDate": "2026-12-08",
+    "unresolvedCandidates": [
+      {
+        "candidateFamily": "B.A.",
+        "candidateName": "Restructured / AEDP B.A. combinations (Animation & VFX, Tourism, Geography)",
+        "availableEvidence": "Listed in DOST / OU UG portal",
+        "missingEvidence": "Complete per-combination subject codes and college-level availability",
+        "candidateUrls": [
+          "https://dost.cgg.gov.in/",
+          "https://www.osmania.ac.in/sylug.php"
+        ],
+        "reasonForExclusion": "UNRESOLVED_SUBJECT_COMBINATION",
+        "researchRequirement": "Verify exact 3-subject combination codes in DOST"
+      },
+      {
+        "candidateFamily": "B.Sc.",
+        "candidateName": "B.Sc. Health Care Management and remaining Life Science combinations",
+        "availableEvidence": "Listed in OU AY 2025-26 syllabus updates",
+        "missingEvidence": "Full 6-semester combination & affiliated-college list",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/sylug.php"
+        ],
+        "reasonForExclusion": "UNRESOLVED_SUBJECT_COMBINATION",
+        "researchRequirement": "Confirm DOST combination codes and duration"
+      },
+      {
+        "candidateFamily": "M.A.",
+        "candidateName": "M.A. Minor Languages (Urdu, Arabic, Sanskrit, Tamil, Kannada, Marathi)",
+        "availableEvidence": "Listed in OU PG portal",
+        "missingEvidence": "Affiliated-college vs. campus-only applicability per language",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/sylpg.php"
+        ],
+        "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+        "researchRequirement": "Verify which languages are offered in affiliated colleges"
+      },
+      {
+        "candidateFamily": "MBA",
+        "candidateName": "MBA (Evening)",
+        "availableEvidence": "Listed in OU PG syllabus portal",
+        "missingEvidence": "Affiliated-college vs. campus/constituent offering scope and study-mode representation",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/sylpg.php"
+        ],
+        "reasonForExclusion": "UNRESOLVED_STUDY_MODE_DISTINCTION",
+        "researchRequirement": "Verify whether Evening MBA is campus/constituent-only or affiliated-college adoptable",
+        "modelLimitation": "V14 has no dedicated studyMode enum"
+      },
+      {
+        "candidateFamily": "MBA",
+        "candidateName": "MBA (Technology Management)",
+        "availableEvidence": "Listed in OU PG management offerings",
+        "missingEvidence": "Affiliated-college applicability",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/sylpg.php"
+        ],
+        "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+        "researchRequirement": "Confirm whether offered by affiliated colleges or campus/constituent only"
+      },
+      {
+        "candidateFamily": "M.E.",
+        "candidateName": "Remaining M.E. specializations (Water Resources, Geotechnical, Transportation, CSE, ECE)",
+        "availableEvidence": "Listed in OU Engineering syllabus portal",
+        "missingEvidence": "Per-specialization affiliated-college vs. UCE Autonomous scope",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/engineering-syllabus.php"
+        ],
+        "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+        "researchRequirement": "Verify per-specialization offering scope"
+      },
+      {
+        "candidateFamily": "B.Ed.",
+        "candidateName": "B.Ed. Special Education (HI, ID, LD)",
+        "availableEvidence": "Listed on OU exams / syllabus portal",
+        "missingEvidence": "Affiliated-college list and exact duration/semester structure",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/affiliated-colleges.php"
+        ],
+        "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+        "researchRequirement": "Confirm affiliated special education colleges and semester count"
+      },
+      {
+        "candidateFamily": "PG Diploma & Certificate",
+        "candidateName": "PG Diplomas (Arts, Science, Healthcare, Law, Management, Commerce, Education, Technology)",
+        "availableEvidence": "Confirmed on OU portal across multiple faculties",
+        "missingEvidence": "Individual duration (1-2 semesters) and affiliated-college vs. campus/PGRRCDE applicability per diploma",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/"
+        ],
+        "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+        "researchRequirement": "Extract per-diploma duration and offering scope in future batch"
+      },
+      {
+        "candidateFamily": "Certificate",
+        "candidateName": "Certificate of Proficiency in Arabic and Vocational Certificates",
+        "availableEvidence": "Confirmed on OU portal and PGRRCDE",
+        "missingEvidence": "Semester duration and affiliated-college adoptability",
+        "candidateUrls": [
+          "https://www.osmania.ac.in/"
+        ],
+        "reasonForExclusion": "UNCONFIRMED_DURATION",
+        "researchRequirement": "Confirm semester/credit structure and campus vs. distance scope"
+      }
+    ]
+  },
+  "additionalDirectoryCandidates": [
+    "B.Com. Tax Procedure",
+    "B.Com. Advertising & Sales Promotion",
+    "B.Com. Foreign Trade",
+    "B.Com. Finance"
+  ],
+  "status": "OPEN_NOT_RESOLVED_BY_CONSOLIDATION"
+}

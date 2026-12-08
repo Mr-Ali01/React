@@ -1,0 +1,178 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-MBA-DAY",
+  "sourceScheme": "AICTE-2025-26-I-II",
+  "sourceRefs": [
+    "SRC-OU-MBA-DAY-2025-STRUCTURE"
+  ],
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "sourcePage": 13,
+      "rows": [
+        {
+          "sourceCode": "MB101",
+          "sourceTitle": "Management & Organizational Behaviour",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB102",
+          "sourceTitle": "Accounting for Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB103",
+          "sourceTitle": "Marketing Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB104",
+          "sourceTitle": "Statistics for Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB105",
+          "sourceTitle": "Economics for Managers",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB106",
+          "sourceTitle": "IT Applications for Management",
+          "credits": 4,
+          "sourceAssessment": "40+40",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "3Th+2P combined"
+          ]
+        },
+        {
+          "sourceCode": "MB107",
+          "sourceTitle": "Computer Practical",
+          "credits": 1,
+          "sourceAssessment": "20",
+          "unitTypeCandidate": "PRACTICAL",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 30,
+      "notes": []
+    },
+    {
+      "semesterNumber": 2,
+      "sourcePage": 14,
+      "rows": [
+        {
+          "sourceCode": "MB201",
+          "sourceTitle": "Human Resources Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB202",
+          "sourceTitle": "Financial Management",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB203",
+          "sourceTitle": "Operations Research",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB204",
+          "sourceTitle": "Entrepreneurship Development",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB205",
+          "sourceTitle": "Business Research Methods",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB206",
+          "sourceTitle": "Business Law and Ethics",
+          "credits": 5,
+          "sourceAssessment": "40+60",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MB207",
+          "sourceTitle": "Seminar Presentation",
+          "credits": 2,
+          "sourceAssessment": "Grade",
+          "unitTypeCandidate": "SEMINAR",
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Evaluated out of 50 then converted to grade; not a numeric maximum-mark assignment without policy review."
+          ]
+        }
+      ],
+      "reportedCredits": 32,
+      "notes": []
+    }
+  ],
+  "blockingFindings": [
+    "Same PDF contains 2026-27 headers for later semesters; verify cohort applicability before joining",
+    "Semesters III-IV not extracted in this package",
+    "Combined practical and grade mapping pending",
+    "Passing marks and original PDF verification pending"
+  ]
+}

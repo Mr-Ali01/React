@@ -27,6 +27,7 @@ import { PublishCurriculumReviewModal } from '@/components/academic/PublishCurri
 import { SemesterFormModal } from '@/components/academic/SemesterFormModal';
 import {
   getAcademicErrorMessage,
+  useCollegeCurriculumDeviations,
   useCourseDetail,
   useCurriculumCoordinator,
   useCurriculumDetail,
@@ -55,6 +56,23 @@ export const CurriculumBuilderPage: React.FC = () => {
   );
 
   const ops = useCurriculumCoordinator(curriculum?.id ?? null);
+  const isAdoptedCurriculum = Boolean(curriculum?.sourceCentralCurriculumId);
+  const { data: activeDeviations } = useCollegeCurriculumDeviations(
+    curriculum?.id ?? null,
+    isAdoptedCurriculum
+  );
+
+  const deviationsBySubjectId = useMemo(() => {
+    const map = new Map<number, NonNullable<typeof activeDeviations>>();
+    for (const dev of activeDeviations ?? []) {
+      if (dev.curriculumSubjectId != null && dev.status === 'ACTIVE') {
+        const existing = map.get(dev.curriculumSubjectId) ?? [];
+        existing.push(dev);
+        map.set(dev.curriculumSubjectId, existing);
+      }
+    }
+    return map;
+  }, [activeDeviations]);
 
   const [selectedSemId, setSelectedSemId] = useState<number | null>(null);
   const [expandedGroups, setExpandedGroups] = useState<Record<number, boolean>>({});
@@ -235,14 +253,31 @@ export const CurriculumBuilderPage: React.FC = () => {
 
         <Alert variant="info">
           <span className="text-xs">
-            <strong>Official Value &amp; Deviation Protection:</strong> For centrally adopted curricula,
-            official subject identity, mandatory requirements, duration, and official credits/marks are
-            protected by the server. Only authorized <strong>CREDITS</strong>,{' '}
-            <strong>MAX_MARKS</strong>, or <strong>PASSING_MARKS</strong> deviations (granted by Super
-            Admin) may override official values; cloning an adopted curriculum resets deviated values
-            back to official values.
+            <strong>Official Value &amp; Deviation Protection:</strong>{' '}
+            {isAdoptedCurriculum
+              ? `Adopted from Central Template #${curriculum.sourceCentralCurriculumId}${curriculum.sourceSchemeLabel ? ` (${curriculum.sourceSchemeLabel})` : ''}. `
+              : ''}
+            For centrally adopted curricula, official subject identity, mandatory requirements,
+            duration, and official credits/marks are protected by the server. Only authorized{' '}
+            <strong>CREDITS</strong>, <strong>MAX_MARKS</strong>, or <strong>PASSING_MARKS</strong>{' '}
+            deviations (granted by Super Admin) may override official values; cloning an adopted
+            curriculum resets deviated values back to official values.
           </span>
         </Alert>
+
+        {isAdoptedCurriculum && activeDeviations && activeDeviations.length > 0 && (
+          <Alert variant="warning">
+            <div className="text-xs space-y-1">
+              <div className="font-semibold">
+                {activeDeviations.length} Active Scoped Deviation Authorization(s) Available
+              </div>
+              <p>
+                Edit the corresponding official subject assignment below and enter the exact
+                authorized value to consume a one-time authorization.
+              </p>
+            </div>
+          </Alert>
+        )}
 
         {/* Header Summary & Actions */}
         <Card>
@@ -536,54 +571,116 @@ export const CurriculumBuilderPage: React.FC = () => {
                           </tr>
                         </thead>
                         <tbody className="divide-y divide-line">
-                          {nonElectiveAssignments.map((item) => (
-                            <tr key={item.id}>
-                              <td className="py-2.5 pr-3 font-medium text-content-primary">
-                                {item.snapshotSubjectName}
-                              </td>
-                              <td className="py-2.5 pr-3 font-mono text-content-secondary">
-                                {item.effectiveCode}
-                              </td>
-                              <td className="py-2.5 pr-3">
-                                <StatusBadge label={item.unitType} variant="info" />
-                              </td>
-                              <td className="py-2.5 pr-3">
-                                <StatusBadge label={item.requirementType} variant="neutral" />
-                              </td>
-                              <td className="py-2.5 pr-3 font-semibold">{item.credits.toFixed(2)}</td>
-                              <td className="py-2.5 pr-3 text-content-secondary">
-                                {item.maxMarks !== null
-                                  ? `${item.passingMarks ?? '—'} / ${item.maxMarks}`
-                                  : '—'}
-                              </td>
-                              {isDraft && (
-                                <td className="py-2.5 text-right whitespace-nowrap space-x-1.5">
-                                  <Button
-                                    type="button"
-                                    size="sm"
-                                    variant="secondary"
-                                    disabled={mutating}
-                                    onClick={() => {
-                                      setEditingAssignment(item);
-                                      setAssignInitialUnit(item.unitType);
-                                      setAssignModalOpen(true);
-                                    }}
-                                  >
-                                    Edit
-                                  </Button>
-                                  <Button
-                                    type="button"
-                                    size="sm"
-                                    variant="danger"
-                                    disabled={mutating}
-                                    onClick={() => setRemovingAssignment(item)}
-                                  >
-                                    Remove
-                                  </Button>
+                          {nonElectiveAssignments.map((item) => {
+                            const itemDeviations = deviationsBySubjectId.get(item.id) ?? [];
+                            const isOfficial = item.sourceCentralCsId != null;
+                            const isMandatory = Boolean(item.isMandatoryOfficial);
+                            return (
+                              <tr key={item.id}>
+                                <td className="py-2.5 pr-3">
+                                  <div className="font-medium text-content-primary">
+                                    {item.snapshotSubjectName}
+                                  </div>
+                                  <div className="mt-1 flex flex-wrap items-center gap-1">
+                                    {isOfficial ? (
+                                      <StatusBadge
+                                        label={
+                                          item.customizationOrigin === 'DEVIATION_AUTHORIZED'
+                                            ? 'Deviated Official'
+                                            : 'Official'
+                                        }
+                                        variant={
+                                          item.customizationOrigin === 'DEVIATION_AUTHORIZED'
+                                            ? 'warning'
+                                            : 'info'
+                                        }
+                                      />
+                                    ) : isAdoptedCurriculum ? (
+                                      <StatusBadge label="Local Custom" variant="neutral" />
+                                    ) : null}
+                                    {isMandatory && (
+                                      <StatusBadge label="Mandatory Official" variant="warning" />
+                                    )}
+                                  </div>
+                                  {item.officialSubjectCode && (
+                                    <div className="mt-0.5 text-[11px] text-content-secondary">
+                                      Official: {item.officialSubjectCode} — {item.officialSubjectName}
+                                    </div>
+                                  )}
+                                  {itemDeviations.map((dev) => (
+                                    <div
+                                      key={dev.id}
+                                      className="mt-1 inline-block rounded bg-amber-500/10 px-1.5 py-0.5 text-[11px] font-medium text-amber-700 dark:text-amber-300"
+                                    >
+                                      Active Auth ({dev.targetField}): {dev.authorizedValue} · Ref:{' '}
+                                      {dev.provenanceRef}
+                                    </div>
+                                  ))}
                                 </td>
-                              )}
-                            </tr>
-                          ))}
+                                <td className="py-2.5 pr-3 font-mono text-content-secondary">
+                                  {item.effectiveCode}
+                                </td>
+                                <td className="py-2.5 pr-3">
+                                  <StatusBadge label={item.unitType} variant="info" />
+                                </td>
+                                <td className="py-2.5 pr-3">
+                                  <StatusBadge label={item.requirementType} variant="neutral" />
+                                </td>
+                                <td className="py-2.5 pr-3">
+                                  <div className="font-semibold">{item.credits.toFixed(2)}</div>
+                                  {item.officialCredits != null && (
+                                    <div className="text-[11px] text-content-secondary">
+                                      Official: {Number(item.officialCredits).toFixed(2)}
+                                    </div>
+                                  )}
+                                </td>
+                                <td className="py-2.5 pr-3 text-content-secondary">
+                                  <div>
+                                    {item.maxMarks !== null
+                                      ? `${item.passingMarks ?? '—'} / ${item.maxMarks}`
+                                      : '—'}
+                                  </div>
+                                  {item.officialMaxMarks != null && (
+                                    <div className="text-[11px]">
+                                      Official: {item.officialPassingMarks ?? '—'} /{' '}
+                                      {item.officialMaxMarks}
+                                    </div>
+                                  )}
+                                </td>
+                                {isDraft && (
+                                  <td className="py-2.5 text-right whitespace-nowrap space-x-1.5">
+                                    <Button
+                                      type="button"
+                                      size="sm"
+                                      variant="secondary"
+                                      disabled={mutating}
+                                      onClick={() => {
+                                        setEditingAssignment(item);
+                                        setAssignInitialUnit(item.unitType);
+                                        setAssignModalOpen(true);
+                                      }}
+                                    >
+                                      Edit
+                                    </Button>
+                                    <Button
+                                      type="button"
+                                      size="sm"
+                                      variant="danger"
+                                      disabled={mutating || isMandatory}
+                                      title={
+                                        isMandatory
+                                          ? 'Mandatory official assignments cannot be removed'
+                                          : undefined
+                                      }
+                                      onClick={() => setRemovingAssignment(item)}
+                                    >
+                                      Remove
+                                    </Button>
+                                  </td>
+                                )}
+                              </tr>
+                            );
+                          })}
                         </tbody>
                       </table>
                     </div>
@@ -668,53 +765,59 @@ export const CurriculumBuilderPage: React.FC = () => {
                                 </tr>
                               </thead>
                               <tbody className="divide-y divide-line">
-                                {groupSubjects.map((item) => (
-                                  <tr key={item.id}>
-                                    <td className="py-2 pr-3 font-medium text-content-primary">
-                                      {item.snapshotSubjectName}
-                                    </td>
-                                    <td className="py-2 pr-3 font-mono text-content-secondary">
-                                      {item.effectiveCode}
-                                    </td>
-                                    <td className="py-2 pr-3">
-                                      <StatusBadge label={item.unitType} variant="info" />
-                                    </td>
-                                    <td className="py-2 pr-3 font-semibold">
-                                      {item.credits.toFixed(2)}
-                                    </td>
-                                    <td className="py-2 pr-3 text-content-secondary">
-                                      {item.maxMarks !== null
-                                        ? `${item.passingMarks ?? '—'} / ${item.maxMarks}`
-                                        : '—'}
-                                    </td>
-                                    {isDraft && (
-                                      <td className="py-2 text-right whitespace-nowrap space-x-1.5">
-                                        <Button
-                                          type="button"
-                                          size="sm"
-                                          variant="secondary"
-                                          disabled={mutating}
-                                          onClick={() => {
-                                            setEditingAssignment(item);
-                                            setAssignInitialUnit(item.unitType);
-                                            setAssignModalOpen(true);
-                                          }}
-                                        >
-                                          Edit
-                                        </Button>
-                                        <Button
-                                          type="button"
-                                          size="sm"
-                                          variant="danger"
-                                          disabled={mutating}
-                                          onClick={() => setRemovingAssignment(item)}
-                                        >
-                                          Remove
-                                        </Button>
+                                {groupSubjects.map((item) => {
+                                  const isMandatory = Boolean(item.isMandatoryOfficial);
+                                  return (
+                                    <tr key={item.id}>
+                                      <td className="py-2 pr-3 font-medium text-content-primary">
+                                        <div>{item.snapshotSubjectName}</div>
+                                        {isMandatory && (
+                                          <StatusBadge label="Mandatory Official" variant="warning" />
+                                        )}
                                       </td>
-                                    )}
-                                  </tr>
-                                ))}
+                                      <td className="py-2 pr-3 font-mono text-content-secondary">
+                                        {item.effectiveCode}
+                                      </td>
+                                      <td className="py-2 pr-3">
+                                        <StatusBadge label={item.unitType} variant="info" />
+                                      </td>
+                                      <td className="py-2 pr-3 font-semibold">
+                                        {item.credits.toFixed(2)}
+                                      </td>
+                                      <td className="py-2 pr-3 text-content-secondary">
+                                        {item.maxMarks !== null
+                                          ? `${item.passingMarks ?? '—'} / ${item.maxMarks}`
+                                          : '—'}
+                                      </td>
+                                      {isDraft && (
+                                        <td className="py-2 text-right whitespace-nowrap space-x-1.5">
+                                          <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="secondary"
+                                            disabled={mutating}
+                                            onClick={() => {
+                                              setEditingAssignment(item);
+                                              setAssignInitialUnit(item.unitType);
+                                              setAssignModalOpen(true);
+                                            }}
+                                          >
+                                            Edit
+                                          </Button>
+                                          <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="danger"
+                                            disabled={mutating || isMandatory}
+                                            onClick={() => setRemovingAssignment(item)}
+                                          >
+                                            Remove
+                                          </Button>
+                                        </td>
+                                      )}
+                                    </tr>
+                                  );
+                                })}
                               </tbody>
                             </table>
                           )}

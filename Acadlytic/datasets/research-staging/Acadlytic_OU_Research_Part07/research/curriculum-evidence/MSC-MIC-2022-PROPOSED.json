@@ -1,0 +1,182 @@
+{
+  "researchId": "MSC-MIC-2022-PROPOSED",
+  "courseCode": "OU-MSC-MIC",
+  "universityCode": "OU",
+  "academicYear": "2022 onwards",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "sourceRef": "P07-MIC",
+  "notes": [
+    "Proposed scheme; table assigns MB301 and MB402 3 credits but detailed paper headings say 5. Practical titles depend on chosen electives. Hold."
+  ],
+  "rows": [
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-001",
+      "semester": 3,
+      "printedPaperCode": "MB 301",
+      "officialSubjectCode": "MB 301",
+      "title": "Environmental and Agricultural Microbiology",
+      "credits": 3,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-002",
+      "semester": 3,
+      "printedPaperCode": "MB 302",
+      "officialSubjectCode": "MB 302",
+      "title": "Medical Bacteriology",
+      "credits": 3,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-003",
+      "semester": 3,
+      "printedPaperCode": "MB 303",
+      "officialSubjectCode": null,
+      "title": "Elective-I",
+      "credits": 3,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Cell and Molecular Biotechnology",
+        "Microbial Proteomics"
+      ]
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-004",
+      "semester": 3,
+      "printedPaperCode": "MB 304",
+      "officialSubjectCode": null,
+      "title": "Elective-II",
+      "credits": 3,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Entrepreneurship in Microbial Sciences",
+        "Applied Biotechnology"
+      ]
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-005",
+      "semester": 3,
+      "printedPaperCode": "MB 305",
+      "officialSubjectCode": "MB 305",
+      "title": "Seminar",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-006",
+      "semester": 3,
+      "printedPaperCode": "MB 351",
+      "officialSubjectCode": "MB 351",
+      "title": "Environmental and Agricultural Microbiology & Medical Bacteriology",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "LAB"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-007",
+      "semester": 3,
+      "printedPaperCode": "MB 352",
+      "officialSubjectCode": "MB 352",
+      "title": "Elective I and Elective II practical",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "LINKED_PRACTICAL"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-008",
+      "semester": 4,
+      "printedPaperCode": "MB 401",
+      "officialSubjectCode": "MB 401",
+      "title": "Food Microbial Technology",
+      "credits": 3,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-009",
+      "semester": 4,
+      "printedPaperCode": "MB 402",
+      "officialSubjectCode": "MB 402",
+      "title": "Medical virology and Parasitology",
+      "credits": 3,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-010",
+      "semester": 4,
+      "printedPaperCode": "MB 403",
+      "officialSubjectCode": null,
+      "title": "Elective-III",
+      "credits": 3,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Microbial Ecology: Host Microbe Interactions",
+        "Bioinformatics and Nanotechnology"
+      ]
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-011",
+      "semester": 4,
+      "printedPaperCode": "MB 404",
+      "officialSubjectCode": "MB 404",
+      "title": "Project work",
+      "credits": 5,
+      "maxMarks": 150,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "PROJECT"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-012",
+      "semester": 4,
+      "printedPaperCode": "MB 451",
+      "officialSubjectCode": "MB 451",
+      "title": "Food Microbial Technology and Medical Virology and Parasitology",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "LAB"
+    },
+    {
+      "rowId": "MSC-MIC-2022-PROPOSED-013",
+      "semester": 4,
+      "printedPaperCode": "MB 452",
+      "officialSubjectCode": "MB 452",
+      "title": "Elective III practical",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-MIC",
+      "rowKind": "LINKED_PRACTICAL"
+    }
+  ]
+}

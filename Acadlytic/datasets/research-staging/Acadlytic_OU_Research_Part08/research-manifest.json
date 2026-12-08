@@ -1,0 +1,23 @@
+{
+  "package": "Acadlytic_OU_Research_Part08",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "payloadSha256": {
+    "README.md": "cebf1357cd087bd3a7df4397f45e516e7ab56e5b71a9a8670cf3d31ce93192e2",
+    "reports/engineering-readiness.json": "286d85bcc1c16f4364870810b2fa13e18583dc23b167b51cb540dfaccee40f4d",
+    "reports/findings.json": "9967f22e8d560ae09c7387f9041b43bcc7b11a202a7a781f31d6d0f9673cab1b",
+    "reports/validation.json": "717e2c2c23763cc075feb9ef1b366f01a912512fbb3fca6e11b56f3d48da405f",
+    "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json": "bac0268547c97d97ad057dec7d59a772b7d358e598c6ab9e2da72a230327255e",
+    "research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json": "711ee8415aa56a321c8c650db948c79853a58d7fc97d48e5f24b869eab4a4a24",
+    "research/curriculum-evidence/BE-EEE-2025-III-IV.json": "287011cb0db52a680a1aab907ebdd9cf1a1578f72f6218ffd2463e6af4a476e2",
+    "research/curriculum-evidence/BE-GROUP-A-2024.json": "9f034223447a567b3a6d2b0eee2aae1067350de7dc775090832eee8404df18bf",
+    "research/curriculum-evidence/ME-STR-2019.json": "0b72a8a6108f594876d27a447a8e5431e74ac43d7a81dc6121fb9f0a8699d47d",
+    "research/elective-options-excerpt.json": "976f431840eac5a321185f5e4a69e4386ebdc5ab086c6746952b31c11694a98b",
+    "research/sources-additions.json": "b24585c43071afa756f0a3726dcb0e9f26b7d39579bedb2b7f580a1e4786539b"
+  },
+  "counts": {
+    "rowCount": 112,
+    "directoryRecordsAccountedFor": 7,
+    "importReadyCurricula": 0
+  }
+}

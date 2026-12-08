@@ -1,0 +1,3 @@
+# Acadlytic OU Research Part 06 — B.A. and B.Sc.
+
+RESEARCH_ONLY. Do not merge into importable payload or publish. All eleven existing combinations are reconciled; discipline-component evidence is not a complete degree curriculum. Source registry includes exact official PDF URLs and page references. Original PDF screenshots failed; no originals are bundled. Candidate links are based on existing directory variant labels, not official combination confirmation. Preserve all prior packages and findings. Agent must verify originals, official combination and cohort applicability, codes, marks, electives, and V14 compatibility before any promotion. No source/application/database changes authorized.

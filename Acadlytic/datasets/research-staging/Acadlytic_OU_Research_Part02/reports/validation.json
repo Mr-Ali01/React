@@ -1,0 +1,175 @@
+{
+  "researchFiles": 5,
+  "courseCount": 4,
+  "semesterSourceTables": 18,
+  "sourceRows": 109,
+  "creditSlotChecks": [
+    {
+      "courseCode": "OU-BBA-REG",
+      "scheme": "CBCS-2025-26",
+      "semester": 1,
+      "reportedCredits": 25,
+      "calculatedSlotCredits": 25,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "scheme": "CBCS-2025-26",
+      "semester": 2,
+      "reportedCredits": 25,
+      "calculatedSlotCredits": 25,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "scheme": "CBCS-2025-26",
+      "semester": 3,
+      "reportedCredits": 25,
+      "calculatedSlotCredits": 25,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "scheme": "CBCS-2025-26",
+      "semester": 4,
+      "reportedCredits": 25,
+      "calculatedSlotCredits": 25,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "scheme": "CBCS-2025-26",
+      "semester": 5,
+      "reportedCredits": 21,
+      "calculatedSlotCredits": 21,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "scheme": "CBCS-2025-26",
+      "semester": 6,
+      "reportedCredits": 21,
+      "calculatedSlotCredits": 21,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "scheme": "CBCS-2026-27",
+      "semester": 1,
+      "reportedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "scheme": "CBCS-2026-27",
+      "semester": 2,
+      "reportedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "scheme": "CBCS-2026-27",
+      "semester": 3,
+      "reportedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "scheme": "CBCS-2026-27",
+      "semester": 4,
+      "reportedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "scheme": "CBCS-2026-27",
+      "semester": 5,
+      "reportedCredits": 20,
+      "calculatedSlotCredits": 20,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "scheme": "CBCS-2026-27",
+      "semester": 6,
+      "reportedCredits": 20,
+      "calculatedSlotCredits": 20,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-MBA-DAY",
+      "scheme": "AICTE-2025-26-I-II",
+      "semester": 1,
+      "reportedCredits": 30,
+      "calculatedSlotCredits": 30,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-MBA-DAY",
+      "scheme": "AICTE-2025-26-I-II",
+      "semester": 2,
+      "reportedCredits": 32,
+      "calculatedSlotCredits": 32,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "scheme": "2022-23-I-II",
+      "semester": 1,
+      "reportedCredits": 26,
+      "calculatedSlotCredits": 26.0,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "scheme": "2022-23-I-II",
+      "semester": 2,
+      "reportedCredits": 26.5,
+      "calculatedSlotCredits": 26.5,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "scheme": "2023-24-III-IV",
+      "semester": 3,
+      "reportedCredits": 28,
+      "calculatedSlotCredits": 28.0,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "scheme": "2023-24-III-IV",
+      "semester": 4,
+      "reportedCredits": 20,
+      "calculatedSlotCredits": 20,
+      "matches": true,
+      "qualification": "Slot sums only, not proof of valid elective rules or applicability."
+    }
+  ],
+  "structuralValidation": "PASS",
+  "academicVerification": "PARTIAL",
+  "completeImportableCurricula": 0,
+  "importableSubjects": 0,
+  "importAllowed": false
+}

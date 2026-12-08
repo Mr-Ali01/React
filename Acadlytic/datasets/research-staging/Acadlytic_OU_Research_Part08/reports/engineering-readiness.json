@@ -1,0 +1,109 @@
+[
+  {
+    "courseCode": "OU-BE-CSE",
+    "name": "Bachelor of Engineering (Computer Science and Engineering)",
+    "existingOfferingScope": "AFFILIATED_COLLEGE",
+    "evidenceSets": [
+      "BE-CSE-IT-COMMON-R24"
+    ],
+    "status": "SOURCE_PARTIAL",
+    "importEligible": false,
+    "pending": [
+      "Confirm exact scheme and affiliated scope",
+      "Verify original PDF, passing marks, full paper and elective mapping",
+      "Complete missing branch tables"
+    ]
+  },
+  {
+    "courseCode": "OU-BE-ECE",
+    "name": "Bachelor of Engineering (Electronics and Communication Engineering)",
+    "existingOfferingScope": "AFFILIATED_COLLEGE",
+    "evidenceSets": [
+      "BE-GROUP-A-2024"
+    ],
+    "status": "SOURCE_PARTIAL",
+    "importEligible": false,
+    "pending": [
+      "Confirm exact scheme and affiliated scope",
+      "Verify original PDF, passing marks, full paper and elective mapping",
+      "Complete missing branch tables"
+    ]
+  },
+  {
+    "courseCode": "OU-BE-EEE",
+    "name": "Bachelor of Engineering (Electrical and Electronics Engineering)",
+    "existingOfferingScope": "AFFILIATED_COLLEGE",
+    "evidenceSets": [
+      "BE-EEE-2025-III-IV"
+    ],
+    "status": "SOURCE_PARTIAL",
+    "importEligible": false,
+    "pending": [
+      "Confirm exact scheme and affiliated scope",
+      "Verify original PDF, passing marks, full paper and elective mapping",
+      "Complete missing branch tables"
+    ]
+  },
+  {
+    "courseCode": "OU-BE-MECH",
+    "name": "Bachelor of Engineering (Mechanical Engineering)",
+    "existingOfferingScope": "AFFILIATED_COLLEGE",
+    "evidenceSets": [
+      "BE-GROUP-A-2024"
+    ],
+    "status": "SOURCE_PARTIAL",
+    "importEligible": false,
+    "pending": [
+      "Confirm exact scheme and affiliated scope",
+      "Verify original PDF, passing marks, full paper and elective mapping",
+      "Complete missing branch tables"
+    ]
+  },
+  {
+    "courseCode": "OU-BE-CIVIL",
+    "name": "Bachelor of Engineering (Civil Engineering)",
+    "existingOfferingScope": "AFFILIATED_COLLEGE",
+    "evidenceSets": [
+      "BE-GROUP-A-2024",
+      "BE-CIVIL-R24-III-VIII"
+    ],
+    "status": "SOURCE_PARTIAL",
+    "importEligible": false,
+    "pending": [
+      "Confirm exact scheme and affiliated scope",
+      "Verify original PDF, passing marks, full paper and elective mapping",
+      "Complete missing branch tables"
+    ]
+  },
+  {
+    "courseCode": "OU-ME-STR",
+    "name": "Master of Engineering (Structural Engineering)",
+    "existingOfferingScope": "AFFILIATED_COLLEGE",
+    "evidenceSets": [
+      "ME-STR-2019"
+    ],
+    "status": "SOURCE_PARTIAL",
+    "importEligible": false,
+    "pending": [
+      "Confirm exact scheme and affiliated scope",
+      "Verify original PDF, passing marks, full paper and elective mapping",
+      "Complete missing branch tables"
+    ]
+  },
+  {
+    "courseCode": "OU-BE-IT",
+    "name": "Bachelor of Engineering (Information Technology)",
+    "existingOfferingScope": "AFFILIATED_COLLEGE",
+    "evidenceSets": [
+      "BE-GROUP-A-2024",
+      "BE-CSE-IT-COMMON-R24"
+    ],
+    "status": "SOURCE_PARTIAL",
+    "importEligible": false,
+    "pending": [
+      "Confirm exact scheme and affiliated scope",
+      "Verify original PDF, passing marks, full paper and elective mapping",
+      "Complete missing branch tables"
+    ]
+  }
+]

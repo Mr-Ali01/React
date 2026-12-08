@@ -1,0 +1,70 @@
+{
+  "researchId": "P09-MLISC",
+  "courseCodes": [
+    "OU-MLISC-REG"
+  ],
+  "academicYear": "2022-23",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "notes": [
+    "Two-year campus departmental scheme; Semester I only; fourth code not retrieved. Preserve campus-only scope."
+  ],
+  "rows": [
+    {
+      "semester": 1,
+      "printedPaperCode": "Core Paper I",
+      "officialSubjectCode": "MLS 101",
+      "title": "Library & Society",
+      "credits": 5,
+      "maxMarks": 100,
+      "cie": 30,
+      "see": 70,
+      "rowKind": "PAPER",
+      "rowId": "P09-MLISC-001",
+      "sourceRef": "P09-MLISC",
+      "passingMarks": null
+    },
+    {
+      "semester": 1,
+      "printedPaperCode": "Core Paper II",
+      "officialSubjectCode": "MLS 102",
+      "title": "Library Classification (Theory)",
+      "credits": 5,
+      "maxMarks": 100,
+      "cie": 30,
+      "see": 70,
+      "rowKind": "PAPER",
+      "rowId": "P09-MLISC-002",
+      "sourceRef": "P09-MLISC",
+      "passingMarks": null
+    },
+    {
+      "semester": 1,
+      "printedPaperCode": "Core Paper III",
+      "officialSubjectCode": "MLS 103",
+      "title": "Library Cataloguing (Theory)",
+      "credits": 5,
+      "maxMarks": 100,
+      "cie": 30,
+      "see": 70,
+      "rowKind": "PAPER",
+      "rowId": "P09-MLISC-003",
+      "sourceRef": "P09-MLISC",
+      "passingMarks": null
+    },
+    {
+      "semester": 1,
+      "printedPaperCode": "Core Paper IV",
+      "officialSubjectCode": null,
+      "title": "Information Processing (Practice I)",
+      "credits": 5,
+      "maxMarks": 100,
+      "cie": null,
+      "see": 100,
+      "rowKind": "PAPER",
+      "rowId": "P09-MLISC-004",
+      "sourceRef": "P09-MLISC",
+      "passingMarks": null
+    }
+  ]
+}

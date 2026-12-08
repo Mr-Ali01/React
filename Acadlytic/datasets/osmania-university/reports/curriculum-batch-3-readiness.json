@@ -1,0 +1,340 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "generatedDate": "2026-12-08",
+  "batch": "BATCH_3",
+  "overallReadiness": "PARTIAL_PENDING_PDF_EXTRACTION",
+  "courses": [
+    {
+      "courseCode": "OU-BE-CSE",
+      "courseFamily": "B.E.",
+      "variantName": "Computer Science and Engineering",
+      "academicScheme": "R24/R23/AICTE",
+      "requiredSemesters": 8,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-ECE",
+      "courseFamily": "B.E.",
+      "variantName": "Electronics and Communication Engineering",
+      "academicScheme": "R24/R23/AICTE",
+      "requiredSemesters": 8,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-EEE",
+      "courseFamily": "B.E.",
+      "variantName": "Electrical and Electronics Engineering",
+      "academicScheme": "R24/R23/AICTE",
+      "requiredSemesters": 8,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-MECH",
+      "courseFamily": "B.E.",
+      "variantName": "Mechanical Engineering",
+      "academicScheme": "R24/R23/AICTE",
+      "requiredSemesters": 8,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "courseFamily": "B.E.",
+      "variantName": "Civil Engineering",
+      "academicScheme": "R24/R23/AICTE",
+      "requiredSemesters": 8,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-ME-STR",
+      "courseFamily": "M.E.",
+      "variantName": "Structural Engineering",
+      "academicScheme": "R24/R23/AICTE",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-LLB-3Y",
+      "courseFamily": "LL.B.",
+      "variantName": "3-Year LL.B.",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BALLB-5Y",
+      "courseFamily": "LL.B.",
+      "variantName": "B.A. LL.B. (5-Year Integrated)",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 10,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BED-REG",
+      "courseFamily": "B.Ed.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BPHARM-REG",
+      "courseFamily": "B.Pharm.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 8,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BHMCT-REG",
+      "courseFamily": "BHMCT",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSW-REG",
+      "courseFamily": "MSW",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MLISC-REG",
+      "courseFamily": "M.Li.Sc.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "CAMPUS_ONLY",
+      "sourceRefs": [
+        "SRC-OU-PG-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-IT",
+      "courseFamily": "B.E.",
+      "variantName": "Information Technology",
+      "academicScheme": "R24/R23/AICTE",
+      "requiredSemesters": 8,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCOMLLB-5Y",
+      "courseFamily": "LL.B.",
+      "variantName": "B.Com. LL.B. (5-Year Integrated)",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 10,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BBALLB-5Y",
+      "courseFamily": "LL.B.",
+      "variantName": "B.B.A. LL.B. (5-Year Integrated)",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 10,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-LLM-REG",
+      "courseFamily": "LL.M.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MED-REG",
+      "courseFamily": "M.Ed.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BPED-REG",
+      "courseFamily": "B.P.Ed.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MPED-REG",
+      "courseFamily": "M.P.Ed.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MPHARM-REG",
+      "courseFamily": "M.Pharm.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS/Regulatory",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal/directory confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "sourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and professional/elective rules from OU/regulatory PDF"
+    }
+  ],
+  "outstandingNonBatch1BComBba": [
+    "OU-BCOM-HONS",
+    "OU-BCOM-BA",
+    "OU-BCOM-BFSI",
+    "OU-BBA-BA",
+    "OU-BBA-RET",
+    "OU-BBA-TTM"
+  ]
+}

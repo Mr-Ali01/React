@@ -1,0 +1,232 @@
+{
+  "researchId": "MSC-CS-2025-III-IV",
+  "courseCode": "OU-MSC-CS",
+  "universityCode": "OU",
+  "academicYear": "2025-26",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "sourceRef": "P07-CS-III-IV",
+  "notes": [
+    "Elective options lack independent codes in structure table; do not invent. Semester III rows sum 24 credits, 600 marks; IV rows 24 credits, 600 marks."
+  ],
+  "rows": [
+    {
+      "rowId": "MSC-CS-2025-III-IV-001",
+      "semester": 3,
+      "printedPaperCode": "CS301",
+      "officialSubjectCode": "CS301",
+      "title": "Machine Learning & Model Deployment",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-002",
+      "semester": 3,
+      "printedPaperCode": "CS302",
+      "officialSubjectCode": "CS302",
+      "title": "Full Stack Web Development (MERN Stack)",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-003",
+      "semester": 3,
+      "printedPaperCode": "CS303",
+      "officialSubjectCode": null,
+      "title": "Elective I",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Cryptography and Network Security",
+        "Quantum Computing"
+      ]
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-004",
+      "semester": 3,
+      "printedPaperCode": "CS304",
+      "officialSubjectCode": null,
+      "title": "Elective II",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Swayam Course",
+        "Blockchain and Smart Contracts",
+        "Cloud Computing"
+      ]
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-005",
+      "semester": 3,
+      "printedPaperCode": "CS305L",
+      "officialSubjectCode": "CS305L",
+      "title": "Machine Learning & Model Deployment",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "LAB"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-006",
+      "semester": 3,
+      "printedPaperCode": "CS306L",
+      "officialSubjectCode": "CS306L",
+      "title": "Full Stack Development Lab",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "LAB"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-007",
+      "semester": 3,
+      "printedPaperCode": "CS307L",
+      "officialSubjectCode": "CS307L",
+      "title": "Indian Knowledge system in computing",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "LAB"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-008",
+      "semester": 3,
+      "printedPaperCode": "CS308L",
+      "officialSubjectCode": "CS308L",
+      "title": "VAC: Git and Open – Source Development",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-009",
+      "semester": 3,
+      "printedPaperCode": "CS309",
+      "officialSubjectCode": "CS309",
+      "title": "ECA (Extended Curricular Activities)",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-010",
+      "semester": 4,
+      "printedPaperCode": "CS401",
+      "officialSubjectCode": "CS401",
+      "title": "Artificial Intelligence & Deep Learning",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-011",
+      "semester": 4,
+      "printedPaperCode": "CS402",
+      "officialSubjectCode": "CS402",
+      "title": "Distributed Systems",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-012",
+      "semester": 4,
+      "printedPaperCode": "CS403",
+      "officialSubjectCode": null,
+      "title": "Elective III",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Natural Language Processing (NLP)",
+        "Ethical Hacking",
+        "Data Engineering Using ML Ops"
+      ]
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-013",
+      "semester": 4,
+      "printedPaperCode": "CS404",
+      "officialSubjectCode": "CS404",
+      "title": "SBT: Entrepreneurship, IPR & Startup Readiness",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-014",
+      "semester": 4,
+      "printedPaperCode": "CS405L",
+      "officialSubjectCode": "CS405L",
+      "title": "Artificial Intelligence & Deep Learning Lab",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "LAB"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-015",
+      "semester": 4,
+      "printedPaperCode": "CS406L",
+      "officialSubjectCode": "CS406L",
+      "title": "Distributed Systems Lab",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "LAB"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-016",
+      "semester": 4,
+      "printedPaperCode": "CS407P",
+      "officialSubjectCode": "CS407P",
+      "title": "Major Project / Internship (Industry or Research)",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PROJECT"
+    },
+    {
+      "rowId": "MSC-CS-2025-III-IV-017",
+      "semester": 4,
+      "printedPaperCode": "CS408",
+      "officialSubjectCode": "CS408",
+      "title": "Research Methodologies",
+      "credits": 2,
+      "maxMarks": 50,
+      "passingMarks": null,
+      "sourceRef": "P07-CS-III-IV",
+      "rowKind": "PAPER"
+    }
+  ]
+}

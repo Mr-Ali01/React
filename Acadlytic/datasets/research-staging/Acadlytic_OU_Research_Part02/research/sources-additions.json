@@ -1,0 +1,91 @@
+{
+  "sources": [
+    {
+      "sourceId": "SRC-OU-BBA-2025-STRUCTURE",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/BBA%20-%20Regular%202025-26%20Syllabus%20%20%28III%20%26%20IV%20sem%29.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-BBA-REG",
+      "title": "BBA Regular CBCS syllabus, 2025-26 onwards",
+      "academicYearRef": "2025-26",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-MBA-DAY-2025-STRUCTURE",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MBA%20day%20I-IV%20Sem%20syllabi%202025-26.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-MBA-DAY",
+      "title": "MBA Day AICTE course structure and syllabus, 2025-26",
+      "academicYearRef": "2025-26",
+      "pages": [
+        13,
+        14
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-BCOM-GEN-2026-STRUCTURE",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/1.B.Com.%28Gen%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26%20VI%20Sem-26-27%20%282%29%20%282%29%20%281%29.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-BCOM-GEN",
+      "title": "B.Com General CBCS syllabus I–VI, 2026-27 onwards",
+      "academicYearRef": "2026-27",
+      "pages": [
+        2,
+        3
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-MCA-2022-I-II",
+      "url": "https://www.osmania.ac.in/Syllabus2022-23/PG/Fac%20of%20Info/Final_MCA_2-YearSchemeSyllabus2022-23.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-MCA-REG",
+      "title": "Two years MCA program, semesters I and II, 2022-23",
+      "academicYearRef": "2022-23",
+      "pages": [
+        2,
+        3
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-MCA-2023-III-IV",
+      "url": "https://www.osmania.ac.in/Syllabua2023-2024/BCA%20MCA/MCA-OU%20Syllabus%20III%20%26%20IV%20Sem%20_%202023-24.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-MCA-REG",
+      "title": "Two years MCA program, semesters III and IV, 2023-24",
+      "academicYearRef": "2023-24",
+      "pages": [
+        2,
+        3
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  ]
+}

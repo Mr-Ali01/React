@@ -1,0 +1,334 @@
+{
+  "baselineCourseCount": 64,
+  "researchCoverage": [
+    {
+      "courseCode": "OU-BA-HEP",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BA-EPP",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BA-HPS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BA-MSE",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BSC-MPC",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BSC-MPCS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BSC-MSCS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BSC-MECS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BSC-BZC",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BSC-BBC",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BSC-BMC",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "status": "PART02_INDEXED_EVIDENCE",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BCOM-CA",
+      "status": "PART01_RESEARCH_ONLY",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BCOM-HONS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BCOM-BA",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BCOM-BFSI",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "status": "PART02_INDEXED_EVIDENCE",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BBA-BA",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BBA-RET",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BBA-TTM",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BCA-REG",
+      "status": "PART01_RESEARCH_ONLY",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-ENG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-ECO",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-HIS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-POL",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-JMC",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-CS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-DS",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-MATH",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-PHY",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-CHEM",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MCOM-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "status": "PART02_INDEXED_EVIDENCE",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MBA-DAY",
+      "status": "PART02_INDEXED_EVIDENCE",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BE-CSE",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BE-ECE",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BE-EEE",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BE-MECH",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-ME-STR",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-LLB-3Y",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BALLB-5Y",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BED-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BPHARM-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BHMCT-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSW-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MLISC-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-TEL",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-HIN",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-PUB",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-PSY",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MA-SOC",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-BOT",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-ZOO",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-MIC",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MSC-ELE",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BE-IT",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BCOMLLB-5Y",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BBALLB-5Y",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-LLM-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MED-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-BPED-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MPED-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    },
+    {
+      "courseCode": "OU-MPHARM-REG",
+      "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+      "importAllowed": false
+    }
+  ],
+  "nextActions": [
+    "Acquire originals for five Part02 documents and Part01 sources.",
+    "Confirm BCA R25 semesters III–VI approval and scope.",
+    "Complete B.Com CA semesters V–VI and mapping.",
+    "Verify MBA semesters III–IV cohort linkage.",
+    "Resolve MCA duplicate elective codes and cohort evidence.",
+    "Acquire official language and elective rules plus passing marks regulations.",
+    "Research remaining directory courses and provenance before any import."
+  ]
+}

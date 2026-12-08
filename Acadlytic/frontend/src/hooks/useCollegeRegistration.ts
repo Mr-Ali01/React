@@ -1,4 +1,4 @@
-import { useMutation } from '@tanstack/react-query';
+import { useMutation, useQuery } from '@tanstack/react-query';
 import { collegeRegistrationService } from '@/services/collegeRegistrationService';
 import { queryKeys } from '@/services/queryKeys';
 import {
@@ -44,6 +44,15 @@ export function extractRetryAfter(error: unknown): number | null {
  * TanStack Query mutation hook for submitting the public college registration form.
  * Transforms 16-control form values to the exact 15-field backend payload.
  */
+export function usePublicUniversities() {
+  return useQuery({
+    queryKey: queryKeys.colleges.publicUniversities(),
+    queryFn: () => collegeRegistrationService.listPublicUniversities(),
+    staleTime: 60_000,
+    retry: false,
+  });
+}
+
 export function useCollegeRegistration() {
   return useMutation<
     CollegeRegistrationResponse,

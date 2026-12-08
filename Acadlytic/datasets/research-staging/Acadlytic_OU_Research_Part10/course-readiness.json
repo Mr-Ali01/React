@@ -1,0 +1,2829 @@
+[
+  {
+    "courseCode": "OU-BA-HEP",
+    "name": "Bachelor of Arts (History, Economics, Political Science)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "ECON-2025",
+      "POL-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BA-HEP",
+          "variantName": "History - Economics - Political Science (HEP)",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "ECON-2025",
+            "POL-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "History"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BA-EPP",
+    "name": "Bachelor of Arts (Economics, Political Science, Public Administration)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "ECON-2025",
+      "POL-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BA-EPP",
+          "variantName": "Economics - Political Science - Public Administration (EPP)",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "ECON-2025",
+            "POL-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "Public Administration"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BA-HPS",
+    "name": "Bachelor of Arts (History, Political Science, Sociology)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "POL-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BA-HPS",
+          "variantName": "History - Political Science - Sociology",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "POL-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "History",
+            "Sociology"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BA-MSE",
+    "name": "Bachelor of Arts (Mathematics, Statistics, Economics)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "ECON-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BA-MSE",
+          "variantName": "Mathematics - Statistics - Economics",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "ECON-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "Mathematics (BA applicability)",
+            "Statistics"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BSC-MPC",
+    "name": "Bachelor of Science (Mathematics, Physics, Chemistry)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "MATH-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BSC-MPC",
+          "variantName": "Mathematics - Physics - Chemistry (MPC)",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "MATH-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "Physics",
+            "Chemistry"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BSC-MPCS",
+    "name": "Bachelor of Science (Mathematics, Physics, Computer Science)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "MATH-2025",
+      "CS-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BSC-MPCS",
+          "variantName": "Mathematics - Physics - Computer Science (MPCs)",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "MATH-2025",
+            "CS-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "Physics"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BSC-MSCS",
+    "name": "Bachelor of Science (Mathematics, Statistics, Computer Science)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "MATH-2025",
+      "CS-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BSC-MSCS",
+          "variantName": "Mathematics - Statistics - Computer Science (MSCs)",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "MATH-2025",
+            "CS-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "Statistics"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BSC-MECS",
+    "name": "Bachelor of Science (Mathematics, Electronics, Computer Science)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "MATH-2025",
+      "CS-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BSC-MECS",
+          "variantName": "Mathematics - Electronics - Computer Science (MECs)",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "MATH-2025",
+            "CS-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "Electronics"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BSC-BZC",
+    "name": "Bachelor of Science (Botany, Zoology, Chemistry)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "ZOO-2025"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BSC-BZC",
+          "variantName": "Botany - Zoology - Chemistry (BZC)",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "ZOO-2025"
+          ],
+          "missingDisciplineEvidence": [
+            "Botany",
+            "Chemistry"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BSC-BBC",
+    "name": "Bachelor of Science (Biotechnology, Botany, Chemistry)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BSC-BBC",
+          "variantName": "Biotechnology - Botany - Chemistry",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [],
+          "missingDisciplineEvidence": [
+            "Biotechnology",
+            "Botany",
+            "Chemistry"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BSC-BMC",
+    "name": "Bachelor of Science (Biochemistry, Microbiology, Chemistry)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [
+      "MICRO-2025-PROPOSED"
+    ],
+    "readinessRecords": [
+      {
+        "package": 6,
+        "file": "reports/combination-readiness.json",
+        "record": {
+          "courseCode": "OU-BSC-BMC",
+          "variantName": "Biochemistry - Microbiology - Chemistry",
+          "durationSemesters": 6,
+          "candidateComponentRefs": [
+            "MICRO-2025-PROPOSED"
+          ],
+          "missingDisciplineEvidence": [
+            "Biochemistry",
+            "Chemistry"
+          ],
+          "commonLanguageCandidates": [
+            "ENG-2025-SIX",
+            "ENG-2025-FOUR"
+          ],
+          "combinationApproval": "UNVERIFIED",
+          "schemeLinkage": "UNVERIFIED",
+          "readiness": "RESEARCH_ONLY_INCOMPLETE",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "COMPONENT_CANDIDATES_ONLY",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BCOM-GEN",
+    "name": "Bachelor of Commerce (General)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 2,
+        "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+        "rowCount": 32,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BCOM-CA",
+    "name": "Bachelor of Commerce (Computer Applications)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 1,
+        "file": "research/OU-BCOM-CA/CBCS-2026-partial.json",
+        "rowCount": 20,
+        "semesters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "shared": false
+      },
+      {
+        "package": 3,
+        "file": "research/OU-BCOM-CA/CBCS-2026-27-V-VI.json",
+        "rowCount": 12,
+        "semesters": [
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BCOM-HONS",
+    "name": "Bachelor of Commerce (Honours)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 4,
+        "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+        "rowCount": 32,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BCOM-BA",
+    "name": "Bachelor of Commerce (Business Analytics)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 4,
+        "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+        "rowCount": 32,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BCOM-BFSI",
+    "name": "Bachelor of Commerce (Banking, Financial Services and Insurance)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 4,
+        "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+        "rowCount": 26,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BBA-REG",
+    "name": "Bachelor of Business Administration (Regular)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 2,
+        "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+        "rowCount": 30,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BBA-BA",
+    "name": "Bachelor of Business Administration (Business Analytics)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 5,
+        "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+        "rowCount": 39,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BBA-RET",
+    "name": "Bachelor of Business Administration (Retail Operations)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 5,
+        "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+        "rowCount": 27,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BBA-TTM",
+    "name": "Bachelor of Business Administration (Tourism and Travel Management)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 5,
+        "file": "research/OU-BBA-TTM/CBCS-2026-27.json",
+        "rowCount": 10,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BCA-REG",
+    "name": "Bachelor of Computer Applications",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 1,
+        "file": "research/OU-BCA-REG/R25-2025-partial.json",
+        "rowCount": 16,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-ENG",
+    "name": "Master of Arts (English)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MA-ENG-2025.json",
+        "rowCount": 24,
+        "semesters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-ENG",
+          "name": "Master of Arts (English)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MA-ENG-2025"
+          ],
+          "semestersWithRows": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rowCount": 24,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-ECO",
+    "name": "Master of Arts (Economics)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MA-ECO-2022-EXCERPT.json",
+        "rowCount": 4,
+        "semesters": [
+          1
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-ECO",
+          "name": "Master of Arts (Economics)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MA-ECO-2022-EXCERPT"
+          ],
+          "semestersWithRows": [
+            1
+          ],
+          "rowCount": 4,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-HIS",
+    "name": "Master of Arts (History)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-HIS",
+          "name": "Master of Arts (History)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "INDEX_ONLY",
+          "notes": "History regular revised 2025–27; I–II 2025–26 listed",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-POL",
+    "name": "Master of Arts (Political Science)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-POL",
+          "name": "Master of Arts (Political Science)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "NOT_EXTRACTED",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-JMC",
+    "name": "Master of Arts (Journalism and Mass Communication)",
+    "durationSemesters": 4,
+    "offeringScope": "CAMPUS_ONLY",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-JMC",
+          "name": "Master of Arts (Journalism and Mass Communication)",
+          "offeringScopeBaseline": "CAMPUS_ONLY",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "INDEX_ONLY",
+          "notes": "Journalism and Mass Communication I–II 2025–26 listed; preserve campus-only baseline",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-CS",
+    "name": "Master of Science (Computer Science)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MSC-CS-2025-I-II.json",
+        "rowCount": 16,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": false
+      },
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MSC-CS-2025-III-IV.json",
+        "rowCount": 17,
+        "semesters": [
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-CS",
+          "name": "Master of Science (Computer Science)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MSC-CS-2025-I-II",
+            "MSC-CS-2025-III-IV"
+          ],
+          "semestersWithRows": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rowCount": 33,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-DS",
+    "name": "Master of Science (Data Science)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-DS",
+          "name": "Master of Science (Data Science)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "INDEX_ONLY",
+          "notes": "Data Science I–II 2025–26 listed",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-MATH",
+    "name": "Master of Science (Mathematics)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MSC-MATH-2025.json",
+        "rowCount": 10,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-MATH",
+          "name": "Master of Science (Mathematics)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MSC-MATH-2025"
+          ],
+          "semestersWithRows": [
+            1,
+            2
+          ],
+          "rowCount": 10,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-PHY",
+    "name": "Master of Science (Physics)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-PHY",
+          "name": "Master of Science (Physics)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "INDEX_ONLY",
+          "notes": "Physics III–IV and revised first-year documents listed; distinguish Physics & Applied Electronics",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-CHEM",
+    "name": "Master of Science (Chemistry)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-CHEM",
+          "name": "Master of Science (Chemistry)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "INDEX_ONLY",
+          "notes": "Chemistry I–II 2023–24 listed",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MCOM-REG",
+    "name": "Master of Commerce",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MCOM-2025.json",
+        "rowCount": 22,
+        "semesters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MCOM-REG",
+          "name": "Master of Commerce",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MCOM-2025"
+          ],
+          "semestersWithRows": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rowCount": 22,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MCA-REG",
+    "name": "Master of Computer Applications",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 2,
+        "file": "research/OU-MCA-REG/2022-23-I-II.json",
+        "rowCount": 19,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": false
+      },
+      {
+        "package": 2,
+        "file": "research/OU-MCA-REG/2023-24-III-IV.json",
+        "rowCount": 14,
+        "semesters": [
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MBA-DAY",
+    "name": "Master of Business Administration (Day)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 2,
+        "file": "research/OU-MBA-DAY/AICTE-2025-26-I-II.json",
+        "rowCount": 14,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": false
+      },
+      {
+        "package": 3,
+        "file": "research/OU-MBA-DAY/AICTE-2026-27-III-IV.json",
+        "rowCount": 30,
+        "semesters": [
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BE-CSE",
+    "name": "Bachelor of Engineering (Computer Science and Engineering)",
+    "durationSemesters": 8,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json",
+        "rowCount": 4,
+        "semesters": [
+          3,
+          4
+        ],
+        "shared": true
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 8,
+        "file": "reports/engineering-readiness.json",
+        "record": {
+          "courseCode": "OU-BE-CSE",
+          "name": "Bachelor of Engineering (Computer Science and Engineering)",
+          "existingOfferingScope": "AFFILIATED_COLLEGE",
+          "evidenceSets": [
+            "BE-CSE-IT-COMMON-R24"
+          ],
+          "status": "SOURCE_PARTIAL",
+          "importEligible": false,
+          "pending": [
+            "Confirm exact scheme and affiliated scope",
+            "Verify original PDF, passing marks, full paper and elective mapping",
+            "Complete missing branch tables"
+          ]
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BE-ECE",
+    "name": "Bachelor of Engineering (Electronics and Communication Engineering)",
+    "durationSemesters": 8,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-GROUP-A-2024.json",
+        "rowCount": 19,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": true
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 8,
+        "file": "reports/engineering-readiness.json",
+        "record": {
+          "courseCode": "OU-BE-ECE",
+          "name": "Bachelor of Engineering (Electronics and Communication Engineering)",
+          "existingOfferingScope": "AFFILIATED_COLLEGE",
+          "evidenceSets": [
+            "BE-GROUP-A-2024"
+          ],
+          "status": "SOURCE_PARTIAL",
+          "importEligible": false,
+          "pending": [
+            "Confirm exact scheme and affiliated scope",
+            "Verify original PDF, passing marks, full paper and elective mapping",
+            "Complete missing branch tables"
+          ]
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BE-EEE",
+    "name": "Bachelor of Engineering (Electrical and Electronics Engineering)",
+    "durationSemesters": 8,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-EEE-2025-III-IV.json",
+        "rowCount": 18,
+        "semesters": [
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 8,
+        "file": "reports/engineering-readiness.json",
+        "record": {
+          "courseCode": "OU-BE-EEE",
+          "name": "Bachelor of Engineering (Electrical and Electronics Engineering)",
+          "existingOfferingScope": "AFFILIATED_COLLEGE",
+          "evidenceSets": [
+            "BE-EEE-2025-III-IV"
+          ],
+          "status": "SOURCE_PARTIAL",
+          "importEligible": false,
+          "pending": [
+            "Confirm exact scheme and affiliated scope",
+            "Verify original PDF, passing marks, full paper and elective mapping",
+            "Complete missing branch tables"
+          ]
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BE-MECH",
+    "name": "Bachelor of Engineering (Mechanical Engineering)",
+    "durationSemesters": 8,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-GROUP-A-2024.json",
+        "rowCount": 19,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": true
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 8,
+        "file": "reports/engineering-readiness.json",
+        "record": {
+          "courseCode": "OU-BE-MECH",
+          "name": "Bachelor of Engineering (Mechanical Engineering)",
+          "existingOfferingScope": "AFFILIATED_COLLEGE",
+          "evidenceSets": [
+            "BE-GROUP-A-2024"
+          ],
+          "status": "SOURCE_PARTIAL",
+          "importEligible": false,
+          "pending": [
+            "Confirm exact scheme and affiliated scope",
+            "Verify original PDF, passing marks, full paper and elective mapping",
+            "Complete missing branch tables"
+          ]
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BE-CIVIL",
+    "name": "Bachelor of Engineering (Civil Engineering)",
+    "durationSemesters": 8,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+        "rowCount": 51,
+        "semesters": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "shared": false
+      },
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-GROUP-A-2024.json",
+        "rowCount": 19,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": true
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 8,
+        "file": "reports/engineering-readiness.json",
+        "record": {
+          "courseCode": "OU-BE-CIVIL",
+          "name": "Bachelor of Engineering (Civil Engineering)",
+          "existingOfferingScope": "AFFILIATED_COLLEGE",
+          "evidenceSets": [
+            "BE-GROUP-A-2024",
+            "BE-CIVIL-R24-III-VIII"
+          ],
+          "status": "SOURCE_PARTIAL",
+          "importEligible": false,
+          "pending": [
+            "Confirm exact scheme and affiliated scope",
+            "Verify original PDF, passing marks, full paper and elective mapping",
+            "Complete missing branch tables"
+          ]
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-ME-STR",
+    "name": "Master of Engineering (Structural Engineering)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/ME-STR-2019.json",
+        "rowCount": 20,
+        "semesters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 8,
+        "file": "reports/engineering-readiness.json",
+        "record": {
+          "courseCode": "OU-ME-STR",
+          "name": "Master of Engineering (Structural Engineering)",
+          "existingOfferingScope": "AFFILIATED_COLLEGE",
+          "evidenceSets": [
+            "ME-STR-2019"
+          ],
+          "status": "SOURCE_PARTIAL",
+          "importEligible": false,
+          "pending": [
+            "Confirm exact scheme and affiliated scope",
+            "Verify original PDF, passing marks, full paper and elective mapping",
+            "Complete missing branch tables"
+          ]
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-LLB-3Y",
+    "name": "Bachelor of Laws (3-Year LL.B.)",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 9,
+        "file": "research/curriculum-evidence/LLB.json",
+        "rowCount": 30,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-LLB-3Y",
+          "directoryDuration": 6,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-LLB"
+          ],
+          "rowCount": 30,
+          "status": "PARTIAL_TEXT",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BALLB-5Y",
+    "name": "Bachelor of Arts, Bachelor of Laws (5-Year Integrated)",
+    "durationSemesters": 10,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 9,
+        "file": "research/curriculum-evidence/BALLB.json",
+        "rowCount": 50,
+        "semesters": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-BALLB-5Y",
+          "directoryDuration": 10,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-BALLB"
+          ],
+          "rowCount": 50,
+          "status": "PARTIAL_TEXT",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BED-REG",
+    "name": "Bachelor of Education",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 9,
+        "file": "research/curriculum-evidence/BED.json",
+        "rowCount": 27,
+        "semesters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-BED-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-BED"
+          ],
+          "rowCount": 27,
+          "status": "PARTIAL_TEXT",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BPHARM-REG",
+    "name": "Bachelor of Pharmacy",
+    "durationSemesters": 8,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-BPHARM-REG",
+          "directoryDuration": 8,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-PHARM",
+            "P09-CAL"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BHMCT-REG",
+    "name": "Bachelor of Hotel Management and Catering Technology",
+    "durationSemesters": 6,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-BHMCT-REG",
+          "directoryDuration": 6,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-CAL",
+            "P09-AFF"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSW-REG",
+    "name": "Master of Social Work",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 9,
+        "file": "research/curriculum-evidence/MSW.json",
+        "rowCount": 4,
+        "semesters": [
+          1
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-MSW-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-MSW"
+          ],
+          "rowCount": 4,
+          "status": "PARTIAL_TEXT",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MLISC-REG",
+    "name": "Master of Library and Information Science",
+    "durationSemesters": 4,
+    "offeringScope": "CAMPUS_ONLY",
+    "directEvidence": [
+      {
+        "package": 9,
+        "file": "research/curriculum-evidence/MLISC.json",
+        "rowCount": 4,
+        "semesters": [
+          1
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-MLISC-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "CAMPUS_ONLY",
+          "sourceRefs": [
+            "P09-MLISC"
+          ],
+          "rowCount": 4,
+          "status": "PARTIAL_TEXT",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-TEL",
+    "name": "Master of Arts (Telugu)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MA-TEL-UNDATED.json",
+        "rowCount": 24,
+        "semesters": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-TEL",
+          "name": "Master of Arts (Telugu)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MA-TEL-UNDATED"
+          ],
+          "semestersWithRows": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "rowCount": 24,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-HIN",
+    "name": "Master of Arts (Hindi)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-HIN",
+          "name": "Master of Arts (Hindi)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "NOT_EXTRACTED",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-PUB",
+    "name": "Master of Arts (Public Administration)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-PUB",
+          "name": "Master of Arts (Public Administration)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "NOT_EXTRACTED",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-PSY",
+    "name": "Master of Arts (Psychology)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-PSY",
+          "name": "Master of Arts (Psychology)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "NOT_EXTRACTED",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MA-SOC",
+    "name": "Master of Arts (Sociology)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MA-SOC",
+          "name": "Master of Arts (Sociology)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "NOT_EXTRACTED",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-BOT",
+    "name": "Master of Science (Botany)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-BOT",
+          "name": "Master of Science (Botany)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "NOT_EXTRACTED",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-ZOO",
+    "name": "Master of Science (Zoology)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-ZOO",
+          "name": "Master of Science (Zoology)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [],
+          "semestersWithRows": [],
+          "rowCount": 0,
+          "status": "INDEX_ONLY",
+          "notes": "Zoology I–II 2025–26 listed",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-MIC",
+    "name": "Master of Science (Microbiology)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json",
+        "rowCount": 13,
+        "semesters": [
+          3,
+          4
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-MIC",
+          "name": "Master of Science (Microbiology)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MSC-MIC-2022-PROPOSED"
+          ],
+          "semestersWithRows": [
+            3,
+            4
+          ],
+          "rowCount": 13,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MSC-ELE",
+    "name": "Master of Science (Electronics)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 7,
+        "file": "research/curriculum-evidence/MSC-ELE-2025.json",
+        "rowCount": 16,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": false
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 7,
+        "file": "reports/pg-readiness.json",
+        "record": {
+          "courseCode": "OU-MSC-ELE",
+          "name": "Master of Science (Electronics)",
+          "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+          "researchSets": [
+            "MSC-ELE-2025"
+          ],
+          "semestersWithRows": [
+            1,
+            2
+          ],
+          "rowCount": 16,
+          "status": "RESEARCH_ROWS_AVAILABLE",
+          "notes": "Original sources, scheme applicability and academic rules pending.",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BE-IT",
+    "name": "Bachelor of Engineering (Information Technology)",
+    "durationSemesters": 8,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json",
+        "rowCount": 4,
+        "semesters": [
+          3,
+          4
+        ],
+        "shared": true
+      },
+      {
+        "package": 8,
+        "file": "research/curriculum-evidence/BE-GROUP-A-2024.json",
+        "rowCount": 19,
+        "semesters": [
+          1,
+          2
+        ],
+        "shared": true
+      }
+    ],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 8,
+        "file": "reports/engineering-readiness.json",
+        "record": {
+          "courseCode": "OU-BE-IT",
+          "name": "Bachelor of Engineering (Information Technology)",
+          "existingOfferingScope": "AFFILIATED_COLLEGE",
+          "evidenceSets": [
+            "BE-GROUP-A-2024",
+            "BE-CSE-IT-COMMON-R24"
+          ],
+          "status": "SOURCE_PARTIAL",
+          "importEligible": false,
+          "pending": [
+            "Confirm exact scheme and affiliated scope",
+            "Verify original PDF, passing marks, full paper and elective mapping",
+            "Complete missing branch tables"
+          ]
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "DIRECT_OR_SHARED_ROWS",
+    "semesterNumbersSeen": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missingSemesterNumbersFromDirectEvidence": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BCOMLLB-5Y",
+    "name": "Bachelor of Commerce, Bachelor of Laws (5-Year Integrated)",
+    "durationSemesters": 10,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-BCOMLLB-5Y",
+          "directoryDuration": 10,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-LAW-OLD",
+            "P09-UG"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BBALLB-5Y",
+    "name": "Bachelor of Business Administration, Bachelor of Laws (5-Year Integrated)",
+    "durationSemesters": 10,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-BBALLB-5Y",
+          "directoryDuration": 10,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-LAW-OLD",
+            "P09-UG"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-LLM-REG",
+    "name": "Master of Laws (LL.M.)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-LLM-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-LAW-INDEX",
+            "P09-PG"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MED-REG",
+    "name": "Master of Education (M.Ed.)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-MED-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-EDU"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-BPED-REG",
+    "name": "Bachelor of Physical Education (B.P.Ed.)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-BPED-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-PE",
+            "P09-AFF"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MPED-REG",
+    "name": "Master of Physical Education (M.P.Ed.)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-MPED-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-PE",
+            "P09-AFF"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  },
+  {
+    "courseCode": "OU-MPHARM-REG",
+    "name": "Master of Pharmacy (M.Pharm.)",
+    "durationSemesters": 4,
+    "offeringScope": "AFFILIATED_COLLEGE",
+    "directEvidence": [],
+    "componentEvidence": [],
+    "readinessRecords": [
+      {
+        "package": 9,
+        "file": "reports/professional-readiness.json",
+        "record": {
+          "courseCode": "OU-MPHARM-REG",
+          "directoryDuration": 4,
+          "directoryOfferingScope": "AFFILIATED_COLLEGE",
+          "sourceRefs": [
+            "P09-PHARM",
+            "P09-AFF"
+          ],
+          "rowCount": 0,
+          "status": "LISTING_ONLY",
+          "importEligible": false
+        }
+      }
+    ],
+    "importEligible": false,
+    "classification": "NO_LINKED_ROWS",
+    "semesterNumbersSeen": [],
+    "missingSemesterNumbersFromDirectEvidence": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "caution": "Semester union is not cohort linkage or completeness. Shared evidence is not confirmed applicability."
+  }
+]

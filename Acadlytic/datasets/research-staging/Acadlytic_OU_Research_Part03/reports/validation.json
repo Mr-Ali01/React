@@ -1,0 +1,29 @@
+{
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "newRows": 42,
+  "semesterTables": 4,
+  "uniqueSubjectsNotClaimed": true,
+  "checks": {
+    "jsonSyntax": "PASS",
+    "sourceReferences": "PASS",
+    "academicCompleteness": "NOT_CERTIFIED",
+    "visualVerification": "BLOCKED",
+    "passingMarks": "NOT_ESTABLISHED",
+    "v14ServiceValidation": "NOT_EXECUTED"
+  },
+  "creditChecks": {
+    "MBA": {
+      "fixedCreditsEachSemester": 19,
+      "electiveCreditsImpliedByReportedTotal": 10,
+      "reportedCreditsEachSemester": 29,
+      "allAlternativesMustNotBeSummed": true
+    },
+    "BCOM_CA": {
+      "semester5SlotCredits": 20,
+      "semester6SlotCredits": 20,
+      "reportedEach": 20,
+      "MDC503Applicability": "UNRESOLVED"
+    }
+  }
+}

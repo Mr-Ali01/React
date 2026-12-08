@@ -1,0 +1,47 @@
+[
+  {
+    "id": "RF-09-01",
+    "finding": "B.Ed. pedagogy eligibility and linked choices",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-02",
+    "finding": "B.Ed. apparent printed option code collisions",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-03",
+    "finding": "Mandatory MOOC and internship milestones",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-04",
+    "finding": "Law paper ordinals not stable subject codes; missing credits",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-05",
+    "finding": "Law optional papers and practical assessment rules",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-06",
+    "finding": "MSW and MLISC incomplete; campus scope protection",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-07",
+    "finding": "Nine programs listing-only; acquire exact scheme PDFs",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-08",
+    "finding": "Original PDF screenshot access failed for five extracted sets",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-09-09",
+    "finding": "Additional B.Com Tax Pro, Ad & SP, Foreign Trade and Finance listed outside 64-record baseline; directory amendment requires approval",
+    "status": "OPEN"
+  }
+]

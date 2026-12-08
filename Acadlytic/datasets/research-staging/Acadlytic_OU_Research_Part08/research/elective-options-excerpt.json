@@ -1,0 +1,153 @@
+{
+  "classification": "RESEARCH_ONLY",
+  "complete": false,
+  "options": [
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 5,
+      "group": "PE-I",
+      "printedCode": "PE 501 CE",
+      "title": "Ground Water Hydrology",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 7
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 5,
+      "group": "PE-I",
+      "printedCode": "PE 502 CE",
+      "title": "Traffic & Road Safety Engineering",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 7
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 5,
+      "group": "PE-I",
+      "printedCode": "PE 503 CE",
+      "title": "Green Building Technologies",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 7
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 5,
+      "group": "PE-I",
+      "printedCode": "PE 504 CE",
+      "title": "Advanced Sustainable Materials",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 7
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 6,
+      "group": "PE-II",
+      "printedCode": "PE601 CE",
+      "title": "Pre Engineering Buildings",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 8
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 6,
+      "group": "PE-II",
+      "printedCode": "PE602 CE",
+      "title": "Geospatial Technology",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 8
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 6,
+      "group": "PE-II",
+      "printedCode": "PE603 CE",
+      "title": "Urban Transportation & Planning",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 8
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 6,
+      "group": "PE-II",
+      "printedCode": "PE604CE",
+      "title": "Environmental Impact Assessment",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 8
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 7,
+      "group": "PE-III",
+      "printedCode": "PE701CE",
+      "title": "Prestressed Concrete",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 9
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 7,
+      "group": "PE-III",
+      "printedCode": "PE702 CE",
+      "title": "Ground Improvement Techniques",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 9
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 7,
+      "group": "PE-III",
+      "printedCode": "PE703 CE",
+      "title": "Finite Element Method",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 9
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 7,
+      "group": "PE-III",
+      "printedCode": "PE704CE",
+      "title": "Intelligent Transport Systems",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 9
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 8,
+      "group": "PE-IV",
+      "printedCode": "PE801 CE",
+      "title": "Retrofitting and Rehabilitation of Structures",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 11
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 8,
+      "group": "PE-IV",
+      "printedCode": "PE 802 CE",
+      "title": "Airport & Railway Engineering",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 11
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 8,
+      "group": "PE-IV",
+      "printedCode": "PE803 CE",
+      "title": "Watershed Management",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 11
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "semester": 8,
+      "group": "PE-IV",
+      "printedCode": "PE804 CE",
+      "title": "Construction Equipment & Automation",
+      "sourceRef": "P08-CIVIL",
+      "printedPage": 11
+    }
+  ],
+  "notes": [
+    "Civil open elective lists and ME option pools require further extraction. Options not counted as semester rows."
+  ]
+}

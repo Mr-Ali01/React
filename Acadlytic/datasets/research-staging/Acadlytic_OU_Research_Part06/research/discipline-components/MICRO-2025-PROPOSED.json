@@ -1,0 +1,105 @@
+{
+  "researchId": "MICRO-2025-PROPOSED",
+  "universityCode": "OU",
+  "discipline": "Microbiology",
+  "academicYear": "2025-26",
+  "sourceRef": "P06-MICRO-2025-PROPOSED",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "notes": [
+    "Proposed scheme, not final approval. Major/minor role must be established. Combined theory/practical 5 credits; not split without source verification. Common slots not duplicated here."
+  ],
+  "rows": [
+    {
+      "rowId": "MICRO-2025-PROPOSED-01",
+      "semester": 1,
+      "printedPaperLabel": "DSC-1A",
+      "title": "Introductory Microbiology",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MICRO-2025-PROPOSED"
+    },
+    {
+      "rowId": "MICRO-2025-PROPOSED-02",
+      "semester": 2,
+      "printedPaperLabel": "DSC-1B",
+      "title": "Biomolecules",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MICRO-2025-PROPOSED"
+    },
+    {
+      "rowId": "MICRO-2025-PROPOSED-03",
+      "semester": 3,
+      "printedPaperLabel": "DSC-1C",
+      "title": "Applied Microbiology",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MICRO-2025-PROPOSED"
+    },
+    {
+      "rowId": "MICRO-2025-PROPOSED-04",
+      "semester": 4,
+      "printedPaperLabel": "DSC-1D",
+      "title": "Immunobiology and Clinical Microbiology",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MICRO-2025-PROPOSED"
+    },
+    {
+      "rowId": "MICRO-2025-PROPOSED-05",
+      "semester": 5,
+      "printedPaperLabel": null,
+      "title": "Molecular Biology & Microbial Genetics",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MICRO-2025-PROPOSED"
+    },
+    {
+      "rowId": "MICRO-2025-PROPOSED-06",
+      "semester": 6,
+      "printedPaperLabel": "DSE-1A / DSE-1B / DSE-1C",
+      "title": "Industrial Microbiology OR Pharmaceutical Microbiology OR Microbial Omics",
+      "credits": 5,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MICRO-2025-PROPOSED"
+    },
+    {
+      "rowId": "MICRO-2025-PROPOSED-07",
+      "semester": 6,
+      "printedPaperLabel": "SEC-4",
+      "title": "Quality Control and Accreditation OR Bioinformatics and In silico drug discovery",
+      "credits": 2,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MICRO-2025-PROPOSED"
+    }
+  ]
+}

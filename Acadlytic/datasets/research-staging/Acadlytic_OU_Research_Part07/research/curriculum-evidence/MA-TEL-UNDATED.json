@@ -1,0 +1,326 @@
+{
+  "researchId": "MA-TEL-UNDATED",
+  "courseCode": "OU-MA-TEL",
+  "universityCode": "OU",
+  "academicYear": "UNSPECIFIED",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "sourceRef": "P07-TEL",
+  "notes": [
+    "Undated department webpage has misleading introductory History label but Telugu codes and titles. Current 2025–26 PDF listed; do not infer this web table is current. Asterisks are source footnote markers, not confirmed code characters."
+  ],
+  "rows": [
+    {
+      "rowId": "MA-TEL-UNDATED-001",
+      "semester": 1,
+      "printedPaperCode": "Tel-101*",
+      "officialSubjectCode": "Tel-101*",
+      "title": "Sampradaya Sahityam - PaaThyamshaalu",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-002",
+      "semester": 1,
+      "printedPaperCode": "Tel-102*",
+      "officialSubjectCode": "Tel-102*",
+      "title": "Pracheena Sahitya Charitra (11 to 15th Century)",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-003",
+      "semester": 1,
+      "printedPaperCode": "Tel-103*",
+      "officialSubjectCode": "Tel-103*",
+      "title": "Bharateeya Alankara Shastram",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-004",
+      "semester": 1,
+      "printedPaperCode": "Tel-104(a)** / Tel-104(b)**",
+      "officialSubjectCode": null,
+      "title": "Grammar elective",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Bala Vyakaranam",
+        "Praudha Vyakaranam"
+      ]
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-005",
+      "semester": 1,
+      "printedPaperCode": "Tel-105(a)** / Tel-105(b)**",
+      "officialSubjectCode": null,
+      "title": "Literature elective",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Telangana Charitra Samskruti",
+        "Telugu Natakam"
+      ]
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-006",
+      "semester": 1,
+      "printedPaperCode": null,
+      "officialSubjectCode": null,
+      "title": "Seminars",
+      "credits": 1,
+      "maxMarks": 25,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-007",
+      "semester": 2,
+      "printedPaperCode": "Tel-201*",
+      "officialSubjectCode": "Tel-201*",
+      "title": "Sampradaya Sahityam - PaaThyamshaalu (16 to 19th Century)",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-008",
+      "semester": 2,
+      "printedPaperCode": "Tel-202*",
+      "officialSubjectCode": "Tel-202*",
+      "title": "Pracheena Sahitya Charitra (16 to 19th Century)",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-009",
+      "semester": 2,
+      "printedPaperCode": "Tel-203*",
+      "officialSubjectCode": "Tel-203*",
+      "title": "Adhunika Sahitya Vimarsha",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-010",
+      "semester": 2,
+      "printedPaperCode": "Tel-204(a)** / Tel-204(b)**",
+      "officialSubjectCode": null,
+      "title": "Elective",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Chandassu – Alamkaralu",
+        "Telugu Journalism"
+      ]
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-011",
+      "semester": 2,
+      "printedPaperCode": "Tel-205(a)** / Tel-205(b)**",
+      "officialSubjectCode": null,
+      "title": "Elective",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Samskruta Sahitya Parichayam",
+        "Telugu Sahitya Prakriyalu"
+      ]
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-012",
+      "semester": 2,
+      "printedPaperCode": null,
+      "officialSubjectCode": null,
+      "title": "Seminars",
+      "credits": 1,
+      "maxMarks": 25,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-013",
+      "semester": 3,
+      "printedPaperCode": "Tel-301*",
+      "officialSubjectCode": "Tel-301*",
+      "title": "Adhunika Kavitvam - Pathyamshaalu",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-014",
+      "semester": 3,
+      "printedPaperCode": "Tel-302*",
+      "officialSubjectCode": "Tel-302*",
+      "title": "Bhasha Shastra Parichayam",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-015",
+      "semester": 3,
+      "printedPaperCode": "Tel-303*",
+      "officialSubjectCode": "Tel-303*",
+      "title": "Janapada Vignyanam",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-016",
+      "semester": 3,
+      "printedPaperCode": "Tel-304(a)** / Tel-304(b)**",
+      "officialSubjectCode": null,
+      "title": "Elective",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Telugu Parishodhana",
+        "Kathanika - PaThyamshalu"
+      ]
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-017",
+      "semester": 3,
+      "printedPaperCode": "Tel-305",
+      "officialSubjectCode": "Tel-305",
+      "title": "Bammera Potana (Pratyeka Adhyayanam)",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-018",
+      "semester": 3,
+      "printedPaperCode": null,
+      "officialSubjectCode": null,
+      "title": "Seminars",
+      "credits": 1,
+      "maxMarks": 25,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-019",
+      "semester": 4,
+      "printedPaperCode": "Tel-401*",
+      "officialSubjectCode": "Tel-401*",
+      "title": "Adhunika Kavitwa Vikasam",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-020",
+      "semester": 4,
+      "printedPaperCode": "Tel-402*",
+      "officialSubjectCode": "Tel-402*",
+      "title": "Telugu Bhasha PariNamam",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-021",
+      "semester": 4,
+      "printedPaperCode": "Tel-403*",
+      "officialSubjectCode": "Tel-403*",
+      "title": "Girijana Vignyanam",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-022",
+      "semester": 4,
+      "printedPaperCode": "Tel-404(a)** / Tel-404(b)**",
+      "officialSubjectCode": null,
+      "title": "Elective",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "ELECTIVE_SLOT",
+      "options": [
+        "Telangana Sahitya VaitaLikulu",
+        "Bharatiya Sahitya VaitaLikulu"
+      ]
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-023",
+      "semester": 4,
+      "printedPaperCode": "Tel-405",
+      "officialSubjectCode": "Tel-405",
+      "title": "Navala - PaTyamshalu",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MA-TEL-UNDATED-024",
+      "semester": 4,
+      "printedPaperCode": null,
+      "officialSubjectCode": null,
+      "title": "Seminars",
+      "credits": 1,
+      "maxMarks": 25,
+      "passingMarks": null,
+      "sourceRef": "P07-TEL",
+      "rowKind": "PAPER"
+    }
+  ]
+}

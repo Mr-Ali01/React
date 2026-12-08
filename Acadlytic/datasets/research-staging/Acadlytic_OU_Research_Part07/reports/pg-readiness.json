@@ -1,0 +1,270 @@
+[
+  {
+    "courseCode": "OU-MA-ENG",
+    "name": "Master of Arts (English)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MA-ENG-2025"
+    ],
+    "semestersWithRows": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rowCount": 24,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-ECO",
+    "name": "Master of Arts (Economics)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MA-ECO-2022-EXCERPT"
+    ],
+    "semestersWithRows": [
+      1
+    ],
+    "rowCount": 4,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-HIS",
+    "name": "Master of Arts (History)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "INDEX_ONLY",
+    "notes": "History regular revised 2025–27; I–II 2025–26 listed",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-POL",
+    "name": "Master of Arts (Political Science)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "NOT_EXTRACTED",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-JMC",
+    "name": "Master of Arts (Journalism and Mass Communication)",
+    "offeringScopeBaseline": "CAMPUS_ONLY",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "INDEX_ONLY",
+    "notes": "Journalism and Mass Communication I–II 2025–26 listed; preserve campus-only baseline",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-CS",
+    "name": "Master of Science (Computer Science)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MSC-CS-2025-I-II",
+      "MSC-CS-2025-III-IV"
+    ],
+    "semestersWithRows": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rowCount": 33,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-DS",
+    "name": "Master of Science (Data Science)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "INDEX_ONLY",
+    "notes": "Data Science I–II 2025–26 listed",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-MATH",
+    "name": "Master of Science (Mathematics)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MSC-MATH-2025"
+    ],
+    "semestersWithRows": [
+      1,
+      2
+    ],
+    "rowCount": 10,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-PHY",
+    "name": "Master of Science (Physics)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "INDEX_ONLY",
+    "notes": "Physics III–IV and revised first-year documents listed; distinguish Physics & Applied Electronics",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-CHEM",
+    "name": "Master of Science (Chemistry)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "INDEX_ONLY",
+    "notes": "Chemistry I–II 2023–24 listed",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MCOM-REG",
+    "name": "Master of Commerce",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MCOM-2025"
+    ],
+    "semestersWithRows": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rowCount": 22,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-TEL",
+    "name": "Master of Arts (Telugu)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MA-TEL-UNDATED"
+    ],
+    "semestersWithRows": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rowCount": 24,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-HIN",
+    "name": "Master of Arts (Hindi)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "NOT_EXTRACTED",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-PUB",
+    "name": "Master of Arts (Public Administration)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "NOT_EXTRACTED",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-PSY",
+    "name": "Master of Arts (Psychology)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "NOT_EXTRACTED",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MA-SOC",
+    "name": "Master of Arts (Sociology)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "NOT_EXTRACTED",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-BOT",
+    "name": "Master of Science (Botany)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "NOT_EXTRACTED",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-ZOO",
+    "name": "Master of Science (Zoology)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [],
+    "semestersWithRows": [],
+    "rowCount": 0,
+    "status": "INDEX_ONLY",
+    "notes": "Zoology I–II 2025–26 listed",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-MIC",
+    "name": "Master of Science (Microbiology)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MSC-MIC-2022-PROPOSED"
+    ],
+    "semestersWithRows": [
+      3,
+      4
+    ],
+    "rowCount": 13,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSC-ELE",
+    "name": "Master of Science (Electronics)",
+    "offeringScopeBaseline": "AFFILIATED_COLLEGE",
+    "researchSets": [
+      "MSC-ELE-2025"
+    ],
+    "semestersWithRows": [
+      1,
+      2
+    ],
+    "rowCount": 16,
+    "status": "RESEARCH_ROWS_AVAILABLE",
+    "notes": "Original sources, scheme applicability and academic rules pending.",
+    "importEligible": false
+  }
+]

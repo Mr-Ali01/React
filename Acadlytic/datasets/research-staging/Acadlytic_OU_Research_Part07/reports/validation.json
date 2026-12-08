@@ -1,0 +1,67 @@
+{
+  "classification": "RESEARCH_ONLY",
+  "rowCount": 146,
+  "researchSetCount": 9,
+  "directoryRecordsAccountedFor": 20,
+  "coursesWithRows": 8,
+  "coursesWithoutRows": 12,
+  "semesterTableOrExcerptCount": 23,
+  "importReadyCurricula": 0,
+  "rowsBySet": {
+    "MSC-CS-2025-I-II": 16,
+    "MSC-CS-2025-III-IV": 17,
+    "MSC-MATH-2025": 10,
+    "MA-ENG-2025": 24,
+    "MCOM-2025": 22,
+    "MSC-MIC-2022-PROPOSED": 13,
+    "MA-ECO-2022-EXCERPT": 4,
+    "MSC-ELE-2025": 16,
+    "MA-TEL-UNDATED": 24
+  },
+  "sourceReferencesValid": true,
+  "academicValidation": "NOT_COMPLETE",
+  "originalPdfVisualVerification": "BLOCKED",
+  "creditSumsBySet": {
+    "MSC-CS-2025-I-II": {
+      "1": 24,
+      "2": 24
+    },
+    "MSC-CS-2025-III-IV": {
+      "3": 24,
+      "4": 24
+    },
+    "MSC-MATH-2025": {
+      "1": 24,
+      "2": 24
+    },
+    "MA-ENG-2025": {
+      "1": 23,
+      "2": 25,
+      "3": 24,
+      "4": 24
+    },
+    "MCOM-2025": {
+      "1": 24,
+      "2": 24,
+      "3": 24,
+      "4": 24
+    },
+    "MSC-MIC-2022-PROPOSED": {
+      "3": 20,
+      "4": 20
+    },
+    "MA-ECO-2022-EXCERPT": {
+      "1": 20
+    },
+    "MSC-ELE-2025": {
+      "1": 24,
+      "2": 24
+    },
+    "MA-TEL-UNDATED": {
+      "1": 24,
+      "2": 24,
+      "3": 24,
+      "4": 24
+    }
+  }
+}

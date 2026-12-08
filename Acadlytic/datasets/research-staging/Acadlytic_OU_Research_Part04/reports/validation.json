@@ -1,0 +1,83 @@
+{
+  "status": "STRUCTURAL_PASS_ACADEMIC_PENDING",
+  "checks": [
+    {
+      "courseCode": "OU-BCOM-BA",
+      "rows": 32,
+      "semesterCreditsCalculated": [
+        23,
+        23,
+        23,
+        23,
+        20,
+        20
+      ],
+      "semesterCreditsPrinted": [
+        23,
+        23,
+        23,
+        23,
+        20,
+        20
+      ],
+      "semesterTotalsMatch": true,
+      "programCreditsCalculated": 132,
+      "programCreditsPrinted": 132,
+      "programTotalMatches": true
+    },
+    {
+      "courseCode": "OU-BCOM-HONS",
+      "rows": 32,
+      "semesterCreditsCalculated": [
+        24,
+        24,
+        24,
+        24,
+        20,
+        20
+      ],
+      "semesterCreditsPrinted": [
+        24,
+        25,
+        25,
+        25,
+        20,
+        20
+      ],
+      "semesterTotalsMatch": false,
+      "programCreditsCalculated": 136,
+      "programCreditsPrinted": 132,
+      "programTotalMatches": false
+    },
+    {
+      "courseCode": "OU-BCOM-BFSI",
+      "rows": 26,
+      "semesterCreditsCalculated": [
+        23,
+        23,
+        24,
+        24,
+        19,
+        19
+      ],
+      "semesterCreditsPrinted": [
+        23,
+        23,
+        24,
+        24,
+        19,
+        19
+      ],
+      "semesterTotalsMatch": true,
+      "programCreditsCalculated": 132,
+      "programCreditsPrinted": 132,
+      "programTotalMatches": true
+    }
+  ],
+  "importReadyCurricula": 0,
+  "notes": [
+    "Honours printed semester totals and grand total conflict; row sums differ from printed semester totals. Do not silently fix.",
+    "BFSI repeated AEC code and missing apprenticeship/outreach codes require resolution.",
+    "BA elective linkage and possible MDC applicability need verification."
+  ]
+}

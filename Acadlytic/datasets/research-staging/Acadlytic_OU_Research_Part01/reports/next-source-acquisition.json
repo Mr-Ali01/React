@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "courseCode": "OU-BCA-REG",
+      "needed": "Official R25 III-IV 2026-27 and approved V-VI; regulations on passing and scope",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php"
+    },
+    {
+      "courseCode": "OU-BCOM-CA",
+      "needed": "Original PDF pp 2-3 and language/elective/combined assessment rules",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/2.B.Com.%20%28CA%29I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%281%29%20%281%29.pdf"
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "needed": "Original PDF pp 2-3 and scheme rules",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/1.B.Com.%28Gen%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%282%29%20%282%29%20%281%29.pdf"
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "needed": "Matching admitted-batch I-IV approved documents; do not mix 2026-27 I-II with 2025-26 III-IV without evidence",
+      "url": "https://osmania.ac.in/syllabus-Pg.php"
+    },
+    {
+      "courseCode": "OU-MBA-DAY",
+      "needed": "2025-26 I-IV syllabus listed",
+      "url": "https://osmania.ac.in/syllabus-Pg.php"
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "needed": "Complete coherent BBA regular scheme",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php"
+    }
+  ]
+}

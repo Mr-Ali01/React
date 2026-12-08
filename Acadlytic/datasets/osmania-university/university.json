@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "entityType": "University",
+  "v14Fields": {
+    "code": "OU",
+    "name": "Osmania University",
+    "shortName": "OU",
+    "location": "Hyderabad, Telangana, India",
+    "universityType": "STATE",
+    "status": "ACTIVE"
+  },
+  "provenance": {
+    "officialWebsite": "https://www.osmania.ac.in/",
+    "codeNote": "OU is the deterministic internal Acadlytic university code.",
+    "sourceRefs": ["SRC-OU-HOME-01", "SRC-OU-AFF-01"]
+  }
+}

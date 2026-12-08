@@ -1,0 +1,13 @@
+{
+  "package": "Acadlytic_OU_Research_Part03",
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "sha256": {
+    "README.md": "a8feb070fc4dea2e8f2c8bb4a8a6d9fea16f65509c7459e1f577dd326ddd4c2d",
+    "reports/next-actions.json": "68c8d137c4181fe85bb81ff6e20a40fce86ab7786a2d2c00c25bd2a2e473ec6d",
+    "reports/validation.json": "8bf2d17d53408e6e483e4e1f5819e6f3713af1ff801fd4a6e6814bebf458d49b",
+    "research/OU-BCOM-CA/CBCS-2026-27-V-VI.json": "be3c87c95f74244575b9514a494ec0b7f6479a2c3b6ad557b391b525668ab16c",
+    "research/OU-MBA-DAY/AICTE-2026-27-III-IV.json": "63617195cc10479f09e5825ebfadc2b9657fc5fc53ea1107dc64c5845f5c44d9",
+    "research/sources-additions.json": "019e632ff9875951aea304ab2d45282b5649bbe5499d98533f86aee3541f8b8b"
+  }
+}

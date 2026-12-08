@@ -1,0 +1,19 @@
+{
+  "sourceRef": "P06-MICRO-2025-PROPOSED",
+  "classification": "RESEARCH_ONLY_PROPOSED",
+  "semesterCredits": [
+    25,
+    25,
+    25,
+    25,
+    21,
+    21
+  ],
+  "printedTotalCredits": 142,
+  "majorCount": 2,
+  "minorCount": 1,
+  "minorDropAfterSemester": 4,
+  "nonCgpaCreditsUpTo": 6,
+  "iksCreditsUpTo": 4,
+  "importEligible": false
+}

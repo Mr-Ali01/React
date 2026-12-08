@@ -1,0 +1,89 @@
+{
+  "package": "Acadlytic_OU_Research_Part07",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "payloadSha256": {
+    "README.md": "0ce3352a7ae4f5c5e2d038e083ce52778e5cfc797829344e263ec1154258106c",
+    "reports/findings.json": "2d1a62b3d273a97e0740905a6d86b848ce3258cd66ebadd2bb59f83c3bcfb1bb",
+    "reports/pg-readiness.json": "93c5f922a5d90e8cb27c55a7e86d4d5d8d5be855df9091fd0fdfb3b3124f3ece",
+    "reports/validation.json": "6513c6a2af83acc85b3dad91401c752782f33007767e58c23ef810be2c5cf713",
+    "research/curriculum-evidence/MA-ECO-2022-EXCERPT.json": "e2e6f75258b169c2a5d5a0d7f50cd4d08f51d838c38bc3bf5741eaa1d00e2be3",
+    "research/curriculum-evidence/MA-ENG-2025.json": "cd699bd0b5848d27354c0b800abf245862775248ea87fb92763b08b12d9f1f9a",
+    "research/curriculum-evidence/MA-TEL-UNDATED.json": "46db5fe7c6760549d7949f69e0f7043156fd4d6f5ce5807970c1308abc123cb2",
+    "research/curriculum-evidence/MCOM-2025.json": "1b6c802d20b5f6093b6a9fa75a40e78668a4d39b3ff045f36bd05ca8cf917e20",
+    "research/curriculum-evidence/MSC-CS-2025-I-II.json": "4d6db604e6a1d5a3b6e42bcc278e7de22a8be79fd8b6189b9225993f624bff72",
+    "research/curriculum-evidence/MSC-CS-2025-III-IV.json": "5e0e505f7d1a386c5b1bdf068b61d10b1a4fbef4f21e6bcc489376a56c90686d",
+    "research/curriculum-evidence/MSC-ELE-2025.json": "153fd145cc2889fa3cabfaa068bc800da70947aaba7e5c051d38201c9dc5800d",
+    "research/curriculum-evidence/MSC-MATH-2025.json": "b6fc07ebf44a89388d8e46dd2a9a892dd93e72fcd77eab871da2ab8212f53da9",
+    "research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json": "fa676dd93db027b8c004e8e49329a27413c7925cbcfb6ba8925d4db4f38d5756",
+    "research/mcom-specialization-paths.json": "77bf0ec9ed12b5e3a61b76ba32cb318f2b09227c05e7f946272e10393df7cca2",
+    "research/sources-additions.json": "f8a42cd33485a5d78054c6b9ac6f0e314e55587cef9175ed4aabe862a59a7c8b"
+  },
+  "counts": {
+    "classification": "RESEARCH_ONLY",
+    "rowCount": 146,
+    "researchSetCount": 9,
+    "directoryRecordsAccountedFor": 20,
+    "coursesWithRows": 8,
+    "coursesWithoutRows": 12,
+    "semesterTableOrExcerptCount": 23,
+    "importReadyCurricula": 0,
+    "rowsBySet": {
+      "MSC-CS-2025-I-II": 16,
+      "MSC-CS-2025-III-IV": 17,
+      "MSC-MATH-2025": 10,
+      "MA-ENG-2025": 24,
+      "MCOM-2025": 22,
+      "MSC-MIC-2022-PROPOSED": 13,
+      "MA-ECO-2022-EXCERPT": 4,
+      "MSC-ELE-2025": 16,
+      "MA-TEL-UNDATED": 24
+    },
+    "sourceReferencesValid": true,
+    "academicValidation": "NOT_COMPLETE",
+    "originalPdfVisualVerification": "BLOCKED",
+    "creditSumsBySet": {
+      "MSC-CS-2025-I-II": {
+        "1": 24,
+        "2": 24
+      },
+      "MSC-CS-2025-III-IV": {
+        "3": 24,
+        "4": 24
+      },
+      "MSC-MATH-2025": {
+        "1": 24,
+        "2": 24
+      },
+      "MA-ENG-2025": {
+        "1": 23,
+        "2": 25,
+        "3": 24,
+        "4": 24
+      },
+      "MCOM-2025": {
+        "1": 24,
+        "2": 24,
+        "3": 24,
+        "4": 24
+      },
+      "MSC-MIC-2022-PROPOSED": {
+        "3": 20,
+        "4": 20
+      },
+      "MA-ECO-2022-EXCERPT": {
+        "1": 20
+      },
+      "MSC-ELE-2025": {
+        "1": 24,
+        "2": 24
+      },
+      "MA-TEL-UNDATED": {
+        "1": 24,
+        "2": 24,
+        "3": 24,
+        "4": 24
+      }
+    }
+  }
+}

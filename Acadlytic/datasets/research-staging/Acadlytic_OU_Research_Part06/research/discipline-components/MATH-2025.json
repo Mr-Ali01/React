@@ -1,0 +1,131 @@
+{
+  "researchId": "MATH-2025",
+  "universityCode": "OU",
+  "discipline": "Mathematics",
+  "academicYear": "2025-26",
+  "sourceRef": "P06-MATH-2025",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "notes": [
+    "B.Sc. discipline only; do not automatically apply to B.A. Mathematics. Alternative rows are slots, not additive. Printed option label B appears twice in SEC-IV."
+  ],
+  "rows": [
+    {
+      "rowId": "MATH-2025-01",
+      "semester": 1,
+      "printedPaperLabel": "DSC 1",
+      "title": "Differential Equations",
+      "credits": 5,
+      "maxMarks": 100,
+      "internalMarks": 20,
+      "externalMarks": 80,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-02",
+      "semester": 2,
+      "printedPaperLabel": "DSC 2",
+      "title": "Real Analysis",
+      "credits": 5,
+      "maxMarks": 100,
+      "internalMarks": 20,
+      "externalMarks": 80,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-03",
+      "semester": 3,
+      "printedPaperLabel": "DSC 3",
+      "title": "Differential & Vector Calculus",
+      "credits": 5,
+      "maxMarks": 100,
+      "internalMarks": 20,
+      "externalMarks": 80,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-04",
+      "semester": 4,
+      "printedPaperLabel": "DSC 4",
+      "title": "Algebra",
+      "credits": 5,
+      "maxMarks": 100,
+      "internalMarks": 20,
+      "externalMarks": 80,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-05",
+      "semester": 5,
+      "printedPaperLabel": "DSC 5",
+      "title": "Linear Algebra",
+      "credits": 5,
+      "maxMarks": 100,
+      "internalMarks": 20,
+      "externalMarks": 80,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-06",
+      "semester": 5,
+      "printedPaperLabel": "MDC",
+      "title": "Mathematics of Finance & Insurance OR Basic Mathematics",
+      "credits": 4,
+      "maxMarks": 100,
+      "internalMarks": 20,
+      "externalMarks": 80,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-07",
+      "semester": 6,
+      "printedPaperLabel": "DSE",
+      "title": "Numerical Analysis OR Integral Transforms OR Analytical Solid Geometry",
+      "credits": 5,
+      "maxMarks": 100,
+      "internalMarks": 20,
+      "externalMarks": 80,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-08",
+      "semester": 6,
+      "printedPaperLabel": "SEC-IV",
+      "title": "Number Theory OR Verbal Reasoning OR Quantitative Aptitude",
+      "credits": 2,
+      "maxMarks": 50,
+      "internalMarks": 10,
+      "externalMarks": 40,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    },
+    {
+      "rowId": "MATH-2025-09",
+      "semester": 6,
+      "printedPaperLabel": "Project/Internship",
+      "title": "Project / Internship",
+      "credits": 4,
+      "maxMarks": 100,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-MATH-2025"
+    }
+  ]
+}

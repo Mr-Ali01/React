@@ -196,6 +196,7 @@ export const CoursesManagementPage: React.FC = () => {
                   <thead className="border-b border-line text-xs uppercase text-content-secondary">
                     <tr>
                       <th className="py-3 pr-4">Course</th>
+                      <th className="py-3 pr-4">Origin &amp; University</th>
                       <th className="py-3 pr-4">Degree Level</th>
                       <th className="py-3 pr-4">Duration</th>
                       <th className="py-3 pr-4">Status</th>
@@ -208,6 +209,23 @@ export const CoursesManagementPage: React.FC = () => {
                         <td className="py-3 pr-4">
                           <div className="font-medium text-content-primary">{course.name}</div>
                           <div className="font-mono text-xs text-content-secondary">{course.code}</div>
+                        </td>
+                        <td className="py-3 pr-4">
+                          {course.centralCourseId != null ? (
+                            <div className="space-y-0.5">
+                              <StatusBadge label="Adopted" variant="info" />
+                              {course.sourceUniversityName && (
+                                <div className="text-xs text-content-secondary">
+                                  {course.sourceUniversityName}
+                                  {course.sourceUniversityCode
+                                    ? ` (${course.sourceUniversityCode})`
+                                    : ''}
+                                </div>
+                              )}
+                            </div>
+                          ) : (
+                            <StatusBadge label="Legacy" variant="neutral" />
+                          )}
                         </td>
                         <td className="py-3 pr-4">
                           <StatusBadge label={DEGREE_LABELS[course.degreeType]} variant="info" />

@@ -1,0 +1,118 @@
+[
+  {
+    "sourceId": "P07-CS-I-II",
+    "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MSc%20Computer%20Science%20I%26II%20Sem%20Syllabi%202025-26.pdf",
+    "title": "M.Sc. Computer Science CBCS I–II",
+    "publisher": "Osmania University",
+    "academicYear": "2025-26",
+    "section": "First structure tables, indexed lines 24–60",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-CS-III-IV",
+    "url": "https://www.osmania.ac.in/syllabus2026-27/pg/M.Sc%20Comp%20Sci.%203%2C%204%20syllabus%20-Final%20PDF.pdf",
+    "title": "M.Sc. Computer Science CBCS III–IV",
+    "publisher": "Osmania University",
+    "academicYear": "2025-26",
+    "section": "First structure tables, indexed lines 8–44; document explicitly effective 2025–26",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-MATH",
+    "url": "https://osmania.ac.in/syllabus2025-26/pg/M.Sc.%20Mathematics%20Syllabus%20I%20%26%20II%20Semesters%202025-2026.pdf",
+    "title": "M.Sc. Mathematics CBCS",
+    "publisher": "Osmania University",
+    "academicYear": "2025-26",
+    "section": "Page 2; Mathematics only, not Applied Mathematics or Mathematics with CS",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-ENG",
+    "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MA%20English%201-4%20Semesters%20syllabi%202025-26.pdf",
+    "title": "MA English I–IV",
+    "publisher": "Osmania University",
+    "academicYear": "2025-26",
+    "section": "Page 2, indexed lines 66–128",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-MCOM",
+    "url": "https://www.osmania.ac.in/syllabus2025-26/pg/M.Com%20I%26II%20Sem%20syllabi%202025-26.pdf",
+    "title": "M.Com CBCS I & II syllabus with four semester structure",
+    "publisher": "Osmania University",
+    "academicYear": "2025-26 onwards",
+    "section": "Printed pages 4–6, structure and specialization tables",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-MIC",
+    "url": "https://www.osmania.ac.in/sciencecollege/pdf/cv/Microbiology/Syllabus%20III%20and%20IV%20Semester%20New%20credit%20pattern_2022onwards.pdf",
+    "title": "MSc Microbiology proposed CBCS III–IV",
+    "publisher": "Osmania University",
+    "academicYear": "2022 onwards",
+    "section": "Pages 1–2; indexed lines 0–67",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-ECO",
+    "url": "https://www.osmania.ac.in/Syllabus2022-23/PG/Faculty%20OF%20SOCIAL%20SCIENCE/1.%20M.A.%20Economics.pdf",
+    "title": "M.A. Economics CBCS",
+    "publisher": "Osmania University",
+    "academicYear": "2022-23",
+    "section": "Page 1 four visible core papers",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-ELE",
+    "url": "https://osmania.ac.in/syllabus2025-26/pg/PG%20Electronics%20I%20%26%20II%20Sem%20Syllabus%202025-2026.pdf",
+    "title": "M.Sc. Electronics CBCS offered at affiliated colleges",
+    "publisher": "Osmania University",
+    "academicYear": "2025-26",
+    "section": "Semester I and II structure tables, indexed lines 22–105 and 679–703",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "FAILED",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-TEL",
+    "url": "https://www.osmania.ac.in/telugu/examinations.php",
+    "title": "Telugu department examinations",
+    "publisher": "Osmania University",
+    "academicYear": "UNSPECIFIED",
+    "section": "Four semester web tables",
+    "accessDate": "2026-12-08",
+    "accessStatus": "INDEXED_TEXT_RETRIEVED",
+    "originalPdfVisualVerification": "NOT_APPLICABLE_HTML",
+    "originalPdfSha256": null
+  },
+  {
+    "sourceId": "P07-PG-INDEX",
+    "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+    "title": "PG Syllabus index",
+    "publisher": "Osmania University",
+    "accessStatus": "INDEX_RETRIEVED",
+    "accessDate": "2026-12-08"
+  }
+]

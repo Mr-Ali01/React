@@ -1,0 +1,214 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-BCOM-CA",
+  "sourceScheme": "CBCS-2026-27-V-VI",
+  "sourceRefs": [
+    "SRC-OU-BCOM-CA-2026-SEM5-6"
+  ],
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "semesters": [
+    {
+      "semesterNumber": 5,
+      "sourcePage": [
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "sourceCode": "MJR501",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Cost Accounting",
+            "Business Economics",
+            "Management Information Systems"
+          ],
+          "notes": [],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "MJR502",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 5,
+          "sourceAssessment": "50T+35P+15I / 80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Business Ethics & Corporate Governance",
+            "Auditing",
+            "Mobile Applications"
+          ],
+          "notes": [
+            "Assessment alternative mapping not established"
+          ],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "MDC503",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Introduction to Accounting",
+            "Principles of Management"
+          ],
+          "notes": [
+            "Source labels this offered to other students; inclusion for CA cohort unresolved"
+          ],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "SEC1",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Communication Skills",
+            "Professional Development Skills",
+            "Entrepreneurship & Startups"
+          ],
+          "notes": [],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "SEC2",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Professional Development Skills",
+            "Communication Skills",
+            "Entrepreneurship & Startups"
+          ],
+          "notes": [],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "VAC1",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Environmental Science",
+            "Cyber Security & Laws"
+          ],
+          "notes": [],
+          "sourceNature": "OPTION_SLOT"
+        }
+      ],
+      "reportedCredits": 20
+    },
+    {
+      "semesterNumber": 6,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR601",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Management Accounting",
+            "Ecommerce",
+            "Multimedia Systems"
+          ],
+          "notes": [],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "MJR602",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 5,
+          "sourceAssessment": "50T+35P+15I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Theory and Practice of GST",
+            "International Auditing",
+            "Data Analytics"
+          ],
+          "notes": [
+            "Assessment applicability per option unresolved"
+          ],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "RMP603",
+          "sourceTitle": "Research Methodology and Project Report Writing",
+          "credits": 4,
+          "sourceAssessment": "40U+10I; 25PR+15IS+10VV",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Combined research/project/internship/viva; no artificial split"
+          ]
+        },
+        {
+          "sourceCode": "SEC3",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Fundamentals of AI Tools",
+            "Ability Skills (Competitive Mathematics)"
+          ],
+          "notes": [],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "SEC4",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Computerized Accounting",
+            "E-filing of Tax Returns and Digital Tax Compliance"
+          ],
+          "notes": [
+            "Department specified"
+          ],
+          "sourceNature": "OPTION_SLOT"
+        },
+        {
+          "sourceCode": "VAC2",
+          "sourceTitle": "Selection slot (source alternatives preserved)",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Cyber Security & Laws",
+            "Environmental Science"
+          ],
+          "notes": [],
+          "sourceNature": "OPTION_SLOT"
+        }
+      ],
+      "reportedCredits": 20
+    }
+  ],
+  "sourceRules": [
+    "Source requires consistent option letters from Semester V to VI in SEC, Major and MDC papers; exact slot mapping and representability need verification.",
+    "Non-CGPA activities: extracurricular/NSS/NCC/sports up to 6 credits; summer internships up to 4. Do not add to 132 CGPA credits."
+  ],
+  "reportedProgramCredits": 132
+}

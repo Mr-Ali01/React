@@ -1,0 +1,32 @@
+{
+  "sourceRef": "P09-BED",
+  "slot": "EDN-25",
+  "semester": 4,
+  "selectCount": 1,
+  "options": [
+    {
+      "printedPaperCode": "EDN-25A",
+      "title": "Guidance and Counseling",
+      "credits": 2,
+      "maxMarks": 50
+    },
+    {
+      "printedPaperCode": "EDN-25B",
+      "title": "Early Childhood Care and Education (ECCE)",
+      "credits": 2,
+      "maxMarks": 50
+    },
+    {
+      "printedPaperCode": "EDN-25C",
+      "title": "Work Experience and Vocational Education",
+      "credits": 2,
+      "maxMarks": 50
+    },
+    {
+      "printedPaperCode": "EDN-25D",
+      "title": "Citizenship Education, Sustainability and Environment Education",
+      "credits": 2,
+      "maxMarks": 50
+    }
+  ]
+}

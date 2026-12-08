@@ -1,0 +1,348 @@
+{
+  "courseCode": "OU-BCOM-BA",
+  "sourceId": "P04-BA-26",
+  "admittedBatch": "2026–27 onwards",
+  "status": "RESEARCH_ONLY",
+  "importable": false,
+  "semesters": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC1",
+          "title": "English (First Language)",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SLS1",
+          "title": "Second Language",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "MJR101",
+          "title": "Financial Accounting-I",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR102",
+          "title": "Business Organization and Management",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR103",
+          "title": "Data-driven Decision Making",
+          "credits": 5,
+          "assessment": "50T+35P+15I",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC2",
+          "title": "English (First Language)",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SLS2",
+          "title": "Second Language",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "MJR201",
+          "title": "Financial Accounting-II",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR202",
+          "title": "Business Laws",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR203",
+          "title": "Data Analytics Essentials",
+          "credits": 5,
+          "assessment": "50T+35P+15I",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC3",
+          "title": "English (First Language)",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SLS3",
+          "title": "Second Language",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "MJR301",
+          "title": "Advanced Accounting",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR302",
+          "title": "Business Statistics-I",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR303",
+          "title": "Data Analytics Modeling",
+          "credits": 5,
+          "assessment": "50T+35P+15I",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "AEC4",
+          "title": "English (First Language)",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SLS4",
+          "title": "Second Language",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "MJR401",
+          "title": "Corporate Accounting",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR402",
+          "title": "Business Statistics-II",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR403",
+          "title": "Forecasting & Predictive Analytics",
+          "credits": 5,
+          "assessment": "50T+35P+15I",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR501",
+          "title": null,
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Cost Accounting",
+            "Business Economics",
+            "International Financial Reporting-I"
+          ]
+        },
+        {
+          "sourceCode": "MJR502",
+          "title": null,
+          "credits": 5,
+          "assessment": "50T+35P+15I OR 80U+20I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Business Ethics & Corporate Governance",
+            "Advanced Data Visualization",
+            "Financial Management"
+          ]
+        },
+        {
+          "sourceCode": "MDC503",
+          "title": null,
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Introduction to Accounting",
+            "Principles of Management"
+          ]
+        },
+        {
+          "sourceCode": "SEC1",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Communication Skills",
+            "Professional Development Skills",
+            "Entrepreneurship & Startups"
+          ]
+        },
+        {
+          "sourceCode": "SEC2",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Professional Development Skills",
+            "Communication Skills",
+            "Entrepreneurship & Startups"
+          ]
+        },
+        {
+          "sourceCode": "VAC1",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Environmental Science",
+            "Cyber Security & Laws"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR601",
+          "title": null,
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Management Accounting",
+            "Auditing",
+            "International Financial Reporting-II"
+          ]
+        },
+        {
+          "sourceCode": "MJR602",
+          "title": null,
+          "credits": 5,
+          "assessment": "50T+35P+15I OR 80U+20I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Advanced Corporate Accounting",
+            "Business Applications of Emerging Technologies",
+            "Investment management"
+          ]
+        },
+        {
+          "sourceCode": "RMP603",
+          "title": "Research Methodology and Project Report Writing",
+          "credits": 4,
+          "assessment": "40U+10I+25PR+15IS+10VV",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        },
+        {
+          "sourceCode": "SEC3",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Fundamentals of AI Tools",
+            "Ability Skills (Competitive Mathematics)"
+          ]
+        },
+        {
+          "sourceCode": "SEC4",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Computerized Accounting",
+            "E-filing of Tax Returns and Digital Tax Compliance"
+          ],
+          "departmentSpecified": true
+        },
+        {
+          "sourceCode": "VAC2",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Cyber Security & Laws",
+            "Environmental Science"
+          ]
+        }
+      ]
+    }
+  ],
+  "printedProgramCredits": 132,
+  "limitations": [
+    "Original PDF visual verification unavailable",
+    "Passing marks not established",
+    "Offering applicability must be verified",
+    "Do not flatten selection slots or combined assessments",
+    "Credit inconsistencies must be reconciled against original documents"
+  ]
+}

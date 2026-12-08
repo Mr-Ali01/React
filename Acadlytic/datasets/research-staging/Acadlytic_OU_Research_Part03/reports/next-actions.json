@@ -1,0 +1,19 @@
+{
+  "findings": [
+    {
+      "courseCode": "OU-MBA-DAY",
+      "issue": "Verify linkage of 2025-26 Year I and 2026-27 Year II, track selection and graded assessments."
+    },
+    {
+      "courseCode": "OU-BCOM-CA",
+      "issue": "Verify cross-semester linked electives, option codes, MDC503 applicability, combined assessment and non-CGPA credits."
+    },
+    {
+      "courseCode": "OU-BCA-REG",
+      "issue": "Official UG index lists III-IV 2026-27 and historical V-VI 2024-25; exact documents and cohort linkage not established. Do not combine historical V-VI with R25.",
+      "indexUrl": "https://library.osmania.ac.in/syllabus-ug.php"
+    }
+  ],
+  "originalPdfAcquisition": "Still required; screenshots failed",
+  "preImportProvenance": "All 64 directory records still require verification"
+}

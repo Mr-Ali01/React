@@ -1,0 +1,278 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-MCA-REG",
+  "sourceScheme": "2023-24-III-IV",
+  "sourceRefs": [
+    "SRC-OU-MCA-2023-III-IV"
+  ],
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "semesters": [
+    {
+      "semesterNumber": 3,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "PCC301",
+          "sourceTitle": "Software Engineering",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC302",
+          "sourceTitle": "Computer Networks",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC303",
+          "sourceTitle": "Artificial Intelligence",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC304",
+          "sourceTitle": "Web Technologies",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PEC**",
+          "sourceTitle": "Professional Elective I",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            {
+              "sourceCode": "PEC311",
+              "sourceTitle": "Software Quality & Testing"
+            },
+            {
+              "sourceCode": "PEC312",
+              "sourceTitle": "Distributed Systems"
+            },
+            {
+              "sourceCode": "PEC313",
+              "sourceTitle": "Internet of Things"
+            },
+            {
+              "sourceCode": "PEC314",
+              "sourceTitle": "Image Processing"
+            }
+          ],
+          "notes": [
+            "Source placeholder is not unique official paper code. Selection cardinality must be verified."
+          ]
+        },
+        {
+          "sourceCode": "PEC**",
+          "sourceTitle": "Professional Elective II",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            {
+              "sourceCode": "PEC321",
+              "sourceTitle": "Network Security"
+            },
+            {
+              "sourceCode": "PEC322",
+              "sourceTitle": "Cyber Security"
+            },
+            {
+              "sourceCode": "PEC323",
+              "sourceTitle": "Information Retrieval System"
+            },
+            {
+              "sourceCode": "PEC324",
+              "sourceTitle": "Natural Language Processing"
+            }
+          ],
+          "notes": [
+            "Source placeholder is not unique official paper code. Selection cardinality must be verified."
+          ]
+        },
+        {
+          "sourceCode": "LCC351",
+          "sourceTitle": "Computer Networks Lab",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "LCC352",
+          "sourceTitle": "Software Engineering Lab",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "LCC353",
+          "sourceTitle": "Web Technologies Lab",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SIP321",
+          "sourceTitle": "Summer Internship",
+          "credits": 1.5,
+          "sourceAssessment": "CIE50",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 28,
+      "notes": []
+    },
+    {
+      "semesterNumber": 4,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "PEC**",
+          "sourceTitle": "Professional Elective III",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            {
+              "sourceCode": "PEC411",
+              "sourceTitle": "Block Chain Technologies"
+            },
+            {
+              "sourceCode": "PEC412",
+              "sourceTitle": "Big Data Analytics"
+            },
+            {
+              "sourceCode": "PEC413",
+              "sourceTitle": "Cloud Computing"
+            },
+            {
+              "sourceCode": "PEC413",
+              "sourceTitle": "Deep Learning"
+            }
+          ],
+          "notes": [
+            "Source placeholder is not unique official paper code. Selection cardinality must be verified."
+          ]
+        },
+        {
+          "sourceCode": "PEC**",
+          "sourceTitle": "Professional Elective IV",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            {
+              "sourceCode": "PEC421",
+              "sourceTitle": "Distributed Database Systems"
+            },
+            {
+              "sourceCode": "PEC422",
+              "sourceTitle": "Digital Forensics"
+            },
+            {
+              "sourceCode": "PEC423",
+              "sourceTitle": "Optimization Techniques"
+            },
+            {
+              "sourceCode": "PEC424",
+              "sourceTitle": "Enterprise Architecture"
+            }
+          ],
+          "notes": [
+            "Source placeholder is not unique official paper code. Selection cardinality must be verified."
+          ]
+        },
+        {
+          "sourceCode": "OE**",
+          "sourceTitle": "Open Elective",
+          "credits": 2,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            {
+              "sourceCode": "OE 431",
+              "sourceTitle": "Professional Ethics"
+            },
+            {
+              "sourceCode": "OE 432",
+              "sourceTitle": "Constitution of India"
+            },
+            {
+              "sourceCode": "OE 433",
+              "sourceTitle": "Disaster Management"
+            },
+            {
+              "sourceCode": "OE 434",
+              "sourceTitle": "Organization Behaviour"
+            },
+            {
+              "sourceCode": "OE 435",
+              "sourceTitle": "Intellectual Property & Cyber Law"
+            },
+            {
+              "sourceCode": "OE 436",
+              "sourceTitle": "Environmental Science"
+            }
+          ],
+          "notes": [
+            "Source placeholder is not unique official paper code. Selection cardinality must be verified."
+          ]
+        },
+        {
+          "sourceCode": "Proj401",
+          "sourceTitle": "Project Work",
+          "credits": 12,
+          "sourceAssessment": "CIE50+SEE100",
+          "unitTypeCandidate": "PROJECT",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 20,
+      "notes": []
+    }
+  ],
+  "blockingFindings": [
+    "PEC413 duplicated for two different electives; no invented replacement",
+    "Open elective codes differ between repeated tables: OE 431–436 vs OE 411–416; verify official correction",
+    "Document contains Submitted for Approval wording; confirm final approval",
+    "Do not merge with 2022-23 source absent admitted-batch linkage",
+    "Passing marks and original PDF verification pending"
+  ]
+}

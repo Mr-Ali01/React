@@ -1,0 +1,27 @@
+{
+  "status": "RESEARCH_ONLY",
+  "jsonSyntax": "PASS",
+  "sourceReferences": "PASS",
+  "rows": 76,
+  "semesterTables": 14,
+  "creditTotals": [
+    {
+      "courseCode": "OU-BBA-BA",
+      "calculated": 150,
+      "printed": 150
+    },
+    {
+      "courseCode": "OU-BBA-RET",
+      "calculated": 142,
+      "printed": 142
+    },
+    {
+      "courseCode": "OU-BBA-TTM",
+      "calculated": 46,
+      "printed": null
+    }
+  ],
+  "originalPdfVisualVerification": "BLOCKED",
+  "academicValidation": "PARTIAL",
+  "importReadyCurricula": 0
+}

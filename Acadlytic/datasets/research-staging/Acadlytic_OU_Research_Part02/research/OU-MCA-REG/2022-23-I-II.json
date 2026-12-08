@@ -1,0 +1,225 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-MCA-REG",
+  "sourceScheme": "2022-23-I-II",
+  "sourceRefs": [
+    "SRC-OU-MCA-2022-I-II"
+  ],
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "PCC101",
+          "sourceTitle": "Discrete Mathematics",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC102",
+          "sourceTitle": "Data Structures using C",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC103",
+          "sourceTitle": "Object Oriented Programming using Java",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC104",
+          "sourceTitle": "Computer Architecture",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC105",
+          "sourceTitle": "Probability & Statistics",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MGC106",
+          "sourceTitle": "Managerial Economics and Accountancy",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "LCC151",
+          "sourceTitle": "Data Structures using C Lab",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "LCC152",
+          "sourceTitle": "Java Programming Lab",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "HSC153",
+          "sourceTitle": "Soft Skills Lab",
+          "credits": 1,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 26,
+      "notes": []
+    },
+    {
+      "semesterNumber": 2,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "PCC 201",
+          "sourceTitle": "Operating Systems",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC 202",
+          "sourceTitle": "Database Management System",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC 203",
+          "sourceTitle": "Design and Analysis of Algorithms",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC 204",
+          "sourceTitle": "Data Engineering with Python",
+          "credits": 4,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "PCC 205",
+          "sourceTitle": "Machine Learning",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MGC 206",
+          "sourceTitle": "Operations Research",
+          "credits": 3,
+          "sourceAssessment": "CIE30+SEE70",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "LCC 251",
+          "sourceTitle": "Operating Systems Lab",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "LCC 252",
+          "sourceTitle": "Data Engineering with Python",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "LCC 253",
+          "sourceTitle": "Database Management Systems Lab",
+          "credits": 1.5,
+          "sourceAssessment": "CIE25+SEE50",
+          "unitTypeCandidate": "LAB",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SIP 321",
+          "sourceTitle": "Summer Internship/ Mini Project",
+          "credits": null,
+          "sourceAssessment": null,
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Source shows no credit/mark value in semester II; evaluated and credited in semester III. Do not count twice."
+          ]
+        }
+      ],
+      "reportedCredits": 26.5,
+      "notes": []
+    }
+  ],
+  "blockingFindings": [
+    "Source contains separately headed 2021-22 semester III-IV tables; not joined",
+    "2023-24 semester III-IV applicability to same cohort requires evidence",
+    "Passing marks and original PDF verification pending"
+  ]
+}

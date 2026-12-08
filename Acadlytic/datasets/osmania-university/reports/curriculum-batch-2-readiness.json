@@ -1,0 +1,473 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "generatedDate": "2026-12-08",
+  "batch": "BATCH_2",
+  "overallReadiness": "PARTIAL_PENDING_PDF_EXTRACTION",
+  "courses": [
+    {
+      "courseCode": "OU-BA-HEP",
+      "courseFamily": "B.A.",
+      "variantName": "History - Economics - Political Science (HEP)",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BA-EPP",
+      "courseFamily": "B.A.",
+      "variantName": "Economics - Political Science - Public Administration (EPP)",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BA-HPS",
+      "courseFamily": "B.A.",
+      "variantName": "History - Political Science - Sociology",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BA-MSE",
+      "courseFamily": "B.A.",
+      "variantName": "Mathematics - Statistics - Economics",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MPC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Physics - Chemistry (MPC)",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MPCS",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Physics - Computer Science (MPCs)",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MSCS",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Statistics - Computer Science (MSCs)",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MECS",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Electronics - Computer Science (MECs)",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BSC-BZC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Botany - Zoology - Chemistry (BZC)",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BSC-BBC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Biotechnology - Botany - Chemistry",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-BSC-BMC",
+      "courseFamily": "B.Sc.",
+      "variantName": "Biochemistry - Microbiology - Chemistry",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 6,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-ENG",
+      "courseFamily": "M.A.",
+      "variantName": "English",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-ECO",
+      "courseFamily": "M.A.",
+      "variantName": "Economics",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-HIS",
+      "courseFamily": "M.A.",
+      "variantName": "History",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-POL",
+      "courseFamily": "M.A.",
+      "variantName": "Political Science",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-JMC",
+      "courseFamily": "M.A.",
+      "variantName": "Journalism and Mass Communication",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-CS",
+      "courseFamily": "M.Sc.",
+      "variantName": "Computer Science",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-DS",
+      "courseFamily": "M.Sc.",
+      "variantName": "Data Science",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-MATH",
+      "courseFamily": "M.Sc.",
+      "variantName": "Mathematics",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-PHY",
+      "courseFamily": "M.Sc.",
+      "variantName": "Physics",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-CHEM",
+      "courseFamily": "M.Sc.",
+      "variantName": "Chemistry",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MCOM-REG",
+      "courseFamily": "M.Com.",
+      "variantName": "Regular",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-TEL",
+      "courseFamily": "M.A.",
+      "variantName": "Telugu",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-HIN",
+      "courseFamily": "M.A.",
+      "variantName": "Hindi",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-PUB",
+      "courseFamily": "M.A.",
+      "variantName": "Public Administration",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-PSY",
+      "courseFamily": "M.A.",
+      "variantName": "Psychology",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MA-SOC",
+      "courseFamily": "M.A.",
+      "variantName": "Sociology",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-BOT",
+      "courseFamily": "M.Sc.",
+      "variantName": "Botany",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-ZOO",
+      "courseFamily": "M.Sc.",
+      "variantName": "Zoology",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-MIC",
+      "courseFamily": "M.Sc.",
+      "variantName": "Microbiology",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    },
+    {
+      "courseCode": "OU-MSC-ELE",
+      "courseFamily": "M.Sc.",
+      "variantName": "Electronics",
+      "academicScheme": "CBCS",
+      "requiredSemesters": 4,
+      "availableSemesterCoverage": "Portal listing confirmed; PDF extraction pending",
+      "completeCurriculumCandidate": false,
+      "readinessStatus": "SOURCE_PARTIAL",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingInformation": "Full semester-wise official subject codes, credits, marks, and elective groups from OU PDF"
+    }
+  ]
+}

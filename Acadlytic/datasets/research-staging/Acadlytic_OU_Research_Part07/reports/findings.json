@@ -1,0 +1,52 @@
+[
+  {
+    "id": "RF-07-01",
+    "finding": "CS elective slots require distinct option identity evidence; no fabricated codes.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-02",
+    "finding": "MA English heading 90 vs 96 calculated and later stated; uncoded mandatory non-credit, ECA, seminar and research methodology.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-03",
+    "finding": "MCom linked specialization paths and combined E-commerce assessment; printed marks component totals inconsistent.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-04",
+    "finding": "Microbiology scheme explicitly proposed; structure vs detailed paper credit mismatch and linked practicals.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-05",
+    "finding": "Mathematics and Economics table code labels differ from detailed headings.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-06",
+    "finding": "Electronics explicitly affiliated; remaining semesters unavailable in extracted data.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-07",
+    "finding": "Telugu department webpage undated and misleading introductory label; newer scheme listed separately.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-08",
+    "finding": "All PDF visual screenshot attempts failed; no originals bundled.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-09",
+    "finding": "Passing marks and full adoption eligibility remain unverified.",
+    "status": "OPEN"
+  },
+  {
+    "id": "RF-07-10",
+    "finding": "Twelve PG records have no extracted rows; index evidence is not curriculum evidence.",
+    "status": "OPEN"
+  }
+]

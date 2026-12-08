@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "courseCode": "OU-BCA-REG",
+      "action": "Locate exact approved III–IV PDF from current UG index; V–VI approval remains unverified. Do not reuse tentative tables."
+    },
+    {
+      "courseCode": "OU-BCOM-HONS",
+      "action": "Resolve printed 132 total vs row and semester sums and MDC offered-to-other-students note."
+    },
+    {
+      "courseCode": "OU-BCOM-BA",
+      "action": "Verify selection linkage, mixed assessment and language options."
+    },
+    {
+      "courseCode": "OU-BCOM-BFSI",
+      "action": "Keep 2025 and 2026 admission cohorts separate; verify apprenticeship pathway, outreach codes, assessment and repeated AEC identity."
+    }
+  ],
+  "databaseImportAuthorized": false
+}

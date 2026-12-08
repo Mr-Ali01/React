@@ -1,0 +1,93 @@
+{
+  "researchId": "ENG-2025-SIX",
+  "universityCode": "OU",
+  "discipline": "General English",
+  "academicYear": "2025-26",
+  "sourceRef": "P06-ENG-2025-SIX",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "notes": [
+    "Six-semester distribution",
+    "Conflicting documents share stated effective year; verify supersession and program applicability before assigning either."
+  ],
+  "rows": [
+    {
+      "rowId": "ENG-2025-SIX-01",
+      "semester": 1,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 4,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-SIX"
+    },
+    {
+      "rowId": "ENG-2025-SIX-02",
+      "semester": 2,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 4,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-SIX"
+    },
+    {
+      "rowId": "ENG-2025-SIX-03",
+      "semester": 3,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 3,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-SIX"
+    },
+    {
+      "rowId": "ENG-2025-SIX-04",
+      "semester": 4,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 3,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-SIX"
+    },
+    {
+      "rowId": "ENG-2025-SIX-05",
+      "semester": 5,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 3,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-SIX"
+    },
+    {
+      "rowId": "ENG-2025-SIX-06",
+      "semester": 6,
+      "printedPaperLabel": null,
+      "title": "General English",
+      "credits": 3,
+      "maxMarks": null,
+      "internalMarks": null,
+      "externalMarks": null,
+      "passingMarks": null,
+      "officialSubjectCode": null,
+      "sourceRef": "P06-ENG-2025-SIX"
+    }
+  ]
+}

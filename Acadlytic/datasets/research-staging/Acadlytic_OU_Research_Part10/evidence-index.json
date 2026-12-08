@@ -1,0 +1,845 @@
+[
+  {
+    "package": 1,
+    "file": "research/OU-BCA-REG/R25-2025-partial.json",
+    "researchId": "research/OU-BCA-REG/R25-2025-partial.json",
+    "courseCodes": [
+      "OU-BCA-REG"
+    ],
+    "rowCount": 16,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-BCA-R25-2025"
+    ]
+  },
+  {
+    "package": 1,
+    "file": "research/OU-BCOM-CA/CBCS-2026-partial.json",
+    "researchId": "research/OU-BCOM-CA/CBCS-2026-partial.json",
+    "courseCodes": [
+      "OU-BCOM-CA"
+    ],
+    "rowCount": 20,
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-BCOMCA-2026"
+    ]
+  },
+  {
+    "package": 2,
+    "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+    "researchId": "research/OU-BBA-REG/CBCS-2025-26.json",
+    "courseCodes": [
+      "OU-BBA-REG"
+    ],
+    "rowCount": 30,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-BBA-2025-STRUCTURE"
+    ]
+  },
+  {
+    "package": 2,
+    "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+    "researchId": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+    "courseCodes": [
+      "OU-BCOM-GEN"
+    ],
+    "rowCount": 32,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-BCOM-GEN-2026-STRUCTURE"
+    ]
+  },
+  {
+    "package": 2,
+    "file": "research/OU-MBA-DAY/AICTE-2025-26-I-II.json",
+    "researchId": "research/OU-MBA-DAY/AICTE-2025-26-I-II.json",
+    "courseCodes": [
+      "OU-MBA-DAY"
+    ],
+    "rowCount": 14,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-MBA-DAY-2025-STRUCTURE"
+    ]
+  },
+  {
+    "package": 2,
+    "file": "research/OU-MCA-REG/2022-23-I-II.json",
+    "researchId": "research/OU-MCA-REG/2022-23-I-II.json",
+    "courseCodes": [
+      "OU-MCA-REG"
+    ],
+    "rowCount": 19,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-MCA-2022-I-II"
+    ]
+  },
+  {
+    "package": 2,
+    "file": "research/OU-MCA-REG/2023-24-III-IV.json",
+    "researchId": "research/OU-MCA-REG/2023-24-III-IV.json",
+    "courseCodes": [
+      "OU-MCA-REG"
+    ],
+    "rowCount": 14,
+    "semesters": [
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [
+      {
+        "codeCandidate": "pec**",
+        "occurrences": [
+          {
+            "rowKey": "P02:research/OU-MCA-REG/2023-24-III-IV.json#5",
+            "semester": 3,
+            "title": "Professional Elective I"
+          },
+          {
+            "rowKey": "P02:research/OU-MCA-REG/2023-24-III-IV.json#6",
+            "semester": 3,
+            "title": "Professional Elective II"
+          },
+          {
+            "rowKey": "P02:research/OU-MCA-REG/2023-24-III-IV.json#11",
+            "semester": 4,
+            "title": "Professional Elective III"
+          },
+          {
+            "rowKey": "P02:research/OU-MCA-REG/2023-24-III-IV.json#12",
+            "semester": 4,
+            "title": "Professional Elective IV"
+          }
+        ]
+      }
+    ],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-MCA-2023-III-IV"
+    ]
+  },
+  {
+    "package": 3,
+    "file": "research/OU-BCOM-CA/CBCS-2026-27-V-VI.json",
+    "researchId": "research/OU-BCOM-CA/CBCS-2026-27-V-VI.json",
+    "courseCodes": [
+      "OU-BCOM-CA"
+    ],
+    "rowCount": 12,
+    "semesters": [
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-BCOM-CA-2026-SEM5-6"
+    ]
+  },
+  {
+    "package": 3,
+    "file": "research/OU-MBA-DAY/AICTE-2026-27-III-IV.json",
+    "researchId": "research/OU-MBA-DAY/AICTE-2026-27-III-IV.json",
+    "courseCodes": [
+      "OU-MBA-DAY"
+    ],
+    "rowCount": 30,
+    "semesters": [
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": [
+      "SRC-OU-MBA-DAY-2026-YEAR2-STRUCTURE"
+    ]
+  },
+  {
+    "package": 4,
+    "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+    "researchId": "research/OU-BCOM-BA/CBCS-2026-27.json",
+    "courseCodes": [
+      "OU-BCOM-BA"
+    ],
+    "rowCount": 32,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P04-BA-26"
+  },
+  {
+    "package": 4,
+    "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+    "researchId": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+    "courseCodes": [
+      "OU-BCOM-BFSI"
+    ],
+    "rowCount": 26,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [
+      {
+        "codeCandidate": "aec",
+        "occurrences": [
+          {
+            "rowKey": "P04:research/OU-BCOM-BFSI/CBCS-2026-27.json#5",
+            "semester": 1,
+            "title": "Communicative English"
+          },
+          {
+            "rowKey": "P04:research/OU-BCOM-BFSI/CBCS-2026-27.json#10",
+            "semester": 2,
+            "title": "Communicative English"
+          },
+          {
+            "rowKey": "P04:research/OU-BCOM-BFSI/CBCS-2026-27.json#15",
+            "semester": 3,
+            "title": "Communicative English"
+          },
+          {
+            "rowKey": "P04:research/OU-BCOM-BFSI/CBCS-2026-27.json#22",
+            "semester": 4,
+            "title": "Executive Presence and Professional Influence"
+          }
+        ]
+      }
+    ],
+    "importEligible": false,
+    "sourceRefs": "P04-BFSI-26"
+  },
+  {
+    "package": 4,
+    "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+    "researchId": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+    "courseCodes": [
+      "OU-BCOM-HONS"
+    ],
+    "rowCount": 32,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P04-HONS-26"
+  },
+  {
+    "package": 5,
+    "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+    "researchId": "research/OU-BBA-BA/CBCS-2021-22.json",
+    "courseCodes": [
+      "OU-BBA-BA"
+    ],
+    "rowCount": 39,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P05-BA-21"
+  },
+  {
+    "package": 5,
+    "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+    "researchId": "research/OU-BBA-RET/AEDP-2025-26.json",
+    "courseCodes": [
+      "OU-BBA-RET"
+    ],
+    "rowCount": 27,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P05-RET-25"
+  },
+  {
+    "package": 5,
+    "file": "research/OU-BBA-TTM/CBCS-2026-27.json",
+    "researchId": "research/OU-BBA-TTM/CBCS-2026-27.json",
+    "courseCodes": [
+      "OU-BBA-TTM"
+    ],
+    "rowCount": 10,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P05-TTM-26"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/CA-NONMATH-2026.json",
+    "researchId": "CA-NONMATH-2026",
+    "courseCodes": [],
+    "rowCount": 21,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-CA-NONMATH-2026"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/CS-2025.json",
+    "researchId": "CS-2025",
+    "courseCodes": [],
+    "rowCount": 16,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-CS-2025"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/ECON-2025.json",
+    "researchId": "ECON-2025",
+    "courseCodes": [],
+    "rowCount": 18,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-ECON-2025"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/ENG-2025-FOUR.json",
+    "researchId": "ENG-2025-FOUR",
+    "courseCodes": [],
+    "rowCount": 4,
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-ENG-2025-FOUR"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/ENG-2025-SIX.json",
+    "researchId": "ENG-2025-SIX",
+    "courseCodes": [],
+    "rowCount": 6,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-ENG-2025-SIX"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/MATH-2025.json",
+    "researchId": "MATH-2025",
+    "courseCodes": [],
+    "rowCount": 9,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-MATH-2025"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/MICRO-2025-PROPOSED.json",
+    "researchId": "MICRO-2025-PROPOSED",
+    "courseCodes": [],
+    "rowCount": 7,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-MICRO-2025-PROPOSED"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/POL-2025.json",
+    "researchId": "POL-2025",
+    "courseCodes": [],
+    "rowCount": 2,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-POL-2025"
+  },
+  {
+    "package": 6,
+    "file": "research/discipline-components/ZOO-2025.json",
+    "researchId": "ZOO-2025",
+    "courseCodes": [],
+    "rowCount": 15,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P06-ZOO-2025"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MA-ECO-2022-EXCERPT.json",
+    "researchId": "MA-ECO-2022-EXCERPT",
+    "courseCodes": [
+      "OU-MA-ECO"
+    ],
+    "rowCount": 4,
+    "semesters": [
+      1
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-ECO"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MA-ENG-2025.json",
+    "researchId": "MA-ENG-2025",
+    "courseCodes": [
+      "OU-MA-ENG"
+    ],
+    "rowCount": 24,
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-ENG"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MA-TEL-UNDATED.json",
+    "researchId": "MA-TEL-UNDATED",
+    "courseCodes": [
+      "OU-MA-TEL"
+    ],
+    "rowCount": 24,
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-TEL"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MCOM-2025.json",
+    "researchId": "MCOM-2025",
+    "courseCodes": [
+      "OU-MCOM-REG"
+    ],
+    "rowCount": 22,
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-MCOM"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MSC-CS-2025-I-II.json",
+    "researchId": "MSC-CS-2025-I-II",
+    "courseCodes": [
+      "OU-MSC-CS"
+    ],
+    "rowCount": 16,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-CS-I-II"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MSC-CS-2025-III-IV.json",
+    "researchId": "MSC-CS-2025-III-IV",
+    "courseCodes": [
+      "OU-MSC-CS"
+    ],
+    "rowCount": 17,
+    "semesters": [
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-CS-III-IV"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MSC-ELE-2025.json",
+    "researchId": "MSC-ELE-2025",
+    "courseCodes": [
+      "OU-MSC-ELE"
+    ],
+    "rowCount": 16,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-ELE"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MSC-MATH-2025.json",
+    "researchId": "MSC-MATH-2025",
+    "courseCodes": [
+      "OU-MSC-MATH"
+    ],
+    "rowCount": 10,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-MATH"
+  },
+  {
+    "package": 7,
+    "file": "research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json",
+    "researchId": "MSC-MIC-2022-PROPOSED",
+    "courseCodes": [
+      "OU-MSC-MIC"
+    ],
+    "rowCount": 13,
+    "semesters": [
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P07-MIC"
+  },
+  {
+    "package": 8,
+    "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+    "researchId": "BE-CIVIL-R24-III-VIII",
+    "courseCodes": [
+      "OU-BE-CIVIL"
+    ],
+    "rowCount": 51,
+    "semesters": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P08-CIVIL"
+  },
+  {
+    "package": 8,
+    "file": "research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json",
+    "researchId": "BE-CSE-IT-COMMON-R24",
+    "courseCodes": [
+      "OU-BE-CSE",
+      "OU-BE-IT"
+    ],
+    "rowCount": 4,
+    "semesters": [
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [
+      {
+        "codeCandidate": "es401ec",
+        "occurrences": [
+          {
+            "rowKey": "P08:research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json#3",
+            "semester": 4,
+            "title": "Digital Electronics"
+          },
+          {
+            "rowKey": "P08:research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json#4",
+            "semester": 4,
+            "title": "Signals and Systems"
+          }
+        ]
+      }
+    ],
+    "importEligible": false,
+    "sourceRefs": "P08-COMMON"
+  },
+  {
+    "package": 8,
+    "file": "research/curriculum-evidence/BE-EEE-2025-III-IV.json",
+    "researchId": "BE-EEE-2025-III-IV",
+    "courseCodes": [
+      "OU-BE-EEE"
+    ],
+    "rowCount": 18,
+    "semesters": [
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P08-EEE-2025"
+  },
+  {
+    "package": 8,
+    "file": "research/curriculum-evidence/BE-GROUP-A-2024.json",
+    "researchId": "BE-GROUP-A-2024",
+    "courseCodes": [
+      "OU-BE-ECE",
+      "OU-BE-MECH",
+      "OU-BE-CIVIL",
+      "OU-BE-IT"
+    ],
+    "rowCount": 19,
+    "semesters": [
+      1,
+      2
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P08-GROUP-A"
+  },
+  {
+    "package": 8,
+    "file": "research/curriculum-evidence/ME-STR-2019.json",
+    "researchId": "ME-STR-2019",
+    "courseCodes": [
+      "OU-ME-STR"
+    ],
+    "rowCount": 20,
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": "P08-ME"
+  },
+  {
+    "package": 9,
+    "file": "research/curriculum-evidence/MSW.json",
+    "researchId": "P09-MSW",
+    "courseCodes": [
+      "OU-MSW-REG"
+    ],
+    "rowCount": 4,
+    "semesters": [
+      1
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": null
+  },
+  {
+    "package": 9,
+    "file": "research/curriculum-evidence/BALLB.json",
+    "researchId": "P09-BALLB",
+    "courseCodes": [
+      "OU-BALLB-5Y"
+    ],
+    "rowCount": 50,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": null
+  },
+  {
+    "package": 9,
+    "file": "research/curriculum-evidence/BED.json",
+    "researchId": "P09-BED",
+    "courseCodes": [
+      "OU-BED-REG"
+    ],
+    "rowCount": 27,
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": null
+  },
+  {
+    "package": 9,
+    "file": "research/curriculum-evidence/LLB.json",
+    "researchId": "P09-LLB",
+    "courseCodes": [
+      "OU-LLB-3Y"
+    ],
+    "rowCount": 30,
+    "semesters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": null
+  },
+  {
+    "package": 9,
+    "file": "research/curriculum-evidence/MLISC.json",
+    "researchId": "P09-MLISC",
+    "courseCodes": [
+      "OU-MLISC-REG"
+    ],
+    "rowCount": 4,
+    "semesters": [
+      1
+    ],
+    "duplicateCodeCandidates": [],
+    "importEligible": false,
+    "sourceRefs": null
+  }
+]

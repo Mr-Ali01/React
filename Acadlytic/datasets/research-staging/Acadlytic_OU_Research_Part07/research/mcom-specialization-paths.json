@@ -1,0 +1,97 @@
+{
+  "classification": "RESEARCH_ONLY",
+  "sourceRef": "P07-MCOM",
+  "paths": [
+    {
+      "name": "Finance",
+      "semester3": [
+        "IFM",
+        "SAPM"
+      ],
+      "semester4": [
+        "FD"
+      ]
+    },
+    {
+      "name": "Accounting",
+      "semester3": [
+        "ACA",
+        "FSA"
+      ],
+      "semester4": [
+        "M&A"
+      ]
+    },
+    {
+      "name": "Marketing",
+      "semester3": [
+        "SM",
+        "CB"
+      ],
+      "semester4": [
+        "SCM&CRM"
+      ]
+    },
+    {
+      "name": "Taxation",
+      "semester3": [
+        "DT",
+        "IDT"
+      ],
+      "semester4": [
+        "Tax"
+      ]
+    },
+    {
+      "name": "International Business",
+      "semester3": [
+        "IFM",
+        "ITTP"
+      ],
+      "semester4": [
+        "IM"
+      ]
+    },
+    {
+      "name": "Insurance",
+      "semester3": [
+        "PPLHI",
+        "PPGI"
+      ],
+      "semester4": [
+        "RP"
+      ]
+    },
+    {
+      "name": "Banking",
+      "semester3": [
+        "EB&FS",
+        "BT"
+      ],
+      "semester4": [
+        "IB"
+      ]
+    },
+    {
+      "name": "E-Commerce",
+      "semester3": [
+        "NCS",
+        "NIPS"
+      ],
+      "semester4": [
+        "LSOIE"
+      ]
+    },
+    {
+      "name": "Computer Applications",
+      "semester3": [
+        "RDBMS",
+        "CL"
+      ],
+      "semester4": [
+        "AE"
+      ]
+    }
+  ],
+  "note": "Source abbreviations, not independently verified official codes. Do not independently select across tracks."
+}

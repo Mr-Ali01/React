@@ -1,0 +1,15 @@
+{
+  "status": "RESEARCH_ONLY",
+  "files": {
+    "README.md": "c839d17081581fbad7c909a14a14643aee787ca2482ade60eb8b5a0d59d588b1",
+    "reports/next-actions.json": "f6d1e859ed2978d676559c212ad831de7c7029c1502f1345b1438ea2ad5640d7",
+    "reports/validation.json": "db11780102c0af9ce8139a3b77b8451027a18f284e80d9a328754c8d7ca0d817",
+    "research/OU-BCOM-BA/CBCS-2026-27.json": "e5355b1394388e9bd0495d5b9eb214c99cb360109f04647756a84e0b69d87111",
+    "research/OU-BCOM-BFSI/CBCS-2026-27.json": "06eff3cba1ed2d2f05ab6f55399e7f1c613d038d7af6381562ea2b287ec45fd1",
+    "research/OU-BCOM-HONS/CBCS-2026-27.json": "9bce3732f27603c7ee9009f9b56345aff1e13975733320efc0ebe563d0902d8d",
+    "research/sources-additions.json": "c4ddfeec840772c3521497874368f5c4dd2d47421eb93d64be2e7e1c193ba79f"
+  },
+  "rows": 90,
+  "semesterTables": 18,
+  "importReadyCurricula": 0
+}

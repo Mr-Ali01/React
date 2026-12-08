@@ -1,0 +1,579 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-BBA-REG",
+  "sourceScheme": "CBCS-2025-26",
+  "sourceRefs": [
+    "SRC-OU-BBA-2025-STRUCTURE"
+  ],
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR101",
+          "sourceTitle": "Principles & Practices of Management",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR102",
+          "sourceTitle": "Basics of Business Economics",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR103",
+          "sourceTitle": "Fundamentals of Marketing",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "AEC-I",
+          "sourceTitle": "English -I",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS-I",
+          "sourceTitle": "Second language",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Telugu",
+            "Hindi",
+            "Urdu"
+          ],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 25,
+      "notes": []
+    },
+    {
+      "semesterNumber": 2,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR201",
+          "sourceTitle": "Financial Accounting",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR202",
+          "sourceTitle": "Business Statistics",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR203",
+          "sourceTitle": "Organizational Behaviour",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "AEC-II",
+          "sourceTitle": "English -II",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS-II",
+          "sourceTitle": "Second language",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Telugu",
+            "Hindi",
+            "Urdu"
+          ],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 25,
+      "notes": []
+    },
+    {
+      "semesterNumber": 3,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR301",
+          "sourceTitle": "Fundamentals of Human Resource Management",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR302",
+          "sourceTitle": "Fundamentals of Financial Management",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR303",
+          "sourceTitle": "Business Law and Ethics",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "AEC-III",
+          "sourceTitle": "English -III",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS-III",
+          "sourceTitle": "Second language",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Telugu",
+            "Hindi",
+            "Urdu"
+          ],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 25,
+      "notes": []
+    },
+    {
+      "semesterNumber": 4,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR401",
+          "sourceTitle": "Operations Management",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR402",
+          "sourceTitle": "Operations Research",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "MJR403",
+          "sourceTitle": "Business Intelligence (Power BI Lab Practical)",
+          "credits": 5,
+          "sourceAssessment": "50U+30P+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Integrated theory/practical; do not invent split codes"
+          ]
+        },
+        {
+          "sourceCode": "AEC-IV",
+          "sourceTitle": "English -IV",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": "THEORY",
+          "passingMarks": null,
+          "options": [],
+          "notes": []
+        },
+        {
+          "sourceCode": "SLS-IV",
+          "sourceTitle": "Second language",
+          "credits": 5,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Telugu",
+            "Hindi",
+            "Urdu"
+          ],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 25,
+      "notes": []
+    },
+    {
+      "semesterNumber": 5,
+      "sourcePage": 4,
+      "rows": [
+        {
+          "sourceCode": null,
+          "sourceTitle": "Specialization elective pair",
+          "credits": 10,
+          "sourceAssessment": null,
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            {
+              "track": "M",
+              "papers": [
+                {
+                  "code": "MJR501(M)",
+                  "name": "Product Management",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR502(M)",
+                  "name": "Brand Management",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "F",
+              "papers": [
+                {
+                  "code": "MJR501(F)",
+                  "name": "Security Analysis and Portfolio Management",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR502(F)",
+                  "name": "Financial Markets and Services",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "HR",
+              "papers": [
+                {
+                  "code": "MJR501(HR)",
+                  "name": "Organizational Development",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR502(HR)",
+                  "name": "Performance Appraisal Management",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "BA",
+              "papers": [
+                {
+                  "code": "MJR501(BA)",
+                  "name": "Introduction to Business Analytics",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR502(BA)",
+                  "name": "Data Analytics for Business Decisions",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "CS",
+              "papers": [
+                {
+                  "code": "MJR501(CS)",
+                  "name": "Management Information Systems",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR502(CS)",
+                  "name": "Enterprise Systems",
+                  "creditsCandidate": 5
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "Pair and track selection must be verified; source lists five tracks; do not flatten into independent elective options. Assessment differs for practical papers."
+          ]
+        },
+        {
+          "sourceCode": "MDC 501",
+          "sourceTitle": "MDC",
+          "credits": 4,
+          "sourceAssessment": "80U+20I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Banking and Digital Services",
+            "Digital Marketing",
+            "Fundamental of Advertising"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "SEC-1",
+          "sourceTitle": "SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Entrepreneurship & Start-ups",
+            "Business Communication Skills",
+            "Professional Development Skills"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "SEC-2",
+          "sourceTitle": "SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Excel for Business Decision Making",
+            "Fundamentals of AI",
+            "Ability Skills – Competitive Mathematics"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "VAC 1",
+          "sourceTitle": "VAC",
+          "credits": 3,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Indian Knowledge System for Business Management",
+            "ESG (Environmental, Social & Governance)",
+            "Cyber Security & Cyber Laws",
+            "Environmental Science"
+          ],
+          "notes": []
+        }
+      ],
+      "reportedCredits": 21,
+      "notes": [
+        "College must offer at least three SEC/VAC options and student chooses one; source page 6. MDC must be from other streams/departments."
+      ]
+    },
+    {
+      "semesterNumber": 6,
+      "sourcePage": 5,
+      "rows": [
+        {
+          "sourceCode": null,
+          "sourceTitle": "Specialization elective pair",
+          "credits": 10,
+          "sourceAssessment": null,
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            {
+              "track": "M",
+              "papers": [
+                {
+                  "code": "MJR601(M)",
+                  "name": "Retail Marketing",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR602(M)",
+                  "name": "Services Marketing",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "F",
+              "papers": [
+                {
+                  "code": "MJR601(F)",
+                  "name": "International Finance",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR602(F)",
+                  "name": "Financial Risk Analysis",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "HR",
+              "papers": [
+                {
+                  "code": "MJR601(HR)",
+                  "name": "Talent Management",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR602(HR)",
+                  "name": "Compensation Management",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "BA",
+              "papers": [
+                {
+                  "code": "MJR601(BA)",
+                  "name": "Predictive Modelling",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR602(BA)",
+                  "name": "AI for Business Modelling",
+                  "creditsCandidate": 5
+                }
+              ]
+            },
+            {
+              "track": "CS",
+              "papers": [
+                {
+                  "code": "MJR601(CS)",
+                  "name": "E-commerce platforms",
+                  "creditsCandidate": 5
+                },
+                {
+                  "code": "MJR602(CS)",
+                  "name": "Enterprise IT Governance",
+                  "creditsCandidate": 5
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "Pair and track selection must be verified; source lists five tracks; do not flatten into independent elective options. Assessment differs for practical papers."
+          ]
+        },
+        {
+          "sourceCode": "SEC-3",
+          "sourceTitle": "SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Entrepreneurship & Startups",
+            "Business Communication Skills",
+            "Professional Development Skills"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": "SEC-4",
+          "sourceTitle": "SEC",
+          "credits": 2,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Excel for Business Decision Making",
+            "Spreadsheet Modeling",
+            "Data Story Telling"
+          ],
+          "notes": [
+            "Indexed table has an empty option d; verify original."
+          ]
+        },
+        {
+          "sourceCode": "VAC 2",
+          "sourceTitle": "VAC",
+          "credits": 3,
+          "sourceAssessment": "40U+10I",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [
+            "Indian Knowledge System for Business Management",
+            "ESG (Environmental, Social & Governance)",
+            "Cyber Security & Cyber Laws",
+            "Environmental Science"
+          ],
+          "notes": []
+        },
+        {
+          "sourceCode": null,
+          "sourceTitle": "Internship / Project",
+          "credits": 4,
+          "sourceAssessment": "50+50",
+          "unitTypeCandidate": null,
+          "passingMarks": null,
+          "options": [],
+          "notes": [
+            "Project and viva; no distinct official code in extracted table; summer internship after semester IV prerequisite."
+          ]
+        }
+      ],
+      "reportedCredits": 21,
+      "notes": [
+        "College must offer at least three SEC/VAC options and student chooses one; source page 6. MDC must be from other streams/departments."
+      ]
+    }
+  ],
+  "blockingFindings": [
+    "Visual original and affiliated applicability not independently verified",
+    "Language identities, elective track pairing and option codes unresolved",
+    "Combined MJR403 and project/viva mapping unresolved",
+    "Passing marks absent in extracted tables",
+    "Semester VI credit pair inferred from stated 21 total and two 5-credit papers; confirm original"
+  ]
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "courseCode": "OU-LLB-3Y",
+    "directoryDuration": 6,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-LLB"
+    ],
+    "rowCount": 30,
+    "status": "PARTIAL_TEXT",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-BALLB-5Y",
+    "directoryDuration": 10,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-BALLB"
+    ],
+    "rowCount": 50,
+    "status": "PARTIAL_TEXT",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-BED-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-BED"
+    ],
+    "rowCount": 27,
+    "status": "PARTIAL_TEXT",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-BPHARM-REG",
+    "directoryDuration": 8,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-PHARM",
+      "P09-CAL"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-BHMCT-REG",
+    "directoryDuration": 6,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-CAL",
+      "P09-AFF"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MSW-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-MSW"
+    ],
+    "rowCount": 4,
+    "status": "PARTIAL_TEXT",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MLISC-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "CAMPUS_ONLY",
+    "sourceRefs": [
+      "P09-MLISC"
+    ],
+    "rowCount": 4,
+    "status": "PARTIAL_TEXT",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-BCOMLLB-5Y",
+    "directoryDuration": 10,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-LAW-OLD",
+      "P09-UG"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-BBALLB-5Y",
+    "directoryDuration": 10,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-LAW-OLD",
+      "P09-UG"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-LLM-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-LAW-INDEX",
+      "P09-PG"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MED-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-EDU"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-BPED-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-PE",
+      "P09-AFF"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MPED-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-PE",
+      "P09-AFF"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  },
+  {
+    "courseCode": "OU-MPHARM-REG",
+    "directoryDuration": 4,
+    "directoryOfferingScope": "AFFILIATED_COLLEGE",
+    "sourceRefs": [
+      "P09-PHARM",
+      "P09-AFF"
+    ],
+    "rowCount": 0,
+    "status": "LISTING_ONLY",
+    "importEligible": false
+  }
+]

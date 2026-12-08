@@ -1,0 +1,396 @@
+{
+  "courseCode": "OU-BBA-BA",
+  "scheme": "CBCS-2021-22",
+  "sourceId": "P05-BA-21",
+  "status": "RESEARCH_ONLY",
+  "importable": false,
+  "semesters": [
+    {
+      "number": 1,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "ELS 1",
+          "title": "English (First Language) – 1",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SL 1",
+          "title": "Second Language – 1",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "AECC 1",
+          "title": "Environmental Studies",
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 101",
+          "title": "Principles of Management",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 102",
+          "title": "Business Mathematics",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 103",
+          "title": "Introduction to Information Technology",
+          "credits": 5,
+          "assessment": "50U+35P+15I",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 2,
+      "sourcePage": 2,
+      "rows": [
+        {
+          "sourceCode": "ELS 2",
+          "title": "English (First Language) – 2",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SL 2",
+          "title": "Second Language – 2",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "AECC 2",
+          "title": "Basic Computer Skills",
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 201",
+          "title": "Business Economics",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 202",
+          "title": "Financial Accounting",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 203",
+          "title": "Introduction to Business Analytics",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 3,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "ELS 3",
+          "title": "English (First Language) – 3",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SL 3",
+          "title": "Second Language – 3",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "SEC 1",
+          "title": "Communication Skills / Professional Skills",
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Communication Skills",
+            "Professional Skills"
+          ]
+        },
+        {
+          "sourceCode": "SEC 2",
+          "title": "Basic Quality Management / Advanced Computer Skills",
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Basic Quality Management",
+            "Advanced Computer Skills"
+          ]
+        },
+        {
+          "sourceCode": "DSC 301",
+          "title": "Basics of Marketing",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 302",
+          "title": "Management Science",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 303",
+          "title": "Descriptive Business Analytics (Practical EXCEL)",
+          "credits": 5,
+          "assessment": "50U+35L+15I",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 4,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "ELS 4",
+          "title": "English (First Language) – 4",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SL 4",
+          "title": "Second Language – 4",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "SEC 3",
+          "title": "Leadership and Management Skills / Universal Human Values",
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Leadership and Management Skills",
+            "Universal Human Values"
+          ]
+        },
+        {
+          "sourceCode": "SEC 4",
+          "title": "Business Policy & Strategy / Business Law",
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Business Policy & Strategy",
+            "Business Law"
+          ]
+        },
+        {
+          "sourceCode": "DSC 401",
+          "title": "Human Resource Management",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 402",
+          "title": "Financial Management",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSC 403",
+          "title": "Predictive Business Analytics (Practical EXCEL)",
+          "credits": 5,
+          "assessment": "50U+35L+15I",
+          "passingMarks": null,
+          "kind": "COMBINED_ASSESSMENT"
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 5,
+      "sourcePage": 4,
+      "rows": [
+        {
+          "sourceCode": "ELS 5",
+          "title": "English (First Language) – 5",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SL 5",
+          "title": "Second Language – 5",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "GE 1",
+          "title": "Entrepreneurship Development",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "DSE 501",
+          "title": "Big Data Analytics / Data Warehousing & Data Mining",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Big Data Analytics",
+            "Data Warehousing & Data Mining"
+          ]
+        },
+        {
+          "sourceCode": "DSE 502",
+          "title": "Financial Markets and Services (F) / Brand Management (M) / Organizational Development (HR)",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Financial Markets and Services (F)",
+            "Brand Management (M)",
+            "Organizational Development (HR)"
+          ]
+        },
+        {
+          "sourceCode": "DSE 503",
+          "title": "Financial Analytics – I (F) / Marketing Analytics – I (M) / HR Analytics – I (HR)",
+          "credits": 5,
+          "assessment": "50U+35L+15I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Financial Analytics – I (F)",
+            "Marketing Analytics – I (M)",
+            "HR Analytics – I (HR)"
+          ]
+        }
+      ],
+      "calculatedCredits": 25
+    },
+    {
+      "number": 6,
+      "sourcePage": 5,
+      "rows": [
+        {
+          "sourceCode": "ELS 6",
+          "title": "English (First Language) – 6",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SL 6",
+          "title": "Second Language – 6",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "LANGUAGE_SLOT"
+        },
+        {
+          "sourceCode": "DSC 601",
+          "title": "Business Intelligence & Data Visualization / Business Analytics Programming",
+          "credits": 5,
+          "assessment": "50U+35L+15I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Business Intelligence & Data Visualization",
+            "Business Analytics Programming"
+          ]
+        },
+        {
+          "sourceCode": "DSE 602",
+          "title": "Banking (F) / Buyer Behaviour (M) / Leadership and Change Management (HR)",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Banking (F)",
+            "Buyer Behaviour (M)",
+            "Leadership and Change Management (HR)"
+          ]
+        },
+        {
+          "sourceCode": "DSE 603",
+          "title": "Financial Analytics – II (F) / Marketing Analytics – II (M) / HR Analytics – II (HR)",
+          "credits": 5,
+          "assessment": "50U+35L+15I",
+          "passingMarks": null,
+          "kind": "CHOICE_SLOT",
+          "options": [
+            "Financial Analytics – II (F)",
+            "Marketing Analytics – II (M)",
+            "HR Analytics – II (HR)"
+          ]
+        },
+        {
+          "sourceCode": "PR 601",
+          "title": "Project Report",
+          "credits": 3,
+          "assessment": "Grade; 100 marks converted",
+          "passingMarks": null,
+          "kind": "PROJECT"
+        },
+        {
+          "sourceCode": "CV 601",
+          "title": "Comprehensive Viva-Voce",
+          "credits": 1,
+          "assessment": "Grade; 100 marks converted",
+          "passingMarks": null,
+          "kind": "VIVA"
+        }
+      ],
+      "calculatedCredits": 25
+    }
+  ],
+  "printedProgramCredits": 150,
+  "limitations": [
+    "Historical scheme; active cohort applicability unverified.",
+    "Choice slots share printed codes; do not create fabricated official codes.",
+    "Specialization-linked choices across semesters V–VI. Source note repeats DSE 602 and differs from table DSC 601 versus DSE 601; verify original.",
+    "Combined theory/practical and graded project/viva require mapping."
+  ]
+}

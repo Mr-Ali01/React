@@ -4,12 +4,19 @@ import {
   CollegeRegistrationResponse,
   RegisterCollegeRequest,
 } from '@/types';
+import type { UniversityResponse } from '@/types/centralAcademic';
 
 /**
- * Service for public college registration intake (Phase 03, Module 3.1B).
- * Enforces exact 15-field backend API contract: POST /api/v1/college-registrations.
+ * Service for public college registration intake (Phase 03, Module 3.1B + Module 5.6C).
  */
 export const collegeRegistrationService = {
+  async listPublicUniversities(): Promise<UniversityResponse[]> {
+    const response = await apiClient.get<ApiResponse<UniversityResponse[]>>(
+      '/public/universities'
+    );
+    return response.data.data ?? [];
+  },
+
   async registerCollege(
     payload: RegisterCollegeRequest
   ): Promise<CollegeRegistrationResponse> {

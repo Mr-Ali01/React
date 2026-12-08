@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "sourceId": "SRC-OU-MBA-DAY-2026-YEAR2-STRUCTURE",
+      "courseCode": "OU-MBA-DAY",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MBA%20day%20I-IV%20Sem%20syllabi%202025-26.pdf",
+      "authority": "Osmania University",
+      "title": "MBA Day AICTE structure, Year II effective 2026-27",
+      "pages": [
+        2,
+        3,
+        35
+      ],
+      "accessedDate": "2026-12-08",
+      "accessMethod": "indexed official PDF text",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-BCOM-CA-2026-SEM5-6",
+      "courseCode": "OU-BCOM-CA",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/2.B.Com.%20%28CA%29I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%281%29%20%281%29.pdf",
+      "authority": "Osmania University",
+      "title": "B.Com. Computer Applications CBCS structure 2026-27",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "accessedDate": "2026-12-08",
+      "accessMethod": "indexed official PDF text",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  ]
+}

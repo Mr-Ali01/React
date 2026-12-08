@@ -1,0 +1,248 @@
+{
+  "courseCode": "OU-BCOM-BFSI",
+  "sourceId": "P04-BFSI-26",
+  "admittedBatch": "2026–27 onwards",
+  "status": "RESEARCH_ONLY",
+  "importable": false,
+  "semesters": [
+    {
+      "number": 1,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR101",
+          "title": "Financial Accounting-I",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR102",
+          "title": "Business organization & Management",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR103",
+          "title": "Financial Analysis",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR104",
+          "title": "Insurance Advisor Services",
+          "credits": 5,
+          "assessment": "50U+35U+15I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "AEC",
+          "title": "Communicative English",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR201",
+          "title": "Financial Accounting-II",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR202",
+          "title": "Corporate & Labour Laws",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR203",
+          "title": "Financial Management",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR204",
+          "title": "Mutual Fund Distributor Skills",
+          "credits": 5,
+          "assessment": "50U+35U+15I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "AEC",
+          "title": "Communicative English",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "sourcePage": 3,
+      "rows": [
+        {
+          "sourceCode": "MJR301",
+          "title": "Cost Accounting",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR302",
+          "title": "Business Statistics",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR303",
+          "title": "Investment Management",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR304",
+          "title": "Accounts Assistant Skills",
+          "credits": 4,
+          "assessment": "50U+35U+15I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "AEC",
+          "title": "Communicative English",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SEC-1",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Digital Literacy",
+            "Personal Financial Planning and Wealth"
+          ],
+          "needsVisualConfirmation": true
+        },
+        {
+          "sourceCode": null,
+          "title": "Out Reach",
+          "credits": 1,
+          "assessment": null,
+          "passingMarks": null
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "sourcePage": 4,
+      "rows": [
+        {
+          "sourceCode": "MJR401",
+          "title": "Management Accounting",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR402",
+          "title": "Spreadsheets skills for Business Statistics",
+          "credits": 5,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR403",
+          "title": "Marketing of Retail Banking Assets and Liabilities",
+          "credits": 3,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "MJR 404",
+          "title": "GST Assistant Skills",
+          "credits": 4,
+          "assessment": "50U+35U+15I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "AEC",
+          "title": "Executive Presence and Professional Influence",
+          "credits": 4,
+          "assessment": "80U+20I",
+          "passingMarks": null
+        },
+        {
+          "sourceCode": "SEC-2",
+          "title": null,
+          "credits": 2,
+          "assessment": "40U+10I",
+          "passingMarks": null,
+          "kind": "SELECTION_SLOT",
+          "options": [
+            "Fundamentals of AI",
+            "Digital Banking Products"
+          ]
+        },
+        {
+          "sourceCode": null,
+          "title": "Out Reach",
+          "credits": 1,
+          "assessment": null,
+          "passingMarks": null
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "sourcePage": 4,
+      "rows": [
+        {
+          "sourceCode": null,
+          "title": "Apprenticeship",
+          "credits": 19,
+          "assessment": null,
+          "passingMarks": null,
+          "hours": 570
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "sourcePage": 4,
+      "rows": [
+        {
+          "sourceCode": null,
+          "title": "Apprenticeship",
+          "credits": 19,
+          "assessment": null,
+          "passingMarks": null,
+          "hours": 570
+        }
+      ]
+    }
+  ],
+  "printedProgramCredits": 132,
+  "limitations": [
+    "Original PDF visual verification unavailable",
+    "Passing marks not established",
+    "Offering applicability must be verified",
+    "Do not flatten selection slots or combined assessments",
+    "Credit inconsistencies must be reconciled against original documents"
+  ]
+}

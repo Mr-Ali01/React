@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "generatedDate": "2026-12-08",
+  "summary": {
+    "courseFamiliesInvestigated": 23,
+    "confirmedCourseRecords": 64,
+    "ugCourses": 35,
+    "pgCourses": 29,
+    "diplomaCourses": 0,
+    "certificateCourses": 0,
+    "affiliatedCollegeCourses": 62,
+    "campusOnlyCourses": 2,
+    "autonomousCourses": 0,
+    "allScopeCourses": 0,
+    "unresolvedCandidateCourses": 9,
+    "officialSourcesReferenced": 6,
+    "sourceAccessFailures": 0
+  },
+  "familyBreakdown": {
+    "B.A.": 4,
+    "B.Sc.": 7,
+    "B.Com.": 5,
+    "BBA": 4,
+    "BCA": 1,
+    "M.A.": 10,
+    "M.Sc.": 9,
+    "M.Com.": 1,
+    "MCA": 1,
+    "MBA": 1,
+    "B.E.": 6,
+    "M.E.": 1,
+    "LL.B.": 4,
+    "B.Ed.": 1,
+    "B.Pharm.": 1,
+    "BHMCT": 1,
+    "MSW": 1,
+    "M.Li.Sc.": 1,
+    "LL.M.": 1,
+    "M.Ed.": 1,
+    "B.P.Ed.": 1,
+    "M.P.Ed.": 1,
+    "M.Pharm.": 1
+  },
+  "limitations": [
+    "Representative confirmed variants are included for B.A., B.Sc., B.E., and M.A.; exhaustive per-college DOST combinations and PG Diploma/Certificate durations remain in unresolved-sources.json."
+  ]
+}

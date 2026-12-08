@@ -1,0 +1,853 @@
+[
+  {
+    "package": 1,
+    "record": {
+      "sourceId": "SRC-OU-BCA-R25-2025",
+      "title": "BCA R25 Academic Regulations: Scheme of Instruction and Syllabi I and II",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/BCA%20I%26II%20Sem%20syllabi%202025-26.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "academicYear": "2025-26",
+      "accessStatus": "INDEXED_PAGE_CONTENT_RETRIEVED",
+      "note": "Original PDF and screenshot unavailable. Page 2 identifies III-VI as tentative in this edition.",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    }
+  },
+  {
+    "package": 1,
+    "record": {
+      "sourceId": "SRC-OU-BCOMCA-2026",
+      "title": "B.Com. (Computer Applications) CBCS Course Structure 2026-2027",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/2.B.Com.%20%28CA%29I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%281%29%20%281%29.pdf",
+      "pages": [
+        2
+      ],
+      "academicYear": "2026-27",
+      "accessStatus": "INDEXED_PAGE_CONTENT_RETRIEVED",
+      "note": "Semester I-IV tables available; semester V starts on page 2.",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    }
+  },
+  {
+    "package": 1,
+    "record": {
+      "sourceId": "SRC-OU-BCOMGEN-2026",
+      "title": "B.Com. General CBCS Course Structure 2026-2027",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/1.B.Com.%28Gen%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%282%29%20%282%29%20%281%29.pdf",
+      "pages": [
+        2,
+        3
+      ],
+      "academicYear": "2026-27",
+      "accessStatus": "PARTIAL_INDEXED_PAGE_CONTENT",
+      "note": "Admitted batch 2026-27 onwards stated; only subset of academic rows retrieved.",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    }
+  },
+  {
+    "package": 1,
+    "record": {
+      "sourceId": "SRC-OU-UG-CURRENT",
+      "title": "OU UG Syllabus index",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "accessStatus": "INDEX_RETRIEVED",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    }
+  },
+  {
+    "package": 1,
+    "record": {
+      "sourceId": "SRC-OU-PG-CURRENT",
+      "title": "OU PG Syllabus index",
+      "url": "https://osmania.ac.in/syllabus-Pg.php",
+      "accessStatus": "INDEX_RETRIEVED",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    }
+  },
+  {
+    "package": 2,
+    "record": {
+      "sourceId": "SRC-OU-BBA-2025-STRUCTURE",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/BBA%20-%20Regular%202025-26%20Syllabus%20%20%28III%20%26%20IV%20sem%29.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-BBA-REG",
+      "title": "BBA Regular CBCS syllabus, 2025-26 onwards",
+      "academicYearRef": "2025-26",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 2,
+    "record": {
+      "sourceId": "SRC-OU-MBA-DAY-2025-STRUCTURE",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MBA%20day%20I-IV%20Sem%20syllabi%202025-26.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-MBA-DAY",
+      "title": "MBA Day AICTE course structure and syllabus, 2025-26",
+      "academicYearRef": "2025-26",
+      "pages": [
+        13,
+        14
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 2,
+    "record": {
+      "sourceId": "SRC-OU-BCOM-GEN-2026-STRUCTURE",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/1.B.Com.%28Gen%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26%20VI%20Sem-26-27%20%282%29%20%282%29%20%281%29.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-BCOM-GEN",
+      "title": "B.Com General CBCS syllabus I–VI, 2026-27 onwards",
+      "academicYearRef": "2026-27",
+      "pages": [
+        2,
+        3
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 2,
+    "record": {
+      "sourceId": "SRC-OU-MCA-2022-I-II",
+      "url": "https://www.osmania.ac.in/Syllabus2022-23/PG/Fac%20of%20Info/Final_MCA_2-YearSchemeSyllabus2022-23.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-MCA-REG",
+      "title": "Two years MCA program, semesters I and II, 2022-23",
+      "academicYearRef": "2022-23",
+      "pages": [
+        2,
+        3
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 2,
+    "record": {
+      "sourceId": "SRC-OU-MCA-2023-III-IV",
+      "url": "https://www.osmania.ac.in/Syllabua2023-2024/BCA%20MCA/MCA-OU%20Syllabus%20III%20%26%20IV%20Sem%20_%202023-24.pdf",
+      "authority": "Osmania University",
+      "courseCode": "OU-MCA-REG",
+      "title": "Two years MCA program, semesters III and IV, 2023-24",
+      "academicYearRef": "2023-24",
+      "pages": [
+        2,
+        3
+      ],
+      "accessMethod": "indexed official PDF text",
+      "accessedDate": "2026-12-08",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 3,
+    "record": {
+      "sourceId": "SRC-OU-MBA-DAY-2026-YEAR2-STRUCTURE",
+      "courseCode": "OU-MBA-DAY",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MBA%20day%20I-IV%20Sem%20syllabi%202025-26.pdf",
+      "authority": "Osmania University",
+      "title": "MBA Day AICTE structure, Year II effective 2026-27",
+      "pages": [
+        2,
+        3,
+        35
+      ],
+      "accessedDate": "2026-12-08",
+      "accessMethod": "indexed official PDF text",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 3,
+    "record": {
+      "sourceId": "SRC-OU-BCOM-CA-2026-SEM5-6",
+      "courseCode": "OU-BCOM-CA",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/2.B.Com.%20%28CA%29I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%281%29%20%281%29.pdf",
+      "authority": "Osmania University",
+      "title": "B.Com. Computer Applications CBCS structure 2026-27",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "accessedDate": "2026-12-08",
+      "accessMethod": "indexed official PDF text",
+      "originalPdfDownloaded": false,
+      "visualVerification": "FAILED_UNAVAILABLE",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 4,
+    "record": {
+      "id": "P04-BA-26",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/7.B.Com%20%28BA%29%20I%2CII%2CIII%2C%20IV%2C%20V%20%26%20VI%20Sem-26-27%20%281%29%20%281%29%20%281%29%20%281%29.pdf",
+      "title": "B.Com Business Analytics CBCS 2026–27",
+      "pages": [
+        2,
+        3
+      ],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 4,
+    "record": {
+      "id": "P04-HONS-26",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/3.B.Com%20%28Hons%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26%20VI%20Sem-26-27%20%281%29%20%281%29.pdf",
+      "title": "B.Com Honours CBCS 2026–27",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 4,
+    "record": {
+      "id": "P04-BFSI-26",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/BFSI%20FINAL%20COPY%202026-27%20%281%29.pdf",
+      "title": "B.Com BFSI CBCS 2026–27",
+      "pages": [
+        3,
+        4
+      ],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 4,
+    "record": {
+      "id": "P04-BFSI-25",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/B.Com%20%28BFSI%29%20III%26IV%20Sem-26.pdf",
+      "title": "B.Com BFSI revised scheme for 2025–26 entrants",
+      "pages": [
+        3,
+        5
+      ],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 4,
+    "record": {
+      "id": "P04-BCA-INDEX",
+      "url": "https://osmania.ac.in/syllabus-ug.php",
+      "title": "OU undergraduate syllabus index: BCA III–IV 2026–27",
+      "pages": [],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 5,
+    "record": {
+      "id": "P05-BA-21",
+      "title": "BBA Business Analytics CBCS 2021-22",
+      "url": "https://www.osmania.ac.in/Syllabus/Syllabus2021-22/UG/Fac%20of%20Mgmt/BBABA%20Final%2002.06.2022.pdf",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 5,
+    "record": {
+      "id": "P05-RET-25",
+      "title": "AEDP BBA Retail Operations 2025-26",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/AEDP%20BBA%20Retail%20Operations%20I%20Sem%20Syllabus%20updated%202025-26.pdf",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 5,
+    "record": {
+      "id": "P05-TTM-26",
+      "title": "BBA Tourism and Travel Management 2026-27",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/BBA%20-Tourism%20and%20Travel%20Management%20-2026-27%20%28I%20%26%20II%20Sem%29.pdf",
+      "pages": [
+        3
+      ],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEXED_TEXT_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 5,
+    "record": {
+      "id": "P05-INDEX",
+      "title": "OU UG syllabus index",
+      "url": "https://library.osmania.ac.in/syllabus-ug.php",
+      "pages": [],
+      "authority": "Osmania University",
+      "accessDate": "2026-12-08",
+      "access": "INDEX_LISTING_ONLY",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-MATH-2025",
+      "title": "B.Sc. Mathematics Course Structure",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/BSc.%20Maths%202025-26.pdf#page=2",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "p. 2",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-CS-2025",
+      "title": "B.Sc. Computer Science revised common core structure",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/B.Sc.%20Computer%20Science%20Syllabus%20%28Semesters%20I%20to%20VI%29%20for%20candidates%20admitted%20from%20the%20academic%20year%202025-26%20onwards.pdf#page=2",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "PDF page 2",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-ECON-2025",
+      "title": "BA Economics as Major-1 course structure",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/UG-BA%20Economics.pdf#page=2",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "PDF page 2",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-ZOO-2025",
+      "title": "B.Sc. Zoology CBCS structure",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/B.Sc.%20syllabus%202025-26.pdf#page=2",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "Printed p. 2; indexed page 2",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-MICRO-2025-PROPOSED",
+      "title": "B.Sc. Microbiology proposed CBCS scheme",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/B.Sc%20Microbiology%20I%20to%20VI%20sem%20syllabi%202025-26.pdf",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "Printed pp. 1–3",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-ENG-2025-SIX",
+      "title": "UG General English credit structure",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/OU-UG%20General%20English%20Credit%20Structure%20%26%20Semesters%20I%20%26%20II%20Syllabus%20wef%20%20AY%202025-26.pdf#page=1",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "PDF page 1",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-ENG-2025-FOUR",
+      "title": "UG General English credit structure",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/UG%20English%20I%26II%20Sem%20syllabus%202025-26.pdf#page=1",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "PDF page 1",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-POL-2025",
+      "title": "B.A. Political Science regular syllabus",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/BA%20Political%20Science%20syllabus%20I%20%26%20II%20Sem.pdf",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "pageReference": "Semester I and II headings",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 6,
+    "record": {
+      "sourceId": "P06-CA-NONMATH-2026",
+      "title": "B.A./B.Sc. Computer Applications non-mathematics structure",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/BA%20BSc%20Computer%20Application%20Syllabus%20-%20Dean%20%20Final.pdf#page=2",
+      "publisher": "Osmania University",
+      "academicYear": "2026-27",
+      "pageReference": "PDF page 2",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED_SCREENSHOT_FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-CS-I-II",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MSc%20Computer%20Science%20I%26II%20Sem%20Syllabi%202025-26.pdf",
+      "title": "M.Sc. Computer Science CBCS I–II",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "section": "First structure tables, indexed lines 24–60",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-CS-III-IV",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/pg/M.Sc%20Comp%20Sci.%203%2C%204%20syllabus%20-Final%20PDF.pdf",
+      "title": "M.Sc. Computer Science CBCS III–IV",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "section": "First structure tables, indexed lines 8–44; document explicitly effective 2025–26",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-MATH",
+      "url": "https://osmania.ac.in/syllabus2025-26/pg/M.Sc.%20Mathematics%20Syllabus%20I%20%26%20II%20Semesters%202025-2026.pdf",
+      "title": "M.Sc. Mathematics CBCS",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "section": "Page 2; Mathematics only, not Applied Mathematics or Mathematics with CS",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-ENG",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MA%20English%201-4%20Semesters%20syllabi%202025-26.pdf",
+      "title": "MA English I–IV",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "section": "Page 2, indexed lines 66–128",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-MCOM",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/M.Com%20I%26II%20Sem%20syllabi%202025-26.pdf",
+      "title": "M.Com CBCS I & II syllabus with four semester structure",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26 onwards",
+      "section": "Printed pages 4–6, structure and specialization tables",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-MIC",
+      "url": "https://www.osmania.ac.in/sciencecollege/pdf/cv/Microbiology/Syllabus%20III%20and%20IV%20Semester%20New%20credit%20pattern_2022onwards.pdf",
+      "title": "MSc Microbiology proposed CBCS III–IV",
+      "publisher": "Osmania University",
+      "academicYear": "2022 onwards",
+      "section": "Pages 1–2; indexed lines 0–67",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-ECO",
+      "url": "https://www.osmania.ac.in/Syllabus2022-23/PG/Faculty%20OF%20SOCIAL%20SCIENCE/1.%20M.A.%20Economics.pdf",
+      "title": "M.A. Economics CBCS",
+      "publisher": "Osmania University",
+      "academicYear": "2022-23",
+      "section": "Page 1 four visible core papers",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-ELE",
+      "url": "https://osmania.ac.in/syllabus2025-26/pg/PG%20Electronics%20I%20%26%20II%20Sem%20Syllabus%202025-2026.pdf",
+      "title": "M.Sc. Electronics CBCS offered at affiliated colleges",
+      "publisher": "Osmania University",
+      "academicYear": "2025-26",
+      "section": "Semester I and II structure tables, indexed lines 22–105 and 679–703",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "FAILED",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-TEL",
+      "url": "https://www.osmania.ac.in/telugu/examinations.php",
+      "title": "Telugu department examinations",
+      "publisher": "Osmania University",
+      "academicYear": "UNSPECIFIED",
+      "section": "Four semester web tables",
+      "accessDate": "2026-12-08",
+      "accessStatus": "INDEXED_TEXT_RETRIEVED",
+      "originalPdfVisualVerification": "NOT_APPLICABLE_HTML",
+      "originalPdfSha256": null
+    }
+  },
+  {
+    "package": 7,
+    "record": {
+      "sourceId": "P07-PG-INDEX",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "title": "PG Syllabus index",
+      "publisher": "Osmania University",
+      "accessStatus": "INDEX_RETRIEVED",
+      "accessDate": "2026-12-08"
+    }
+  },
+  {
+    "package": 8,
+    "record": {
+      "sourceId": "P08-GROUP-A",
+      "url": "https://www.osmania.ac.in/Syllabua2024-2025/Engg/BE-Group%20A%20-I%20Year%20Syllabus.pdf",
+      "access": "INDEXED_TEXT",
+      "visualVerification": "BLOCKED",
+      "classification": "RESEARCH_ONLY"
+    }
+  },
+  {
+    "package": 8,
+    "record": {
+      "sourceId": "P08-CIVIL",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/Engg/B.E%20%28Civil%29%20V%20%26%20VI%20SEM%2C%202026-27.pdf",
+      "access": "INDEXED_TEXT",
+      "visualVerification": "BLOCKED",
+      "classification": "RESEARCH_ONLY"
+    }
+  },
+  {
+    "package": 8,
+    "record": {
+      "sourceId": "P08-ME",
+      "url": "https://www.osmania.ac.in/Syllabus_2019/EngineeringNew/ME_Syllabus_19/1.%20ME%20AMC%20Civil-SE_Final.pdf",
+      "access": "INDEXED_TEXT",
+      "visualVerification": "BLOCKED",
+      "classification": "RESEARCH_ONLY"
+    }
+  },
+  {
+    "package": 8,
+    "record": {
+      "sourceId": "P08-COMMON",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/Engg/B.E%20%28ECE%29/B.E%20%28ECE%29%20III%20%26%20IV%20Smester%202025-26.pdf",
+      "access": "INDEXED_TEXT",
+      "visualVerification": "NOT_EXECUTED",
+      "classification": "RESEARCH_ONLY"
+    }
+  },
+  {
+    "package": 8,
+    "record": {
+      "sourceId": "P08-UG",
+      "url": "https://osmania.ac.in/syllabus-ug.php",
+      "access": "INDEX_LISTING",
+      "visualVerification": "NOT_EXECUTED",
+      "classification": "RESEARCH_ONLY"
+    }
+  },
+  {
+    "package": 8,
+    "record": {
+      "sourceId": "P08-ENG",
+      "url": "https://osmania.ac.in/EngineeringSyllabus.php",
+      "access": "INDEX_LISTING",
+      "visualVerification": "NOT_EXECUTED",
+      "classification": "RESEARCH_ONLY"
+    }
+  },
+  {
+    "package": 8,
+    "record": {
+      "sourceId": "P08-EEE-2025",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/Engg/B.E%20%28EEE%29/BE%20%28EEE%29%2C%20III%20%26%20IV%20Semesters%20202526.pdf",
+      "access": "INDEXED_TEXT",
+      "visualVerification": "BLOCKED",
+      "classification": "RESEARCH_ONLY"
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-BED",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.Ed%20Curriculum%202026-2027.pdf",
+      "academicYear": "2026-27",
+      "locator": "Semester structure and OBE table, indexed lines 164–422",
+      "access": "INDEXED_TEXT",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-LLB",
+      "url": "https://www.osmania.ac.in/lawcollege/syllabus/LLB%203YDC%20Syllabus%202024-2025.pdf",
+      "academicYear": "2024-25",
+      "locator": "Printed pages 49–50",
+      "access": "INDEXED_TEXT",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-BALLB",
+      "url": "https://www.osmania.ac.in/lawcollege/syllabus/B.A.%20LL.B.%20Syllabus%202024-2025.pdf",
+      "academicYear": "2024-25",
+      "locator": "Printed pages 81–82",
+      "access": "INDEXED_TEXT",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-MSW",
+      "url": "https://www.osmania.ac.in/oldsite/Syllabus2022-23/PG/Faculty%20OF%20SOCIAL%20SCIENCE/9.%20M.A.%20Social%20Work.pdf",
+      "academicYear": "2022-23 portal directory",
+      "locator": "Semester I headings; year not explicitly confirmed",
+      "access": "INDEXED_TEXT",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-MLISC",
+      "url": "https://www.osmania.ac.in/oldsite/Syllabus2022-23/PG/Faculty%20OF%20SOCIAL%20SCIENCE/4.%20M%20Library%20%26%20Information%20Science.pdf",
+      "academicYear": "2022-23",
+      "locator": "Semester I table and detailed headings",
+      "access": "INDEXED_TEXT",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-LAW-INDEX",
+      "url": "https://www.osmania.ac.in/LawSyllabus2023.php",
+      "academicYear": "2022-23",
+      "locator": "Law syllabus index",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-LAW-OLD",
+      "url": "https://www.osmania.ac.in/Syllabus/LawSyllabus.php",
+      "academicYear": "2017-18",
+      "locator": "Historical syllabus index",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-EDU",
+      "url": "https://www.osmania.ac.in/Syllabus/EducationSyllabus.php",
+      "academicYear": "2018-20",
+      "locator": "Education index",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-PE",
+      "url": "https://www.osmania.ac.in/Syllabus/academics-syllabi.htm",
+      "academicYear": "2015-16",
+      "locator": "Historical physical education listings",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-PHARM",
+      "url": "https://library.osmania.ac.in/oldsite/syllabi.php",
+      "academicYear": null,
+      "locator": "Pharmacy syllabus categories",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-CAL",
+      "url": "https://library.osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26",
+      "locator": "Program almanac index",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-AFF",
+      "url": "https://library.osmania.ac.in/academic-information.php",
+      "academicYear": "2026-27",
+      "locator": "Affiliation notices; no curriculum proof",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-UG",
+      "url": "https://osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "locator": "UG index; additional commerce variants outside baseline",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  },
+  {
+    "package": 9,
+    "record": {
+      "sourceId": "P09-PG",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": null,
+      "locator": "PG syllabus index",
+      "access": "PORTAL_LISTING",
+      "originalPdfVerified": false
+    }
+  }
+]

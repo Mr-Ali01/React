@@ -1,0 +1,198 @@
+{
+  "importAllowed": false,
+  "subjects": [
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC101",
+      "officialCode": "CC101",
+      "officialName": "Mathematical Foundations of Computer Science",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC102",
+      "officialCode": "CC102",
+      "officialName": "Computer Architecture",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:SEC101",
+      "officialCode": "SEC101",
+      "officialName": "Programming in C",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:SEC102",
+      "officialCode": "SEC102",
+      "officialName": "Web Technologies",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:AEC101",
+      "officialCode": "AEC101",
+      "officialName": "Effective Communication",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC102P",
+      "officialCode": "CC102P",
+      "officialName": "Computer Architecture Lab",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:SEC101P",
+      "officialCode": "SEC101P",
+      "officialName": "Programming in C Lab",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:SEC102P",
+      "officialCode": "SEC102P",
+      "officialName": "Web Technologies Lab",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC103",
+      "officialCode": "CC103",
+      "officialName": "Probability and Statistics",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC104",
+      "officialCode": "CC104",
+      "officialName": "Data Structures",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC105",
+      "officialCode": "CC105",
+      "officialName": "Operating Systems",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:SEC103",
+      "officialCode": "SEC103",
+      "officialName": "Object Oriented Programming using Java",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:VAC101",
+      "officialCode": "VAC101",
+      "officialName": "Indian Constitution",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC104P",
+      "officialCode": "CC104P",
+      "officialName": "Data Structures Lab",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:CC105P",
+      "officialCode": "CC105P",
+      "officialName": "Operating Systems Lab",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    },
+    {
+      "subjectRef": "OU:BCA-R25-2025:SEC103P",
+      "officialCode": "SEC103P",
+      "officialName": "Object Oriented Programming using Java Lab",
+      "contextKey": "BCA-R25-2025",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-BCA-R25-2025"
+      ],
+      "sourcePage": 5
+    }
+  ],
+  "note": "Research-only candidates, not production subjects.json. Context key is proposed internal identity; agent must validate actual uniqueness and mapping."
+}

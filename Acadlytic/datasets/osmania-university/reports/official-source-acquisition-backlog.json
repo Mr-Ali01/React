@@ -1,0 +1,699 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "generatedDate": "2026-12-08",
+  "strategy": "Store official OU PDFs locally under datasets/osmania-university/sources-raw/ and extract offline",
+  "totalBacklogItems": 64,
+  "backlog": [
+    {
+      "courseCode": "OU-BA-HEP",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BA-EPP",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BA-HPS",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BA-MSE",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MPC",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MPCS",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MSCS",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BSC-MECS",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BSC-BZC",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BSC-BBC",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BSC-BMC",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCOM-GEN",
+      "batch": "BATCH_1",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCOM-CA",
+      "batch": "BATCH_1",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCOM-HONS",
+      "batch": "UNCOVERED_BCOM_BBA",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCOM-BA",
+      "batch": "UNCOVERED_BCOM_BBA",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCOM-BFSI",
+      "batch": "UNCOVERED_BCOM_BBA",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BBA-REG",
+      "batch": "BATCH_1",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BBA-BA",
+      "batch": "UNCOVERED_BCOM_BBA",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BBA-RET",
+      "batch": "UNCOVERED_BCOM_BBA",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BBA-TTM",
+      "batch": "UNCOVERED_BCOM_BBA",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCA-REG",
+      "batch": "BATCH_1",
+      "existingSourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-ENG",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-ECO",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-HIS",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-POL",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-JMC",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-CS",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-DS",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-MATH",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-PHY",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-CHEM",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MCOM-REG",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MCA-REG",
+      "batch": "BATCH_1",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MBA-DAY",
+      "batch": "BATCH_1",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-CSE",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-8",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-ECE",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-8",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-EEE",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-8",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-MECH",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-8",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-CIVIL",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-8",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-ME-STR",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-LLB-3Y",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BALLB-5Y",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-10",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BED-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BPHARM-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-8",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BHMCT-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-6",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSW-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MLISC-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-TEL",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-HIN",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-PUB",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-PSY",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MA-SOC",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-BOT",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-ZOO",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-MIC",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MSC-ELE",
+      "batch": "BATCH_2",
+      "existingSourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BE-IT",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-8",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BCOMLLB-5Y",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-10",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BBALLB-5Y",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-10",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-LLM-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MED-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-BPED-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MPED-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    },
+    {
+      "courseCode": "OU-MPHARM-REG",
+      "batch": "BATCH_3",
+      "existingSourceRefs": [
+        "SRC-OU-AFF-01"
+      ],
+      "missingDocuments": "Official semester-wise syllabus PDF with subject codes, credits, marks, and electives",
+      "missingSemesters": "1-4",
+      "requiredAction": "Download and parse official OU/regulatory PDF"
+    }
+  ]
+}

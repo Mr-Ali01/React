@@ -1,0 +1,333 @@
+{
+  "universityCode": "OU",
+  "courseCode": "OU-BCA-REG",
+  "schemeLabel": "R25",
+  "academicYearRef": "2025-26",
+  "durationSemesters": 6,
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "sourceRefs": [
+    "SRC-OU-BCA-R25-2025"
+  ],
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "name": "Semester 1",
+      "assignments": [
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC101",
+          "officialSubjectCode": "CC101",
+          "officialSubjectName": "Mathematical Foundations of Computer Science",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 1,
+          "sourceCategory": "CC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC102",
+          "officialSubjectCode": "CC102",
+          "officialSubjectName": "Computer Architecture",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 2,
+          "sourceCategory": "CC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:SEC101",
+          "officialSubjectCode": "SEC101",
+          "officialSubjectName": "Programming in C",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 3,
+          "sourceCategory": "SEC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:SEC102",
+          "officialSubjectCode": "SEC102",
+          "officialSubjectName": "Web Technologies",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 4,
+          "sourceCategory": "SEC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:AEC101",
+          "officialSubjectCode": "AEC101",
+          "officialSubjectName": "Effective Communication",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 5,
+          "sourceCategory": "AEC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC102P",
+          "officialSubjectCode": "CC102P",
+          "officialSubjectName": "Computer Architecture Lab",
+          "unitType": "LAB",
+          "credits": 2,
+          "maxMarks": 75,
+          "passingMarks": null,
+          "displayOrder": 6,
+          "sourceCategory": "PRACTICAL",
+          "sourceAssessment": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:SEC101P",
+          "officialSubjectCode": "SEC101P",
+          "officialSubjectName": "Programming in C Lab",
+          "unitType": "LAB",
+          "credits": 2,
+          "maxMarks": 75,
+          "passingMarks": null,
+          "displayOrder": 7,
+          "sourceCategory": "PRACTICAL",
+          "sourceAssessment": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:SEC102P",
+          "officialSubjectCode": "SEC102P",
+          "officialSubjectName": "Web Technologies Lab",
+          "unitType": "LAB",
+          "credits": 2,
+          "maxMarks": 75,
+          "passingMarks": null,
+          "displayOrder": 8,
+          "sourceCategory": "PRACTICAL",
+          "sourceAssessment": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        }
+      ],
+      "sourceReportedCredits": 21,
+      "calculatedCredits": 21,
+      "sourceReportedMaxMarks": 725,
+      "calculatedMaxMarks": 725
+    },
+    {
+      "semesterNumber": 2,
+      "name": "Semester 2",
+      "assignments": [
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC103",
+          "officialSubjectCode": "CC103",
+          "officialSubjectName": "Probability and Statistics",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 1,
+          "sourceCategory": "CC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC104",
+          "officialSubjectCode": "CC104",
+          "officialSubjectName": "Data Structures",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 2,
+          "sourceCategory": "CC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC105",
+          "officialSubjectCode": "CC105",
+          "officialSubjectName": "Operating Systems",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 3,
+          "sourceCategory": "CC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:SEC103",
+          "officialSubjectCode": "SEC103",
+          "officialSubjectName": "Object Oriented Programming using Java",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 4,
+          "sourceCategory": "SEC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:VAC101",
+          "officialSubjectCode": "VAC101",
+          "officialSubjectName": "Indian Constitution",
+          "unitType": "THEORY",
+          "credits": 3,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "displayOrder": 5,
+          "sourceCategory": "VAC",
+          "sourceAssessment": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC104P",
+          "officialSubjectCode": "CC104P",
+          "officialSubjectName": "Data Structures Lab",
+          "unitType": "LAB",
+          "credits": 2,
+          "maxMarks": 75,
+          "passingMarks": null,
+          "displayOrder": 6,
+          "sourceCategory": "PRACTICAL",
+          "sourceAssessment": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:CC105P",
+          "officialSubjectCode": "CC105P",
+          "officialSubjectName": "Operating Systems Lab",
+          "unitType": "LAB",
+          "credits": 2,
+          "maxMarks": 75,
+          "passingMarks": null,
+          "displayOrder": 7,
+          "sourceCategory": "PRACTICAL",
+          "sourceAssessment": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        },
+        {
+          "subjectRef": "OU:BCA-R25-2025:SEC103P",
+          "officialSubjectCode": "SEC103P",
+          "officialSubjectName": "Object Oriented Programming using Java Lab",
+          "unitType": "LAB",
+          "credits": 2,
+          "maxMarks": 75,
+          "passingMarks": null,
+          "displayOrder": 8,
+          "sourceCategory": "PRACTICAL",
+          "sourceAssessment": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "sourcePage": 5,
+          "requirementType": null,
+          "isMandatoryOfficial": null
+        }
+      ],
+      "sourceReportedCredits": 21,
+      "calculatedCredits": 21,
+      "sourceReportedMaxMarks": 725,
+      "calculatedMaxMarks": 725
+    }
+  ],
+  "missingSemesters": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "notes": [
+    "Source identifies Semesters I-II as approved; III-VI are tentative in this edition. Later III-IV index listing requires actual document inspection.",
+    "No passing marks inferred; requirement and mandatory flags intentionally unset pending academic regulation mapping.",
+    "LAB mapping inferred from explicitly named labs in practical section; aggregate maximum marks computed as SEE+CIE."
+  ]
+}

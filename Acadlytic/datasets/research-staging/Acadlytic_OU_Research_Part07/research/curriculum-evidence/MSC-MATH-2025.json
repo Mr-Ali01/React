@@ -1,0 +1,134 @@
+{
+  "researchId": "MSC-MATH-2025",
+  "courseCode": "OU-MSC-MATH",
+  "universityCode": "OU",
+  "academicYear": "2025-26",
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "sourceRef": "P07-MATH",
+  "notes": [
+    "Table uses M codes; detailed paper labels use MM/AM/MCS prefixes; confirm official result matching identifiers."
+  ],
+  "rows": [
+    {
+      "rowId": "MSC-MATH-2025-001",
+      "semester": 1,
+      "printedPaperCode": "M 101",
+      "officialSubjectCode": "M 101",
+      "title": "Abstract Algebra",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-002",
+      "semester": 1,
+      "printedPaperCode": "M 102",
+      "officialSubjectCode": "M 102",
+      "title": "Mathematical Analysis",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-003",
+      "semester": 1,
+      "printedPaperCode": "M 103",
+      "officialSubjectCode": "M 103",
+      "title": "Ordinary Differential Equations",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-004",
+      "semester": 1,
+      "printedPaperCode": "M 104",
+      "officialSubjectCode": "M 104",
+      "title": "Numerical analysis",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-005",
+      "semester": 1,
+      "printedPaperCode": "M 105",
+      "officialSubjectCode": "M 105",
+      "title": "Elementary number theory",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-006",
+      "semester": 2,
+      "printedPaperCode": "M 201",
+      "officialSubjectCode": "M 201",
+      "title": "Galois Theory",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-007",
+      "semester": 2,
+      "printedPaperCode": "M 202",
+      "officialSubjectCode": "M 202",
+      "title": "Lebesgue Measure and Integration",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-008",
+      "semester": 2,
+      "printedPaperCode": "M 203",
+      "officialSubjectCode": "M 203",
+      "title": "Complex Analysis - I",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-009",
+      "semester": 2,
+      "printedPaperCode": "M 204",
+      "officialSubjectCode": "M 204",
+      "title": "Partial Differential Equations",
+      "credits": 5,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    },
+    {
+      "rowId": "MSC-MATH-2025-010",
+      "semester": 2,
+      "printedPaperCode": "M 205",
+      "officialSubjectCode": "M 205",
+      "title": "Topology",
+      "credits": 4,
+      "maxMarks": 100,
+      "passingMarks": null,
+      "sourceRef": "P07-MATH",
+      "rowKind": "PAPER"
+    }
+  ]
+}

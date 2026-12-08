@@ -1,0 +1,54 @@
+{
+  "findings": [
+    {
+      "id": "RF-06-01",
+      "finding": "Conflicting 2025-26 English distribution: 4+4+3+3+3+3 versus 5+5+5+5.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-02",
+      "finding": "Proposed B.Sc. framework 142 credits, 25 each semesters I–IV, 21 each V–VI; one minor dropped after IV; not final approval.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-03",
+      "finding": "Cross-semester major/minor role requires generic model review.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-04",
+      "finding": "Generic paper labels not confirmed official unique subject codes; do not fabricate.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-05",
+      "finding": "Linked Zoology theory/practical electives and alternative slots need faithful validation.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-06",
+      "finding": "Missing discipline-specific documents and second language selection; no combination-level approval established.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-07",
+      "finding": "Non-mathematics Computer Applications cannot substitute Computer Science.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-08",
+      "finding": "All original PDF screenshot attempts failed; indexed text only.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-09",
+      "finding": "Marks absent or incomplete for several sources; passing marks not established.",
+      "status": "OPEN"
+    },
+    {
+      "id": "RF-06-10",
+      "finding": "Do not automatically merge historical and current versions or proposed frameworks.",
+      "status": "OPEN"
+    }
+  ]
+}

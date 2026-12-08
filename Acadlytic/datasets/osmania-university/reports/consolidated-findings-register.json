@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "generatedDate": "2026-12-08",
+  "totalFindings": 31,
+  "workstreams": [
+    "WS-1: Official PDF Acquisition & Extraction (CF-57B-04,05,06,10,11-15,20,21-27)",
+    "WS-2: Scheme, Provenance & Scope Verification (CF-57B-01,02,03,07,16,17,18,28,30,31)",
+    "WS-3: Credits, Marks, Electives & V14 Validation (CF-57B-08,09,19,29)"
+  ],
+  "findings": [
+    {
+      "findingId": "CF-57B-01",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-02",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-03",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-04",
+      "status": "BLOCKED",
+      "severity": "HIGH",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-05",
+      "status": "BLOCKED",
+      "severity": "HIGH",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-06",
+      "status": "BLOCKED",
+      "severity": "HIGH",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-07",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-08",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-09",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-10",
+      "status": "BLOCKED",
+      "severity": "HIGH",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-11",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-12",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-13",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-14",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-15",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-16",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-17",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-18",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-19",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-20",
+      "status": "BLOCKED",
+      "severity": "HIGH",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-21",
+      "status": "BLOCKED",
+      "severity": "HIGH",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-22",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-23",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-24",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-25",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-26",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-27",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-28",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-29",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-30",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    },
+    {
+      "findingId": "CF-57B-31",
+      "status": "BLOCKED",
+      "severity": "MEDIUM",
+      "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+    }
+  ]
+}

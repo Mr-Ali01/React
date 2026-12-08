@@ -1,0 +1,13 @@
+{
+  "scope": "RESEARCH_ONLY",
+  "databaseImported": false,
+  "checksums": {
+    "README.md": "319512494991e4bbdd816b558c91be6f03c84511c0c96d3fb73913d0f455c25e",
+    "reports/next-source-acquisition.json": "3161c233be2ae21668739f8b592cb61a469a32cf068432db3bdd9eb87333c772",
+    "reports/validation.json": "448397412ac0b3e59f87c0b064e45c76052f746170bf808d85190c7f70c2b2dd",
+    "research/OU-BCA-REG/R25-2025-partial.json": "f4f57a377bc59b410f1799849117c22203c285f6eaa6895e9e9661be16382cdd",
+    "research/OU-BCOM-CA/CBCS-2026-partial.json": "65875ea5b479dc52098f91e8efdb9cdd2403d8ac6015ae52ae7509af44462b93",
+    "research/sources-additions.json": "b7a355c5e00aeb95d58a8411d9a876ac0d98e866f4e3ec76c72304bc52bffa52",
+    "research/subject-candidates.json": "67648b09ed5d51351b8b8d65d03f65dc3cb2d67dc006928e3d80adecbcc1aa77"
+  }
+}

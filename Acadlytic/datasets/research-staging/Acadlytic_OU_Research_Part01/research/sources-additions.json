@@ -1,0 +1,68 @@
+{
+  "sources": [
+    {
+      "sourceId": "SRC-OU-BCA-R25-2025",
+      "title": "BCA R25 Academic Regulations: Scheme of Instruction and Syllabi I and II",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/ug/BCA%20I%26II%20Sem%20syllabi%202025-26.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "academicYear": "2025-26",
+      "accessStatus": "INDEXED_PAGE_CONTENT_RETRIEVED",
+      "note": "Original PDF and screenshot unavailable. Page 2 identifies III-VI as tentative in this edition.",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-BCOMCA-2026",
+      "title": "B.Com. (Computer Applications) CBCS Course Structure 2026-2027",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/2.B.Com.%20%28CA%29I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%281%29%20%281%29.pdf",
+      "pages": [
+        2
+      ],
+      "academicYear": "2026-27",
+      "accessStatus": "INDEXED_PAGE_CONTENT_RETRIEVED",
+      "note": "Semester I-IV tables available; semester V starts on page 2.",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-BCOMGEN-2026",
+      "title": "B.Com. General CBCS Course Structure 2026-2027",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/1.B.Com.%28Gen%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%282%29%20%282%29%20%281%29.pdf",
+      "pages": [
+        2,
+        3
+      ],
+      "academicYear": "2026-27",
+      "accessStatus": "PARTIAL_INDEXED_PAGE_CONTENT",
+      "note": "Admitted batch 2026-27 onwards stated; only subset of academic rows retrieved.",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-UG-CURRENT",
+      "title": "OU UG Syllabus index",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "accessStatus": "INDEX_RETRIEVED",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    },
+    {
+      "sourceId": "SRC-OU-PG-CURRENT",
+      "title": "OU PG Syllabus index",
+      "url": "https://osmania.ac.in/syllabus-Pg.php",
+      "accessStatus": "INDEX_RETRIEVED",
+      "publishingAuthority": "Osmania University",
+      "dateAccessed": "2026-12-08",
+      "originalDocumentSha256": null
+    }
+  ]
+}

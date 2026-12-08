@@ -1,0 +1,17 @@
+{
+  "classification": "RESEARCH_ONLY",
+  "importEligible": false,
+  "payloadSha256": {
+    "README.md": "2d43c05706b9521b5118f8c3b918a779a2810a22d66721d90d31cfdcb391562a",
+    "agent-first-task.md": "149fc2973c01aea1904c743c6ff9fa4218a957914d6154146f7229cf929f2573",
+    "agent-handover-plan.md": "dc01134d464d50a64fd9f2bfb3c7686196d7bd34c9ff25693aa9333ca6f65b17",
+    "course-readiness.json": "ea4844b5dff1a589e1283d8cd90c31cfd457ca98b9b38ee973150c5b70fc923c",
+    "evidence-index.json": "2269b7857cf0c18a22d10f28f8d53706ea049ebf487fcf36780afefaae67a239",
+    "findings-register.json": "05466bea4367bfbdd408036b49db4dbab91f0556aacfb85f45dd0314ad0823f5",
+    "package-integrity.json": "47d119da8a167dc9d36a59e03c0b6d7f85c0e06c97176e7434eb0d58c47c0f19",
+    "research-row-index.json": "57f7a458139aef4403f9351816ca2b53cdbd3eec98a03319b53a90bc1b1715f6",
+    "source-acquisition-backlog.json": "8803ec23e36862446b43b11a51805f3e1fdba08d7513b515015c59a271db8fe5",
+    "source-register.json": "086ca7a71a27d4e5627326a7e617c6716931ee56595a4d81a0dd2037af2cc362",
+    "validation-summary.json": "217064a624d2e9412b883a0d1c5530024961c7a978b1a54352ed6d8227217352"
+  }
+}

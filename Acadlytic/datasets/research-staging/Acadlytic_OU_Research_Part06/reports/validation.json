@@ -1,0 +1,27 @@
+{
+  "structuralValidation": "PASS",
+  "academicVerification": "PARTIAL_INDEXED_TEXT_ONLY",
+  "originalPdfVisualVerification": "BLOCKED",
+  "importReadiness": "NOT_READY",
+  "completeCurricula": 0,
+  "courseRecordsReconciled": 11,
+  "sourceSets": 9,
+  "sourceRows": 98,
+  "rowsBySet": {
+    "MATH-2025": 9,
+    "CS-2025": 16,
+    "ECON-2025": 18,
+    "ZOO-2025": 15,
+    "MICRO-2025-PROPOSED": 7,
+    "ENG-2025-SIX": 6,
+    "ENG-2025-FOUR": 4,
+    "POL-2025": 2,
+    "CA-NONMATH-2026": 21
+  },
+  "computedChecks": {
+    "computerScienceCredits": 40,
+    "proposedBscFrameworkCredits": 142,
+    "englishBothTotals": 20
+  },
+  "note": "Rows contain alternative slots and supplemental records; not unique subjects or degree semester counts."
+}
