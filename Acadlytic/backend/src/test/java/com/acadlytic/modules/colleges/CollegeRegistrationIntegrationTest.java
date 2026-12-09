@@ -70,7 +70,21 @@ class CollegeRegistrationIntegrationTest extends AbstractMySqlIntegrationTest {
         ipRateLimiter.clear();
         jdbcTemplate.execute("DELETE FROM SPRING_SESSION_ATTRIBUTES");
         jdbcTemplate.execute("DELETE FROM SPRING_SESSION");
-        jdbcTemplate.execute("UPDATE colleges SET current_registration_id = NULL");
+        jdbcTemplate.execute("DELETE FROM academic_deviation_authorizations");
+        jdbcTemplate.execute("DELETE FROM curriculum_subjects");
+        jdbcTemplate.execute("DELETE FROM elective_groups");
+        jdbcTemplate.execute("DELETE FROM semesters");
+        jdbcTemplate.execute("DELETE FROM curricula WHERE cloned_from_curriculum_id IS NOT NULL ORDER BY id DESC");
+        jdbcTemplate.execute("DELETE FROM curricula");
+        jdbcTemplate.execute("DELETE FROM subjects");
+        jdbcTemplate.execute("DELETE FROM courses");
+        jdbcTemplate.execute("DELETE FROM central_curriculum_subjects");
+        jdbcTemplate.execute("DELETE FROM central_elective_groups");
+        jdbcTemplate.execute("DELETE FROM central_semesters");
+        jdbcTemplate.execute("DELETE FROM central_curricula");
+        jdbcTemplate.execute("DELETE FROM central_subjects");
+        jdbcTemplate.execute("DELETE FROM central_courses");
+        jdbcTemplate.execute("UPDATE colleges SET current_registration_id = NULL, university_id = NULL, affiliation_reconciled_by = NULL");
         jdbcTemplate.execute("DELETE FROM college_registration_documents");
         jdbcTemplate.execute("DELETE FROM college_registrations");
         jdbcTemplate.execute("DELETE FROM outbox_emails");
@@ -78,6 +92,7 @@ class CollegeRegistrationIntegrationTest extends AbstractMySqlIntegrationTest {
         jdbcTemplate.execute("DELETE FROM audit_events");
         jdbcTemplate.execute("DELETE FROM users");
         jdbcTemplate.execute("DELETE FROM colleges");
+        jdbcTemplate.execute("DELETE FROM universities");
     }
 
     @AfterEach

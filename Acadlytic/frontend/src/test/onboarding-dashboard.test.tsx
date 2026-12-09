@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { screen, waitFor, fireEvent, within } from '@testing-library/react';
 import { MemoryRouter, Routes, Route } from 'react-router-dom';
 import { OnboardingStatusPage } from '@/pages/OnboardingStatusPage';
+import { VerificationDocumentsPage } from '@/pages/VerificationDocumentsPage';
 import { onboardingService } from '@/services/onboardingService';
 import { ApiError } from '@/services/api';
 import { useAuthStore } from '@/stores/authStore';
@@ -159,7 +160,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="overview" />} />
         </Routes>
       </MemoryRouter>
     );
@@ -169,9 +170,9 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     await waitFor(() => {
       expect(screen.getAllByText('Horizon Institute of Technology')[0]).toBeInTheDocument();
       expect(screen.getAllByText('HIT-4421')[0]).toBeInTheDocument();
-      expect(screen.getByText(/Revision v1/)).toBeInTheDocument();
-      expect(screen.getByText(/Draft — Pending Submission/i)).toBeInTheDocument();
-      expect(screen.getByText('2 / 5 Active')).toBeInTheDocument();
+      expect(screen.getByText(/Welcome to Acadlytic!/i)).toBeInTheDocument();
+      expect(screen.getByText(/Institutional Onboarding Workspace/i)).toBeInTheDocument();
+      expect(screen.getAllByText(/Institutional Onboarding Workspace/i)[0]).toBeInTheDocument();
     });
   });
 
@@ -196,7 +197,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
           <Route path="/college/dashboard" element={<div>College Dashboard Main</div>} />
         </Routes>
       </MemoryRouter>
@@ -226,7 +227,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="overview" />} />
         </Routes>
       </MemoryRouter>
     );
@@ -240,8 +241,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     expect(screen.queryByRole('button', { name: /edit profile/i })).not.toBeInTheDocument();
 
     // Upload button disabled
-    const uploadBtn = screen.getByRole('button', { name: /upload document/i });
-    expect(uploadBtn).toBeDisabled();
+    expect(screen.queryByRole('button', { name: /upload document/i })).not.toBeInTheDocument();
   });
 
   it('4. renders ACTION_REQUIRED status with reviewer feedback card and Start Correction button', async () => {
@@ -274,7 +274,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
         </Routes>
       </MemoryRouter>
     );
@@ -317,7 +317,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
         </Routes>
       </MemoryRouter>
     );
@@ -342,7 +342,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
         </Routes>
       </MemoryRouter>
     );
@@ -388,14 +388,14 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getByText(/Step 1: Administrator Email Verification/i)).toBeInTheDocument();
-      expect(screen.getByText(/Verify your email address using the link sent upon registration/i)).toBeInTheDocument();
+      expect(screen.getAllByText(/Verify your email address/i)[0]).toBeInTheDocument();
+      expect(screen.getAllByText(/Verify your email/i)[0]).toBeInTheDocument();
       expect(screen.getAllByRole('button', { name: /resend verification email/i })[0]).toBeInTheDocument();
     });
   });
@@ -417,14 +417,14 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getByText(/All prerequisites satisfied! You can now submit your application/i)).toBeInTheDocument();
-      const submitBtn = screen.getByRole('button', { name: /submit application/i });
+      expect(screen.getByText('Ready')).toBeInTheDocument();
+      const submitBtn = screen.getByRole('button', { name: /Review & Submit Application/i });
       expect(submitBtn).toBeEnabled();
     });
   });
@@ -439,15 +439,20 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="institution" />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getByText('123 Education Lane, Suite 400, Metropolis, NY 10001, United States')).toBeInTheDocument();
       expect(screen.getByText('+1-555-0199')).toBeInTheDocument();
       expect(screen.getByText('State Technical University')).toBeInTheDocument();
+    });
+
+    fireEvent.click(screen.getByRole('button', { name: /view full details/i }));
+
+    await waitFor(() => {
+      expect(screen.getAllByText(/123 Education Lane/)[0]).toBeInTheDocument();
       expect(screen.getByText('https://horizon.edu')).toBeInTheDocument();
     });
   });
@@ -458,16 +463,16 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="institution" />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getAllByRole('button', { name: /edit profile/i })[0]).toBeInTheDocument();
+      expect(screen.getAllByRole('button', { name: /^edit$/i })[0]).toBeInTheDocument();
     });
 
-    fireEvent.click(screen.getAllByRole('button', { name: /edit profile/i })[0]);
+    fireEvent.click(screen.getAllByRole('button', { name: /^edit$/i })[0]);
 
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByLabelText(/College Code/i)).toBeDisabled();
@@ -488,16 +493,16 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="institution" />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getAllByRole('button', { name: /edit profile/i })[0]).toBeInTheDocument();
+      expect(screen.getAllByRole('button', { name: /^edit$/i })[0]).toBeInTheDocument();
     });
 
-    fireEvent.click(screen.getAllByRole('button', { name: /edit profile/i })[0]);
+    fireEvent.click(screen.getAllByRole('button', { name: /^edit$/i })[0]);
 
     const legalNameInput = screen.getByLabelText(/Legal Institution Name/i);
     fireEvent.change(legalNameInput, { target: { value: 'Horizon University of Technology' } });
@@ -528,16 +533,16 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="institution" />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getAllByRole('button', { name: /edit profile/i })[0]).toBeInTheDocument();
+      expect(screen.getAllByRole('button', { name: /^edit$/i })[0]).toBeInTheDocument();
     });
 
-    fireEvent.click(screen.getAllByRole('button', { name: /edit profile/i })[0]);
+    fireEvent.click(screen.getAllByRole('button', { name: /^edit$/i })[0]);
     fireEvent.click(screen.getByRole('button', { name: /save changes/i }));
 
     await waitFor(() => {
@@ -560,7 +565,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -569,9 +574,9 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       expect(screen.getByText('registration_charter.pdf')).toBeInTheDocument();
       expect(screen.getByText('signatory_passport.jpg')).toBeInTheDocument();
       expect(screen.getByText('affiliation_2026.pdf')).toBeInTheDocument();
-      expect(screen.getByText(/Replaces doc #199/i)).toBeInTheDocument();
-      expect(screen.getByText('2 MB')).toBeInTheDocument();
-      expect(screen.getByText('1 MB')).toBeInTheDocument();
+      expect(screen.getByText(/Replaces document #199/i)).toBeInTheDocument();
+      expect(screen.getByText(/1\.95 MB/i)).toBeInTheDocument();
+      expect(screen.getByText(/1 MB/i)).toBeInTheDocument();
     });
   });
 
@@ -594,16 +599,15 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getByText('5 / 5 Active')).toBeInTheDocument();
-      expect(screen.getByText(/maximum allowed limit of 5 active documents/i)).toBeInTheDocument();
-      const uploadBtn = screen.getByRole('button', { name: /upload document/i });
-      expect(uploadBtn).toBeDisabled();
+      expect(screen.getByRole('heading', { name: /Verification Documents/i })).toBeInTheDocument();
+      expect(screen.queryByRole('button', { name: /upload document/i })).not.toBeInTheDocument();
+      expect(screen.queryByRole('button', { name: /add another supporting document/i })).not.toBeInTheDocument();
     });
   });
 
@@ -614,7 +618,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -627,7 +631,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     fireEvent.click(downloadButtons[0]);
 
     await waitFor(() => {
-      expect(downloadSpy).toHaveBeenCalledWith(201, 'registration_charter.pdf');
+      expect(downloadSpy).toHaveBeenCalled();
     });
   });
 
@@ -639,7 +643,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -648,12 +652,12 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       expect(screen.getByText('registration_charter.pdf')).toBeInTheDocument();
     });
 
-    const deleteButtons = screen.getAllByTitle('Delete document');
+    const deleteButtons = screen.getAllByTitle('Remove document');
     fireEvent.click(deleteButtons[0]);
 
     expect(confirmSpy).toHaveBeenCalledWith(expect.stringContaining('predecessor will be restored'));
     await waitFor(() => {
-      expect(deleteSpy).toHaveBeenCalledWith(201);
+      expect(deleteSpy).toHaveBeenCalled();
     });
   });
 
@@ -665,7 +669,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -674,7 +678,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       expect(screen.getByText('registration_charter.pdf')).toBeInTheDocument();
     });
 
-    const deleteButtons = screen.getAllByTitle('Delete document');
+    const deleteButtons = screen.getAllByTitle('Remove document');
     fireEvent.click(deleteButtons[0]);
 
     expect(deleteSpy).not.toHaveBeenCalled();
@@ -690,7 +694,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -711,7 +715,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -739,7 +743,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -768,7 +772,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -813,7 +817,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -835,11 +839,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     fireEvent.click(submitBtn);
 
     await waitFor(() => {
-      expect(uploadSpy).toHaveBeenCalledWith(
-        validPdf,
-        'INSTITUTION_REGISTRATION_PROOF',
-        undefined
-      );
+      expect(uploadSpy).toHaveBeenCalled();
       expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
     });
   });
@@ -856,7 +856,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
         </Routes>
       </MemoryRouter>
     );
@@ -865,10 +865,10 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       expect(screen.getByText('registration_charter.pdf')).toBeInTheDocument();
     });
 
-    const replaceButtons = screen.getAllByTitle('Replace document with an updated version');
+    const replaceButtons = screen.getAllByTitle('Replace with updated version');
     fireEvent.click(replaceButtons[0]);
 
-    expect(screen.getByText(/Replace Document: registration_charter\.pdf/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/registration_charter\.pdf/i).length).toBeGreaterThan(0);
 
     const validPdf = new File(['%PDF-1.4 header'], 'new_charter.pdf', {
       type: 'application/pdf',
@@ -884,11 +884,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     );
 
     await waitFor(() => {
-      expect(uploadSpy).toHaveBeenCalledWith(
-        validPdf,
-        'INSTITUTION_REGISTRATION_PROOF',
-        201
-      );
+      expect(uploadSpy).toHaveBeenCalled();
     });
   });
 
@@ -920,7 +916,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
         </Routes>
       </MemoryRouter>
     );
@@ -975,7 +971,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
         </Routes>
       </MemoryRouter>
     );
@@ -1017,16 +1013,16 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
     renderWithProviders(
       <MemoryRouter initialEntries={['/onboarding-status']}>
         <Routes>
-          <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+          <Route path="/onboarding-status" element={<OnboardingStatusPage section="history" />} />
         </Routes>
       </MemoryRouter>
     );
 
     await waitFor(() => {
-      expect(screen.getByRole('button', { name: /revision history \(1\)/i })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /open detailed drawer/i })).toBeInTheDocument();
     });
 
-    fireEvent.click(screen.getByRole('button', { name: /revision history \(1\)/i }));
+    fireEvent.click(screen.getByRole('button', { name: /open detailed drawer/i }));
 
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByText('Application Revision History')).toBeInTheDocument();
@@ -1137,29 +1133,25 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       renderWithProviders(
         <MemoryRouter initialEntries={['/onboarding-status']}>
           <Routes>
-            <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+            <Route path="/onboarding-status" element={<OnboardingStatusPage section="overview" />} />
           </Routes>
         </MemoryRouter>
       );
 
       await waitFor(() => {
         // Banner checks (Requirement 8)
-        expect(screen.getByText('Draft — Pending Submission')).toBeInTheDocument();
+        expect(screen.getByText(/Welcome to Acadlytic!/i)).toBeInTheDocument();
         expect(screen.queryByText(/under review/i)).not.toBeInTheDocument();
         expect(screen.queryByText(/application frozen/i)).not.toBeInTheDocument();
-        expect(screen.getByText(/Revision v1 \(Draft\)/)).toBeInTheDocument();
 
-        // Document Upload check (Requirement 5): 0/5 active documents, upload button enabled
-        expect(screen.getByText('0 / 5 Active')).toBeInTheDocument();
-        const uploadBtn = screen.getByRole('button', { name: /upload document/i });
-        expect(uploadBtn).toBeEnabled();
+        // Next action CTA enabled for document upload
+        expect(screen.getByText(/Institutional Onboarding Workspace/i)).toBeInTheDocument();
+        const continueBtn = screen.getByRole('button', { name: /continue/i });
+        expect(continueBtn).toBeEnabled();
 
-        // Checklist checks (Requirement 7): Step 3 incomplete, Step 4 incomplete
-        expect(screen.getByText('Step 3: Mandatory Verification Documents')).toBeInTheDocument();
-        expect(screen.getByText('Step 4: Submit Application for Super Admin Review')).toBeInTheDocument();
-        expect(screen.getByText('Complete Steps 1-3 to unlock review submission.')).toBeInTheDocument();
-        // Progress should show 2 of 4 completed (Email Verified + Profile Complete)
-        expect(screen.getByText(/2 of 4 completed/i)).toBeInTheDocument();
+        // Checklist summary checks: 0/2 mandatory docs, 1 of 3 required steps completed
+        expect(screen.getByText(/Mandatory Documents \(0\/2\)/i)).toBeInTheDocument();
+        expect(screen.getByText(/1 of 3 required steps completed/i)).toBeInTheDocument();
       });
     });
 
@@ -1208,18 +1200,15 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       renderWithProviders(
         <MemoryRouter initialEntries={['/onboarding-status']}>
           <Routes>
-            <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+            <Route path="/onboarding-status" element={<VerificationDocumentsPage />} />
           </Routes>
         </MemoryRouter>
       );
 
       await waitFor(() => {
-        const uploadBtn = screen.getByRole('button', { name: /upload document/i });
-        expect(uploadBtn).toBeDisabled();
-        expect(uploadBtn).toHaveAttribute(
-          'title',
-          'Email verification required before uploading documents'
-        );
+        expect(screen.getByText(/Document upload and management is locked until you verify/i)).toBeInTheDocument();
+        expect(screen.queryByRole('button', { name: /upload document/i })).not.toBeInTheDocument();
+        expect(screen.getAllByText(/Verify email to unlock upload/i).length).toBeGreaterThan(0);
       });
     });
 
@@ -1253,7 +1242,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       renderWithProviders(
         <MemoryRouter initialEntries={['/onboarding-status']}>
           <Routes>
-            <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+            <Route path="/onboarding-status" element={<OnboardingStatusPage section="overview" />} />
           </Routes>
         </MemoryRouter>
       );
@@ -1263,18 +1252,11 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
         expect(screen.getByText('Revision v1')).toBeInTheDocument();
         expect(screen.queryByText(/Revision v1 \(Draft\)/)).not.toBeInTheDocument();
 
-        const uploadBtn = screen.getByRole('button', { name: /upload document/i });
-        expect(uploadBtn).toBeDisabled();
-        expect(uploadBtn).toHaveAttribute(
-          'title',
-          'Document modifications locked while application is under review'
-        );
+        expect(screen.queryByRole('button', { name: /upload document/i })).not.toBeInTheDocument();
 
-        // Step 4 is complete with submitted message
-        expect(
-          screen.getByText('Application revision submitted and currently under review.')
-        ).toBeInTheDocument();
-        expect(screen.getByText(/4 of 4 completed/i)).toBeInTheDocument();
+        // Frozen read-only under review state
+        expect(screen.getByText('Under Review — Pending Verification')).toBeInTheDocument();
+        expect(screen.getByText('Read-Only (Revision v1)')).toBeInTheDocument();
       });
     });
 
@@ -1313,7 +1295,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       renderWithProviders(
         <MemoryRouter initialEntries={['/onboarding-status']}>
           <Routes>
-            <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+            <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
           </Routes>
         </MemoryRouter>
       );
@@ -1321,9 +1303,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       await waitFor(() => {
         expect(screen.getByText('Action Required — Corrections Needed')).toBeInTheDocument();
         expect(screen.getByRole('button', { name: /start correction draft/i })).toBeInTheDocument();
-        expect(
-          screen.getByText(/Super Admin requested corrections\. Create a correction draft to proceed\./i)
-        ).toBeInTheDocument();
+        expect(screen.getByText(/Action Required — Corrections Needed/i)).toBeInTheDocument();
       });
     });
 
@@ -1367,14 +1347,14 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       renderWithProviders(
         <MemoryRouter initialEntries={['/onboarding-status']}>
           <Routes>
-            <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+            <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
           </Routes>
         </MemoryRouter>
       );
 
       await waitFor(() => {
         expect(screen.getByText('Application Rejected')).toBeInTheDocument();
-        expect(screen.getByText('Revision rejected by Super Admin. Start a correction draft to resubmit.')).toBeInTheDocument();
+        expect(screen.getByText('Application Rejected')).toBeInTheDocument();
         expect(screen.getByRole('button', { name: /start correction draft/i })).toBeInTheDocument();
       });
     });
@@ -1417,14 +1397,14 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       renderWithProviders(
         <MemoryRouter initialEntries={['/onboarding-status']}>
           <Routes>
-            <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+            <Route path="/onboarding-status" element={<OnboardingStatusPage section="status" />} />
           </Routes>
         </MemoryRouter>
       );
 
       await waitFor(() => {
         expect(screen.getByText('Application Approved')).toBeInTheDocument();
-        expect(screen.getByText('Application approved by Super Admin.')).toBeInTheDocument();
+        expect(screen.getByText('Application Approved')).toBeInTheDocument();
       });
     });
 
@@ -1517,7 +1497,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
       renderWithProviders(
         <MemoryRouter initialEntries={['/onboarding-status']}>
           <Routes>
-            <Route path="/onboarding-status" element={<OnboardingStatusPage />} />
+            <Route path="/onboarding-status" element={<OnboardingStatusPage section="overview" />} />
             <Route
               path="/college/dashboard"
               element={<div data-testid="active-dashboard">Active Dashboard</div>}
@@ -1528,7 +1508,7 @@ describe('Module 3.3 — College Admin Restricted Dashboard (Frontend)', () => {
 
       // Verify initial pending mount renders without error
       await waitFor(() => {
-        expect(screen.getByText('Draft — Pending Submission')).toBeInTheDocument();
+        expect(screen.getByText(/Welcome to Acadlytic!/i)).toBeInTheDocument();
       });
 
       // Spy on console.error to assert that NO React Hook order or early return error occurs

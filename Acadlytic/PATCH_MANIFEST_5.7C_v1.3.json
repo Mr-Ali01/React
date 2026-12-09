@@ -1,0 +1,107 @@
+{
+  "patch": "Acadlytic Module 5.7C direct remediation v1.3",
+  "baseline": "uploaded backend.zip",
+  "backendChanges": [
+    {
+      "path": "backend/src/main/java/com/acadlytic/AcadlyticApplication.java",
+      "operation": "MODIFY",
+      "baselineSha256": "3b7661865118f4f7e552f3d0a46ea1784ed4f4b7679f76507020ae33a179bec2",
+      "replacementSha256": "d4a59e3339f5b75ff8da0c1e201f070665c5c66da332b4fcd7fe37f9cb85ec51"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/importer/AcademicDatasetImportCliRunner.java",
+      "operation": "MODIFY",
+      "baselineSha256": "2f7cafe5d92f830d8850a022c736048a05b599b5609e53b1666e38ccfbd81fd3",
+      "replacementSha256": "3245df38220bd5527b1ae9be62f4b9b32c0c24a0e0b4876a998bbf3dd45d6653"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/importer/CanonicalDatasetModels.java",
+      "operation": "MODIFY",
+      "baselineSha256": "6a988dd77972fa2642394cabc3b43b8211b6ad4af0f4557c0d36dbb43b563922",
+      "replacementSha256": "62b19a9b5e164ad15d28de2ff0634c0854efa88ea54e16f494e3001220c06b90"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/importer/DatasetContractReader.java",
+      "operation": "MODIFY",
+      "baselineSha256": "a596a147fc4a77344048e8dca710a3709754e2a4f984e501716d4c7d693d6647",
+      "replacementSha256": "351492c56b2299e26f43f898ff476817e34036e37e75c17ce48d089d74a906d3"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/importer/DatasetContractValidator.java",
+      "operation": "MODIFY",
+      "baselineSha256": "a940069d04cca6e17d9a919ccb1006af1f4f3f4c30344310ab2a27bff3f391d6",
+      "replacementSha256": "06a4a05a28ca302cfc720a03f6b4917306b086f7509e5e4d1d839969dc2547e6"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/importer/GenericAcademicDatasetImporter.java",
+      "operation": "MODIFY",
+      "baselineSha256": "d09fc373f868358c76527ded455a7e2e689208529b3f5ed309f7bc861bd5789b",
+      "replacementSha256": "e4ebdb3d2910c8c8640628065096064f37ee9373a1eb4c4c438de737e5858135"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/importer/ImportExecutionPolicy.java",
+      "operation": "ADD",
+      "baselineSha256": null,
+      "replacementSha256": "886958ae210cb0581d70e6fde6c07d5957cd7e0a32beb28a4d2c524f47b17df1"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/repository/CentralCourseRepository.java",
+      "operation": "MODIFY",
+      "baselineSha256": "26ba859280f6318b850e2dec3271f5f452613afa4dfefe68293931e5bc3995d6",
+      "replacementSha256": "c81e515e70ca6b7bbfa696348fd790cd65aa803fa2ae83aa4d85622c77c4ebbe"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/repository/CentralSubjectRepository.java",
+      "operation": "MODIFY",
+      "baselineSha256": "7fa9321ec109488c2bbc842ec4e251e2629c963e59036f10c0a74e0b88ec47da",
+      "replacementSha256": "6e0b8e0ab431869058c0ed2b42469e1290a9b039d6b0c8b037d68664a5ad8646"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlytic/modules/academic/repository/UniversityRepository.java",
+      "operation": "MODIFY",
+      "baselineSha256": "7321aa04e68b57606ca6c442ae900b844c355974eacd15fb198f174aa8dda257",
+      "replacementSha256": "0b9e5d50750e5e8e6735317283d35646f30a3cda9ec93e8b85a69c821abba4f9"
+    },
+    {
+      "path": "backend/src/main/java/com/acadlyticcli/ImporterReadOnlyConfiguration.java",
+      "operation": "ADD",
+      "baselineSha256": null,
+      "replacementSha256": "22d253ccaaa970df4b41c57cfa83f6640d200bd6a192d6ee06d3229a4b030799"
+    },
+    {
+      "path": "backend/src/main/resources/application-importer.yml",
+      "operation": "MODIFY",
+      "baselineSha256": "6ab66835c043f1678797f3df93e51fa348db3ac4c0c4e07b2133ed122bf6426b",
+      "replacementSha256": "b71ebf22f7d424ba8573208373e59d55af182df9a1a569abdca41ba52ab1e030"
+    },
+    {
+      "path": "backend/src/test/java/com/acadlytic/modules/academic/importer/GenericAcademicDatasetImporterIT.java",
+      "operation": "MODIFY",
+      "baselineSha256": "84cfc0469e25bdaf9684fa28be90c802e0a7782d02eab09aa7f529b8f49689f0",
+      "replacementSha256": "c51154e79aa17f08511e8f6eafc168dfa7ec7cad64a256eccb4c984b2481029e"
+    },
+    {
+      "path": "backend/src/test/java/com/acadlytic/modules/academic/importer/GenericAcademicDatasetImporterTest.java",
+      "operation": "MODIFY",
+      "baselineSha256": "fd5450784f304875e77c8621fc3ac6edf43313323057c8c04afd001899cd53c2",
+      "replacementSha256": "8422d4a49e4bf06f6da44aab0a090eac2d6396a9a5d84aeb9b792c2868c3acb5"
+    },
+    {
+      "path": "backend/src/test/java/com/acadlytic/modules/academic/importer/SyntheticDatasetFixtures.java",
+      "operation": "ADD",
+      "baselineSha256": null,
+      "replacementSha256": "327deae4d0b4c7a9021d2a40417854f91a7688640745d5ede185ed7fb0a5961a"
+    }
+  ],
+  "addedBackendFiles": 3,
+  "modifiedBackendFiles": 12,
+  "deletedBackendFiles": 0,
+  "verification": {
+    "productionJavaSourcesCompiled": 304,
+    "standaloneChecksPassed": 27,
+    "runtimeExecuteDenialExitCode": 1,
+    "mavenJUnitAndMySql": "PENDING"
+  },
+  "sharedExecution": "DENIED",
+  "notes": "No migration, POM, actual dataset or shared database changes."
+}

@@ -286,12 +286,12 @@ class CollegeManagementServiceUnitTest {
         admin.setId(10L);
         admin.setEmail("admin@test.edu");
         admin.setFirstName("Dean");
-        admin.setRole(Role.COLLEGE_ADMIN);
+        admin.setRole(Role.COLLEGE_OWNER);
         admin.setStatus(UserStatus.ACTIVE);
 
         when(collegeRepository.findById(1L)).thenReturn(Optional.of(college));
         when(collegeRepository.saveAndFlush(any())).thenAnswer(inv -> inv.getArgument(0));
-        when(userRepository.findByCollegeIdAndRoleAndStatus(1L, Role.COLLEGE_ADMIN, UserStatus.ACTIVE))
+        when(userRepository.findByCollegeIdAndRoleAndStatus(1L, Role.COLLEGE_OWNER, UserStatus.ACTIVE))
                 .thenReturn(Optional.of(admin));
         when(securityContextService.requireCurrentUserId()).thenReturn(999L);
         when(clientIpResolver.resolve(any())).thenReturn("127.0.0.1");

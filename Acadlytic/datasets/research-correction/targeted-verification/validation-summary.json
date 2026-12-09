@@ -1,0 +1,34 @@
+{
+  "scope": "Structure slot arithmetic and JSON parse only",
+  "results": [
+    [
+      "OU-BCOM-GEN",
+      6,
+      32,
+      132,
+      2900
+    ],
+    [
+      "OU-BCOM-CA",
+      6,
+      32,
+      132,
+      2900
+    ],
+    [
+      "OU-BCA-REG",
+      4,
+      36,
+      89,
+      3250
+    ]
+  ],
+  "columns": [
+    "course",
+    "semesterTables",
+    "slots",
+    "credits",
+    "marks"
+  ],
+  "importReadyCurricula": 0
+}

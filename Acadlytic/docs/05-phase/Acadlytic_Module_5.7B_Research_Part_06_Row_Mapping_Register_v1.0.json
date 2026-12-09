@@ -1,0 +1,2951 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "Acadlytic_OU_Research_Part06",
+  "generatedDate": "2026-12-08",
+  "totalRows": 98,
+  "dispositionCounts": {
+    "MAPPABLE_AFTER_EVIDENCE_VERIFICATION": 98
+  },
+  "entries": [
+    {
+      "researchRowId": "CA-NONMATH-2026-01",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Fundamentals of Computers",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-02",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Fundamentals of Computers Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-03",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming in C",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-04",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming in C Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-05",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Python Programming",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-06",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Python Programming Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-07",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Web Technologies",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-08",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Web Technologies Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-09",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "System Core (DBMS+OS+NW)",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-10",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "SQL Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-11",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Cyber Security",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-12",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Block Chain Technology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-13",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Emerging Trends in Computer Science",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-14",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": null,
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-15",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to Multimedia Systems",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-16",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "E-Commerce",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-17",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": null,
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-18",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Data Analysis using Excel",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-19",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to Artificial Intelligence",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-20",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": null,
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CA-NONMATH-2026-21",
+      "sourceFile": "discipline-components\\CA-NONMATH-2026.json",
+      "discipline": "Computer Applications (non-mathematics)",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Internship / Project",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Applications (non-mathematics)-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-01",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming in C",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-02",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming in C Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-03",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Data Structures using C",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-04",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Data Structures using C Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-05",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Database Management Systems",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-06",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Database Management Systems Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-07",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming in JAVA",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-08",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming in JAVA Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-09",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Python Programming",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-10",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Python Programming Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-11",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Documentation and Analysis OR POWER BI",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-12",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Artificial Intelligence OR Software Engineering",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-13",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Cyber Security OR Block Chain Technology OR LibreOffice Lab",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-14",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Emerging Trends in Computer Science",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-15",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Web Technologies OR Computer Networks OR Data Science with Python",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "CS-2025-16",
+      "sourceFile": "discipline-components\\CS-2025.json",
+      "discipline": "Computer Science",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": null,
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Computer Science-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-01",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Micro Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-02",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Macro Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-03",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Statistics for Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-04",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Indian Economy",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-05",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Telangana Economy",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-06",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Agricultural Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-07",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Public Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-08",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Economics of Environment",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-09",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basic Computer Applications in Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-10",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Economy",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-11",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": null,
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-12",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "International Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-13",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Development Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-14",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Industrial Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-15",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Economics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-16",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Entrepreneurship and Development",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-17",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": null,
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ECON-2025-18",
+      "sourceFile": "discipline-components\\ECON-2025.json",
+      "discipline": "Economics",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": null,
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Economics-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-FOUR-01",
+      "sourceFile": "discipline-components\\ENG-2025-FOUR.json",
+      "discipline": "General English",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-FOUR-02",
+      "sourceFile": "discipline-components\\ENG-2025-FOUR.json",
+      "discipline": "General English",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-FOUR-03",
+      "sourceFile": "discipline-components\\ENG-2025-FOUR.json",
+      "discipline": "General English",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-FOUR-04",
+      "sourceFile": "discipline-components\\ENG-2025-FOUR.json",
+      "discipline": "General English",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-SIX-01",
+      "sourceFile": "discipline-components\\ENG-2025-SIX.json",
+      "discipline": "General English",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-SIX-02",
+      "sourceFile": "discipline-components\\ENG-2025-SIX.json",
+      "discipline": "General English",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-SIX-03",
+      "sourceFile": "discipline-components\\ENG-2025-SIX.json",
+      "discipline": "General English",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-SIX-04",
+      "sourceFile": "discipline-components\\ENG-2025-SIX.json",
+      "discipline": "General English",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-SIX-05",
+      "sourceFile": "discipline-components\\ENG-2025-SIX.json",
+      "discipline": "General English",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ENG-2025-SIX-06",
+      "sourceFile": "discipline-components\\ENG-2025-SIX.json",
+      "discipline": "General English",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "General English",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "General English-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-01",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Differential Equations",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-02",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Real Analysis",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-03",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Differential & Vector Calculus",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-04",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Algebra",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-05",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Linear Algebra",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-06",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Mathematics of Finance & Insurance OR Basic Mathematics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-07",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Numerical Analysis OR Integral Transforms OR Analytical Solid Geometry",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-08",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Number Theory OR Verbal Reasoning OR Quantitative Aptitude",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MATH-2025-09",
+      "sourceFile": "discipline-components\\MATH-2025.json",
+      "discipline": "Mathematics",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Project / Internship",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Mathematics-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MICRO-2025-PROPOSED-01",
+      "sourceFile": "discipline-components\\MICRO-2025-PROPOSED.json",
+      "discipline": "Microbiology",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introductory Microbiology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Microbiology-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MICRO-2025-PROPOSED-02",
+      "sourceFile": "discipline-components\\MICRO-2025-PROPOSED.json",
+      "discipline": "Microbiology",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Biomolecules",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Microbiology-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MICRO-2025-PROPOSED-03",
+      "sourceFile": "discipline-components\\MICRO-2025-PROPOSED.json",
+      "discipline": "Microbiology",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Applied Microbiology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Microbiology-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MICRO-2025-PROPOSED-04",
+      "sourceFile": "discipline-components\\MICRO-2025-PROPOSED.json",
+      "discipline": "Microbiology",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Immunobiology and Clinical Microbiology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Microbiology-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MICRO-2025-PROPOSED-05",
+      "sourceFile": "discipline-components\\MICRO-2025-PROPOSED.json",
+      "discipline": "Microbiology",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Molecular Biology & Microbial Genetics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Microbiology-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MICRO-2025-PROPOSED-06",
+      "sourceFile": "discipline-components\\MICRO-2025-PROPOSED.json",
+      "discipline": "Microbiology",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Industrial Microbiology OR Pharmaceutical Microbiology OR Microbial Omics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Microbiology-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "MICRO-2025-PROPOSED-07",
+      "sourceFile": "discipline-components\\MICRO-2025-PROPOSED.json",
+      "discipline": "Microbiology",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Quality Control and Accreditation OR Bioinformatics and In silico drug discovery",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Microbiology-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "POL-2025-01",
+      "sourceFile": "discipline-components\\POL-2025.json",
+      "discipline": "Political Science",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Understanding Political Theory",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Political Science-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "POL-2025-02",
+      "sourceFile": "discipline-components\\POL-2025.json",
+      "discipline": "Political Science",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Western Political Thought",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Political Science-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-01",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Animal Diversity \u2013 Invertebrates & Vertebrates",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-02",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Animal Diversity \u2013 Invertebrates & Vertebrates",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-03",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Comparative Anatomy of Vertebrates and Developmental Biology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-04",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Comparative Anatomy of Vertebrates and Developmental Biology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-05",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Animal Physiology and Animal Behaviour",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-06",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Animal Physiology and Animal Behaviour",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-07",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Cell and Molecular Biology & Genetics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-08",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Cell and Molecular Biology & Genetics",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-09",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Immunology and Animal Biotechnology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-10",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Immunology and Animal Biotechnology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-11",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Preventive Medicine / Integrated Pest Management / Biomaterials from Animal Sources / Aquarium Fish Keeping",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-12",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Physiological Chemistry & Endocrinology / Laboratory Animals Maintenance and Applications / Fisheries and Limnology / Ecology, Zoogeography and Evolution",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-13",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Corresponding DSE-I practical (same alternatives in source)",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-14",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Sericulture / Ecotourism / Public Health and Hygiene / Apiculture / Medical Diagnostics / Environmental Impact Analysis / Poultry and Animal Husbandry / Aquaculture / Vector Biology",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    },
+    {
+      "researchRowId": "ZOO-2025-15",
+      "sourceFile": "discipline-components\\ZOO-2025.json",
+      "discipline": "Zoology",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Project / Internship",
+      "candidateCourseCodes": [],
+      "applicabilityStatus": "CANDIDATE_DISCIPLINE_ONLY",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "Zoology-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Discipline-level extract; Course-specific combination & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P06-01"
+      ]
+    }
+  ]
+}

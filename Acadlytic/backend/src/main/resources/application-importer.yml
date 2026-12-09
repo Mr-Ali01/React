@@ -1,0 +1,22 @@
+# Compatibility profile only. The explicit importer CLI uses its own read-only context
+# and does not load application profiles or auto-configured lifecycle components.
+spring:
+  main:
+    web-application-type: none
+  flyway:
+    enabled: false
+  sql:
+    init:
+      mode: never
+  jpa:
+    hibernate:
+      ddl-auto: none
+app:
+  scheduling:
+    enabled: false
+  bootstrap:
+    super-admin:
+      enabled: false
+acadlytic:
+  importer:
+    enabled: false

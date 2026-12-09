@@ -1,0 +1,60 @@
+{
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "parentCourseCode": "OU-MSC-CS",
+  "findings": [
+    {
+      "id": "MSC-CS-01",
+      "status": "OPEN",
+      "assessment": "CS301 in signed structure vs CS301T in detailed heading; propose structure code for assignment and retain heading as evidence, not final until authority confirms."
+    },
+    {
+      "id": "MSC-CS-02",
+      "status": "OPEN",
+      "assessment": "CS401 vs CS401T; same proposed treatment."
+    },
+    {
+      "id": "MSC-CS-03",
+      "status": "OPEN",
+      "assessment": "Signed structure page 1 places CS408 in IV; page 46 heading III. Both are signed; propose IV for draft, no certification. Detailed heading gives 15+35=50."
+    },
+    {
+      "id": "MSC-CS-04",
+      "status": "NULL_ALLOWED",
+      "assessment": "Passing marks not established; retain null, no invented threshold. Future result validation needs authoritative rules."
+    },
+    {
+      "id": "MSC-CS-05",
+      "status": "STRUCTURE_REVIEWED",
+      "assessment": "Local supplied PDF03 pages 1 and 46 rendered and visually checked; official web indexed text agrees. Web screenshot endpoint unavailable; full PDF01 extraction has damaged streams; no claim of comprehensive page review."
+    },
+    {
+      "id": "MSC-CS-06",
+      "status": "PARTIAL",
+      "assessment": "Board minutes 8 Oct 2025 approve scheme and note affiliated faculty consultation. Parent Course directory approved; individual affiliation and applicability not established."
+    },
+    {
+      "id": "MSC-CS-07",
+      "status": "OPEN",
+      "assessment": "CS309 credit-bearing theory activity; propose CORE THEORY 2 credits/50 marks with one of six activities preserved outside V14. Mandatory activity rule not enforceable in V14."
+    },
+    {
+      "id": "MSC-CS-08",
+      "status": "OPEN",
+      "assessment": "CS304A 2 credits/50 marks as one of group choices; specific SWAYAM selection/completion rules not supplied."
+    },
+    {
+      "id": "MSC-CS-09",
+      "status": "PARTIAL",
+      "assessment": "CS308L single lab, no artificial split. CS407P single project/internship assignment, preserve industry/research choices in evidence; no additional paper invented."
+    },
+    {
+      "id": "MSC-CS-10",
+      "status": "OPEN",
+      "assessment": "Context keys and mandatory flags are project mappings needing approval; no final canonical graph constructed."
+    }
+  ],
+  "sourceHashesVerified": 3,
+  "canonicalCurriculaCreated": 0,
+  "databaseWrites": 0
+}

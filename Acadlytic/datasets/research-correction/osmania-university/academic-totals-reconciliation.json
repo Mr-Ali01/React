@@ -1,0 +1,7127 @@
+{
+  "semesterRawSums": [
+    {
+      "package": 1,
+      "file": "research/OU-BCA-REG/R25-2025-partial.json",
+      "semester": 1,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 725,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 1,
+        "name": "Semester 1",
+        "sourceReportedCredits": 21,
+        "calculatedCredits": 21,
+        "sourceReportedMaxMarks": 725,
+        "calculatedMaxMarks": 725
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 1,
+      "file": "research/OU-BCA-REG/R25-2025-partial.json",
+      "semester": 2,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 725,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 2,
+        "name": "Semester 2",
+        "sourceReportedCredits": 21,
+        "calculatedCredits": 21,
+        "sourceReportedMaxMarks": 725,
+        "calculatedMaxMarks": 725
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 1,
+      "file": "research/OU-BCOM-CA/CBCS-2026-partial.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 1,
+        "sourceReportedCredits": 23,
+        "calculatedCredits": 23
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 1,
+      "file": "research/OU-BCOM-CA/CBCS-2026-partial.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 2,
+        "sourceReportedCredits": 23,
+        "calculatedCredits": 23
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 1,
+      "file": "research/OU-BCOM-CA/CBCS-2026-partial.json",
+      "semester": 3,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 3,
+        "sourceReportedCredits": 23,
+        "calculatedCredits": 23
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 1,
+      "file": "research/OU-BCOM-CA/CBCS-2026-partial.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 4,
+        "sourceReportedCredits": 23,
+        "calculatedCredits": 23
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 1,
+        "sourcePage": 3,
+        "reportedCredits": 25,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 2,
+        "sourcePage": 3,
+        "reportedCredits": 25,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+      "semester": 3,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 3,
+        "sourcePage": 3,
+        "reportedCredits": 25,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 4,
+        "sourcePage": 3,
+        "reportedCredits": 25,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+      "semester": 5,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 5,
+        "sourcePage": 4,
+        "reportedCredits": 21,
+        "notes": [
+          "College must offer at least three SEC/VAC options and student chooses one; source page 6. MDC must be from other streams/departments."
+        ]
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BBA-REG/CBCS-2025-26.json",
+      "semester": 6,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 6,
+        "sourcePage": 5,
+        "reportedCredits": 21,
+        "notes": [
+          "College must offer at least three SEC/VAC options and student chooses one; source page 6. MDC must be from other streams/departments."
+        ]
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 1,
+        "sourcePage": 2,
+        "reportedCredits": 23,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 2,
+        "sourcePage": 2,
+        "reportedCredits": 23,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+      "semester": 3,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 3,
+        "sourcePage": 2,
+        "reportedCredits": 23,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 4,
+        "sourcePage": 2,
+        "reportedCredits": 23,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+      "semester": 5,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 5,
+        "sourcePage": 2,
+        "reportedCredits": 20,
+        "notes": [
+          "First two rows on p2; remaining rows on p3 (see additional row page overrides)."
+        ]
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-BCOM-GEN/CBCS-2026-27.json",
+      "semester": 6,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 6,
+        "sourcePage": 3,
+        "reportedCredits": 20,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-MBA-DAY/AICTE-2025-26-I-II.json",
+      "semester": 1,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 30,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 1,
+        "sourcePage": 13,
+        "reportedCredits": 30,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-MBA-DAY/AICTE-2025-26-I-II.json",
+      "semester": 2,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 32,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 2,
+        "sourcePage": 14,
+        "reportedCredits": 32,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-MCA-REG/2022-23-I-II.json",
+      "semester": 1,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 26.0,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 1,
+        "sourcePage": 2,
+        "reportedCredits": 26,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-MCA-REG/2022-23-I-II.json",
+      "semester": 2,
+      "rowCount": 10,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 26.5,
+          "knownRows": 9,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 2,
+        "sourcePage": 3,
+        "reportedCredits": 26.5,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-MCA-REG/2023-24-III-IV.json",
+      "semester": 3,
+      "rowCount": 10,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 28.0,
+          "knownRows": 10,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 3,
+        "sourcePage": 2,
+        "reportedCredits": 28,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 2,
+      "file": "research/OU-MCA-REG/2023-24-III-IV.json",
+      "semester": 4,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 4,
+        "sourcePage": 3,
+        "reportedCredits": 20,
+        "notes": []
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 3,
+      "file": "research/OU-BCOM-CA/CBCS-2026-27-V-VI.json",
+      "semester": 5,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 5,
+        "sourcePage": [
+          2,
+          3
+        ],
+        "reportedCredits": 20
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 3,
+      "file": "research/OU-BCOM-CA/CBCS-2026-27-V-VI.json",
+      "semester": 6,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 6,
+        "sourcePage": 3,
+        "reportedCredits": 20
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 3,
+      "file": "research/OU-MBA-DAY/AICTE-2026-27-III-IV.json",
+      "semester": 3,
+      "rowCount": 15,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 69,
+          "knownRows": 15,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 3,
+        "sourcePage": 2,
+        "pageNumbering": "printed Year-II section",
+        "reportedCredits": 29,
+        "notes": [
+          "All 10 elective alternatives shown; official total implies two 5-credit electives, exact selection and cross-semester track rule must be confirmed."
+        ]
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 3,
+      "file": "research/OU-MBA-DAY/AICTE-2026-27-III-IV.json",
+      "semester": 4,
+      "rowCount": 15,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 69,
+          "knownRows": 15,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 15
+        }
+      },
+      "sourcePrintedSemester": {
+        "semesterNumber": 4,
+        "sourcePage": 35,
+        "pageNumbering": "printed Year-II section",
+        "reportedCredits": 29,
+        "notes": [
+          "Do not combine automatically with Part02 Year-I source; confirm cohort and rules."
+        ]
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 1,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 2,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+      "semester": 3,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 3,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 4,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+      "semester": 5,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 5,
+        "sourcePage": 3
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BA/CBCS-2026-27.json",
+      "semester": 6,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 6,
+        "sourcePage": 3
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 1,
+        "sourcePage": 3
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 2,
+        "sourcePage": 3
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+      "semester": 3,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 3,
+        "sourcePage": 3
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+      "semester": 4,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 4,
+        "sourcePage": 4
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+      "semester": 5,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 19,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 5,
+        "sourcePage": 4
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-BFSI/CBCS-2026-27.json",
+      "semester": 6,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 19,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 6,
+        "sourcePage": 4
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 1,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 2,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+      "semester": 3,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 3,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 4,
+        "sourcePage": 2
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+      "semester": 5,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 5,
+        "sourcePage": 3
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 4,
+      "file": "research/OU-BCOM-HONS/CBCS-2026-27.json",
+      "semester": 6,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 6,
+        "sourcePage": 3
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+      "semester": 1,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 1,
+        "sourcePage": 2,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+      "semester": 2,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 2,
+        "sourcePage": 2,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+      "semester": 3,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 3,
+        "sourcePage": 3,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+      "semester": 4,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 4,
+        "sourcePage": 3,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+      "semester": 5,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 5,
+        "sourcePage": 4,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-BA/CBCS-2021-22.json",
+      "semester": 6,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 6,
+        "sourcePage": 5,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 1,
+        "sourcePage": 2,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 2,
+        "sourcePage": 2,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+      "semester": 3,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 3,
+        "sourcePage": 2,
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 4,
+        "sourcePage": [
+          2,
+          3
+        ],
+        "calculatedCredits": 25
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+      "semester": 5,
+      "rowCount": 3,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 5,
+        "sourcePage": 3,
+        "calculatedCredits": 21
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-RET/AEDP-2025-26.json",
+      "semester": 6,
+      "rowCount": 3,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 6,
+        "sourcePage": 3,
+        "calculatedCredits": 21
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-TTM/CBCS-2026-27.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 1,
+        "sourcePage": 3,
+        "calculatedCredits": 23
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 5,
+      "file": "research/OU-BBA-TTM/CBCS-2026-27.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": {
+        "number": 2,
+        "sourcePage": 3,
+        "calculatedCredits": 23
+      },
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CA-NONMATH-2026.json",
+      "semester": 1,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 125,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 105,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CA-NONMATH-2026.json",
+      "semester": 2,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 125,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 105,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CA-NONMATH-2026.json",
+      "semester": 3,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 125,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 105,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CA-NONMATH-2026.json",
+      "semester": 4,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 125,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 105,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CA-NONMATH-2026.json",
+      "semester": 5,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 16,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 425,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 60,
+          "knownRows": 3,
+          "missingRows": 3
+        },
+        "externalMarks": {
+          "knownRowSum": 365,
+          "knownRows": 6,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CA-NONMATH-2026.json",
+      "semester": 6,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 12,
+          "knownRows": 5,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 325,
+          "knownRows": 5,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 40,
+          "knownRows": 2,
+          "missingRows": 4
+        },
+        "externalMarks": {
+          "knownRowSum": 285,
+          "knownRows": 5,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CA-NONMATH-2026.json",
+      "semester": null,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 100,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CS-2025.json",
+      "semester": 1,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 150,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 130,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CS-2025.json",
+      "semester": 2,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 150,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 130,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CS-2025.json",
+      "semester": 3,
+      "rowCount": 3,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 7,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 200,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 2
+        },
+        "externalMarks": {
+          "knownRowSum": 180,
+          "knownRows": 3,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CS-2025.json",
+      "semester": 4,
+      "rowCount": 3,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 7,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 200,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 2
+        },
+        "externalMarks": {
+          "knownRowSum": 180,
+          "knownRows": 3,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CS-2025.json",
+      "semester": 5,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 11,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 300,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "internalMarks": {
+          "knownRowSum": 40,
+          "knownRows": 2,
+          "missingRows": 2
+        },
+        "externalMarks": {
+          "knownRowSum": 260,
+          "knownRows": 4,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/CS-2025.json",
+      "semester": 6,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 150,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 130,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ECON-2025.json",
+      "semester": 1,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ECON-2025.json",
+      "semester": 2,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ECON-2025.json",
+      "semester": 3,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ECON-2025.json",
+      "semester": 4,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ECON-2025.json",
+      "semester": 5,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 26,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ECON-2025.json",
+      "semester": 6,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 22,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ECON-2025.json",
+      "semester": null,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 4,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-FOUR.json",
+      "semester": 1,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-FOUR.json",
+      "semester": 2,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-FOUR.json",
+      "semester": 3,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-FOUR.json",
+      "semester": 4,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-SIX.json",
+      "semester": 1,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 4,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-SIX.json",
+      "semester": 2,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 4,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-SIX.json",
+      "semester": 3,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 3,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-SIX.json",
+      "semester": 4,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 3,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-SIX.json",
+      "semester": 5,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 3,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ENG-2025-SIX.json",
+      "semester": 6,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 3,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MATH-2025.json",
+      "semester": 1,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 100,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "externalMarks": {
+          "knownRowSum": 80,
+          "knownRows": 1,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MATH-2025.json",
+      "semester": 2,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 100,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "externalMarks": {
+          "knownRowSum": 80,
+          "knownRows": 1,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MATH-2025.json",
+      "semester": 3,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 100,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "externalMarks": {
+          "knownRowSum": 80,
+          "knownRows": 1,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MATH-2025.json",
+      "semester": 4,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 100,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "externalMarks": {
+          "knownRowSum": 80,
+          "knownRows": 1,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MATH-2025.json",
+      "semester": 5,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 9,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 200,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 40,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "externalMarks": {
+          "knownRowSum": 160,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MATH-2025.json",
+      "semester": 6,
+      "rowCount": 3,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 11,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 250,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "internalMarks": {
+          "knownRowSum": 30,
+          "knownRows": 2,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 120,
+          "knownRows": 2,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MICRO-2025-PROPOSED.json",
+      "semester": 1,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MICRO-2025-PROPOSED.json",
+      "semester": 2,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MICRO-2025-PROPOSED.json",
+      "semester": 3,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MICRO-2025-PROPOSED.json",
+      "semester": 4,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MICRO-2025-PROPOSED.json",
+      "semester": 5,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/MICRO-2025-PROPOSED.json",
+      "semester": 6,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 7,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/POL-2025.json",
+      "semester": 1,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/POL-2025.json",
+      "semester": 2,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ZOO-2025.json",
+      "semester": 1,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 150,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 130,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ZOO-2025.json",
+      "semester": 2,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 150,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 130,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ZOO-2025.json",
+      "semester": 3,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 150,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 130,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ZOO-2025.json",
+      "semester": 4,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 5,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 150,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 20,
+          "knownRows": 1,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 130,
+          "knownRows": 2,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ZOO-2025.json",
+      "semester": 5,
+      "rowCount": 3,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 9,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 250,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "internalMarks": {
+          "knownRowSum": 40,
+          "knownRows": 2,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 210,
+          "knownRows": 3,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 6,
+      "file": "research/discipline-components/ZOO-2025.json",
+      "semester": 6,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 11,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 300,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "internalMarks": {
+          "knownRowSum": 50,
+          "knownRows": 3,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 250,
+          "knownRows": 4,
+          "missingRows": 0
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-ECO-2022-EXCERPT.json",
+      "semester": 1,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-ENG-2025.json",
+      "semester": 1,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 23,
+          "knownRows": 5,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-ENG-2025.json",
+      "semester": 2,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 25,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 550,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-ENG-2025.json",
+      "semester": 3,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 550,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-ENG-2025.json",
+      "semester": 4,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 550,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-TEL-UNDATED.json",
+      "semester": 1,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 525,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-TEL-UNDATED.json",
+      "semester": 2,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 525,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-TEL-UNDATED.json",
+      "semester": 3,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 525,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MA-TEL-UNDATED.json",
+      "semester": 4,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 525,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MCOM-2025.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MCOM-2025.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 550,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MCOM-2025.json",
+      "semester": 3,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 6,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 550,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MCOM-2025.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-CS-2025-I-II.json",
+      "semester": 1,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-CS-2025-I-II.json",
+      "semester": 2,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-CS-2025-III-IV.json",
+      "semester": 3,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-CS-2025-III-IV.json",
+      "semester": 4,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-ELE-2025.json",
+      "semester": 1,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-ELE-2025.json",
+      "semester": 2,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-MATH-2025.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-MATH-2025.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json",
+      "semester": 3,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 7,
+      "file": "research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json",
+      "semester": 4,
+      "rowCount": 6,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 6,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 6
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+      "semester": 3,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 825,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 255,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 570,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+      "semester": 4,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 825,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 255,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 570,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+      "semester": 5,
+      "rowCount": 10,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 22,
+          "knownRows": 10,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 750,
+          "knownRows": 8,
+          "missingRows": 2
+        },
+        "cie": {
+          "knownRowSum": 330,
+          "knownRows": 10,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 520,
+          "knownRows": 8,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+      "semester": 6,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 22,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 825,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 255,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 570,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+      "semester": 7,
+      "rowCount": 10,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 10,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 750,
+          "knownRows": 8,
+          "missingRows": 2
+        },
+        "cie": {
+          "knownRowSum": 280,
+          "knownRows": 9,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 520,
+          "knownRows": 8,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CIVIL-R24-III-VIII.json",
+      "semester": 8,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 15,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 450,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 140,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 310,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json",
+      "semester": 3,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 4,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 175,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 55,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 120,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-CSE-IT-COMMON-R24.json",
+      "semester": 4,
+      "rowCount": 2,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 6,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 200,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 60,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 140,
+          "knownRows": 2,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 2
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-EEE-2025-III-IV.json",
+      "semester": 3,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 24,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 825,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 255,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 570,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-EEE-2025-III-IV.json",
+      "semester": 4,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 825,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 255,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 570,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-GROUP-A-2024.json",
+      "semester": 1,
+      "rowCount": 9,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 21.0,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 825,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 275,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 550,
+          "knownRows": 9,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 9
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/BE-GROUP-A-2024.json",
+      "semester": 2,
+      "rowCount": 10,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 19.5,
+          "knownRows": 8,
+          "missingRows": 2
+        },
+        "maxMarks": {
+          "knownRowSum": 925,
+          "knownRows": 10,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 305,
+          "knownRows": 10,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 620,
+          "knownRows": 10,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 10
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/ME-STR-2019.json",
+      "semester": 1,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 18,
+          "knownRows": 7,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 600,
+          "knownRows": 6,
+          "missingRows": 2
+        },
+        "cie": {
+          "knownRowSum": 280,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 420,
+          "knownRows": 6,
+          "missingRows": 2
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/ME-STR-2019.json",
+      "semester": 2,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 18,
+          "knownRows": 7,
+          "missingRows": 1
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 5,
+          "missingRows": 3
+        },
+        "cie": {
+          "knownRowSum": 300,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 350,
+          "knownRows": 5,
+          "missingRows": 3
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/ME-STR-2019.json",
+      "semester": 3,
+      "rowCount": 3,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 16,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 200,
+          "knownRows": 2,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 160,
+          "knownRows": 3,
+          "missingRows": 0
+        },
+        "see": {
+          "knownRowSum": 140,
+          "knownRows": 2,
+          "missingRows": 1
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 3
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 8,
+      "file": "research/curriculum-evidence/ME-STR-2019.json",
+      "semester": 4,
+      "rowCount": 1,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 16,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 200,
+          "knownRows": 1,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 1
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/MSW.json",
+      "semester": 1,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 10,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 3,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 5,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 6,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 7,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 8,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BALLB.json",
+      "semester": 9,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BED.json",
+      "semester": 1,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BED.json",
+      "semester": 2,
+      "rowCount": 8,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 8,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 8
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BED.json",
+      "semester": 3,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/BED.json",
+      "semester": 4,
+      "rowCount": 7,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 500,
+          "knownRows": 7,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 7
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/LLB.json",
+      "semester": 1,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/LLB.json",
+      "semester": 2,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/LLB.json",
+      "semester": 3,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/LLB.json",
+      "semester": 4,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/LLB.json",
+      "semester": 5,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/LLB.json",
+      "semester": 6,
+      "rowCount": 5,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "maxMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "cie": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "see": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 5
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    },
+    {
+      "package": 9,
+      "file": "research/curriculum-evidence/MLISC.json",
+      "semester": 1,
+      "rowCount": 4,
+      "rawRowSums": {
+        "credits": {
+          "knownRowSum": 20,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "maxMarks": {
+          "knownRowSum": 400,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "cie": {
+          "knownRowSum": 90,
+          "knownRows": 3,
+          "missingRows": 1
+        },
+        "see": {
+          "knownRowSum": 310,
+          "knownRows": 4,
+          "missingRows": 0
+        },
+        "internalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        },
+        "externalMarks": {
+          "knownRowSum": 0,
+          "knownRows": 0,
+          "missingRows": 4
+        }
+      },
+      "sourcePrintedSemester": null,
+      "status": "RAW_SUM_NOT_CERTIFIED_SELECTION_ADJUSTED_TOTAL"
+    }
+  ],
+  "warning": "Raw sums are not certified curriculum totals; selection and cohort rules unresolved.",
+  "reportedDiscrepancies": {
+    "BComHonours": {
+      "printedProgram": 132,
+      "printedSemesterSumReported": 139,
+      "rawCreditSum": 136
+    },
+    "MAEnglish": {
+      "reportedHeading": 90,
+      "reportedSemesterSum": 96
+    },
+    "EEE": {
+      "reportedCIE": 330,
+      "reportedSEE": 570,
+      "rawSemesterIV_CIE": 255
+    }
+  }
+}

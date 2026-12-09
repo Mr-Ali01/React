@@ -23,6 +23,7 @@ import com.acadlytic.modules.academic.entity.CurriculumStatus;
 import com.acadlytic.modules.academic.repository.CourseRepository;
 import com.acadlytic.modules.academic.repository.CurriculumRepository;
 import com.acadlytic.modules.academic.repository.CurriculumSubjectRepository;
+import com.acadlytic.modules.academic.repository.SubjectRepository;
 import com.acadlytic.modules.academic.service.AcademicCourseService;
 import com.acadlytic.modules.academic.service.AcademicCurriculumConfigService;
 import com.acadlytic.modules.academic.service.AcademicCurriculumService;
@@ -76,6 +77,7 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
     @Autowired private CourseRepository courseRepository;
     @Autowired private CurriculumRepository curriculumRepository;
     @Autowired private CurriculumSubjectRepository curriculumSubjectRepository;
+    @Autowired private SubjectRepository subjectRepository;
     @Autowired private PlatformTransactionManager transactionManager;
     @Autowired private CollegeManagementService collegeManagementService;
     @Autowired private AcademicCourseService courseService;
@@ -116,8 +118,7 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
         // Cross-tenant & same-tenant wrong-parent rejection
         authenticate(ownerA);
         MockHttpServletRequest req = new MockHttpServletRequest();
-        CourseDetailResponse courseA = courseService.createCourse(
-                new CreateCourseRequest("C1", "Course 1", com.acadlytic.modules.academic.entity.CourseDegreeType.UG, 2), req);
+        CourseDetailResponse courseA = seedLegacyCourse(collegeA.getId(), "C1", "Course 1", 2);
         CurriculumDetailResponse currA1 = curriculumService.createCurriculum(courseA.id(), new CreateCurriculumRequest("v1"), req);
         CurriculumDetailResponse currA2 = curriculumService.createCurriculum(courseA.id(), new CreateCurriculumRequest("v2"), req);
         CurriculumMutationResponse<SemesterDetailResponse> semInA1 = semesterService.createSemester(
@@ -146,10 +147,8 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
         authenticate(owner);
         MockHttpServletRequest req = new MockHttpServletRequest();
 
-        CourseDetailResponse course = courseService.createCourse(
-                new CreateCourseRequest("CONC", "Concurrency Course", com.acadlytic.modules.academic.entity.CourseDegreeType.UG, 1), req);
-        SubjectResponse subj = subjectService.createSubject(
-                new CreateSubjectRequest("SUB1", "Subject 1", AcademicUnitType.THEORY), req);
+        CourseDetailResponse course = seedLegacyCourse(college.getId(), "CONC", "Concurrency Course", 1);
+        SubjectResponse subj = seedSubject(college.getId(), "SUB1", "Subject 1", AcademicUnitType.THEORY);
         CurriculumDetailResponse draft = curriculumService.createCurriculum(
                 course.id(), new CreateCurriculumRequest("v1"), req);
 
@@ -236,10 +235,8 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
         authenticate(owner);
         MockHttpServletRequest req = new MockHttpServletRequest();
 
-        CourseDetailResponse course = courseService.createCourse(
-                new CreateCourseRequest("RACE1", "Race Course", com.acadlytic.modules.academic.entity.CourseDegreeType.UG, 1), req);
-        SubjectResponse subj = subjectService.createSubject(
-                new CreateSubjectRequest("RS1", "Race Subject", AcademicUnitType.THEORY), req);
+        CourseDetailResponse course = seedLegacyCourse(college.getId(), "RACE1", "Race Course", 1);
+        SubjectResponse subj = seedSubject(college.getId(), "RS1", "Race Subject", AcademicUnitType.THEORY);
         CurriculumDetailResponse draft = curriculumService.createCurriculum(
                 course.id(), new CreateCurriculumRequest("v1"), req);
         CurriculumMutationResponse<SemesterDetailResponse> sem = semesterService.createSemester(
@@ -347,6 +344,7 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
                 .isEqualTo("COURSE_INACTIVE");
 
         // 3. Concurrent College Suspension vs Academic Mutation (College lock)
+        CourseDetailResponse race2Course = seedLegacyCourse(college.getId(), "RACE2", "Should Fail", 1);
         CountDownLatch collegeLocked = new CountDownLatch(1);
         CountDownLatch releaseCollege = new CountDownLatch(1);
         Future<?> suspendTask = pool.submit(() -> {
@@ -366,8 +364,9 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
         Future<Throwable> createUnderSuspendedCollege = pool.submit(() -> {
             authenticate(owner);
             try {
-                courseService.createCourse(
-                        new CreateCourseRequest("RACE2", "Should Fail", com.acadlytic.modules.academic.entity.CourseDegreeType.UG, 1),
+                curriculumService.createCurriculum(
+                        race2Course.id(),
+                        new CreateCurriculumRequest("v-fail"),
                         new MockHttpServletRequest());
                 return null;
             } catch (Throwable t) {
@@ -399,6 +398,7 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
             College collegeA = seedCollege(CollegeApprovalStatus.APPROVED, CollegeStatus.ACTIVE);
             User ownerA = seedUser(collegeA.getId(), Role.COLLEGE_OWNER, "bv01-owner-a@test.com");
             User superAdmin = seedUser(null, Role.SUPER_ADMIN, "bv01-sa@test.com");
+            CourseDetailResponse courseA = seedLegacyCourse(collegeA.getId(), "BV01A", "Blocked Course", 6);
 
             CountDownLatch suspendLocked = new CountDownLatch(1);
             CountDownLatch releaseSuspend = new CountDownLatch(1);
@@ -426,8 +426,9 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
             Future<Throwable> createAfterSuspend = pool.submit(() -> {
                 authenticate(ownerA);
                 try {
-                    courseService.createCourse(
-                            new CreateCourseRequest("BV01A", "Blocked Course", com.acadlytic.modules.academic.entity.CourseDegreeType.UG, 6),
+                    curriculumService.createCurriculum(
+                            courseA.id(),
+                            new CreateCurriculumRequest("v-blocked"),
                             new MockHttpServletRequest());
                     return null;
                 } catch (Throwable t) {
@@ -448,24 +449,26 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
             readNewTx.executeWithoutResult(status -> {
                 assertThat(collegeRepository.findById(collegeA.getId()).orElseThrow().getStatus())
                         .isEqualTo(CollegeStatus.SUSPENDED);
-                assertThat(courseRepository.countByCollegeId(collegeA.getId())).isZero();
+                assertThat(courseRepository.countByCollegeId(collegeA.getId())).isEqualTo(1L);
                 assertThat(auditEventRepository.findByCollegeId(collegeA.getId()))
                         .anyMatch(e -> e.getEventType() == AuditEventType.COLLEGE_SUSPENDED)
-                        .noneMatch(e -> e.getEventType() == AuditEventType.ACADEMIC_COURSE_CREATED);
+                        .noneMatch(e -> e.getEventType() == AuditEventType.ACADEMIC_CURRICULUM_CREATED);
             });
 
             // Scenario B: Academic mutation acquires College lock first and commits; suspension waits, commits, and subsequent mutations reject
             College collegeB = seedCollege(CollegeApprovalStatus.APPROVED, CollegeStatus.ACTIVE);
             User ownerB = seedUser(collegeB.getId(), Role.COLLEGE_OWNER, "bv01-owner-b@test.com");
+            CourseDetailResponse courseB = seedLegacyCourse(collegeB.getId(), "BV01B", "Committed Before Suspension", 6);
 
             CountDownLatch courseLocked = new CountDownLatch(1);
             CountDownLatch releaseCourse = new CountDownLatch(1);
-            Future<CourseDetailResponse> courseWinTask = pool.submit(() -> {
+            Future<CurriculumDetailResponse> courseWinTask = pool.submit(() -> {
                 authenticate(ownerB);
                 try {
                     return writeTx.execute(status -> {
-                        CourseDetailResponse created = courseService.createCourse(
-                                new CreateCourseRequest("BV01B", "Committed Before Suspension", com.acadlytic.modules.academic.entity.CourseDegreeType.UG, 6),
+                        CurriculumDetailResponse created = curriculumService.createCurriculum(
+                                courseB.id(),
+                                new CreateCurriculumRequest("v1"),
                                 new MockHttpServletRequest());
                         courseLocked.countDown();
                         try {
@@ -494,23 +497,26 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
             });
             Thread.sleep(150);
             releaseCourse.countDown();
-            CourseDetailResponse committedCourse = courseWinTask.get(15, TimeUnit.SECONDS);
+            CurriculumDetailResponse committedCurriculum = courseWinTask.get(15, TimeUnit.SECONDS);
             suspendAfterCourse.get(15, TimeUnit.SECONDS);
 
-            assertThat(committedCourse.code()).isEqualTo("BV01B");
+            assertThat(committedCurriculum.versionLabel()).isEqualTo("v1");
             readNewTx.executeWithoutResult(status -> {
                 assertThat(collegeRepository.findById(collegeB.getId()).orElseThrow().getStatus())
                         .isEqualTo(CollegeStatus.SUSPENDED);
-                assertThat(courseRepository.countByCollegeId(collegeB.getId())).isEqualTo(1L);
+                assertThat(curriculumRepository.findAll().stream()
+                        .filter(cur -> courseB.id().equals(cur.getCourseId()) && collegeB.getId().equals(cur.getCollegeId()))
+                        .count()).isEqualTo(1L);
                 assertThat(auditEventRepository.findByCollegeId(collegeB.getId()))
-                        .anyMatch(e -> e.getEventType() == AuditEventType.ACADEMIC_COURSE_CREATED)
+                        .anyMatch(e -> e.getEventType() == AuditEventType.ACADEMIC_CURRICULUM_CREATED)
                         .anyMatch(e -> e.getEventType() == AuditEventType.COLLEGE_SUSPENDED);
             });
 
             authenticate(ownerB);
             try {
-                assertThatThrownBy(() -> courseService.createCourse(
-                        new CreateCourseRequest("BV01B2", "Post-Suspension Course", com.acadlytic.modules.academic.entity.CourseDegreeType.UG, 6),
+                assertThatThrownBy(() -> curriculumService.createCurriculum(
+                        courseB.id(),
+                        new CreateCurriculumRequest("v2"),
                         new MockHttpServletRequest()))
                         .isInstanceOf(AppException.class)
                         .extracting(e -> ((AppException) e).getErrorCode())
@@ -521,6 +527,33 @@ class AcademicSecurityAndConcurrencyIntegrationTest extends AbstractMySqlIntegra
         } finally {
             pool.shutdownNow();
         }
+    }
+
+    private SubjectResponse seedSubject(Long collegeId, String code, String name, AcademicUnitType unitType) {
+        com.acadlytic.modules.academic.entity.Subject s = new com.acadlytic.modules.academic.entity.Subject();
+        s.setCollegeId(collegeId);
+        s.setCode(code);
+        s.setName(name);
+        s.setDefaultUnitType(unitType);
+        s.setStatus(AcademicRecordStatus.ACTIVE);
+        com.acadlytic.modules.academic.entity.Subject saved = subjectRepository.saveAndFlush(s);
+        return new SubjectResponse(saved.getId(), saved.getCode(), saved.getName(), saved.getDefaultUnitType(),
+                saved.getStatus(), null, null, saved.getVersion(), saved.getCreatedAt(), saved.getUpdatedAt());
+    }
+
+    private CourseDetailResponse seedLegacyCourse(Long collegeId, String code, String name, int durationSemesters) {
+        com.acadlytic.modules.academic.entity.Course c = new com.acadlytic.modules.academic.entity.Course();
+        c.setCollegeId(collegeId);
+        c.setCode(code);
+        c.setName(name);
+        c.setDegreeType(com.acadlytic.modules.academic.entity.CourseDegreeType.UG);
+        c.setDurationSemesters(durationSemesters);
+        c.setStatus(AcademicRecordStatus.ACTIVE);
+        com.acadlytic.modules.academic.entity.Course saved = courseRepository.saveAndFlush(c);
+        return new CourseDetailResponse(saved.getId(), saved.getCode(), saved.getName(), saved.getDegreeType(),
+                saved.getDurationSemesters(), saved.getStatus(),
+                null, null, null, null, null,
+                saved.getVersion(), saved.getCreatedAt(), saved.getUpdatedAt(), List.of());
     }
 
     private College seedCollege(CollegeApprovalStatus approvalStatus, CollegeStatus status) {

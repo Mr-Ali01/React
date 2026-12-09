@@ -1,0 +1,855 @@
+{
+  "courseCode": "OU-BCA-REG",
+  "scheme": "R25",
+  "admittedFrom": "2025-26",
+  "durationSemesters": 6,
+  "status": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "sources": [
+    {
+      "id": "BCA1",
+      "filename": "BCA I&II Sem syllabi 2025-26.pdf.pdf",
+      "sha256": "82f5a00759a900baa5ded4782bf68597af6f9cc675bfeb62ccdf9003a7ae15d1",
+      "pages": 52,
+      "provenance": "User-supplied original university syllabus PDF; structure tables visually inspected"
+    },
+    {
+      "id": "BCA2",
+      "filename": "Signed BCA III & IV Sem Syllabus 2026_27.pdf",
+      "sha256": "95a1a903dd992b435b2f42881123c61113651fd817428fbc3fc5a77f3aa6ba00",
+      "pages": 62,
+      "provenance": "User-supplied original university syllabus PDF; structure tables visually inspected"
+    }
+  ],
+  "semesters": [
+    {
+      "semester": 1,
+      "slots": [
+        {
+          "sourceCode": "CC101",
+          "title": "Mathematical Foundations of Computer Science",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "CC102",
+          "title": "Computer Architecture",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "SEC101",
+          "title": "Programming in C",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "SEC102",
+          "title": "Web Technologies",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "AEC101",
+          "title": "Effective Communication",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "CC102P",
+          "title": "Computer Architecture Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "SEC101P",
+          "title": "Programming in C Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "SEC102P",
+          "title": "Web Technologies Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        }
+      ],
+      "printedCredits": 21,
+      "printedSEE": 500,
+      "printedCIE": 225,
+      "calculatedSlotCredits": 21,
+      "calculatedSlotMarks": 725
+    },
+    {
+      "semester": 2,
+      "slots": [
+        {
+          "sourceCode": "CC103",
+          "title": "Probability and Statistics",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "CC104",
+          "title": "Data Structures",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "CC105",
+          "title": "Operating Systems",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "SEC103",
+          "title": "Object Oriented Programming using Java",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "VAC101",
+          "title": "Indian Constitution",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "CC104P",
+          "title": "Data Structures Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "CC105P",
+          "title": "Operating Systems Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "SEC103P",
+          "title": "Object Oriented Programming using Java Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA1",
+            "page": 5
+          }
+        }
+      ],
+      "printedCredits": 21,
+      "printedSEE": 500,
+      "printedCIE": 225,
+      "calculatedSlotCredits": 21,
+      "calculatedSlotMarks": 725
+    },
+    {
+      "semester": 3,
+      "slots": [
+        {
+          "sourceCode": "PCC301",
+          "title": "Database Systems",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "sourceCode": "PCC302",
+          "title": "Software Engineering",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "sourceCode": "PCC303",
+          "title": "Applied Mathematics",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "sourceCode": "PCC304",
+          "title": "Python Programming",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "sourceCode": "HSC305",
+          "title": "Environmental Science",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "sourceCode": "LCC301",
+          "title": "Database Systems Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "sourceCode": "LCC302",
+          "title": "Software Engineering Lab",
+          "credits": 1,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "sourceCode": "LCC304",
+          "title": "Python Programming Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "slotCode": "PEC-S3",
+          "internalSlotIdentifier": true,
+          "credits": 3,
+          "selectionCount": 1,
+          "options": [
+            {
+              "sourceCode": "PEC306",
+              "title": "Basics of Data Analytics using Spreadsheet",
+              "credits": 3,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "SEE": 70,
+                "CIE": 30
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "BCA2",
+                "page": 4
+              },
+              "pairedOptionKey": "306"
+            },
+            {
+              "sourceCode": "PEC307",
+              "title": "Feature Engineering",
+              "credits": 3,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "SEE": 70,
+                "CIE": 30
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "BCA2",
+                "page": 4
+              },
+              "pairedOptionKey": "307"
+            },
+            {
+              "sourceCode": "PEC308",
+              "title": "Web Programming",
+              "credits": 3,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "SEE": 70,
+                "CIE": 30
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "BCA2",
+                "page": 4
+              },
+              "pairedOptionKey": "308"
+            }
+          ],
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        },
+        {
+          "slotCode": "LEC-S3",
+          "internalSlotIdentifier": true,
+          "credits": 1,
+          "selectionCount": 1,
+          "options": [
+            {
+              "sourceCode": "LEC306",
+              "title": "Basics of Data Analytics using Spreadsheet Lab",
+              "credits": 1,
+              "maxMarks": 75,
+              "assessmentComponents": {
+                "SEE": 50,
+                "CIE": 25
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "LAB",
+              "source": {
+                "id": "BCA2",
+                "page": 4
+              },
+              "pairedOptionKey": "306"
+            },
+            {
+              "sourceCode": "LEC307",
+              "title": "Feature Engineering Lab",
+              "credits": 1,
+              "maxMarks": 75,
+              "assessmentComponents": {
+                "SEE": 50,
+                "CIE": 25
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "LAB",
+              "source": {
+                "id": "BCA2",
+                "page": 4
+              },
+              "pairedOptionKey": "307"
+            },
+            {
+              "sourceCode": "LEC308",
+              "title": "Web Programming Lab",
+              "credits": 1,
+              "maxMarks": 75,
+              "assessmentComponents": {
+                "SEE": 50,
+                "CIE": 25
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "LAB",
+              "source": {
+                "id": "BCA2",
+                "page": 4
+              },
+              "pairedOptionKey": "308"
+            }
+          ],
+          "source": {
+            "id": "BCA2",
+            "page": 4
+          }
+        }
+      ],
+      "printedCredits": 24,
+      "printedSEE": 620,
+      "printedCIE": 280,
+      "calculatedSlotCredits": 24,
+      "calculatedSlotMarks": 900
+    },
+    {
+      "semester": 4,
+      "slots": [
+        {
+          "sourceCode": "PCC401",
+          "title": "Cloud Computing",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "PCC402",
+          "title": "Computer Networks",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "PCC403",
+          "title": "Design and Analysis of Algorithm",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "PCC404",
+          "title": "Artificial Intelligence",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "PCC405",
+          "title": "Introduction to Machine Learning",
+          "credits": 3,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "SEE": 70,
+            "CIE": 30
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "LCC402",
+          "title": "Computer Networks Lab",
+          "credits": 1,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "LCC404",
+          "title": "Artificial Intelligence Lab",
+          "credits": 1,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "sourceCode": "LCC405",
+          "title": "Introduction to Machine Learning Lab",
+          "credits": 2,
+          "maxMarks": 75,
+          "assessmentComponents": {
+            "SEE": 50,
+            "CIE": 25
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "LAB",
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "slotCode": "PEC-S4",
+          "internalSlotIdentifier": true,
+          "credits": 3,
+          "selectionCount": 1,
+          "options": [
+            {
+              "sourceCode": "PEC406",
+              "title": "Data Visualization",
+              "credits": 3,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "SEE": 70,
+                "CIE": 30
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "BCA2",
+                "page": 5
+              },
+              "pairedOptionKey": "406"
+            },
+            {
+              "sourceCode": "PEC407",
+              "title": "Advanced Web Programming",
+              "credits": 3,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "SEE": 70,
+                "CIE": 30
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "BCA2",
+                "page": 5
+              },
+              "pairedOptionKey": "407"
+            }
+          ],
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        },
+        {
+          "slotCode": "LEC-S4",
+          "internalSlotIdentifier": true,
+          "credits": 1,
+          "selectionCount": 1,
+          "options": [
+            {
+              "sourceCode": "LEC406",
+              "title": "Data Visualization Lab",
+              "credits": 1,
+              "maxMarks": 75,
+              "assessmentComponents": {
+                "SEE": 50,
+                "CIE": 25
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "LAB",
+              "source": {
+                "id": "BCA2",
+                "page": 5
+              },
+              "pairedOptionKey": "406"
+            },
+            {
+              "sourceCode": "LEC407",
+              "title": "Advanced Web Programming Lab",
+              "credits": 1,
+              "maxMarks": 75,
+              "assessmentComponents": {
+                "SEE": 50,
+                "CIE": 25
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "LAB",
+              "source": {
+                "id": "BCA2",
+                "page": 5
+              },
+              "pairedOptionKey": "407"
+            }
+          ],
+          "source": {
+            "id": "BCA2",
+            "page": 5
+          }
+        }
+      ],
+      "printedCredits": 23,
+      "printedSEE": 620,
+      "printedCIE": 280,
+      "calculatedSlotCredits": 23,
+      "calculatedSlotMarks": 900
+    }
+  ],
+  "initialCredits": [
+    21,
+    21,
+    24,
+    21,
+    22,
+    19
+  ],
+  "revisedCredits": [
+    21,
+    21,
+    24,
+    23,
+    20,
+    17
+  ],
+  "revisedProgramCredits": 126,
+  "verifiedStructureCredits": 89,
+  "verifiedStructureMarks": 3250,
+  "missingFinalSemesters": [
+    5,
+    6
+  ],
+  "historicalTentativeEvidence": {
+    "source": "BCA1",
+    "pages": [
+      6,
+      7,
+      8
+    ],
+    "status": "TENTATIVE_SUPERSEDED_IN_PART",
+    "note": "Do not merge with revised scheme. Final V–VI structures absent."
+  },
+  "rules": [
+    {
+      "source": "BCA1",
+      "page": 48,
+      "rule": "Combined grade F below 40%; separate pass criteria require review; no single passingMarks asserted."
+    },
+    {
+      "source": "BCA1",
+      "page": 50,
+      "rule": "Minimum degree CGPA 5; SGPA only after all semester subjects cleared; pass/fail courses excluded from SGPA/CGPA."
+    },
+    {
+      "source": "BCA2",
+      "pages": [
+        4,
+        5
+      ],
+      "rule": "Professional elective and corresponding lab share option suffix; retain paired selection pending explicit rule confirmation."
+    }
+  ],
+  "blockers": [
+    "Final revised V–VI subject tables absent",
+    "Linked elective theory/lab representation requires confirmation and potentially model extension",
+    "Separate passing requirements and offering scope require confirmation"
+  ],
+  "mappingNote": "Group slot identifiers are internal research identifiers, not official paper codes."
+}

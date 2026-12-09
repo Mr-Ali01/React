@@ -1,0 +1,2965 @@
+{
+  "findings": [
+    {
+      "findingId": "CF-57B-01",
+      "sourceRecord": {
+        "findingId": "CF-57B-01",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-02",
+      "sourceRecord": {
+        "findingId": "CF-57B-02",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-03",
+      "sourceRecord": {
+        "findingId": "CF-57B-03",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-04",
+      "sourceRecord": {
+        "findingId": "CF-57B-04",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-05",
+      "sourceRecord": {
+        "findingId": "CF-57B-05",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-06",
+      "sourceRecord": {
+        "findingId": "CF-57B-06",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-07",
+      "sourceRecord": {
+        "findingId": "CF-57B-07",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-08",
+      "sourceRecord": {
+        "findingId": "CF-57B-08",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-09",
+      "sourceRecord": {
+        "findingId": "CF-57B-09",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-10",
+      "sourceRecord": {
+        "findingId": "CF-57B-10",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-11",
+      "sourceRecord": {
+        "findingId": "CF-57B-11",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-12",
+      "sourceRecord": {
+        "findingId": "CF-57B-12",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-13",
+      "sourceRecord": {
+        "findingId": "CF-57B-13",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-14",
+      "sourceRecord": {
+        "findingId": "CF-57B-14",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-15",
+      "sourceRecord": {
+        "findingId": "CF-57B-15",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-16",
+      "sourceRecord": {
+        "findingId": "CF-57B-16",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-17",
+      "sourceRecord": {
+        "findingId": "CF-57B-17",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-18",
+      "sourceRecord": {
+        "findingId": "CF-57B-18",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-19",
+      "sourceRecord": {
+        "findingId": "CF-57B-19",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-20",
+      "sourceRecord": {
+        "findingId": "CF-57B-20",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-21",
+      "sourceRecord": {
+        "findingId": "CF-57B-21",
+        "status": "BLOCKED",
+        "severity": "HIGH",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-22",
+      "sourceRecord": {
+        "findingId": "CF-57B-22",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-23",
+      "sourceRecord": {
+        "findingId": "CF-57B-23",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-24",
+      "sourceRecord": {
+        "findingId": "CF-57B-24",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-25",
+      "sourceRecord": {
+        "findingId": "CF-57B-25",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-26",
+      "sourceRecord": {
+        "findingId": "CF-57B-26",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-27",
+      "sourceRecord": {
+        "findingId": "CF-57B-27",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-28",
+      "sourceRecord": {
+        "findingId": "CF-57B-28",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-29",
+      "sourceRecord": {
+        "findingId": "CF-57B-29",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-30",
+      "sourceRecord": {
+        "findingId": "CF-57B-30",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "CF-57B-31",
+      "sourceRecord": {
+        "findingId": "CF-57B-31",
+        "status": "BLOCKED",
+        "severity": "MEDIUM",
+        "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P01-01",
+      "sourceRecord": {
+        "description": "BCA III–VI and B.Com CA V–VI incomplete in Part 01",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P01-02",
+      "sourceRecord": {
+        "description": "Original PDF verification blocked; credits, marks and codes pending",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P01-03",
+      "sourceRecord": {
+        "description": "Zero import-ready curricula",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P01-04",
+      "sourceRecord": {
+        "findingId": "IR-57-P01-04",
+        "researchPart": 1,
+        "title": "Combined Theory and Practical mapping",
+        "description": "B.Com. CA combined assessment compatibility not demonstrated; identify affected rows and verify faithful representation.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P01-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P01-05",
+        "researchPart": 1,
+        "title": "Insufficient field-level mapping evidence",
+        "description": "Provide row-specific official codes, context keys, credits, marks, mandatory flags, combined assessment and classification evidence.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P01-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P01-06",
+        "researchPart": 1,
+        "title": "Cross-package reconciliation",
+        "description": "Reconcile Part 01 B.Com. CA I–IV with Part 03 V–VI; verify scheme consistency before merging.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-01",
+      "sourceRecord": {
+        "description": "MCA 2022–23 and 2023–24 cohort linkage unverified",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-02",
+      "sourceRecord": {
+        "description": "PEC413 and open-elective code conflicts",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-03",
+      "sourceRecord": {
+        "description": "MBA III–IV missing in Part 02",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-04",
+      "sourceRecord": {
+        "description": "Combined theory/practical representation needs decision",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P02-05",
+        "researchPart": 2,
+        "title": "Inconsistent row disposition",
+        "description": "Identify combined assessment rows separately; blanket classification of 62 BBA/B.Com. rows is not justified.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P02-06",
+        "researchPart": 2,
+        "title": "Overgeneralized MCA row classification",
+        "description": "Identify actual affected MCA 2023–24 rows rather than classifying all 14 as corrections; preserve official codes and evidence-backed context keys.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P02-07",
+        "researchPart": 2,
+        "title": "Missing elective dependency assessment",
+        "description": "Assess BBA specialization baskets, B.Com. cross-semester electives, selection counts, credits and mandatory requirements.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P02-08",
+        "researchPart": 2,
+        "title": "Missing individual row traceability",
+        "description": "Provide row IDs and field-level mapping; distinguish individual row incompleteness from parent curriculum incompleteness.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P02-09",
+        "researchPart": 2,
+        "title": "Credit and Marks validation missing",
+        "description": "Reconcile printed, calculated and elective-adjusted credit and marks totals.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P02-10",
+      "sourceRecord": {
+        "findingId": "IR-57-P02-10",
+        "researchPart": 2,
+        "title": "Cross-package reconciliation",
+        "description": "Reconcile MBA Part 02 I–II with Part 03 III–IV only after cohort applicability is established.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-01",
+      "sourceRecord": {
+        "description": "MBA specialization continuity unsupported by semester-local elective groups",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-02",
+      "sourceRecord": {
+        "description": "B.Com CA MDC503 applicability unresolved",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-03",
+      "sourceRecord": {
+        "description": "Passing marks not established and PDF verification blocked",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-04",
+      "sourceRecord": {
+        "description": "MBA 2025–26 versus 2026–27 cohort linkage",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P03-05",
+        "researchPart": 3,
+        "title": "Overgeneralized MBA row classification",
+        "description": "Separate affected elective rows from independently representable fixed papers and projects; do not classify all 30 as model decisions.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P03-06",
+        "researchPart": 3,
+        "title": "B.Com. linked elective dependency missing",
+        "description": "Assess B.Com. CA V–VI linked selections; blanket evidence-only classification of 12 rows is unjustified.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P03-07",
+        "researchPart": 3,
+        "title": "Incomplete field-level mapping",
+        "description": "Provide officialSubjectCode, contextKey, unitType, requirementType, isMandatoryOfficial, credits, maxMarks, passingMarks and elective association per row.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P03-08",
+        "researchPart": 3,
+        "title": "Incomplete academic totals reconciliation",
+        "description": "Separate CGPA and additional credits, internship treatment, MBA Year I/II totals, specialization-adjusted credits and CIE/SEE; independently derive totals where possible.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P03-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P03-09",
+        "researchPart": 3,
+        "title": "Publication and adoption gate interpretation",
+        "description": "Distinguish research metadata from actual service gates: active university/course, eligible scope, reconciled affiliation, published and verified official complete curriculum. Nullable passing marks are not universally blocking.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-01",
+      "sourceRecord": {
+        "description": "Honours printed and calculated credit discrepancies",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-02",
+      "sourceRecord": {
+        "description": "BFSI repeated AEC and missing apprenticeship/outreach codes",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-03",
+      "sourceRecord": {
+        "description": "BFSI alternative pathways and BA linked electives",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-04",
+      "sourceRecord": {
+        "findingId": "IR-57-P04-04",
+        "researchPart": 4,
+        "title": "Package integrity verification missing",
+        "description": "Execute and report local 7/7 expected checksums and JSON syntax checks.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P04-05",
+        "researchPart": 4,
+        "title": "Three-way Credit discrepancy",
+        "description": "Reconcile B.Com. Honours printed grand total 132, extracted row sum 136, and printed semester total sum 139; investigate extraction, source and additional components.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P04-06",
+        "researchPart": 4,
+        "title": "Overgeneralized row classification",
+        "description": "Identify affected Honours and BFSI rows individually; program totals and limited missing codes do not invalidate every row.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P04-07",
+        "researchPart": 4,
+        "title": "Inconsistent BFSI disposition",
+        "description": "Represent apprenticeship model limitations and code gaps separately with primary and secondary blockers.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P04-08",
+        "researchPart": 4,
+        "title": "Insufficient field-level mapping",
+        "description": "Provide row-specific identity, classification, credits, marks, mandatory flags, elective associations and implementation references.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P04-09",
+        "researchPart": 4,
+        "title": "Missing Marks reconciliation",
+        "description": "Reconcile internal, external, combined and elective-adjusted marks where evidence permits.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P04-10",
+      "sourceRecord": {
+        "findingId": "IR-57-P04-10",
+        "researchPart": 4,
+        "title": "Academic scheme applicability pending",
+        "description": "Compare BFSI 2025–26 and 2026–27 schemes; do not merge without evidence.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-01",
+      "sourceRecord": {
+        "description": "Historical BBA BA scheme",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-02",
+      "sourceRecord": {
+        "description": "Current admitted-batch applicability unverified",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-03",
+      "sourceRecord": {
+        "description": "Retail apprenticeship pathway model limitation",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-04",
+      "sourceRecord": {
+        "description": "Retail missing official codes",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-05",
+      "sourceRecord": {
+        "description": "TTM III–VI missing",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-06",
+        "researchPart": 5,
+        "title": "Package integrity verification missing",
+        "description": "Report actual seven expected hashes, JSON syntax, UTF-8 and internal reference checks.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-07",
+        "researchPart": 5,
+        "title": "Machine-readable register validation pending",
+        "description": "Validate 76 mapping entries for unique IDs, exact source coverage, required fields, dispositions, secondary blockers and finding references.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-08",
+        "researchPart": 5,
+        "title": "Overgeneralized BBA Business Analytics classification",
+        "description": "Separately assess specialization-linked electives, repeated codes and combined assessments rather than classifying all 39 identically.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-09",
+        "researchPart": 5,
+        "title": "Inconsistent Retail Operations classification",
+        "description": "Distinguish missing codes from unsupported apprenticeship pathways; record primary and secondary blockers for affected rows.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-10",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-10",
+        "researchPart": 5,
+        "title": "Individual row versus Curriculum completeness",
+        "description": "Missing TTM III–VI does not necessarily make the ten I–II rows individually incomplete.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-11",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-11",
+        "researchPart": 5,
+        "title": "Missing Marks and detailed Credit reconciliation",
+        "description": "Recalculate semester credits, CIE/SEE, combined assessments, elective-adjusted and alternative apprenticeship/project totals.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-12",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-12",
+        "researchPart": 5,
+        "title": "Missing implementation-level compatibility evidence",
+        "description": "Cite actual entities, schema and services; separate confirmed V14 limitations from assumptions.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P05-13",
+      "sourceRecord": {
+        "findingId": "IR-57-P05-13",
+        "researchPart": 5,
+        "title": "Specialization and historical scheme assessment incomplete",
+        "description": "Assess newer BBA BA schemes, specialization continuity and elective code discrepancies; do not assume historical scheme is current.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-01",
+      "sourceRecord": {
+        "description": "Discipline evidence cannot establish complete course combinations",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-02",
+      "sourceRecord": {
+        "description": "General English conflicting semester distributions",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-03",
+      "sourceRecord": {
+        "description": "Proposed Major/Minor discontinuation requires model decision if approved",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-04",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-04",
+        "researchPart": 6,
+        "title": "Overgeneralized row classification",
+        "description": "Differentiate proposed Major/Minor rules, missing codes, English scheme conflicts, linked theory/practical and uncertain applicability; not all 98 rows are evidence-only blockers.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-05",
+        "researchPart": 6,
+        "title": "Discipline-to-Course applicability matrix missing",
+        "description": "For all 11 combinations record confirmed, candidate and unresolved disciplines and missing evidence.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-06",
+        "researchPart": 6,
+        "title": "Subject identity assessment missing",
+        "description": "Assess CS versus CA, generic paper labels, shared Mathematics and context-specific identities; no name-only reuse.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-07",
+        "researchPart": 6,
+        "title": "Linked Theory and Practical requirements",
+        "description": "Verify accurate V14 representation of linked theory/practical elective selection.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-08",
+        "researchPart": 6,
+        "title": "Missing implementation-level compatibility evidence",
+        "description": "Cite entities, schema and service constraints; distinguish confirmed limitations from assumptions.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-09",
+        "researchPart": 6,
+        "title": "JSON row-mapping register validation pending",
+        "description": "Validate 98 unique source identities, candidate Course references, fields, secondary blockers and exact coverage.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-10",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-10",
+        "researchPart": 6,
+        "title": "Independent academic totals reconciliation missing",
+        "description": "Reconcile both English distributions, proposed 142-credit framework, discipline credits, theory/practical and CIE/SEE; no degree totals from incomplete evidence.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P06-11",
+      "sourceRecord": {
+        "findingId": "IR-57-P06-11",
+        "researchPart": 6,
+        "title": "Package validation evidence incomplete",
+        "description": "15/15 hashes reported; explicitly validate JSON, UTF-8, references and row identity.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-01",
+      "sourceRecord": {
+        "description": "PDF verification blocked; twelve PG courses lack rows",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-02",
+      "sourceRecord": {
+        "description": "MA English 90/96 discrepancy and undated Telugu scheme",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-03",
+      "sourceRecord": {
+        "description": "MCom specialization continuity and Microbiology linked theory/practical",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-04",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-04",
+        "researchPart": 7,
+        "title": "Package integrity verification missing",
+        "description": "Report actual 15/15 expected hashes, JSON syntax, UTF-8 and internal references.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-05",
+        "researchPart": 7,
+        "title": "Programmatic mapping validation not demonstrated",
+        "description": "Validate all 146 mappings for exact source correspondence, unique IDs, required fields, dispositions and blockers.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-06",
+        "researchPart": 7,
+        "title": "Individual row classification evidence missing",
+        "description": "Identify affected rows and reasons behind 78 correction and 25 model decision classifications.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-07",
+        "researchPart": 7,
+        "title": "M.Sc. Computer Science candidate verification incomplete",
+        "description": "Verify cohort, 2400 marks, elective identities and selection-adjusted credits, project/internship, codes and mandatory requirements before certification.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-08",
+        "researchPart": 7,
+        "title": "Incomplete paper-code and offering-scope assessment",
+        "description": "Assess Mathematics, Electronics and Economics paper-code discrepancies and campus/affiliated scope.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-09",
+        "researchPart": 7,
+        "title": "M.Sc. Microbiology academic discrepancy assessment incomplete",
+        "description": "Reconcile structure-table versus detailed syllabus credits and linked theory/practical.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-10",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-10",
+        "researchPart": 7,
+        "title": "Remaining 12 PG Courses individual readiness missing",
+        "description": "Record individual sources, scope, missing evidence and readiness for each of 12 courses.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-11",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-11",
+        "researchPart": 7,
+        "title": "Missing implementation-level compatibility evidence",
+        "description": "Cite actual entities, constraints and services for confirmed V14 limitations.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P07-12",
+      "sourceRecord": {
+        "findingId": "IR-57-P07-12",
+        "researchPart": 7,
+        "title": "Independent academic totals reconciliation incomplete",
+        "description": "Calculate semester credits, CIE/SEE, elective-adjusted totals and assessments; retain MA English 90/96 discrepancy.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-01",
+      "sourceRecord": {
+        "description": "EEE CIE 330/255 discrepancy",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-02",
+      "sourceRecord": {
+        "description": "Civil credit and code/title conflicts",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-03",
+      "sourceRecord": {
+        "description": "ME MOOCs substitution and two-phase project",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-04",
+      "sourceRecord": {
+        "description": "Four BE branches lack complete branch structures",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-05",
+        "researchPart": 8,
+        "title": "Package integrity verification missing",
+        "description": "Report actual 11/11 expected hashes, JSON, UTF-8 and references.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-06",
+        "researchPart": 8,
+        "title": "Programmatic mapping validation missing",
+        "description": "Validate 112 mappings for exact source correspondence, unique identities, required fields and finding references.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-07",
+        "researchPart": 8,
+        "title": "Overgeneralized Civil and EEE classification",
+        "description": "Identify specific affected Civil and EEE IV rows; totals discrepancy does not invalidate every row.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-08",
+        "researchPart": 8,
+        "title": "Overgeneralized M.E. classification",
+        "description": "Separate ordinary papers from MOOCs and two-phase project dependencies; historical applicability is a separate blocker.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-09",
+        "researchPart": 8,
+        "title": "Common Engineering applicability matrix missing",
+        "description": "Provide confirmed, candidate and unresolved applicability for all six BE branches.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-10",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-10",
+        "researchPart": 8,
+        "title": "Supplementary elective assessment incomplete",
+        "description": "Assess 16 excerpts for identities, groups, selection requirements, credits/marks and representability, separately from primary rows.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-11",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-11",
+        "researchPart": 8,
+        "title": "Civil Engineering academic reconciliation incomplete",
+        "description": "Identify affected rows, printed/calculated credits and conflicting official Subject identities.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-12",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-12",
+        "researchPart": 8,
+        "title": "Implementation-level compatibility evidence missing",
+        "description": "Cite entities, schema and services for audit, zero-credit, electives, MOOCs, internships and separate CIE/SEE.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P08-13",
+      "sourceRecord": {
+        "findingId": "IR-57-P08-13",
+        "researchPart": 8,
+        "title": "Independent academic totals and offering scope pending",
+        "description": "Assess semester credits, elective-adjusted marks, projects, branch scope and historical applicability; do not certify incomplete evidence.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-01",
+      "sourceRecord": {
+        "description": "PDF visual verification unsuccessful; nine courses without rows",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-02",
+      "sourceRecord": {
+        "description": "BEd conditional pedagogy and MOOC rules",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-03",
+      "sourceRecord": {
+        "description": "Four additional Commerce directory candidates",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-04",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-04",
+        "researchPart": 9,
+        "title": "Package integrity verification missing",
+        "description": "Report actual 11/11 expected hashes, JSON, UTF-8, references and unique row checks.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-05",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-05",
+        "researchPart": 9,
+        "title": "Mapping register validation missing",
+        "description": "Validate 115 entries for exact source correspondence, required fields, uniqueness and finding references.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-06",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-06",
+        "researchPart": 9,
+        "title": "Row disposition counts missing",
+        "description": "Classify all 115 rows with primary and secondary blockers and reconcile counts.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-07",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-07",
+        "researchPart": 9,
+        "title": "B.Ed. academic totals reconciliation incomplete",
+        "description": "Derive reported 80 credits, 2000 marks and 2400 hours where evidence permits; account for mutually exclusive pedagogy alternatives.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-08",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-08",
+        "researchPart": 9,
+        "title": "Law academic structure assessment incomplete",
+        "description": "Assess 80 LLB/BALLB rows for codes, contextual identities, compulsory/elective, clinical components, totals, scheme and scope.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-09",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-09",
+        "researchPart": 9,
+        "title": "MSW and Library Science compatibility incomplete",
+        "description": "Assess fieldwork, practical, project and historical applicability; preserve MLISC campus-only restriction.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-10",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-10",
+        "researchPart": 9,
+        "title": "Remaining nine Courses individual readiness missing",
+        "description": "Record individual source availability, scheme, offering scope and missing evidence for nine courses.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-11",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-11",
+        "researchPart": 9,
+        "title": "Additional directory candidates assessment incomplete",
+        "description": "Determine if four B.Com. variants are distinct current, historical or aliases; no canonical additions without approval.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-12",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-12",
+        "researchPart": 9,
+        "title": "Implementation-level compatibility evidence missing",
+        "description": "Cite actual entities, constraints and services for qualification eligibility, mutually exclusive subjects, MOOC completion and professional assessments.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "IR-57-P09-13",
+      "sourceRecord": {
+        "findingId": "IR-57-P09-13",
+        "researchPart": 9,
+        "title": "Source verification status ambiguity",
+        "description": "Distinguish access blocked, not executed, executed verification failed and verified source discrepancy; do not equate blocked access with academic failure.",
+        "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+        "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-01",
+      "sourceRecord": {
+        "description": "BBA BA specialization-linked electives",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-02",
+      "sourceRecord": {
+        "description": "Combined theory/practical",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-03",
+      "sourceRecord": {
+        "description": "Repeated or inconsistent elective codes",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-04",
+      "sourceRecord": {
+        "description": "Graded project and Viva",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-05",
+      "sourceRecord": {
+        "description": "Apprenticeship and alternative project assessment",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-06",
+      "sourceRecord": {
+        "description": "Missing Retail official codes",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-07",
+      "sourceRecord": {
+        "description": "Historical versus current scheme applicability",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-05-08",
+      "sourceRecord": {
+        "description": "TTM III–VI pending",
+        "provenance": "User-submitted integration report or externally documented research finding in conversation; concise transcription"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-01",
+      "sourceRecord": {
+        "id": "RF-06-01",
+        "finding": "Conflicting 2025-26 English distribution: 4+4+3+3+3+3 versus 5+5+5+5.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-02",
+      "sourceRecord": {
+        "id": "RF-06-02",
+        "finding": "Proposed B.Sc. framework 142 credits, 25 each semesters I–IV, 21 each V–VI; one minor dropped after IV; not final approval.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-03",
+      "sourceRecord": {
+        "id": "RF-06-03",
+        "finding": "Cross-semester major/minor role requires generic model review.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-04",
+      "sourceRecord": {
+        "id": "RF-06-04",
+        "finding": "Generic paper labels not confirmed official unique subject codes; do not fabricate.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-05",
+      "sourceRecord": {
+        "id": "RF-06-05",
+        "finding": "Linked Zoology theory/practical electives and alternative slots need faithful validation.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-06",
+      "sourceRecord": {
+        "id": "RF-06-06",
+        "finding": "Missing discipline-specific documents and second language selection; no combination-level approval established.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-07",
+      "sourceRecord": {
+        "id": "RF-06-07",
+        "finding": "Non-mathematics Computer Applications cannot substitute Computer Science.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-08",
+      "sourceRecord": {
+        "id": "RF-06-08",
+        "finding": "All original PDF screenshot attempts failed; indexed text only.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-09",
+      "sourceRecord": {
+        "id": "RF-06-09",
+        "finding": "Marks absent or incomplete for several sources; passing marks not established.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-06-10",
+      "sourceRecord": {
+        "id": "RF-06-10",
+        "finding": "Do not automatically merge historical and current versions or proposed frameworks.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-01",
+      "sourceRecord": {
+        "id": "RF-07-01",
+        "finding": "CS elective slots require distinct option identity evidence; no fabricated codes.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-02",
+      "sourceRecord": {
+        "id": "RF-07-02",
+        "finding": "MA English heading 90 vs 96 calculated and later stated; uncoded mandatory non-credit, ECA, seminar and research methodology.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-03",
+      "sourceRecord": {
+        "id": "RF-07-03",
+        "finding": "MCom linked specialization paths and combined E-commerce assessment; printed marks component totals inconsistent.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-04",
+      "sourceRecord": {
+        "id": "RF-07-04",
+        "finding": "Microbiology scheme explicitly proposed; structure vs detailed paper credit mismatch and linked practicals.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-05",
+      "sourceRecord": {
+        "id": "RF-07-05",
+        "finding": "Mathematics and Economics table code labels differ from detailed headings.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-06",
+      "sourceRecord": {
+        "id": "RF-07-06",
+        "finding": "Electronics explicitly affiliated; remaining semesters unavailable in extracted data.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-07",
+      "sourceRecord": {
+        "id": "RF-07-07",
+        "finding": "Telugu department webpage undated and misleading introductory label; newer scheme listed separately.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-08",
+      "sourceRecord": {
+        "id": "RF-07-08",
+        "finding": "All PDF visual screenshot attempts failed; no originals bundled.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-09",
+      "sourceRecord": {
+        "id": "RF-07-09",
+        "finding": "Passing marks and full adoption eligibility remain unverified.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-07-10",
+      "sourceRecord": {
+        "id": "RF-07-10",
+        "finding": "Twelve PG records have no extracted rows; index evidence is not curriculum evidence.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-01",
+      "sourceRecord": {
+        "id": "RF-08-01",
+        "finding": "Civil Semester III total 21 vs summary 22; overall table totals 165.5 vs summary 166.5",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-02",
+      "sourceRecord": {
+        "id": "RF-08-02",
+        "finding": "Group A BS203MT title differs from Civil compilation",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-03",
+      "sourceRecord": {
+        "id": "RF-08-03",
+        "finding": "Group A cannot be automatically mapped to plain CSE/EEE",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-04",
+      "sourceRecord": {
+        "id": "RF-08-04",
+        "finding": "ME historical applicability unresolved; slot identities need mapping",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-05",
+      "sourceRecord": {
+        "id": "RF-08-05",
+        "finding": "ME MOOCs substitution and civil open elective exclusion",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-06",
+      "sourceRecord": {
+        "id": "RF-08-06",
+        "finding": "Common R24 duplicate ES401EC code",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-07",
+      "sourceRecord": {
+        "id": "RF-08-07",
+        "finding": "Civil survey camp and internship span semesters; internship CIE ambiguous",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-08",
+      "sourceRecord": {
+        "id": "RF-08-08",
+        "finding": "Future 2027-28 VII/VIII applicability",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-09",
+      "sourceRecord": {
+        "id": "RF-08-09",
+        "finding": "Passing marks unknown; blank assessment values retained",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-10",
+      "sourceRecord": {
+        "id": "RF-08-10",
+        "finding": "Original PDF visuals unavailable; no verified import eligibility",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-11",
+      "sourceRecord": {
+        "id": "RF-08-11",
+        "finding": "Other branch structures still partial or index-only",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-08-12",
+      "sourceRecord": {
+        "id": "RF-08-12",
+        "finding": "EEE Semester IV printed CIE 330 versus extracted row sum 255; original visual verification blocked.",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-01",
+      "sourceRecord": {
+        "id": "RF-09-01",
+        "finding": "B.Ed. pedagogy eligibility and linked choices",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-02",
+      "sourceRecord": {
+        "id": "RF-09-02",
+        "finding": "B.Ed. apparent printed option code collisions",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-03",
+      "sourceRecord": {
+        "id": "RF-09-03",
+        "finding": "Mandatory MOOC and internship milestones",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-04",
+      "sourceRecord": {
+        "id": "RF-09-04",
+        "finding": "Law paper ordinals not stable subject codes; missing credits",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-05",
+      "sourceRecord": {
+        "id": "RF-09-05",
+        "finding": "Law optional papers and practical assessment rules",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-06",
+      "sourceRecord": {
+        "id": "RF-09-06",
+        "finding": "MSW and MLISC incomplete; campus scope protection",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-07",
+      "sourceRecord": {
+        "id": "RF-09-07",
+        "finding": "Nine programs listing-only; acquire exact scheme PDFs",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-08",
+      "sourceRecord": {
+        "id": "RF-09-08",
+        "finding": "Original PDF screenshot access failed for five extracted sets",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    },
+    {
+      "findingId": "RF-09-09",
+      "sourceRecord": {
+        "id": "RF-09-09",
+        "finding": "Additional B.Com Tax Pro, Ad & SP, Foreign Trade and Finance listed outside 64-record baseline; directory amendment requires approval",
+        "status": "OPEN"
+      },
+      "closureStatus": "OPEN_PENDING_INDIVIDUAL_EVIDENCE_REVIEW",
+      "remainingBlocker": "Individual closure not certified; original academic evidence and/or mapping review required"
+    }
+  ],
+  "sourceFindingRegister": {
+    "original": {
+      "schemaVersion": "1.0.0",
+      "universityCode": "OU",
+      "generatedDate": "2026-12-08",
+      "totalFindings": 31,
+      "workstreams": [
+        "WS-1: Official PDF Acquisition & Extraction (CF-57B-04,05,06,10,11-15,20,21-27)",
+        "WS-2: Scheme, Provenance & Scope Verification (CF-57B-01,02,03,07,16,17,18,28,30,31)",
+        "WS-3: Credits, Marks, Electives & V14 Validation (CF-57B-08,09,19,29)"
+      ],
+      "findings": [
+        {
+          "findingId": "CF-57B-01",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-02",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-03",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-04",
+          "status": "BLOCKED",
+          "severity": "HIGH",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-05",
+          "status": "BLOCKED",
+          "severity": "HIGH",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-06",
+          "status": "BLOCKED",
+          "severity": "HIGH",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-07",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-08",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-09",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-10",
+          "status": "BLOCKED",
+          "severity": "HIGH",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-11",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-12",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-13",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-14",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-15",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-16",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-17",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-18",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-19",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-20",
+          "status": "BLOCKED",
+          "severity": "HIGH",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-21",
+          "status": "BLOCKED",
+          "severity": "HIGH",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-22",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-23",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-24",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-25",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-26",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-27",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-28",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-29",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-30",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        },
+        {
+          "findingId": "CF-57B-31",
+          "status": "BLOCKED",
+          "severity": "MEDIUM",
+          "blocker": "Sandbox has no outbound network/DNS access (socket.gaierror: [Errno 11001] getaddrinfo failed); manual official PDF download required into datasets/osmania-university/source-documents/"
+        }
+      ]
+    },
+    "researchReports": [
+      {
+        "package": 1,
+        "file": "reports/next-source-acquisition.json",
+        "record": {
+          "items": [
+            {
+              "courseCode": "OU-BCA-REG",
+              "needed": "Official R25 III-IV 2026-27 and approved V-VI; regulations on passing and scope",
+              "url": "https://www.osmania.ac.in/syllabus-ug.php"
+            },
+            {
+              "courseCode": "OU-BCOM-CA",
+              "needed": "Original PDF pp 2-3 and language/elective/combined assessment rules",
+              "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/2.B.Com.%20%28CA%29I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%281%29%20%281%29.pdf"
+            },
+            {
+              "courseCode": "OU-BCOM-GEN",
+              "needed": "Original PDF pp 2-3 and scheme rules",
+              "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/1.B.Com.%28Gen%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26VI%20Sem-26-27%20%282%29%20%282%29%20%281%29.pdf"
+            },
+            {
+              "courseCode": "OU-MCA-REG",
+              "needed": "Matching admitted-batch I-IV approved documents; do not mix 2026-27 I-II with 2025-26 III-IV without evidence",
+              "url": "https://osmania.ac.in/syllabus-Pg.php"
+            },
+            {
+              "courseCode": "OU-MBA-DAY",
+              "needed": "2025-26 I-IV syllabus listed",
+              "url": "https://osmania.ac.in/syllabus-Pg.php"
+            },
+            {
+              "courseCode": "OU-BBA-REG",
+              "needed": "Complete coherent BBA regular scheme",
+              "url": "https://www.osmania.ac.in/syllabus-ug.php"
+            }
+          ]
+        }
+      },
+      {
+        "package": 2,
+        "file": "reports/coverage-and-next-actions.json",
+        "record": {
+          "baselineCourseCount": 64,
+          "researchCoverage": [
+            {
+              "courseCode": "OU-BA-HEP",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BA-EPP",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BA-HPS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BA-MSE",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BSC-MPC",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BSC-MPCS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BSC-MSCS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BSC-MECS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BSC-BZC",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BSC-BBC",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BSC-BMC",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BCOM-GEN",
+              "status": "PART02_INDEXED_EVIDENCE",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BCOM-CA",
+              "status": "PART01_RESEARCH_ONLY",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BCOM-HONS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BCOM-BA",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BCOM-BFSI",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BBA-REG",
+              "status": "PART02_INDEXED_EVIDENCE",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BBA-BA",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BBA-RET",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BBA-TTM",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BCA-REG",
+              "status": "PART01_RESEARCH_ONLY",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-ENG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-ECO",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-HIS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-POL",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-JMC",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-CS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-DS",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-MATH",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-PHY",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-CHEM",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MCOM-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MCA-REG",
+              "status": "PART02_INDEXED_EVIDENCE",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MBA-DAY",
+              "status": "PART02_INDEXED_EVIDENCE",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BE-CSE",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BE-ECE",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BE-EEE",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BE-MECH",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BE-CIVIL",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-ME-STR",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-LLB-3Y",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BALLB-5Y",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BED-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BPHARM-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BHMCT-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSW-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MLISC-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-TEL",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-HIN",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-PUB",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-PSY",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MA-SOC",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-BOT",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-ZOO",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-MIC",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MSC-ELE",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BE-IT",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BCOMLLB-5Y",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BBALLB-5Y",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-LLM-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MED-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-BPED-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MPED-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            },
+            {
+              "courseCode": "OU-MPHARM-REG",
+              "status": "NO_NEW_DOCUMENT_LEVEL_EXTRACTION",
+              "importAllowed": false
+            }
+          ],
+          "nextActions": [
+            "Acquire originals for five Part02 documents and Part01 sources.",
+            "Confirm BCA R25 semesters III–VI approval and scope.",
+            "Complete B.Com CA semesters V–VI and mapping.",
+            "Verify MBA semesters III–IV cohort linkage.",
+            "Resolve MCA duplicate elective codes and cohort evidence.",
+            "Acquire official language and elective rules plus passing marks regulations.",
+            "Research remaining directory courses and provenance before any import."
+          ]
+        }
+      },
+      {
+        "package": 3,
+        "file": "reports/next-actions.json",
+        "record": {
+          "findings": [
+            {
+              "courseCode": "OU-MBA-DAY",
+              "issue": "Verify linkage of 2025-26 Year I and 2026-27 Year II, track selection and graded assessments."
+            },
+            {
+              "courseCode": "OU-BCOM-CA",
+              "issue": "Verify cross-semester linked electives, option codes, MDC503 applicability, combined assessment and non-CGPA credits."
+            },
+            {
+              "courseCode": "OU-BCA-REG",
+              "issue": "Official UG index lists III-IV 2026-27 and historical V-VI 2024-25; exact documents and cohort linkage not established. Do not combine historical V-VI with R25.",
+              "indexUrl": "https://library.osmania.ac.in/syllabus-ug.php"
+            }
+          ],
+          "originalPdfAcquisition": "Still required; screenshots failed",
+          "preImportProvenance": "All 64 directory records still require verification"
+        }
+      },
+      {
+        "package": 4,
+        "file": "reports/next-actions.json",
+        "record": {
+          "items": [
+            {
+              "courseCode": "OU-BCA-REG",
+              "action": "Locate exact approved III–IV PDF from current UG index; V–VI approval remains unverified. Do not reuse tentative tables."
+            },
+            {
+              "courseCode": "OU-BCOM-HONS",
+              "action": "Resolve printed 132 total vs row and semester sums and MDC offered-to-other-students note."
+            },
+            {
+              "courseCode": "OU-BCOM-BA",
+              "action": "Verify selection linkage, mixed assessment and language options."
+            },
+            {
+              "courseCode": "OU-BCOM-BFSI",
+              "action": "Keep 2025 and 2026 admission cohorts separate; verify apprenticeship pathway, outreach codes, assessment and repeated AEC identity."
+            }
+          ],
+          "databaseImportAuthorized": false
+        }
+      },
+      {
+        "package": 5,
+        "file": "reports/next-actions.json",
+        "record": [
+          {
+            "courseCode": "OU-BCA-REG",
+            "status": "INDEX_ONLY",
+            "required": "Acquire 2026-27 III–IV and approved V–VI for applicable R25 cohort",
+            "sourceId": "P05-INDEX"
+          },
+          {
+            "courseCode": "OU-BBA-BA",
+            "status": "INDEX_ONLY_NEWER_SCHEME",
+            "required": "Acquire 2025-26 and 2026-27 I–IV documents and applicable V–VI; do not merge with 2021-22",
+            "sourceId": "P05-INDEX"
+          },
+          {
+            "courseCode": "OU-BBA-RET",
+            "status": "INDEX_ONLY_NEWER_SCHEME",
+            "required": "Acquire 2026-27 AEDP I–VI and detailed paper codes/assessment",
+            "sourceId": "P05-INDEX"
+          },
+          {
+            "courseCode": "OU-BBA-TTM",
+            "status": "PARTIAL",
+            "required": "Acquire applicable III–VI and affiliation evidence",
+            "sourceId": "P05-TTM-26"
+          }
+        ]
+      },
+      {
+        "package": 6,
+        "file": "reports/findings.json",
+        "record": {
+          "findings": [
+            {
+              "id": "RF-06-01",
+              "finding": "Conflicting 2025-26 English distribution: 4+4+3+3+3+3 versus 5+5+5+5.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-02",
+              "finding": "Proposed B.Sc. framework 142 credits, 25 each semesters I–IV, 21 each V–VI; one minor dropped after IV; not final approval.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-03",
+              "finding": "Cross-semester major/minor role requires generic model review.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-04",
+              "finding": "Generic paper labels not confirmed official unique subject codes; do not fabricate.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-05",
+              "finding": "Linked Zoology theory/practical electives and alternative slots need faithful validation.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-06",
+              "finding": "Missing discipline-specific documents and second language selection; no combination-level approval established.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-07",
+              "finding": "Non-mathematics Computer Applications cannot substitute Computer Science.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-08",
+              "finding": "All original PDF screenshot attempts failed; indexed text only.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-09",
+              "finding": "Marks absent or incomplete for several sources; passing marks not established.",
+              "status": "OPEN"
+            },
+            {
+              "id": "RF-06-10",
+              "finding": "Do not automatically merge historical and current versions or proposed frameworks.",
+              "status": "OPEN"
+            }
+          ]
+        }
+      },
+      {
+        "package": 7,
+        "file": "reports/findings.json",
+        "record": [
+          {
+            "id": "RF-07-01",
+            "finding": "CS elective slots require distinct option identity evidence; no fabricated codes.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-02",
+            "finding": "MA English heading 90 vs 96 calculated and later stated; uncoded mandatory non-credit, ECA, seminar and research methodology.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-03",
+            "finding": "MCom linked specialization paths and combined E-commerce assessment; printed marks component totals inconsistent.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-04",
+            "finding": "Microbiology scheme explicitly proposed; structure vs detailed paper credit mismatch and linked practicals.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-05",
+            "finding": "Mathematics and Economics table code labels differ from detailed headings.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-06",
+            "finding": "Electronics explicitly affiliated; remaining semesters unavailable in extracted data.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-07",
+            "finding": "Telugu department webpage undated and misleading introductory label; newer scheme listed separately.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-08",
+            "finding": "All PDF visual screenshot attempts failed; no originals bundled.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-09",
+            "finding": "Passing marks and full adoption eligibility remain unverified.",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-07-10",
+            "finding": "Twelve PG records have no extracted rows; index evidence is not curriculum evidence.",
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "package": 8,
+        "file": "reports/findings.json",
+        "record": [
+          {
+            "id": "RF-08-01",
+            "finding": "Civil Semester III total 21 vs summary 22; overall table totals 165.5 vs summary 166.5",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-02",
+            "finding": "Group A BS203MT title differs from Civil compilation",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-03",
+            "finding": "Group A cannot be automatically mapped to plain CSE/EEE",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-04",
+            "finding": "ME historical applicability unresolved; slot identities need mapping",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-05",
+            "finding": "ME MOOCs substitution and civil open elective exclusion",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-06",
+            "finding": "Common R24 duplicate ES401EC code",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-07",
+            "finding": "Civil survey camp and internship span semesters; internship CIE ambiguous",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-08",
+            "finding": "Future 2027-28 VII/VIII applicability",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-09",
+            "finding": "Passing marks unknown; blank assessment values retained",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-10",
+            "finding": "Original PDF visuals unavailable; no verified import eligibility",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-11",
+            "finding": "Other branch structures still partial or index-only",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-08-12",
+            "finding": "EEE Semester IV printed CIE 330 versus extracted row sum 255; original visual verification blocked.",
+            "status": "OPEN"
+          }
+        ]
+      },
+      {
+        "package": 9,
+        "file": "reports/findings.json",
+        "record": [
+          {
+            "id": "RF-09-01",
+            "finding": "B.Ed. pedagogy eligibility and linked choices",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-02",
+            "finding": "B.Ed. apparent printed option code collisions",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-03",
+            "finding": "Mandatory MOOC and internship milestones",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-04",
+            "finding": "Law paper ordinals not stable subject codes; missing credits",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-05",
+            "finding": "Law optional papers and practical assessment rules",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-06",
+            "finding": "MSW and MLISC incomplete; campus scope protection",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-07",
+            "finding": "Nine programs listing-only; acquire exact scheme PDFs",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-08",
+            "finding": "Original PDF screenshot access failed for five extracted sets",
+            "status": "OPEN"
+          },
+          {
+            "id": "RF-09-09",
+            "finding": "Additional B.Com Tax Pro, Ad & SP, Foreign Trade and Finance listed outside 64-record baseline; directory amendment requires approval",
+            "status": "OPEN"
+          }
+        ]
+      }
+    ],
+    "unresolvedBaseline": {
+      "schemaVersion": "1.0.0",
+      "universityCode": "OU",
+      "generatedDate": "2026-12-08",
+      "unresolvedCandidates": [
+        {
+          "candidateFamily": "B.A.",
+          "candidateName": "Restructured / AEDP B.A. combinations (Animation & VFX, Tourism, Geography)",
+          "availableEvidence": "Listed in DOST / OU UG portal",
+          "missingEvidence": "Complete per-combination subject codes and college-level availability",
+          "candidateUrls": [
+            "https://dost.cgg.gov.in/",
+            "https://www.osmania.ac.in/sylug.php"
+          ],
+          "reasonForExclusion": "UNRESOLVED_SUBJECT_COMBINATION",
+          "researchRequirement": "Verify exact 3-subject combination codes in DOST"
+        },
+        {
+          "candidateFamily": "B.Sc.",
+          "candidateName": "B.Sc. Health Care Management and remaining Life Science combinations",
+          "availableEvidence": "Listed in OU AY 2025-26 syllabus updates",
+          "missingEvidence": "Full 6-semester combination & affiliated-college list",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/sylug.php"
+          ],
+          "reasonForExclusion": "UNRESOLVED_SUBJECT_COMBINATION",
+          "researchRequirement": "Confirm DOST combination codes and duration"
+        },
+        {
+          "candidateFamily": "M.A.",
+          "candidateName": "M.A. Minor Languages (Urdu, Arabic, Sanskrit, Tamil, Kannada, Marathi)",
+          "availableEvidence": "Listed in OU PG portal",
+          "missingEvidence": "Affiliated-college vs. campus-only applicability per language",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/sylpg.php"
+          ],
+          "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+          "researchRequirement": "Verify which languages are offered in affiliated colleges"
+        },
+        {
+          "candidateFamily": "MBA",
+          "candidateName": "MBA (Evening)",
+          "availableEvidence": "Listed in OU PG syllabus portal",
+          "missingEvidence": "Affiliated-college vs. campus/constituent offering scope and study-mode representation",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/sylpg.php"
+          ],
+          "reasonForExclusion": "UNRESOLVED_STUDY_MODE_DISTINCTION",
+          "researchRequirement": "Verify whether Evening MBA is campus/constituent-only or affiliated-college adoptable",
+          "modelLimitation": "V14 has no dedicated studyMode enum"
+        },
+        {
+          "candidateFamily": "MBA",
+          "candidateName": "MBA (Technology Management)",
+          "availableEvidence": "Listed in OU PG management offerings",
+          "missingEvidence": "Affiliated-college applicability",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/sylpg.php"
+          ],
+          "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+          "researchRequirement": "Confirm whether offered by affiliated colleges or campus/constituent only"
+        },
+        {
+          "candidateFamily": "M.E.",
+          "candidateName": "Remaining M.E. specializations (Water Resources, Geotechnical, Transportation, CSE, ECE)",
+          "availableEvidence": "Listed in OU Engineering syllabus portal",
+          "missingEvidence": "Per-specialization affiliated-college vs. UCE Autonomous scope",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/engineering-syllabus.php"
+          ],
+          "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+          "researchRequirement": "Verify per-specialization offering scope"
+        },
+        {
+          "candidateFamily": "B.Ed.",
+          "candidateName": "B.Ed. Special Education (HI, ID, LD)",
+          "availableEvidence": "Listed on OU exams / syllabus portal",
+          "missingEvidence": "Affiliated-college list and exact duration/semester structure",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/affiliated-colleges.php"
+          ],
+          "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+          "researchRequirement": "Confirm affiliated special education colleges and semester count"
+        },
+        {
+          "candidateFamily": "PG Diploma & Certificate",
+          "candidateName": "PG Diplomas (Arts, Science, Healthcare, Law, Management, Commerce, Education, Technology)",
+          "availableEvidence": "Confirmed on OU portal across multiple faculties",
+          "missingEvidence": "Individual duration (1-2 semesters) and affiliated-college vs. campus/PGRRCDE applicability per diploma",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/"
+          ],
+          "reasonForExclusion": "UNCONFIRMED_AFFILIATED_COLLEGE_APPLICABILITY",
+          "researchRequirement": "Extract per-diploma duration and offering scope in future batch"
+        },
+        {
+          "candidateFamily": "Certificate",
+          "candidateName": "Certificate of Proficiency in Arabic and Vocational Certificates",
+          "availableEvidence": "Confirmed on OU portal and PGRRCDE",
+          "missingEvidence": "Semester duration and affiliated-college adoptability",
+          "candidateUrls": [
+            "https://www.osmania.ac.in/"
+          ],
+          "reasonForExclusion": "UNCONFIRMED_DURATION",
+          "researchRequirement": "Confirm semester/credit structure and campus vs. distance scope"
+        }
+      ]
+    },
+    "additionalDirectoryCandidates": [
+      "B.Com. Tax Procedure",
+      "B.Com. Advertising & Sales Promotion",
+      "B.Com. Foreign Trade",
+      "B.Com. Finance"
+    ],
+    "status": "OPEN_NOT_RESOLVED_BY_CONSOLIDATION"
+  },
+  "numberedCount": 177,
+  "descriptionRecordsLocated": 177
+}

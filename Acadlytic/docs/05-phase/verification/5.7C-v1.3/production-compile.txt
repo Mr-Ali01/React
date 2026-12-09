@@ -1,0 +1,2 @@
+Production source files: 304
+Compilation: PASS (javac --release 21; actual uploaded Spring Boot JAR runtime dependencies)

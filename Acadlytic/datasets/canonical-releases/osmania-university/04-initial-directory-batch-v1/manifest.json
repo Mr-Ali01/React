@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "OU-04-INITIAL-DIRECTORY-BATCH",
+  "releaseVersion": 1,
+  "academicCertificationRef": "ACADLYTIC-OU-DIRECTORY-20261209-01+ACADLYTIC-OU-DIRECTORY-20261209-02",
+  "universityCode": "OU",
+  "releaseType": "DIRECTORY_ONLY",
+  "status": "CANONICAL_READY",
+  "synthetic": false,
+  "includedFiles": [
+    "university.json",
+    "courses.json",
+    "sources.json"
+  ],
+  "checksums": {
+    "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd",
+    "courses.json": "237a2afc143e27e5c3683d78c1972e29eeb94c60de5c5aa2f0f44fdeb7aafbf8",
+    "sources.json": "e18ee48f830d40b6f4dc2791573c71ea3dc0942f552c108a902d27cebdfd2eb5"
+  }
+}

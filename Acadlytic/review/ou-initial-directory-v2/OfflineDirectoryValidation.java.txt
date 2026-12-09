@@ -1,0 +1,13 @@
+import java.nio.file.*; import java.util.*;
+import com.acadlytic.modules.academic.importer.*;
+public class Check {
+ public static void main(String[] args) throws Exception {
+  for(int i=0;i<args.length;i++) {
+   Path p=Path.of(args[i]);
+   var b=new DatasetContractReader().readAndVerify(p);
+   var errors=new DatasetContractValidator().validate(b,true,Set.of(),Set.of());
+   if(!errors.isEmpty() || b.courses().size()!=(i==0?0:12) || !b.subjects().isEmpty() || !b.curricula().isEmpty() || b.manifest().synthetic()) throw new AssertionError(errors);
+   System.out.println(p.getFileName()+" | university="+b.university().code()+" | courses="+b.courses().size()+" | subjects="+b.subjects().size()+" | curricula="+b.curricula().size()+" | fingerprint="+b.datasetFingerprint()+" | errors="+errors+" | PASS");
+  }
+ }
+}

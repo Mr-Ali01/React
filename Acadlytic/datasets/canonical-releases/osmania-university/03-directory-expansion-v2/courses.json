@@ -1,0 +1,639 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "courses": [
+    {
+      "code": "OU-BA-HEP",
+      "name": "Bachelor of Arts (History, Economics, Political Science)",
+      "degreeType": "UG",
+      "courseFamily": "B.A.",
+      "variantName": "History - Economics - Political Science (HEP)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-2025-P12",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BA-EPP",
+      "name": "Bachelor of Arts (Economics, Political Science, Public Administration)",
+      "degreeType": "UG",
+      "courseFamily": "B.A.",
+      "variantName": "Economics - Political Science - Public Administration (EPP)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-2025-P1",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BSC-MPC",
+      "name": "Bachelor of Science (Mathematics, Physics, Chemistry)",
+      "degreeType": "UG",
+      "courseFamily": "B.SC.",
+      "variantName": "Mathematics - Physics - Chemistry (MPC)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-2025-P12",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BSC-MSCS",
+      "name": "Bachelor of Science (Mathematics, Statistics, Computer Science)",
+      "degreeType": "UG",
+      "courseFamily": "B.SC.",
+      "variantName": "Mathematics - Statistics - Computer Science (MSCs)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-2025-P1",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BSC-BBC",
+      "name": "Bachelor of Science (Biotechnology, Botany, Chemistry)",
+      "degreeType": "UG",
+      "courseFamily": "B.SC.",
+      "variantName": "Biotechnology - Botany - Chemistry",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-2025-P2",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BCOM-HONS",
+      "name": "Bachelor of Commerce (Honours)",
+      "degreeType": "UG",
+      "courseFamily": "B.COM.",
+      "variantName": "Honours",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-2025-P1",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BBA-REG",
+      "name": "Bachelor of Business Administration (Regular)",
+      "degreeType": "UG",
+      "courseFamily": "BBA",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-BBA-GUIDE",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BBA-BA",
+      "name": "Bachelor of Business Administration (Business Analytics)",
+      "degreeType": "UG",
+      "courseFamily": "BBA",
+      "variantName": "Business Analytics",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-BBA-GUIDE",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BBA-RET",
+      "name": "Bachelor of Business Administration (Retail Operations)",
+      "degreeType": "UG",
+      "courseFamily": "BBA",
+      "variantName": "Retail Operations (AEDP)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-BBA-GUIDE",
+        "OU-UG-CURRENT",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-MA-ENG",
+      "name": "Master of Arts (English)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "English",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MA-ECO",
+      "name": "Master of Arts (Economics)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Economics",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MA-HIS",
+      "name": "Master of Arts (History)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "History",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MA-POL",
+      "name": "Master of Arts (Political Science)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Political Science",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-CS",
+      "name": "Master of Science (Computer Science)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Computer Science",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-DS",
+      "name": "Master of Science (Data Science)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Data Science",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-PG-LIST-2025-P4",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-MSC-MATH",
+      "name": "Master of Science (Mathematics)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Mathematics",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-PHY",
+      "name": "Master of Science (Physics)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Physics",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-CHEM",
+      "name": "Master of Science (Chemistry)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Chemistry",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MCOM-REG",
+      "name": "Master of Commerce",
+      "degreeType": "PG",
+      "courseFamily": "M.COM.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-BE-CSE",
+      "name": "Bachelor of Engineering (Computer Science and Engineering)",
+      "degreeType": "UG",
+      "courseFamily": "B.E.",
+      "variantName": "Computer Science and Engineering",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-CURRENT",
+        "OU-BE-AFF-HIST",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BE-ECE",
+      "name": "Bachelor of Engineering (Electronics and Communication Engineering)",
+      "degreeType": "UG",
+      "courseFamily": "B.E.",
+      "variantName": "Electronics and Communication Engineering",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-CURRENT",
+        "OU-BE-AFF-HIST",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BE-EEE",
+      "name": "Bachelor of Engineering (Electrical and Electronics Engineering)",
+      "degreeType": "UG",
+      "courseFamily": "B.E.",
+      "variantName": "Electrical and Electronics Engineering",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-CURRENT",
+        "OU-BE-AFF-HIST",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BE-MECH",
+      "name": "Bachelor of Engineering (Mechanical Engineering)",
+      "degreeType": "UG",
+      "courseFamily": "B.E.",
+      "variantName": "Mechanical Engineering",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-CURRENT",
+        "OU-BE-AFF-HIST",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BE-CIVIL",
+      "name": "Bachelor of Engineering (Civil Engineering)",
+      "degreeType": "UG",
+      "courseFamily": "B.E.",
+      "variantName": "Civil Engineering",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-CURRENT",
+        "OU-BE-AFF-HIST",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BED-REG",
+      "name": "Bachelor of Education",
+      "degreeType": "UG",
+      "courseFamily": "B.ED.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BPHARM-REG",
+      "name": "Bachelor of Pharmacy",
+      "degreeType": "UG",
+      "courseFamily": "B.PHARM.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BHMCT-REG",
+      "name": "Bachelor of Hotel Management and Catering Technology",
+      "degreeType": "UG",
+      "courseFamily": "BHMCT",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-MSW-REG",
+      "name": "Master of Social Work",
+      "degreeType": "PG",
+      "courseFamily": "MSW",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MA-TEL",
+      "name": "Master of Arts (Telugu)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Telugu",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MA-PSY",
+      "name": "Master of Arts (Psychology)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Psychology",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-BOT",
+      "name": "Master of Science (Botany)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Botany",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-ZOO",
+      "name": "Master of Science (Zoology)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Zoology",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-MIC",
+      "name": "Master of Science (Microbiology)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Microbiology",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-MSC-ELE",
+      "name": "Master of Science (Electronics)",
+      "degreeType": "PG",
+      "courseFamily": "M.SC.",
+      "variantName": "Electronics",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CPGET-2026",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT",
+        "OU-PG-APPROVED"
+      ]
+    },
+    {
+      "code": "OU-BE-IT",
+      "name": "Bachelor of Engineering (Information Technology)",
+      "degreeType": "UG",
+      "courseFamily": "B.E.",
+      "variantName": "Information Technology",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 8,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-CURRENT",
+        "OU-BE-AFF-HIST",
+        "OU-CAL-CURRENT",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-LLM-REG",
+      "name": "Master of Laws (LL.M.)",
+      "degreeType": "PG",
+      "courseFamily": "LL.M.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT",
+        "OU-LAW-AFF-HIST"
+      ]
+    },
+    {
+      "code": "OU-MED-REG",
+      "name": "Master of Education (M.Ed.)",
+      "degreeType": "PG",
+      "courseFamily": "M.ED.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-BPED-REG",
+      "name": "Bachelor of Physical Education (B.P.Ed.)",
+      "degreeType": "UG",
+      "courseFamily": "B.P.ED.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-MPED-REG",
+      "name": "Master of Physical Education (M.P.Ed.)",
+      "degreeType": "PG",
+      "courseFamily": "M.P.ED.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT"
+      ]
+    },
+    {
+      "code": "OU-MPHARM-REG",
+      "name": "Master of Pharmacy (M.Pharm.)",
+      "degreeType": "PG",
+      "courseFamily": "M.PHARM.",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-CAL-CURRENT",
+        "OU-CAL-HM",
+        "OU-AFF-CURRENT",
+        "OU-MPHARM-CAL"
+      ]
+    }
+  ]
+}

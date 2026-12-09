@@ -1,0 +1,21 @@
+{
+  "APPLY_ACADLYTIC_STAGE_B4_v1.md": "68d24fbed6934566dc4fb5375806838657edd399e434b1c7b7e389724e3b504f",
+  "backend/src/main/java/com/acadlytic/modules/academic/importer/AcademicDatasetImportCliRunner.java": "0be0df9cc839d149900665dceb7b98ae01335eb8ae4e9ecba814401b1b9a9da6",
+  "backend/src/main/java/com/acadlytic/modules/academic/importer/GenericAcademicDatasetImporter.java": "4c3f11403e39ddbe6801924eb177f8949465946db7557070bce5eddc61b5f9a6",
+  "backend/src/main/java/com/acadlytic/modules/academic/importer/ImportExecutionPolicy.java": "9833c36ec373589b2b14122bb50c6ccf78f97648952fe38d80c210d248d6fb64",
+  "backend/src/main/java/com/acadlytic/modules/academic/importer/SignedDirectoryExecutionPolicy.java": "20d60bdb34837b8b267b206c0a4dde65a3fb0a44ff97eef02decab1743776134",
+  "backend/src/main/java/com/acadlyticcli/ImporterReadOnlyConfiguration.java": "0240c93af0378fb50c8726c6431ba6f1e1c09b65da3654791f9c9c3123b599ef",
+  "backend/src/test/java/com/acadlytic/modules/academic/importer/GenericAcademicDatasetImporterIT.java": "c5bbf337c4819e66db03e28040c999e982ee5746e718d1f2f41097d6f28b7cc0",
+  "backend/src/test/java/com/acadlytic/modules/academic/importer/SignedDirectoryCliTestMain.java": "55720bbeb1cde292f7ad5a781c7a3dc9a9989bd0eabbf0bb5be3c78710cb87c4",
+  "backend/src/test/java/com/acadlytic/modules/academic/importer/SignedDirectoryExecutionPolicyTest.java": "2a7f8f8b7ce96c81b608ad2a220fe1693ef394982f0f92d4b2c0ac31adcc215f",
+  "backend/src/test/java/com/acadlytic/modules/academic/importer/SignedDirectoryPolicyChecks.java": "c8d93b5c0b1c7145229a80e39a318669bb298399dc61ada67431c6cb24ff2c29",
+  "datasets/canonical-releases/osmania-university/04-initial-directory-batch-v1/courses.json": "237a2afc143e27e5c3683d78c1972e29eeb94c60de5c5aa2f0f44fdeb7aafbf8",
+  "datasets/canonical-releases/osmania-university/04-initial-directory-batch-v1/manifest.json": "d78c2095b2d099658169b7f48fec54f4e73ee595ccb3518b1ef55f796e4713bd",
+  "datasets/canonical-releases/osmania-university/04-initial-directory-batch-v1/sources.json": "e18ee48f830d40b6f4dc2791573c71ea3dc0942f552c108a902d27cebdfd2eb5",
+  "datasets/canonical-releases/osmania-university/04-initial-directory-batch-v1/university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd",
+  "docs/05-phase/stage-b4/OU_Directory_Batch_Provenance.json": "5012d109371efe798ce913ec6b39dfe420689a515a78f238109092ffcaa2fd70",
+  "docs/05-phase/stage-b4/batch-validation.log": "854ec192f2e07afc52a53d812727c7ce4d8cc16058de5cd5f7fe0e7f1e1689e9",
+  "docs/05-phase/stage-b4/deny.log": "e5c05284a0bc636aeb1d7050e12f7e31e86082248050ee08744665ea6e2558ef",
+  "docs/05-phase/stage-b4/policy-smoke.log": "d2cc35c08796b749449cb340afbe19a98d1e1b40d61ad2650786475442a4da2d",
+  "docs/05-phase/stage-b4/production-compile.txt": "619498439f85518e9a0ebbfa4916fa8faec06f6cd900c710c24370ca1cbc61f6"
+}

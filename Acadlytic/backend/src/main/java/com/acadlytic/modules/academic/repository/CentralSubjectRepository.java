@@ -16,6 +16,9 @@ import java.util.Optional;
 
 public interface CentralSubjectRepository extends JpaRepository<CentralSubject, Long> {
 
+    List<CentralSubject> findAllByUniversityId(Long universityId);
+
+
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("SELECT s FROM CentralSubject s WHERE s.id = :id")
     Optional<CentralSubject> findByIdWithLock(@Param("id") Long id);

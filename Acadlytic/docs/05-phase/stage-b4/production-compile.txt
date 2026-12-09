@@ -1,0 +1,1 @@
+Java 21 javac --release 21, actual original backend runtime dependency JARs, all 305 production source files: exit 0. Maven/JUnit/Testcontainers not executed in this environment.

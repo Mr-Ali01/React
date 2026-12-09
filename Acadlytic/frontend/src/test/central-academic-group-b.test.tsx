@@ -4,6 +4,7 @@ import { render, screen, waitFor, fireEvent, cleanup } from '@testing-library/re
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { useAuthStore } from '@/stores/authStore';
+import { useAcademicMutationLockStore } from '@/hooks/useAcademic';
 import { academicService } from '@/services/academicService';
 import { ApiError } from '@/services/api';
 import { CoursesManagementPage } from '@/pages/academic/CoursesManagementPage';
@@ -39,6 +40,7 @@ vi.mock('@/services/academicService', () => ({
     listActiveCurriculumDeviations: vi.fn(),
     adoptCourse: vi.fn(),
     adoptTemplate: vi.fn(),
+    updateAssignment: vi.fn(),
   },
 }));
 
@@ -176,6 +178,7 @@ function renderWithQuery(ui: React.ReactElement, initialEntries = ['/']) {
 describe('Module 5.6B — Group B College Academic Management UI', () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    useAcademicMutationLockStore.getState().resetAll();
     useAuthStore.getState().setUser(collegeOwner);
     vi.mocked(academicService.getSummary).mockResolvedValue({
       activeCoursesCount: 1,
@@ -588,5 +591,252 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
     expect(await screen.findByText('Programming in C')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Add Subject/i })).toBeEnabled();
     expect(screen.getByRole('button', { name: /Add Lab/i })).toBeEnabled();
+  });
+
+  it('TV-04: committed adoption followed by failed refetch does not report failed mutation or trigger duplicate adoption', async () => {
+    const adoptedCourseDetail: CourseDetailResponse = {
+      id: 50,
+      code: 'BCOM',
+      name: 'Bachelor of Commerce',
+      degreeType: 'UG',
+      durationSemesters: 6,
+      status: 'ACTIVE',
+      centralCourseId: 103,
+      sourceUniversityId: 1,
+      sourceUniversityCode: 'OU',
+      sourceUniversityName: 'Osmania University',
+      adoptedAt: '2026-12-06T00:00:00Z',
+      version: 0,
+      createdAt: '2026-12-06T00:00:00Z',
+      updatedAt: '2026-12-06T00:00:00Z',
+      curricula: [],
+    };
+    const newTemplateSummary: CurriculumSummaryResponse = {
+      id: 88,
+      courseId: 50,
+      versionNumber: 1,
+      versionLabel: 'CBCS 2026 v2',
+      snapshotCourseCode: 'BCOM',
+      snapshotCourseName: 'Bachelor of Commerce',
+      snapshotDegreeType: 'UG',
+      durationSemesters: 6,
+      status: 'DRAFT',
+      clonedFromCurriculumId: null,
+      publishedAt: null,
+      archivedAt: null,
+      version: 0,
+      createdAt: '2026-12-07T00:00:00Z',
+      updatedAt: '2026-12-07T00:00:00Z',
+    };
+
+    vi.mocked(academicService.getCourseDetail)
+      .mockResolvedValueOnce(adoptedCourseDetail)
+      .mockRejectedValue(new ApiError('Transient refresh failure', { status: 503 }));
+    vi.mocked(academicService.adoptTemplate).mockResolvedValue(newTemplateSummary);
+
+    useAuthStore.getState().setUser(collegeAdmin);
+    renderWithQuery(
+      <Routes>
+        <Route path="/college/academic/courses/:courseId" element={<CourseDetailPage />} />
+        <Route
+          path="/college/academic/courses/:courseId/curricula/:curriculumId"
+          element={<div>Builder Route</div>}
+        />
+      </Routes>,
+      ['/college/academic/courses/50']
+    );
+
+    await waitFor(() =>
+      expect(screen.getAllByRole('button', { name: /Adopt New Template/i })[0]).toBeEnabled()
+    );
+    fireEvent.click(screen.getAllByRole('button', { name: /Adopt New Template/i })[0]);
+    expect(await screen.findByText('Adopt New Central Curriculum Template')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Adopt Template as DRAFT/i }));
+
+    expect(
+      await screen.findByText(
+        /was adopted as a new DRAFT curriculum, but refreshing the course detail failed\. Do not submit a second adoption\./i
+      )
+    ).toBeInTheDocument();
+    expect(screen.queryByText(/Failed to adopt central curriculum template/i)).not.toBeInTheDocument();
+    expect(academicService.adoptTemplate).toHaveBeenCalledTimes(1);
+
+    fireEvent.click(screen.getByRole('button', { name: /Open Adopted Curriculum/i }));
+    expect(await screen.findByText('Builder Route')).toBeInTheDocument();
+    expect(academicService.adoptTemplate).toHaveBeenCalledTimes(1);
+  });
+
+  it('TV-05: consumed deviation authorization followed by failed refetch pauses mutations and prevents reuse', async () => {
+    const baseSubject = {
+      id: 300,
+      semesterId: 200,
+      subjectId: 400,
+      electiveGroupId: null,
+      assignmentCode: 'CS101',
+      snapshotSubjectCode: 'CS101',
+      snapshotSubjectName: 'Programming in C',
+      effectiveCode: 'CS101',
+      unitType: 'THEORY' as const,
+      requirementType: 'CORE' as const,
+      credits: 4,
+      maxMarks: 100,
+      passingMarks: 40,
+      displayOrder: 1,
+      sourceCentralCsId: 500,
+      centralSubjectId: 900,
+      officialSubjectCode: 'OU-CS101',
+      officialSubjectName: 'Programming in C',
+      officialCredits: 4,
+      officialMaxMarks: 100,
+      officialPassingMarks: 40,
+      isMandatoryOfficial: true,
+      customizationOrigin: 'OFFICIAL_ADOPTED' as const,
+      version: 0,
+      createdAt: '2026-12-07T00:00:00Z',
+      updatedAt: '2026-12-07T00:00:00Z',
+    };
+    const initialDraft: CurriculumDetailResponse = {
+      id: 88,
+      courseId: 50,
+      versionNumber: 1,
+      versionLabel: 'CBCS 2026 v2',
+      snapshotCourseCode: 'BCOM',
+      snapshotCourseName: 'Bachelor of Commerce',
+      snapshotDegreeType: 'UG',
+      durationSemesters: 6,
+      status: 'DRAFT',
+      clonedFromCurriculumId: null,
+      sourceCentralCurriculumId: 302,
+      sourceSchemeLabel: 'CBCS',
+      publishedAt: null,
+      archivedAt: null,
+      version: 0,
+      createdAt: '2026-12-07T00:00:00Z',
+      updatedAt: '2026-12-07T00:00:00Z',
+      semesters: [
+        {
+          id: 200,
+          curriculumId: 88,
+          semesterNumber: 1,
+          name: 'Semester 1',
+          version: 0,
+          createdAt: '2026-12-07T00:00:00Z',
+          updatedAt: '2026-12-07T00:00:00Z',
+          electiveGroups: [],
+          subjects: [baseSubject],
+          creditSummary: {
+            coreCredits: 4,
+            requiredElectiveCredits: 0,
+            availableElectiveCredits: 0,
+            totalRequiredCredits: 4,
+          },
+        },
+      ],
+      creditSummary: {
+        totalCoreCredits: 4,
+        totalRequiredElectiveCredits: 0,
+        totalAvailableElectiveCredits: 0,
+        totalRequiredCredits: 4,
+      },
+    };
+    const updatedSubject = {
+      ...baseSubject,
+      credits: 5,
+      customizationOrigin: 'DEVIATION_AUTHORIZED' as const,
+      version: 1,
+    };
+    const refreshedDraft: CurriculumDetailResponse = {
+      ...initialDraft,
+      version: 1,
+      semesters: [
+        {
+          ...initialDraft.semesters[0],
+          subjects: [updatedSubject],
+          creditSummary: {
+            coreCredits: 5,
+            requiredElectiveCredits: 0,
+            availableElectiveCredits: 0,
+            totalRequiredCredits: 5,
+          },
+        },
+      ],
+      creditSummary: {
+        totalCoreCredits: 5,
+        totalRequiredElectiveCredits: 0,
+        totalAvailableElectiveCredits: 0,
+        totalRequiredCredits: 5,
+      },
+    };
+
+    vi.mocked(academicService.getCourseDetail).mockResolvedValue({
+      id: 50,
+      code: 'BCOM',
+      name: 'Bachelor of Commerce',
+      degreeType: 'UG',
+      durationSemesters: 6,
+      status: 'ACTIVE',
+      centralCourseId: 103,
+      version: 0,
+      createdAt: '2026-12-06T00:00:00Z',
+      updatedAt: '2026-12-06T00:00:00Z',
+      curricula: [],
+    });
+    vi.mocked(academicService.listActiveCurriculumDeviations)
+      .mockResolvedValueOnce([
+        {
+          id: 700,
+          collegeId: 10,
+          curriculumId: 88,
+          curriculumSubjectId: 300,
+          targetField: 'CREDITS',
+          authorizedValue: '5.00',
+          reason: 'BOS Circular',
+          provenanceRef: 'OU-BOS-2026',
+          authorizedByUserId: 1,
+          authorizedAt: '2026-12-07T10:00:00Z',
+          consumedAt: null,
+          status: 'ACTIVE',
+        },
+      ])
+      .mockResolvedValue([]);
+    vi.mocked(academicService.getCurriculumDetail)
+      .mockResolvedValueOnce(initialDraft)
+      .mockRejectedValueOnce(new ApiError('Transient curriculum refresh failure', { status: 503 }))
+      .mockResolvedValue(refreshedDraft);
+    vi.mocked(academicService.updateAssignment).mockResolvedValue({
+      curriculumId: 88,
+      curriculumVersion: 1,
+      data: updatedSubject,
+      creditSummary: refreshedDraft.creditSummary,
+    });
+
+    useAuthStore.getState().setUser(collegeAdmin);
+    renderWithQuery(
+      <Routes>
+        <Route
+          path="/college/academic/courses/:courseId/curricula/:curriculumId"
+          element={<CurriculumBuilderPage />}
+        />
+      </Routes>,
+      ['/college/academic/courses/50/curricula/88']
+    );
+
+    expect(await screen.findByText(/Active Auth \(CREDITS\): 5\.00/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Edit' }));
+    const creditsInput = await screen.findByLabelText(/Credits/i);
+    fireEvent.change(creditsInput, { target: { value: '5.00' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Save Assignment' }));
+
+    expect(
+      await screen.findByText(
+        /Your last change was saved on the server, but refreshing the latest curriculum failed\. Editing, cloning, and publishing are paused until authoritative state is restored\./i
+      )
+    ).toBeInTheDocument();
+    expect(academicService.updateAssignment).toHaveBeenCalledTimes(1);
+    expect(screen.getByRole('button', { name: 'Edit' })).toBeDisabled();
+
+    fireEvent.click(screen.getByRole('button', { name: /Refresh Authoritative Curriculum/i }));
+    expect(await screen.findByText('Deviated Official')).toBeInTheDocument();
+    expect(academicService.updateAssignment).toHaveBeenCalledTimes(1);
   });
 });

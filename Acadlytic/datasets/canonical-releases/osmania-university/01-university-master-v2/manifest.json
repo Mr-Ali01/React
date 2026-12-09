@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "OU-01-UNIVERSITY-MASTER",
+  "releaseVersion": 2,
+  "academicCertificationRef": "ACADLYTIC-OU-DIRECTORY-20261209-01",
+  "universityCode": "OU",
+  "releaseType": "UNIVERSITY_ONLY",
+  "status": "CANONICAL_READY",
+  "synthetic": false,
+  "includedFiles": [
+    "sources.json",
+    "university.json"
+  ],
+  "checksums": {
+    "sources.json": "9adaea586e90fcc6192baee56ffce39656d73d959e52683a7af7d95402a55f8b",
+    "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd"
+  }
+}

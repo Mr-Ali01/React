@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "sources": [
+    {
+      "sourceId": "OU-PROFILE",
+      "publishingAuthority": "Osmania University",
+      "title": "Osmania University — University Profile",
+      "url": "https://www.osmania.ac.in/universityprofile.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UGC-AISHE",
+      "publishingAuthority": "University Grants Commission",
+      "title": "UGC list of universities (AISHE)",
+      "url": "https://www.ugc.gov.in/pdfnews/5597699_List-of-UniversitiesAISHE.pdf#page=19",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "TG-CHANCELLOR",
+      "publishingAuthority": "Government of Telangana",
+      "title": "Universities for which the Governor is Chancellor",
+      "url": "https://governor.telangana.gov.in/aschancellor.do",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-SYLLABI",
+      "publishingAuthority": "Osmania University",
+      "title": "OU UG Syllabus",
+      "url": "https://osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-CALENDAR",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Calendar",
+      "url": "https://www.osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26 / 2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-ALMANAC",
+      "publishingAuthority": "Osmania University",
+      "title": "Revised Almanac of BA/BBA/BCA/B.Sc/B.Com (all combinations)/BSW IV and VI semesters",
+      "url": "https://www.osmania.ac.in/Almanacs2025/1303UG%20Revised.pdf#page=1",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-AFF-2026",
+      "publishingAuthority": "Osmania University",
+      "title": "OU notice on introduction/conversion of UG courses",
+      "url": "https://www.osmania.ac.in/AcademicInfo2026/419_new%20courses.pdf#page=1",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-LIST-15",
+      "publishingAuthority": "Osmania University",
+      "title": "OU 2025 UG college-wise course listing, page 15",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/UG%20College_Wise_Course.pdf#page=15",
+      "academicYear": "2025 listing",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-LIST-03",
+      "publishingAuthority": "Osmania University",
+      "title": "OU 2025 UG college-wise course listing, page 3",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/UG%20College_Wise_Course.pdf#page=3",
+      "academicYear": "2025 listing",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-LIST-OLD",
+      "publishingAuthority": "Osmania University",
+      "title": "OU UG college-wise course combinations, page 4",
+      "url": "https://osmania.ac.in/Courses%20collegewise/UG%20COURSES.pdf#page=4",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-BA-INTRO",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Annual Report — introduction of B.Com Business Analytics",
+      "url": "https://osmania.ac.in/Annual%20Reports/103nd%20Annual%20Report.pdf#page=220",
+      "academicYear": "2020-21",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-MCA-AFF",
+      "publishingAuthority": "Osmania University",
+      "title": "OU MCA affiliation inspection notice",
+      "url": "https://www.osmania.ac.in/AcademicInfo2025/40_MCA%20course.pdf#page=1",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-MCA-CALENDAR",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Calendar (official library mirror)",
+      "url": "https://library.osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-MBA-LIST",
+      "publishingAuthority": "Osmania University",
+      "title": "OU 2025 other courses college-wise listing, page 1",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/Other%20courses%20College_Wise_Course.pdf#page=1",
+      "academicYear": "2025 listing",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-MBA-EXAM",
+      "publishingAuthority": "Osmania University",
+      "title": "OU News Archives",
+      "url": "https://www.osmania.ac.in/news-archives.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-LAW-AFF",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Information — affiliation and examination notices",
+      "url": "https://www.osmania.ac.in/academic-information.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-LAW-CALENDAR",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Calendar — law almanac",
+      "url": "https://osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-AFF-CURRENT",
+      "publishingAuthority": "Osmania University",
+      "title": "Academic information and affiliation inspection notices",
+      "url": "https://www.osmania.ac.in/academic-information.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-BBA-GUIDE",
+      "publishingAuthority": "Osmania University",
+      "title": "BBA CBCS programme guidelines",
+      "url": "https://www.osmania.ac.in/Syllabua2024-2025/UG2024%202025/Gudielines%20for%20BBA%20%28CBCS%29%20Course.pdf#page=1",
+      "academicYear": "2024-25",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-BE-AFF-HIST",
+      "publishingAuthority": "Osmania University",
+      "title": "BE scheme and affiliated branch distribution",
+      "url": "https://www.osmania.ac.in/Syllabus/Syllabus_2019/Engineering/BE-12-sem-syllabus.pdf#page=2",
+      "academicYear": "2019",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-CAL-CURRENT",
+      "publishingAuthority": "Osmania University",
+      "title": "Academic calendar and programme semester almanacs",
+      "url": "https://osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26 / 2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-CAL-HM",
+      "publishingAuthority": "Osmania University",
+      "title": "Academic calendar including BHMCT I–VI and ME IV/MPEd II",
+      "url": "https://library.osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26 / 2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-CPGET-2026",
+      "publishingAuthority": "TG CPGET Admissions",
+      "title": "TG CPGET 2026 tentative college list for OU",
+      "url": "https://cpgetadmissions.com/Dashboard/Info/CollegeList?un=OSMANIA+UNIVERSITY",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-LAW-AFF-HIST",
+      "publishingAuthority": "Osmania University",
+      "title": "Academic information including LL.M. affiliation inspection",
+      "url": "https://www.osmania.ac.in/academic-information.php/AcademicInfo2025/AcademicInfo2023/AcademicInfo2026/AcademicInfo2026/AcademicInfo2022/AcademicInfo2021/AcademicInfo2024/publicrelations.php",
+      "academicYear": "2022-23",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-MPHARM-CAL",
+      "publishingAuthority": "Osmania University",
+      "title": "M.Pharmacy III and IV semester almanac",
+      "url": "https://www.osmania.ac.in/Almanacs2025/241_%20Mpharmacy.pdf#page=1",
+      "academicYear": "2024-25",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-PG-APPROVED",
+      "publishingAuthority": "Osmania University",
+      "title": "103rd annual report approved PG programmes",
+      "url": "https://www.osmania.ac.in/Annual%20Reports/103nd%20Annual%20Report.pdf#page=62",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-PG-LIST-2025-P4",
+      "publishingAuthority": "Osmania University",
+      "title": "PG college-wise directory page 4",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/PG%20College_Wise_Course.pdf#page=4",
+      "academicYear": "2025",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-CURRENT",
+      "publishingAuthority": "Osmania University",
+      "title": "UG syllabus index",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-LIST-2025-P1",
+      "publishingAuthority": "Osmania University",
+      "title": "UG college-wise directory page 1",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/UG%20College_Wise_Course.pdf#page=1",
+      "academicYear": "2025",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-LIST-2025-P12",
+      "publishingAuthority": "Osmania University",
+      "title": "UG college-wise directory page 12",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/UG%20College_Wise_Course.pdf#page=12",
+      "academicYear": "2025",
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "OU-UG-LIST-2025-P2",
+      "publishingAuthority": "Osmania University",
+      "title": "UG college-wise directory page 2",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/UG%20College_Wise_Course.pdf#page=2",
+      "academicYear": "2025",
+      "dateAccessed": "2026-12-09"
+    }
+  ]
+}

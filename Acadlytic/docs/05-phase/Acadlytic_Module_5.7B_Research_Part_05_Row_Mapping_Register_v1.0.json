@@ -1,0 +1,2217 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "Acadlytic_OU_Research_Part05",
+  "generatedDate": "2026-12-08",
+  "totalRows": 76,
+  "dispositionCounts": {
+    "MAPPABLE_AFTER_EVIDENCE_VERIFICATION": 39,
+    "REQUIRES_DATA_CORRECTION": 27,
+    "BLOCKED_INCOMPLETE_SOURCE": 10
+  },
+  "entries": [
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R01",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English (First Language) \u2013 1",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R02",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Second Language \u2013 1",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R03",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Studies",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R04",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Principles of Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R05",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Business Mathematics",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R06",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to Information Technology",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R01",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English (First Language) \u2013 2",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R02",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Second Language \u2013 2",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R03",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basic Computer Skills",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R04",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Business Economics",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R05",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Accounting",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R06",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to Business Analytics",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R01",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English (First Language) \u2013 3",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R02",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Second Language \u2013 3",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R03",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Communication Skills / Professional Skills",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R04",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basic Quality Management / Advanced Computer Skills",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R05",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basics of Marketing",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R06",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Management Science",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R07",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Descriptive Business Analytics (Practical EXCEL)",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R01",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English (First Language) \u2013 4",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R02",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Second Language \u2013 4",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R03",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Leadership and Management Skills / Universal Human Values",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R04",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Business Policy & Strategy / Business Law",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R05",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Human Resource Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R06",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R07",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Predictive Business Analytics (Practical EXCEL)",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R01",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English (First Language) \u2013 5",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R02",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Second Language \u2013 5",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R03",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Entrepreneurship Development",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R04",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Big Data Analytics / Data Warehousing & Data Mining",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R05",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Markets and Services (F) / Brand Management (M) / Organizational Development (HR)",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R06",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Analytics \u2013 I (F) / Marketing Analytics \u2013 I (M) / HR Analytics \u2013 I (HR)",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R01",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English (First Language) \u2013 6",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R02",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Second Language \u2013 6",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R03",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Business Intelligence & Data Visualization / Business Analytics Programming",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R04",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Banking (F) / Buyer Behaviour (M) / Leadership and Change Management (HR)",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R05",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Analytics \u2013 II (F) / Marketing Analytics \u2013 II (M) / HR Analytics \u2013 II (HR)",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R06",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Project Report",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-BA-SNone-R07",
+      "sourceFile": "OU-BBA-BA\\CBCS-2021-22.json",
+      "courseCode": "OU-BBA-BA",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Comprehensive Viva-Voce",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-BA-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Historical CBCS 2021-22 scheme & PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-02"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R01",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Principles & Practices of Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R02",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to Retail Operations",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R03",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "In Store Cashiering and Merchandising Operations",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R04",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Accounting",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R05",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R01",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Organizational Behaviour",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R02",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Retail Business Environment",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R03",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "In Store Cashiering & Merchandising Operations \u2013 II",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R04",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Business Statistics",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R05",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R01",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Managerial Economics",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R02",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Retail Sales Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R03",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basics of Labour Laws",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R04",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R05",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Omni Channel Retailing",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R06",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Universal Human Values",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R01",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Human Resource Mgt.",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R02",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Retail Team Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R03",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Customer Relationship & Service Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R04",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Entrepreneurship Development",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R05",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R01",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Business Communication Skills",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R02",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Science",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R03",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Apprenticeship",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 16,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R01",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to FMCG/FMCD Sales & Distribution",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R02",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Cyber Security & Cyber laws",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-RET-SNone-R03",
+      "sourceFile": "OU-BBA-RET\\AEDP-2025-26.json",
+      "courseCode": "OU-BBA-RET",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Apprenticeship",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-RET-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 16,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Missing official code or PDF verification pending",
+      "relatedFindingIds": [
+        "IR-57-P05-04"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R01",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to Tourism & Hospitality",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R02",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Tourism Concepts and Principles",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R03",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Tourism Products of India",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R04",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English \u2013I",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R05",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Telugu/Hindi/Urdu \u2013I",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R01",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Introduction to Front Office Management and Operations",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R02",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Principles of Management",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R03",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Tourism Geography & Destination Studies",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R04",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English \u2013II",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    },
+    {
+      "researchRowId": "OU-BBA-TTM-SNone-R05",
+      "sourceFile": "OU-BBA-TTM\\CBCS-2026-27.json",
+      "courseCode": "OU-BBA-TTM",
+      "semesterNumber": null,
+      "sourceReference": "SRC-OU-UG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Telugu/Hindi/Urdu \u2013II",
+      "proposedMapping": {
+        "targetEntity": "CentralCurriculumSubject",
+        "officialSubjectCode": null,
+        "contextKey": "OU-BBA-TTM-SNone",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Parent curriculum incomplete (only Sem I-II of 6 extracted)",
+      "relatedFindingIds": [
+        "IR-57-P05-05"
+      ]
+    }
+  ]
+}

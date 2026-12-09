@@ -1,0 +1,984 @@
+{
+  "count": 52,
+  "disposition": "HOLD",
+  "records": [
+    {
+      "code": "OU-BA-HEP",
+      "originalCandidate": {
+        "code": "OU-BA-HEP",
+        "name": "Bachelor of Arts (History, Economics, Political Science)",
+        "degreeType": "UG",
+        "courseFamily": "B.A.",
+        "variantName": "History - Economics - Political Science (HEP)",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BA-EPP",
+      "originalCandidate": {
+        "code": "OU-BA-EPP",
+        "name": "Bachelor of Arts (Economics, Political Science, Public Administration)",
+        "degreeType": "UG",
+        "courseFamily": "B.A.",
+        "variantName": "Economics - Political Science - Public Administration (EPP)",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BA-HPS",
+      "originalCandidate": {
+        "code": "OU-BA-HPS",
+        "name": "Bachelor of Arts (History, Political Science, Sociology)",
+        "degreeType": "UG",
+        "courseFamily": "B.A.",
+        "variantName": "History - Political Science - Sociology",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BA-MSE",
+      "originalCandidate": {
+        "code": "OU-BA-MSE",
+        "name": "Bachelor of Arts (Mathematics, Statistics, Economics)",
+        "degreeType": "UG",
+        "courseFamily": "B.A.",
+        "variantName": "Mathematics - Statistics - Economics",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BSC-MPC",
+      "originalCandidate": {
+        "code": "OU-BSC-MPC",
+        "name": "Bachelor of Science (Mathematics, Physics, Chemistry)",
+        "degreeType": "UG",
+        "courseFamily": "B.Sc.",
+        "variantName": "Mathematics - Physics - Chemistry (MPC)",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BSC-MSCS",
+      "originalCandidate": {
+        "code": "OU-BSC-MSCS",
+        "name": "Bachelor of Science (Mathematics, Statistics, Computer Science)",
+        "degreeType": "UG",
+        "courseFamily": "B.Sc.",
+        "variantName": "Mathematics - Statistics - Computer Science (MSCs)",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BSC-MECS",
+      "originalCandidate": {
+        "code": "OU-BSC-MECS",
+        "name": "Bachelor of Science (Mathematics, Electronics, Computer Science)",
+        "degreeType": "UG",
+        "courseFamily": "B.Sc.",
+        "variantName": "Mathematics - Electronics - Computer Science (MECs)",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BSC-BBC",
+      "originalCandidate": {
+        "code": "OU-BSC-BBC",
+        "name": "Bachelor of Science (Biotechnology, Botany, Chemistry)",
+        "degreeType": "UG",
+        "courseFamily": "B.Sc.",
+        "variantName": "Biotechnology - Botany - Chemistry",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BSC-BMC",
+      "originalCandidate": {
+        "code": "OU-BSC-BMC",
+        "name": "Bachelor of Science (Biochemistry, Microbiology, Chemistry)",
+        "degreeType": "UG",
+        "courseFamily": "B.Sc.",
+        "variantName": "Biochemistry - Microbiology - Chemistry",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BCOM-HONS",
+      "originalCandidate": {
+        "code": "OU-BCOM-HONS",
+        "name": "Bachelor of Commerce (Honours)",
+        "degreeType": "UG",
+        "courseFamily": "B.Com.",
+        "variantName": "Honours",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Current OU syllabus index explicitly lists six semesters; variant-specific affiliated offering still needs corroboration."
+    },
+    {
+      "code": "OU-BCOM-BFSI",
+      "originalCandidate": {
+        "code": "OU-BCOM-BFSI",
+        "name": "Bachelor of Commerce (Banking, Financial Services and Insurance)",
+        "degreeType": "UG",
+        "courseFamily": "B.Com.",
+        "variantName": "BFSI",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BBA-REG",
+      "originalCandidate": {
+        "code": "OU-BBA-REG",
+        "name": "Bachelor of Business Administration (Regular)",
+        "degreeType": "UG",
+        "courseFamily": "BBA",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BBA-BA",
+      "originalCandidate": {
+        "code": "OU-BBA-BA",
+        "name": "Bachelor of Business Administration (Business Analytics)",
+        "degreeType": "UG",
+        "courseFamily": "BBA",
+        "variantName": "Business Analytics",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BBA-RET",
+      "originalCandidate": {
+        "code": "OU-BBA-RET",
+        "name": "Bachelor of Business Administration (Retail Operations)",
+        "degreeType": "UG",
+        "courseFamily": "BBA",
+        "variantName": "Retail Operations (AEDP)",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BBA-TTM",
+      "originalCandidate": {
+        "code": "OU-BBA-TTM",
+        "name": "Bachelor of Business Administration (Tourism and Travel Management)",
+        "degreeType": "UG",
+        "courseFamily": "BBA",
+        "variantName": "Tourism and Travel Management",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-UG-01",
+          "SRC-DOST-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-ENG",
+      "originalCandidate": {
+        "code": "OU-MA-ENG",
+        "name": "Master of Arts (English)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "English",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-ECO",
+      "originalCandidate": {
+        "code": "OU-MA-ECO",
+        "name": "Master of Arts (Economics)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Economics",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-HIS",
+      "originalCandidate": {
+        "code": "OU-MA-HIS",
+        "name": "Master of Arts (History)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "History",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-POL",
+      "originalCandidate": {
+        "code": "OU-MA-POL",
+        "name": "Master of Arts (Political Science)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Political Science",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-JMC",
+      "originalCandidate": {
+        "code": "OU-MA-JMC",
+        "name": "Master of Arts (Journalism and Mass Communication)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Journalism and Mass Communication",
+        "offeringScope": "CAMPUS_ONLY",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Existing CAMPUS_ONLY classification requires explicit offering-scope reconciliation; do not infer exclusivity."
+    },
+    {
+      "code": "OU-MSC-CS",
+      "originalCandidate": {
+        "code": "OU-MSC-CS",
+        "name": "Master of Science (Computer Science)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Computer Science",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "2025-26 BoS syllabus approval and historical affiliated notice found; current specific affiliated offering to be confirmed. Curriculum certification remains separate."
+    },
+    {
+      "code": "OU-MSC-DS",
+      "originalCandidate": {
+        "code": "OU-MSC-DS",
+        "name": "Master of Science (Data Science)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Data Science",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSC-MATH",
+      "originalCandidate": {
+        "code": "OU-MSC-MATH",
+        "name": "Master of Science (Mathematics)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Mathematics",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSC-PHY",
+      "originalCandidate": {
+        "code": "OU-MSC-PHY",
+        "name": "Master of Science (Physics)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Physics",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSC-CHEM",
+      "originalCandidate": {
+        "code": "OU-MSC-CHEM",
+        "name": "Master of Science (Chemistry)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Chemistry",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MCOM-REG",
+      "originalCandidate": {
+        "code": "OU-MCOM-REG",
+        "name": "Master of Commerce",
+        "degreeType": "PG",
+        "courseFamily": "M.Com.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BE-CSE",
+      "originalCandidate": {
+        "code": "OU-BE-CSE",
+        "name": "Bachelor of Engineering (Computer Science and Engineering)",
+        "degreeType": "UG",
+        "courseFamily": "B.E.",
+        "variantName": "Computer Science and Engineering",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 8,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-ENG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BE-ECE",
+      "originalCandidate": {
+        "code": "OU-BE-ECE",
+        "name": "Bachelor of Engineering (Electronics and Communication Engineering)",
+        "degreeType": "UG",
+        "courseFamily": "B.E.",
+        "variantName": "Electronics and Communication Engineering",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 8,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-ENG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BE-EEE",
+      "originalCandidate": {
+        "code": "OU-BE-EEE",
+        "name": "Bachelor of Engineering (Electrical and Electronics Engineering)",
+        "degreeType": "UG",
+        "courseFamily": "B.E.",
+        "variantName": "Electrical and Electronics Engineering",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 8,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-ENG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BE-MECH",
+      "originalCandidate": {
+        "code": "OU-BE-MECH",
+        "name": "Bachelor of Engineering (Mechanical Engineering)",
+        "degreeType": "UG",
+        "courseFamily": "B.E.",
+        "variantName": "Mechanical Engineering",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 8,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-ENG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BE-CIVIL",
+      "originalCandidate": {
+        "code": "OU-BE-CIVIL",
+        "name": "Bachelor of Engineering (Civil Engineering)",
+        "degreeType": "UG",
+        "courseFamily": "B.E.",
+        "variantName": "Civil Engineering",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 8,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-ENG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-ME-STR",
+      "originalCandidate": {
+        "code": "OU-ME-STR",
+        "name": "Master of Engineering (Structural Engineering)",
+        "degreeType": "PG",
+        "courseFamily": "M.E.",
+        "variantName": "Structural Engineering",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-ENG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BED-REG",
+      "originalCandidate": {
+        "code": "OU-BED-REG",
+        "name": "Bachelor of Education",
+        "degreeType": "UG",
+        "courseFamily": "B.Ed.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BPHARM-REG",
+      "originalCandidate": {
+        "code": "OU-BPHARM-REG",
+        "name": "Bachelor of Pharmacy",
+        "degreeType": "UG",
+        "courseFamily": "B.Pharm.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 8,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BHMCT-REG",
+      "originalCandidate": {
+        "code": "OU-BHMCT-REG",
+        "name": "Bachelor of Hotel Management and Catering Technology",
+        "degreeType": "UG",
+        "courseFamily": "BHMCT",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 6,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSW-REG",
+      "originalCandidate": {
+        "code": "OU-MSW-REG",
+        "name": "Master of Social Work",
+        "degreeType": "PG",
+        "courseFamily": "MSW",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MLISC-REG",
+      "originalCandidate": {
+        "code": "OU-MLISC-REG",
+        "name": "Master of Library and Information Science",
+        "degreeType": "PG",
+        "courseFamily": "M.Li.Sc.",
+        "variantName": "Regular",
+        "offeringScope": "CAMPUS_ONLY",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Existing CAMPUS_ONLY classification requires explicit offering-scope reconciliation; do not infer exclusivity."
+    },
+    {
+      "code": "OU-MA-TEL",
+      "originalCandidate": {
+        "code": "OU-MA-TEL",
+        "name": "Master of Arts (Telugu)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Telugu",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-HIN",
+      "originalCandidate": {
+        "code": "OU-MA-HIN",
+        "name": "Master of Arts (Hindi)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Hindi",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-PUB",
+      "originalCandidate": {
+        "code": "OU-MA-PUB",
+        "name": "Master of Arts (Public Administration)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Public Administration",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-PSY",
+      "originalCandidate": {
+        "code": "OU-MA-PSY",
+        "name": "Master of Arts (Psychology)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Psychology",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MA-SOC",
+      "originalCandidate": {
+        "code": "OU-MA-SOC",
+        "name": "Master of Arts (Sociology)",
+        "degreeType": "PG",
+        "courseFamily": "M.A.",
+        "variantName": "Sociology",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSC-BOT",
+      "originalCandidate": {
+        "code": "OU-MSC-BOT",
+        "name": "Master of Science (Botany)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Botany",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSC-ZOO",
+      "originalCandidate": {
+        "code": "OU-MSC-ZOO",
+        "name": "Master of Science (Zoology)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Zoology",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSC-MIC",
+      "originalCandidate": {
+        "code": "OU-MSC-MIC",
+        "name": "Master of Science (Microbiology)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Microbiology",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MSC-ELE",
+      "originalCandidate": {
+        "code": "OU-MSC-ELE",
+        "name": "Master of Science (Electronics)",
+        "degreeType": "PG",
+        "courseFamily": "M.Sc.",
+        "variantName": "Electronics",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-PG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BE-IT",
+      "originalCandidate": {
+        "code": "OU-BE-IT",
+        "name": "Bachelor of Engineering (Information Technology)",
+        "degreeType": "UG",
+        "courseFamily": "B.E.",
+        "variantName": "Information Technology",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 8,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-ENG-01",
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-LLM-REG",
+      "originalCandidate": {
+        "code": "OU-LLM-REG",
+        "name": "Master of Laws (LL.M.)",
+        "degreeType": "PG",
+        "courseFamily": "LL.M.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MED-REG",
+      "originalCandidate": {
+        "code": "OU-MED-REG",
+        "name": "Master of Education (M.Ed.)",
+        "degreeType": "PG",
+        "courseFamily": "M.Ed.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-BPED-REG",
+      "originalCandidate": {
+        "code": "OU-BPED-REG",
+        "name": "Bachelor of Physical Education (B.P.Ed.)",
+        "degreeType": "UG",
+        "courseFamily": "B.P.Ed.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MPED-REG",
+      "originalCandidate": {
+        "code": "OU-MPED-REG",
+        "name": "Master of Physical Education (M.P.Ed.)",
+        "degreeType": "PG",
+        "courseFamily": "M.P.Ed.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    },
+    {
+      "code": "OU-MPHARM-REG",
+      "originalCandidate": {
+        "code": "OU-MPHARM-REG",
+        "name": "Master of Pharmacy (M.Pharm.)",
+        "degreeType": "PG",
+        "courseFamily": "M.Pharm.",
+        "variantName": "Regular",
+        "offeringScope": "AFFILIATED_COLLEGE",
+        "durationSemesters": 4,
+        "status": "ACTIVE",
+        "sourceRefs": [
+          "SRC-OU-AFF-01"
+        ]
+      },
+      "disposition": "HOLD",
+      "evidence": "Exact programme/variant, duration and affiliated/campus/autonomous scope not all independently corroborated in this pass. Preserve candidate for targeted review; not a rejection of programme existence."
+    }
+  ]
+}

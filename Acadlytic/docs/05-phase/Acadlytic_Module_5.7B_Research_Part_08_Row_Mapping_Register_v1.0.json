@@ -1,0 +1,3263 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "Acadlytic_OU_Research_Part08",
+  "generatedDate": "2026-12-08",
+  "totalPrimaryRows": 112,
+  "supplementaryElectiveCount": 0,
+  "dispositionCounts": {
+    "REQUIRES_DATA_CORRECTION": 60,
+    "MAPPABLE_AFTER_EVIDENCE_VERIFICATION": 32,
+    "REQUIRES_MODEL_DECISION": 20
+  },
+  "entries": [
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-001",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Probability and Statistics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-002",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Mechanics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-003",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Building Materials and Construction Practices",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-004",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Surveying and Geomatics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-005",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Strength of Materials-I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-006",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Fluid Mechanics-I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-007",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Building Drawing & Drafting Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-008",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Surveying and Geomatics Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-009",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Fluid Mechanics-II Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-010",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Finance and Accounting",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-011",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Hydrology and Water Management",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-012",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Strength of Materials-II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-013",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Fluid Mechanics-II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-014",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Construction Engineering & Management",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-015",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Geology",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-016",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Strength of Materials Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-017",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Fluid Mechanics-II Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-018",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Geology Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-019",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Geotechnical Engineering",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-020",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Water Resources Engineering \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-021",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Reinforced Cement Concrete",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-022",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Theory of Structures \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-023",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Concrete Technology",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-024",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-025",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Geotechnical Engineering Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-026",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Concrete Technology Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-027",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Skill Development Course \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-028",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Survey Camp Evaluation",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-029",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Theory of Structures \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-030",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Transportation Engineering",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-031",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Water Resources Engineering \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-032",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Design of Steel Structures",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-033",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Engineering",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-034",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-035",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Transportation Engineering Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-036",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Engineering Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-037",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Mini Project",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-038",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Estimation Costing and Specifications",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-039",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English for Technical Communication",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-040",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Foundation Engineering",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-041",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Design of Concrete Structures",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-042",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective\u2013 III",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-043",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Open Elective\u2013I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-044",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Estimation Costing and Specifications Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-045",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Computer Application Laboratory",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-046",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Major Project Phase-I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-047",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Summer Internship",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-048",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective\u2013 IV",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-049",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Structural Engg. Steel Design",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-050",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "OPEN ELECTIVE \u2013II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CIVIL-R24-III-VIII-051",
+      "sourceFile": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "courseCode": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Major Project Phase-II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CIVIL-R24-III-VIII.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 6,
+        "maxMarks": 150,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CSE-IT-COMMON-R24-001",
+      "sourceFile": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "courseCode": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basic Electronics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CSE-IT-COMMON-R24-002",
+      "sourceFile": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "courseCode": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basic Electronics Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CSE-IT-COMMON-R24-003",
+      "sourceFile": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "courseCode": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Electronics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-CSE-IT-COMMON-R24-004",
+      "sourceFile": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "courseCode": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Signals and Systems",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-CSE-IT-COMMON-R24.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-001",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Mechanics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-002",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Probability & Statistics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-003",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Electrical Circuit Analysis",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-004",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Electromagnetic Fields",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-005",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Electrical Machines \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-006",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Analog Electronics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-007",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Electrical Circuits Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-008",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Computer Aided Electrical Drawing Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-009",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Analog Electronics Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S3",
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-010",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Effective Technical Communication in English",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-011",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Power Systems \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-012",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Energy Sciences and Engineering",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-013",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Electrical Machines \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-014",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Electronics and Logic Design",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-015",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Power Electronics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-016",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Electrical Machines Lab \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-017",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Power Electronics Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-EEE-2025-III-IV-018",
+      "sourceFile": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "courseCode": "curriculum-evidence\\BE-EEE-2025-III-IV.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Electronics and Logic Design Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-EEE-2025-III-IV.json-S4",
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-001",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Indian Constitution",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 0,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-002",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Matrices & Differential Calculus",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-003",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Physics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-004",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming for Problem Solving",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-005",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basic Electrical Engineering",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-006",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Physics Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1.5,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-007",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Programming for Problem Solving Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1.5,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-008",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Graphics",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-009",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Basic Electrical Engineering Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-010",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Sciences",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-011",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Essence of Indian Traditional Knowledge",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-012",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-013",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Chemistry",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-014",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Differential Equations & Numerical Methods",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-015",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Scientific Programming",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-016",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-017",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Chemistry Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1.5,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-018",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Engineering Workshop Practice",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "BE-GROUP-A-2024-019",
+      "sourceFile": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "courseCode": "curriculum-evidence\\BE-GROUP-A-2024.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Scientific Programming Lab",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BE-GROUP-A-2024.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 75,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-001",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Program Core \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-002",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Program Core \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-003",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-004",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-005",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Mandatory Course/Open Elective",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-006",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Audit Course \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-007",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Laboratory \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-008",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminar",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-009",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Program Core \u2013 III",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-010",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Program Core \u2013 IV",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-011",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective \u2013 III",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-012",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Mandatory Course / Open Elective",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-013",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Audit Course \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-014",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Laboratory \u2013 II",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-015",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Laboratory \u2013 III",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-016",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Mini Project with Seminar",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-017",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective \u2013 IV",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-018",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Elective \u2013 V",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-019",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Major Project Phase \u2013 I",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 10,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    },
+    {
+      "researchRowId": "ME-STR-2019-020",
+      "sourceFile": "curriculum-evidence\\ME-STR-2019.json",
+      "courseCode": "curriculum-evidence\\ME-STR-2019.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-ENG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Major Project Phase \u2013 II (Dissertation)",
+      "applicabilityStatus": "CANDIDATE_ENGINEERING",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\ME-STR-2019.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 16,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Engineering research extract; PDF verification & scheme/discrepancy checks pending",
+      "relatedFindingIds": [
+        "IR-57-P08-01"
+      ]
+    }
+  ],
+  "supplementaryElectives": []
+}

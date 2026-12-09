@@ -1,0 +1,542 @@
+{
+  "schemaVersion": "1.0",
+  "project": "Acadlytic",
+  "module": "5.7B",
+  "date": "2026-12-08",
+  "purpose": "Supply missing external IR findings; not a replacement for local findings or evidence of closure",
+  "expectedExternalCount": 65,
+  "expectedTotalIntegrationCount": 97,
+  "countsByPart": {
+    "1": 3,
+    "2": 6,
+    "3": 5,
+    "4": 7,
+    "5": 8,
+    "6": 8,
+    "7": 9,
+    "8": 9,
+    "9": 10
+  },
+  "findings": [
+    {
+      "findingId": "IR-57-P01-04",
+      "researchPart": 1,
+      "title": "Combined Theory and Practical mapping",
+      "description": "B.Com. CA combined assessment compatibility not demonstrated; identify affected rows and verify faithful representation.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P01-05",
+      "researchPart": 1,
+      "title": "Insufficient field-level mapping evidence",
+      "description": "Provide row-specific official codes, context keys, credits, marks, mandatory flags, combined assessment and classification evidence.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P01-06",
+      "researchPart": 1,
+      "title": "Cross-package reconciliation",
+      "description": "Reconcile Part 01 B.Com. CA I–IV with Part 03 V–VI; verify scheme consistency before merging.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P02-05",
+      "researchPart": 2,
+      "title": "Inconsistent row disposition",
+      "description": "Identify combined assessment rows separately; blanket classification of 62 BBA/B.Com. rows is not justified.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P02-06",
+      "researchPart": 2,
+      "title": "Overgeneralized MCA row classification",
+      "description": "Identify actual affected MCA 2023–24 rows rather than classifying all 14 as corrections; preserve official codes and evidence-backed context keys.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P02-07",
+      "researchPart": 2,
+      "title": "Missing elective dependency assessment",
+      "description": "Assess BBA specialization baskets, B.Com. cross-semester electives, selection counts, credits and mandatory requirements.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P02-08",
+      "researchPart": 2,
+      "title": "Missing individual row traceability",
+      "description": "Provide row IDs and field-level mapping; distinguish individual row incompleteness from parent curriculum incompleteness.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P02-09",
+      "researchPart": 2,
+      "title": "Credit and Marks validation missing",
+      "description": "Reconcile printed, calculated and elective-adjusted credit and marks totals.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P02-10",
+      "researchPart": 2,
+      "title": "Cross-package reconciliation",
+      "description": "Reconcile MBA Part 02 I–II with Part 03 III–IV only after cohort applicability is established.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P03-05",
+      "researchPart": 3,
+      "title": "Overgeneralized MBA row classification",
+      "description": "Separate affected elective rows from independently representable fixed papers and projects; do not classify all 30 as model decisions.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P03-06",
+      "researchPart": 3,
+      "title": "B.Com. linked elective dependency missing",
+      "description": "Assess B.Com. CA V–VI linked selections; blanket evidence-only classification of 12 rows is unjustified.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P03-07",
+      "researchPart": 3,
+      "title": "Incomplete field-level mapping",
+      "description": "Provide officialSubjectCode, contextKey, unitType, requirementType, isMandatoryOfficial, credits, maxMarks, passingMarks and elective association per row.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P03-08",
+      "researchPart": 3,
+      "title": "Incomplete academic totals reconciliation",
+      "description": "Separate CGPA and additional credits, internship treatment, MBA Year I/II totals, specialization-adjusted credits and CIE/SEE; independently derive totals where possible.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P03-09",
+      "researchPart": 3,
+      "title": "Publication and adoption gate interpretation",
+      "description": "Distinguish research metadata from actual service gates: active university/course, eligible scope, reconciled affiliation, published and verified official complete curriculum. Nullable passing marks are not universally blocking.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P04-04",
+      "researchPart": 4,
+      "title": "Package integrity verification missing",
+      "description": "Execute and report local 7/7 expected checksums and JSON syntax checks.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P04-05",
+      "researchPart": 4,
+      "title": "Three-way Credit discrepancy",
+      "description": "Reconcile B.Com. Honours printed grand total 132, extracted row sum 136, and printed semester total sum 139; investigate extraction, source and additional components.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P04-06",
+      "researchPart": 4,
+      "title": "Overgeneralized row classification",
+      "description": "Identify affected Honours and BFSI rows individually; program totals and limited missing codes do not invalidate every row.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P04-07",
+      "researchPart": 4,
+      "title": "Inconsistent BFSI disposition",
+      "description": "Represent apprenticeship model limitations and code gaps separately with primary and secondary blockers.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P04-08",
+      "researchPart": 4,
+      "title": "Insufficient field-level mapping",
+      "description": "Provide row-specific identity, classification, credits, marks, mandatory flags, elective associations and implementation references.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P04-09",
+      "researchPart": 4,
+      "title": "Missing Marks reconciliation",
+      "description": "Reconcile internal, external, combined and elective-adjusted marks where evidence permits.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P04-10",
+      "researchPart": 4,
+      "title": "Academic scheme applicability pending",
+      "description": "Compare BFSI 2025–26 and 2026–27 schemes; do not merge without evidence.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-06",
+      "researchPart": 5,
+      "title": "Package integrity verification missing",
+      "description": "Report actual seven expected hashes, JSON syntax, UTF-8 and internal reference checks.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-07",
+      "researchPart": 5,
+      "title": "Machine-readable register validation pending",
+      "description": "Validate 76 mapping entries for unique IDs, exact source coverage, required fields, dispositions, secondary blockers and finding references.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-08",
+      "researchPart": 5,
+      "title": "Overgeneralized BBA Business Analytics classification",
+      "description": "Separately assess specialization-linked electives, repeated codes and combined assessments rather than classifying all 39 identically.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-09",
+      "researchPart": 5,
+      "title": "Inconsistent Retail Operations classification",
+      "description": "Distinguish missing codes from unsupported apprenticeship pathways; record primary and secondary blockers for affected rows.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-10",
+      "researchPart": 5,
+      "title": "Individual row versus Curriculum completeness",
+      "description": "Missing TTM III–VI does not necessarily make the ten I–II rows individually incomplete.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-11",
+      "researchPart": 5,
+      "title": "Missing Marks and detailed Credit reconciliation",
+      "description": "Recalculate semester credits, CIE/SEE, combined assessments, elective-adjusted and alternative apprenticeship/project totals.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-12",
+      "researchPart": 5,
+      "title": "Missing implementation-level compatibility evidence",
+      "description": "Cite actual entities, schema and services; separate confirmed V14 limitations from assumptions.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P05-13",
+      "researchPart": 5,
+      "title": "Specialization and historical scheme assessment incomplete",
+      "description": "Assess newer BBA BA schemes, specialization continuity and elective code discrepancies; do not assume historical scheme is current.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-04",
+      "researchPart": 6,
+      "title": "Overgeneralized row classification",
+      "description": "Differentiate proposed Major/Minor rules, missing codes, English scheme conflicts, linked theory/practical and uncertain applicability; not all 98 rows are evidence-only blockers.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-05",
+      "researchPart": 6,
+      "title": "Discipline-to-Course applicability matrix missing",
+      "description": "For all 11 combinations record confirmed, candidate and unresolved disciplines and missing evidence.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-06",
+      "researchPart": 6,
+      "title": "Subject identity assessment missing",
+      "description": "Assess CS versus CA, generic paper labels, shared Mathematics and context-specific identities; no name-only reuse.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-07",
+      "researchPart": 6,
+      "title": "Linked Theory and Practical requirements",
+      "description": "Verify accurate V14 representation of linked theory/practical elective selection.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-08",
+      "researchPart": 6,
+      "title": "Missing implementation-level compatibility evidence",
+      "description": "Cite entities, schema and service constraints; distinguish confirmed limitations from assumptions.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-09",
+      "researchPart": 6,
+      "title": "JSON row-mapping register validation pending",
+      "description": "Validate 98 unique source identities, candidate Course references, fields, secondary blockers and exact coverage.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-10",
+      "researchPart": 6,
+      "title": "Independent academic totals reconciliation missing",
+      "description": "Reconcile both English distributions, proposed 142-credit framework, discipline credits, theory/practical and CIE/SEE; no degree totals from incomplete evidence.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P06-11",
+      "researchPart": 6,
+      "title": "Package validation evidence incomplete",
+      "description": "15/15 hashes reported; explicitly validate JSON, UTF-8, references and row identity.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-04",
+      "researchPart": 7,
+      "title": "Package integrity verification missing",
+      "description": "Report actual 15/15 expected hashes, JSON syntax, UTF-8 and internal references.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-05",
+      "researchPart": 7,
+      "title": "Programmatic mapping validation not demonstrated",
+      "description": "Validate all 146 mappings for exact source correspondence, unique IDs, required fields, dispositions and blockers.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-06",
+      "researchPart": 7,
+      "title": "Individual row classification evidence missing",
+      "description": "Identify affected rows and reasons behind 78 correction and 25 model decision classifications.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-07",
+      "researchPart": 7,
+      "title": "M.Sc. Computer Science candidate verification incomplete",
+      "description": "Verify cohort, 2400 marks, elective identities and selection-adjusted credits, project/internship, codes and mandatory requirements before certification.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-08",
+      "researchPart": 7,
+      "title": "Incomplete paper-code and offering-scope assessment",
+      "description": "Assess Mathematics, Electronics and Economics paper-code discrepancies and campus/affiliated scope.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-09",
+      "researchPart": 7,
+      "title": "M.Sc. Microbiology academic discrepancy assessment incomplete",
+      "description": "Reconcile structure-table versus detailed syllabus credits and linked theory/practical.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-10",
+      "researchPart": 7,
+      "title": "Remaining 12 PG Courses individual readiness missing",
+      "description": "Record individual sources, scope, missing evidence and readiness for each of 12 courses.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-11",
+      "researchPart": 7,
+      "title": "Missing implementation-level compatibility evidence",
+      "description": "Cite actual entities, constraints and services for confirmed V14 limitations.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P07-12",
+      "researchPart": 7,
+      "title": "Independent academic totals reconciliation incomplete",
+      "description": "Calculate semester credits, CIE/SEE, elective-adjusted totals and assessments; retain MA English 90/96 discrepancy.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-05",
+      "researchPart": 8,
+      "title": "Package integrity verification missing",
+      "description": "Report actual 11/11 expected hashes, JSON, UTF-8 and references.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-06",
+      "researchPart": 8,
+      "title": "Programmatic mapping validation missing",
+      "description": "Validate 112 mappings for exact source correspondence, unique identities, required fields and finding references.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-07",
+      "researchPart": 8,
+      "title": "Overgeneralized Civil and EEE classification",
+      "description": "Identify specific affected Civil and EEE IV rows; totals discrepancy does not invalidate every row.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-08",
+      "researchPart": 8,
+      "title": "Overgeneralized M.E. classification",
+      "description": "Separate ordinary papers from MOOCs and two-phase project dependencies; historical applicability is a separate blocker.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-09",
+      "researchPart": 8,
+      "title": "Common Engineering applicability matrix missing",
+      "description": "Provide confirmed, candidate and unresolved applicability for all six BE branches.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-10",
+      "researchPart": 8,
+      "title": "Supplementary elective assessment incomplete",
+      "description": "Assess 16 excerpts for identities, groups, selection requirements, credits/marks and representability, separately from primary rows.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-11",
+      "researchPart": 8,
+      "title": "Civil Engineering academic reconciliation incomplete",
+      "description": "Identify affected rows, printed/calculated credits and conflicting official Subject identities.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-12",
+      "researchPart": 8,
+      "title": "Implementation-level compatibility evidence missing",
+      "description": "Cite entities, schema and services for audit, zero-credit, electives, MOOCs, internships and separate CIE/SEE.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P08-13",
+      "researchPart": 8,
+      "title": "Independent academic totals and offering scope pending",
+      "description": "Assess semester credits, elective-adjusted marks, projects, branch scope and historical applicability; do not certify incomplete evidence.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-04",
+      "researchPart": 9,
+      "title": "Package integrity verification missing",
+      "description": "Report actual 11/11 expected hashes, JSON, UTF-8, references and unique row checks.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-05",
+      "researchPart": 9,
+      "title": "Mapping register validation missing",
+      "description": "Validate 115 entries for exact source correspondence, required fields, uniqueness and finding references.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-06",
+      "researchPart": 9,
+      "title": "Row disposition counts missing",
+      "description": "Classify all 115 rows with primary and secondary blockers and reconcile counts.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-07",
+      "researchPart": 9,
+      "title": "B.Ed. academic totals reconciliation incomplete",
+      "description": "Derive reported 80 credits, 2000 marks and 2400 hours where evidence permits; account for mutually exclusive pedagogy alternatives.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-08",
+      "researchPart": 9,
+      "title": "Law academic structure assessment incomplete",
+      "description": "Assess 80 LLB/BALLB rows for codes, contextual identities, compulsory/elective, clinical components, totals, scheme and scope.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-09",
+      "researchPart": 9,
+      "title": "MSW and Library Science compatibility incomplete",
+      "description": "Assess fieldwork, practical, project and historical applicability; preserve MLISC campus-only restriction.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-10",
+      "researchPart": 9,
+      "title": "Remaining nine Courses individual readiness missing",
+      "description": "Record individual source availability, scheme, offering scope and missing evidence for nine courses.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-11",
+      "researchPart": 9,
+      "title": "Additional directory candidates assessment incomplete",
+      "description": "Determine if four B.Com. variants are distinct current, historical or aliases; no canonical additions without approval.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-12",
+      "researchPart": 9,
+      "title": "Implementation-level compatibility evidence missing",
+      "description": "Cite actual entities, constraints and services for qualification eligibility, mutually exclusive subjects, MOOC completion and professional assessments.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    },
+    {
+      "findingId": "IR-57-P09-13",
+      "researchPart": 9,
+      "title": "Source verification status ambiguity",
+      "description": "Distinguish access blocked, not executed, executed verification failed and verified source discrepancy; do not equate blocked access with academic failure.",
+      "status": "DEFERRED_PENDING_CONSOLIDATED_RECONCILIATION",
+      "provenance": "External developer review in ChatGPT conversation, 2026-12-08; condensed description"
+    }
+  ]
+}

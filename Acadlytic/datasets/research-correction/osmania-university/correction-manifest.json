@@ -1,0 +1,20 @@
+{
+  "classification": "RESEARCH_ONLY",
+  "databaseImported": false,
+  "importReadyCurricula": 0,
+  "checksums": {
+    "README.md": "99042872972b376ea9ffaac99a1a5557d960518f83160c588031f9c11ee9657d",
+    "academic-model-compatibility.json": "bdb96a1f7762c3fc03bd614ad8cb245333d7a289327791fafc79d871e9ffe2b2",
+    "academic-totals-reconciliation.json": "39458b74d9a8d73e8e082be35cba9bf24d3b14994167c602884ed1a5efef90f4",
+    "candidate-dataset/README.md": "26114089478d010207f298953b07303cde6252c690df51d9e7ec61115e8de9b4",
+    "consolidated-row-mapping.json": "909cd99f7d92e91a9bfc01680d2dafdcbbcf88c7bd772c68ea3578558c111658",
+    "course-readiness.json": "973803fa24f4f605c97ebc3d80588db669ef4c60fd888a78e6d125700812254c",
+    "findings-resolution-register.json": "5551b73c25536a45850295a50299a4fcc5f4cf87d1cf8bd89571deddfceaa204",
+    "input-integrity.json": "a8e63148bc682057ae04c74fb8ad6d197f0e5122c9bd08040184d28571b36ba2",
+    "source-register.json": "36a84b1dba06065625a8ad7980774aa49c35cbcb2ea1990dd3708dd060debd90",
+    "supplementary-elective-mapping.json": "8cbb96750237bd69bfffca2d5b330c44e06956d30e60333f884f406bd2a562fd",
+    "targeted-source-acquisition-backlog.json": "5dbcaccb64f524c1327b612d10346f5eb731739a8f9ee3e738c0d5e10bfa00f5",
+    "validate_research.py": "0ab8e3144a3d3ba6bb82b136bb8f7f919f593e54da5d6010225dff1c3ec41653",
+    "validation-report.json": "4fa692c32e17bcab93fe5e061c194acf3a834af511f2a232435a819ffaee5136"
+  }
+}

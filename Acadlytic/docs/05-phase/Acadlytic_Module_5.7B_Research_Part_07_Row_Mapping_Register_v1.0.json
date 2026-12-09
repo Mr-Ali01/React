@@ -1,0 +1,4101 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "Acadlytic_OU_Research_Part07",
+  "generatedDate": "2026-12-08",
+  "totalRows": 146,
+  "dispositionCounts": {
+    "REQUIRES_DATA_CORRECTION": 78,
+    "MAPPABLE_AFTER_EVIDENCE_VERIFICATION": 43,
+    "REQUIRES_MODEL_DECISION": 25
+  },
+  "entries": [
+    {
+      "researchRowId": "MA-ECO-2022-EXCERPT-001",
+      "sourceFile": "curriculum-evidence\\MA-ECO-2022-EXCERPT.json",
+      "courseCode": "OU-MA-ECO",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Micro Economics-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ECO-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ECO-2022-EXCERPT-002",
+      "sourceFile": "curriculum-evidence\\MA-ECO-2022-EXCERPT.json",
+      "courseCode": "OU-MA-ECO",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Macro Economics-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ECO-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ECO-2022-EXCERPT-003",
+      "sourceFile": "curriculum-evidence\\MA-ECO-2022-EXCERPT.json",
+      "courseCode": "OU-MA-ECO",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Quantative Methods-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ECO-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ECO-2022-EXCERPT-004",
+      "sourceFile": "curriculum-evidence\\MA-ECO-2022-EXCERPT.json",
+      "courseCode": "OU-MA-ECO",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Agriculture Economics-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ECO-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-001",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "The English Language: History, Structure and Description-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-002",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English Prose",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-003",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English Drama",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-004",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "American Literature-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-005",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Modern Indian Literatures in Translation (IKS)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-006",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Lectures / Seminars on Value Education",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-007",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "The English Language: History, Structure and Description-II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-008",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English Prose",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-009",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English Fiction",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-010",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "American Literature-II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-011",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Women's Writing & Gender Studies",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-012",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Extended Curricular Activities",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-013",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English Language Teaching: History, Approaches and Methods",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-014",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Indian Writing in English-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-015",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Literary Criticism & Theory",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-016",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-017",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective paper V",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-018",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminar",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-019",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Major Developments in Language Acquisition and Language Learning",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-020",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Indian Writing in English-II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-021",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Postcolonial Literatures",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-022",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-023",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Project Work",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-ENG-2025-024",
+      "sourceFile": "curriculum-evidence\\MA-ENG-2025.json",
+      "courseCode": "OU-MA-ENG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Research Methodology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-ENG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-001",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Sampradaya Sahityam - PaaThyamshaalu",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-002",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Pracheena Sahitya Charitra (11 to 15th Century)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-003",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Bharateeya Alankara Shastram",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-004",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Grammar elective",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-005",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Literature elective",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-006",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminars",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-007",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Sampradaya Sahityam - PaaThyamshaalu (16 to 19th Century)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-008",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Pracheena Sahitya Charitra (16 to 19th Century)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-009",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Adhunika Sahitya Vimarsha",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-010",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-011",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-012",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminars",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-013",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Adhunika Kavitvam - Pathyamshaalu",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-014",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Bhasha Shastra Parichayam",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-015",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Janapada Vignyanam",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-016",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-017",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Bammera Potana (Pratyeka Adhyayanam)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-018",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminars",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-019",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Adhunika Kavitwa Vikasam",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-020",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Telugu Bhasha PariNamam",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-021",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Girijana Vignyanam",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-022",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-023",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Navala - PaTyamshalu",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MA-TEL-UNDATED-024",
+      "sourceFile": "curriculum-evidence\\MA-TEL-UNDATED.json",
+      "courseCode": "OU-MA-TEL",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminars",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MA-TEL-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 1,
+        "maxMarks": 25,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-001",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Indian Accounting Standards",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-002",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Managerial Economics",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-003",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Marketing Management",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-004",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Financial Management",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-005",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "OT & OB",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-006",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Advanced Managerial Accounting",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-007",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "International Business and Business Environment",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-008",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "E-Commerce",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 150,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-009",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Investment Management",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-010",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Human Resource Management",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-011",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Research Methodology & Statistical Analysis",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-012",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Cost Accounting and Control",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-013",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-014",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective-II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-015",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Multi Disciplinary Course",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-016",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Extended Curricular Activities",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-017",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminar",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-018",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Quantitative Techniques for Business Decisions",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-019",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Business and Corporate Taxation",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-020",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Strategic Management",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-021",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MCOM-2025-022",
+      "sourceFile": "curriculum-evidence\\MCOM-2025.json",
+      "courseCode": "OU-MCOM-REG",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Project Work",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MCOM-REG-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-001",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Advanced Java Programming",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-002",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Operating Systems",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-003",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Discrete Mathematics",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-004",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Software Engineering",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-005",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Advanced Java Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-006",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Operating Systems Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-007",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Software Engineering Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-008",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Python Programming Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-009",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Design & Analysis of Algorithms",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-010",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "DevOps Methodologies",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-011",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Data Science with Python",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-012",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Statistics for Machine Learning",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-013",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Design & Analysis of Algorithms Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-014",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "DevOps Methodologies Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-015",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Data Science with Python Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-016",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-I-II.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "R Programming Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-001",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Machine Learning & Model Deployment",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-002",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Full Stack Web Development (MERN Stack)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-003",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-004",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-005",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Machine Learning & Model Deployment",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-006",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Full Stack Development Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-007",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Indian Knowledge system in computing",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-008",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "VAC: Git and Open \u2013 Source Development",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-009",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "ECA (Extended Curricular Activities)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-010",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Artificial Intelligence & Deep Learning",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-011",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Distributed Systems",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-012",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective III",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-013",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "SBT: Entrepreneurship, IPR & Startup Readiness",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-014",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Artificial Intelligence & Deep Learning Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-015",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Distributed Systems Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-016",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Major Project / Internship (Industry or Research)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-017",
+      "sourceFile": "curriculum-evidence\\MSC-CS-2025-III-IV.json",
+      "courseCode": "OU-MSC-CS",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Research Methodologies",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-CS-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "MAPPABLE_AFTER_EVIDENCE_VERIFICATION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-001",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Mathematical Physics and Circuit Analysis",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-002",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "EM Theory and Transmission Lines",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-003",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital System Design",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-004",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "C \u2013 Programming, Data Structures and Computational Language (Matlab)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-005",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Circuit Analysis Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-006",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Communication Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-007",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-008",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Computer Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-009",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Microwave Systems and Antennas",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-010",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Feedback Control Systems",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-011",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Microprocessors and Interfacing",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-012",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Signal Processing and Processors",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-013",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Microwave Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-014",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Control System Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-015",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Microprocessor Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-ELE-2025-016",
+      "sourceFile": "curriculum-evidence\\MSC-ELE-2025.json",
+      "courseCode": "OU-MSC-ELE",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "DSP-Lab",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-ELE-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-001",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Abstract Algebra",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-002",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Mathematical Analysis",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-003",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Ordinary Differential Equations",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-004",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Numerical analysis",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-005",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elementary number theory",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-006",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Galois Theory",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-007",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Lebesgue Measure and Integration",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-008",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Complex Analysis - I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-009",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Partial Differential Equations",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MATH-2025-010",
+      "sourceFile": "curriculum-evidence\\MSC-MATH-2025.json",
+      "courseCode": "OU-MSC-MATH",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Topology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MATH-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-001",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental and Agricultural Microbiology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-002",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Medical Bacteriology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-003",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective-I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-004",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective-II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-005",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Seminar",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-006",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental and Agricultural Microbiology & Medical Bacteriology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-007",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective I and Elective II practical",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-008",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Food Microbial Technology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-009",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Medical virology and Parasitology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-010",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective-III",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 3,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-011",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Project work",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 150,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-012",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Food Microbial Technology and Medical Virology and Parasitology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    },
+    {
+      "researchRowId": "MSC-MIC-2022-PROPOSED-013",
+      "sourceFile": "curriculum-evidence\\MSC-MIC-2022-PROPOSED.json",
+      "courseCode": "OU-MSC-MIC",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-PG-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective III practical",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "OU-MSC-MIC-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_MODEL_DECISION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "PG research extract; original PDF verification & scheme/code checks pending",
+      "relatedFindingIds": [
+        "IR-57-P07-01"
+      ]
+    }
+  ]
+}

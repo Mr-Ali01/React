@@ -1,0 +1,2285 @@
+{
+  "schemaVersion": "1.0",
+  "classification": "RESEARCH_ONLY",
+  "importAllowed": false,
+  "verificationStatus": "UNVERIFIED",
+  "status": "DRAFT",
+  "courseCode": "OU-MSC-CS",
+  "universityCode": "OU",
+  "schemeLabel": "CBCS 2025-26",
+  "academicYearRef": "2025-26",
+  "durationSemesters": 4,
+  "sources": [
+    {
+      "sourceId": "PDF01",
+      "fileName": "M.Sc-Computer Science-Syllabus-wiith effect from the academic year 2025-26 (1).pdf",
+      "sha256": "38bac9c1e229b871d100cd428a1b6ef60a157a3e0516563afffe3419ec91cb39",
+      "origin": "User-supplied copy of university syllabus",
+      "visualReviewScope": "Structure tables; approval minutes for PDF01; detailed text headings cross-checked for PDF01 and PDF03",
+      "previouslyLocatedUrl": "https://www.osmania.ac.in/syllabus2025-26/pg/M.Sc-Computer%20Science-Syllabus-wiith%20effect%20from%20the%20academic%20year%202025-26%20%281%29.pdf"
+    },
+    {
+      "sourceId": "PDF02",
+      "fileName": "MSc Computer Science I&II Sem Syllabi 2025-26.pdf.pdf",
+      "sha256": "a14f93a08827894511e45aac106f9e9434bfa779b30d9f241b941597212ef8f2",
+      "origin": "User-supplied copy of university syllabus",
+      "visualReviewScope": "Structure tables; approval minutes for PDF01; detailed text headings cross-checked for PDF01 and PDF03",
+      "previouslyLocatedUrl": "https://www.osmania.ac.in/syllabus2025-26/pg/MSc%20Computer%20Science%20I%26II%20Sem%20Syllabi%202025-26.pdf"
+    },
+    {
+      "sourceId": "PDF03",
+      "fileName": "M.Sc Comp Sci. 3, 4 syllabus -Final PDF.pdf",
+      "sha256": "e2aafd4bdb03aea91d60fe83d1ab1013c49dd0cf083e982222f8aeebd62a7f26",
+      "origin": "User-supplied copy of university syllabus",
+      "visualReviewScope": "Structure tables; approval minutes for PDF01; detailed text headings cross-checked for PDF01 and PDF03",
+      "previouslyLocatedUrl": "https://www.osmania.ac.in/syllabus2026-27/pg/M.Sc%20Comp%20Sci.%203%2C%204%20syllabus%20-Final%20PDF.pdf"
+    }
+  ],
+  "sourceRowCount": 33,
+  "assignmentCandidateCount": 38,
+  "electiveGroups": [
+    {
+      "code": "CS303",
+      "semesterNumber": 3,
+      "minSelectCount": 1,
+      "maxSelectCount": 1,
+      "requiredCredits": 4,
+      "options": [
+        "CS303A",
+        "CS303B"
+      ],
+      "sourceRowId": "MSC-CS-2025-III-IV-003"
+    },
+    {
+      "code": "CS304",
+      "semesterNumber": 3,
+      "minSelectCount": 1,
+      "maxSelectCount": 1,
+      "requiredCredits": 2,
+      "options": [
+        "CS304A",
+        "CS304B",
+        "CS304C"
+      ],
+      "sourceRowId": "MSC-CS-2025-III-IV-004"
+    },
+    {
+      "code": "CS403",
+      "semesterNumber": 4,
+      "minSelectCount": 1,
+      "maxSelectCount": 1,
+      "requiredCredits": 4,
+      "options": [
+        "CS403A",
+        "CS403B",
+        "CS403C"
+      ],
+      "sourceRowId": "MSC-CS-2025-III-IV-012"
+    }
+  ],
+  "assignments": [
+    {
+      "researchRowId": "MSC-CS-2025-I-II-001",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS101T",
+      "sourceSubjectCode": "CS101T",
+      "detailedHeadingCode": "CS101T",
+      "sourceLabel": "Advanced Java Programming",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-001",
+        "semester": 1,
+        "printedPaperCode": "CS101T",
+        "officialSubjectCode": "CS101T",
+        "title": "Advanced Java Programming",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS101T",
+        "officialSubjectName": "Advanced Java Programming",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-002",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS102T",
+      "sourceSubjectCode": "CS102T",
+      "detailedHeadingCode": "CS102T",
+      "sourceLabel": "Operating Systems",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-002",
+        "semester": 1,
+        "printedPaperCode": "CS102T",
+        "officialSubjectCode": "CS102T",
+        "title": "Operating Systems",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            7
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS102T",
+        "officialSubjectName": "Operating Systems",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-003",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS103T",
+      "sourceSubjectCode": "CS103T",
+      "detailedHeadingCode": "CS103T",
+      "sourceLabel": "Discrete Mathematics",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-003",
+        "semester": 1,
+        "printedPaperCode": "CS103T",
+        "officialSubjectCode": "CS103T",
+        "title": "Discrete Mathematics",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            9
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS103T",
+        "officialSubjectName": "Discrete Mathematics",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-004",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS104T",
+      "sourceSubjectCode": "CS104T",
+      "detailedHeadingCode": "CS104T",
+      "sourceLabel": "Software Engineering",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-004",
+        "semester": 1,
+        "printedPaperCode": "CS104T",
+        "officialSubjectCode": "CS104T",
+        "title": "Software Engineering",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            11
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS104T",
+        "officialSubjectName": "Software Engineering",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-005",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS105L",
+      "sourceSubjectCode": "CS105L",
+      "detailedHeadingCode": "CS105L",
+      "sourceLabel": "Advanced Java Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-005",
+        "semester": 1,
+        "printedPaperCode": "CS105L",
+        "officialSubjectCode": "CS105L",
+        "title": "Advanced Java Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            13
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS105L",
+        "officialSubjectName": "Advanced Java Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-006",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS106L",
+      "sourceSubjectCode": "CS106L",
+      "detailedHeadingCode": "CS106L",
+      "sourceLabel": "Operating Systems Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-006",
+        "semester": 1,
+        "printedPaperCode": "CS106L",
+        "officialSubjectCode": "CS106L",
+        "title": "Operating Systems Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            15
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS106L",
+        "officialSubjectName": "Operating Systems Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-007",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS107L",
+      "sourceSubjectCode": "CS107L",
+      "detailedHeadingCode": "CS107L",
+      "sourceLabel": "Software Engineering Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-007",
+        "semester": 1,
+        "printedPaperCode": "CS107L",
+        "officialSubjectCode": "CS107L",
+        "title": "Software Engineering Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            16
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS107L",
+        "officialSubjectName": "Software Engineering Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-008",
+      "semesterNumber": 1,
+      "printedPaperCode": "CS108L",
+      "sourceSubjectCode": "CS108L",
+      "detailedHeadingCode": "CS108L",
+      "sourceLabel": "Python Programming Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-008",
+        "semester": 1,
+        "printedPaperCode": "CS108L",
+        "officialSubjectCode": "CS108L",
+        "title": "Python Programming Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            17
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS108L",
+        "officialSubjectName": "Python Programming Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-009",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS201T",
+      "sourceSubjectCode": "CS201T",
+      "detailedHeadingCode": "CS201T",
+      "sourceLabel": "Design & Analysis of Algorithms",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-009",
+        "semester": 2,
+        "printedPaperCode": "CS201T",
+        "officialSubjectCode": "CS201T",
+        "title": "Design & Analysis of Algorithms",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            18
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS201T",
+        "officialSubjectName": "Design & Analysis of Algorithms",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-010",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS202T",
+      "sourceSubjectCode": "CS202T",
+      "detailedHeadingCode": "CS202T",
+      "sourceLabel": "DevOps Methodologies",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-010",
+        "semester": 2,
+        "printedPaperCode": "CS202T",
+        "officialSubjectCode": "CS202T",
+        "title": "DevOps Methodologies",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            20
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS202T",
+        "officialSubjectName": "DevOps Methodologies",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-011",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS203T",
+      "sourceSubjectCode": "CS203T",
+      "detailedHeadingCode": "CS203T",
+      "sourceLabel": "Data Science Using Python",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-011",
+        "semester": 2,
+        "printedPaperCode": "CS203T",
+        "officialSubjectCode": "CS203T",
+        "title": "Data Science with Python",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            22
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS203T",
+        "officialSubjectName": "Data Science Using Python",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-012",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS204T",
+      "sourceSubjectCode": "CS204T",
+      "detailedHeadingCode": "CS204T",
+      "sourceLabel": "Statistics for Machine Learning",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-012",
+        "semester": 2,
+        "printedPaperCode": "CS204T",
+        "officialSubjectCode": "CS204T",
+        "title": "Statistics for Machine Learning",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            24
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS204T",
+        "officialSubjectName": "Statistics for Machine Learning",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-013",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS205L",
+      "sourceSubjectCode": "CS205L",
+      "detailedHeadingCode": "CS205L",
+      "sourceLabel": "Design & Analysis of Algorithms Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-013",
+        "semester": 2,
+        "printedPaperCode": "CS205L",
+        "officialSubjectCode": "CS205L",
+        "title": "Design & Analysis of Algorithms Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            26
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS205L",
+        "officialSubjectName": "Design & Analysis of Algorithms Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-014",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS206L",
+      "sourceSubjectCode": "CS206L",
+      "detailedHeadingCode": "CS206L",
+      "sourceLabel": "DevOps Methodologies Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-014",
+        "semester": 2,
+        "printedPaperCode": "CS206L",
+        "officialSubjectCode": "CS206L",
+        "title": "DevOps Methodologies Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            27
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS206L",
+        "officialSubjectName": "DevOps Methodologies Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-015",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS207L",
+      "sourceSubjectCode": "CS207L",
+      "detailedHeadingCode": "CS207L",
+      "sourceLabel": "Data Science with Python Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-015",
+        "semester": 2,
+        "printedPaperCode": "CS207L",
+        "officialSubjectCode": "CS207L",
+        "title": "Data Science with Python Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            29
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS207L",
+        "officialSubjectName": "Data Science with Python Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-I-II-016",
+      "semesterNumber": 2,
+      "printedPaperCode": "CS208L",
+      "sourceSubjectCode": "CS208L",
+      "detailedHeadingCode": "CS208L",
+      "sourceLabel": "R Programming Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-I-II-016",
+        "semester": 2,
+        "printedPaperCode": "CS208L",
+        "officialSubjectCode": "CS208L",
+        "title": "R Programming Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-I-II",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF01",
+          "pages": [
+            4,
+            31
+          ]
+        },
+        {
+          "sourceId": "PDF02",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS208L",
+        "officialSubjectName": "R Programming Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-001",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS301",
+      "sourceSubjectCode": "CS301",
+      "detailedHeadingCode": "CS301T",
+      "sourceLabel": "Machine Learning & Model Deployment",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-001",
+        "semester": 3,
+        "printedPaperCode": "CS301",
+        "officialSubjectCode": "CS301",
+        "title": "Machine Learning & Model Deployment",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            5
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "officialSubjectName": "Machine Learning & Model Deployment",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [
+        "MSC-CS-01"
+      ],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-002",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS302",
+      "sourceSubjectCode": "CS302",
+      "detailedHeadingCode": "CS302",
+      "sourceLabel": "Full Stack Web Development (MERN Stack)",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-002",
+        "semester": 3,
+        "printedPaperCode": "CS302",
+        "officialSubjectCode": "CS302",
+        "title": "Full Stack Web Development (MERN Stack)",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            7
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS302",
+        "officialSubjectName": "Full Stack Web Development (MERN Stack)",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-003",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS303",
+      "sourceSubjectCode": "CS303A",
+      "detailedHeadingCode": "CS303A",
+      "sourceLabel": "Cryptography and Network Security",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-003",
+        "semester": 3,
+        "printedPaperCode": "CS303",
+        "officialSubjectCode": null,
+        "title": "Elective I",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Cryptography and Network Security",
+          "Quantum Computing"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            9
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS303A",
+        "officialSubjectName": "Cryptography and Network Security",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": "CS303"
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-003",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS303",
+      "sourceSubjectCode": "CS303B",
+      "detailedHeadingCode": "CS303B",
+      "sourceLabel": "Quantum Computing",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-003",
+        "semester": 3,
+        "printedPaperCode": "CS303",
+        "officialSubjectCode": null,
+        "title": "Elective I",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Cryptography and Network Security",
+          "Quantum Computing"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            12
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS303B",
+        "officialSubjectName": "Quantum Computing",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": "CS303"
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-004",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS304",
+      "sourceSubjectCode": "CS304A",
+      "detailedHeadingCode": "CS304A",
+      "sourceLabel": "Swayam Course",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-004",
+        "semester": 3,
+        "printedPaperCode": "CS304",
+        "officialSubjectCode": null,
+        "title": "Elective II",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Swayam Course",
+          "Blockchain and Smart Contracts",
+          "Cloud Computing"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            14
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": 15,
+        "externalMarks": 35,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS304A",
+        "officialSubjectName": "Swayam Course",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": "CS304"
+      },
+      "blockingFindingIds": [
+        "MSC-CS-08"
+      ],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-004",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS304",
+      "sourceSubjectCode": "CS304B",
+      "detailedHeadingCode": "CS304B",
+      "sourceLabel": "Blockchain and Smart Contracts",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-004",
+        "semester": 3,
+        "printedPaperCode": "CS304",
+        "officialSubjectCode": null,
+        "title": "Elective II",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Swayam Course",
+          "Blockchain and Smart Contracts",
+          "Cloud Computing"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            15
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": 15,
+        "externalMarks": 35,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS304B",
+        "officialSubjectName": "Blockchain and Smart Contracts",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": "CS304"
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-004",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS304",
+      "sourceSubjectCode": "CS304C",
+      "detailedHeadingCode": "CS304C",
+      "sourceLabel": "Cloud Computing",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-004",
+        "semester": 3,
+        "printedPaperCode": "CS304",
+        "officialSubjectCode": null,
+        "title": "Elective II",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Swayam Course",
+          "Blockchain and Smart Contracts",
+          "Cloud Computing"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            17
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": 15,
+        "externalMarks": 35,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS304C",
+        "officialSubjectName": "Cloud Computing",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": "CS304"
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-005",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS305L",
+      "sourceSubjectCode": "CS305L",
+      "detailedHeadingCode": "CS305L",
+      "sourceLabel": "Machine Learning & Model Deployment Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-005",
+        "semester": 3,
+        "printedPaperCode": "CS305L",
+        "officialSubjectCode": "CS305L",
+        "title": "Machine Learning & Model Deployment",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "LAB"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            19
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS305L",
+        "officialSubjectName": "Machine Learning & Model Deployment Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-006",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS306L",
+      "sourceSubjectCode": "CS306L",
+      "detailedHeadingCode": "CS306L",
+      "sourceLabel": "Full Stack Development Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-006",
+        "semester": 3,
+        "printedPaperCode": "CS306L",
+        "officialSubjectCode": "CS306L",
+        "title": "Full Stack Development Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "LAB"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            21
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS306L",
+        "officialSubjectName": "Full Stack Development Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-007",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS307L",
+      "sourceSubjectCode": "CS307L",
+      "detailedHeadingCode": "CS307L",
+      "sourceLabel": "Indian Knowledge Systems in Computing – Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-007",
+        "semester": 3,
+        "printedPaperCode": "CS307L",
+        "officialSubjectCode": "CS307L",
+        "title": "Indian Knowledge system in computing",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "LAB"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            23
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS307L",
+        "officialSubjectName": "Indian Knowledge Systems in Computing – Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-008",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS308L",
+      "sourceSubjectCode": "CS308L",
+      "detailedHeadingCode": "CS308L",
+      "sourceLabel": "VAC: Git and Open-Source Development Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-008",
+        "semester": 3,
+        "printedPaperCode": "CS308L",
+        "officialSubjectCode": "CS308L",
+        "title": "VAC: Git and Open – Source Development",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            26
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS308L",
+        "officialSubjectName": "VAC: Git and Open-Source Development Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [
+        "MSC-CS-09"
+      ],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-009",
+      "semesterNumber": 3,
+      "printedPaperCode": "CS309",
+      "sourceSubjectCode": "CS309",
+      "detailedHeadingCode": "CS309",
+      "sourceLabel": "ECA (Extended Curricular Activities)",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-009",
+        "semester": 3,
+        "printedPaperCode": "CS309",
+        "officialSubjectCode": "CS309",
+        "title": "ECA (Extended Curricular Activities)",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            28
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS309",
+        "officialSubjectName": "ECA (Extended Curricular Activities)",
+        "contextKey": null,
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [
+        "MSC-CS-07"
+      ],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-010",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS401",
+      "sourceSubjectCode": "CS401",
+      "detailedHeadingCode": "CS401T",
+      "sourceLabel": "Artificial Intelligence & Deep Learning",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-010",
+        "semester": 4,
+        "printedPaperCode": "CS401",
+        "officialSubjectCode": "CS401",
+        "title": "Artificial Intelligence & Deep Learning",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            29
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "officialSubjectName": "Artificial Intelligence & Deep Learning",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [
+        "MSC-CS-02"
+      ],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-011",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS402",
+      "sourceSubjectCode": "CS402",
+      "detailedHeadingCode": "CS402",
+      "sourceLabel": "Distributed Systems",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-011",
+        "semester": 4,
+        "printedPaperCode": "CS402",
+        "officialSubjectCode": "CS402",
+        "title": "Distributed Systems",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            31
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS402",
+        "officialSubjectName": "Distributed Systems",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-012",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS403",
+      "sourceSubjectCode": "CS403A",
+      "detailedHeadingCode": "CS403A",
+      "sourceLabel": "Natural Language Processing",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-012",
+        "semester": 4,
+        "printedPaperCode": "CS403",
+        "officialSubjectCode": null,
+        "title": "Elective III",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Natural Language Processing (NLP)",
+          "Ethical Hacking",
+          "Data Engineering Using ML Ops"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            33
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS403A",
+        "officialSubjectName": "Natural Language Processing",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": "CS403"
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-012",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS403",
+      "sourceSubjectCode": "CS403B",
+      "detailedHeadingCode": "CS403B",
+      "sourceLabel": "Ethical Hacking",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-012",
+        "semester": 4,
+        "printedPaperCode": "CS403",
+        "officialSubjectCode": null,
+        "title": "Elective III",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Natural Language Processing (NLP)",
+          "Ethical Hacking",
+          "Data Engineering Using ML Ops"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            35
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS403B",
+        "officialSubjectName": "Ethical Hacking",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": "CS403"
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-012",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS403",
+      "sourceSubjectCode": "CS403C",
+      "detailedHeadingCode": "CS403C",
+      "sourceLabel": "Data Engineering using MLOps",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-012",
+        "semester": 4,
+        "printedPaperCode": "CS403",
+        "officialSubjectCode": null,
+        "title": "Elective III",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "ELECTIVE_SLOT",
+        "options": [
+          "Natural Language Processing (NLP)",
+          "Ethical Hacking",
+          "Data Engineering Using ML Ops"
+        ]
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            37
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS403C",
+        "officialSubjectName": "Data Engineering using MLOps",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "ELECTIVE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": "CS403"
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-013",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS404",
+      "sourceSubjectCode": "CS404",
+      "detailedHeadingCode": "CS404",
+      "sourceLabel": "SBT: Entrepreneurship, IPR & Startup Readiness",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-013",
+        "semester": 4,
+        "printedPaperCode": "CS404",
+        "officialSubjectCode": "CS404",
+        "title": "SBT: Entrepreneurship, IPR & Startup Readiness",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            39
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": 15,
+        "externalMarks": 35,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS404",
+        "officialSubjectName": "SBT: Entrepreneurship, IPR & Startup Readiness",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-014",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS405L",
+      "sourceSubjectCode": "CS405L",
+      "detailedHeadingCode": "CS405L",
+      "sourceLabel": "Artificial Intelligence & Deep Learning Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-014",
+        "semester": 4,
+        "printedPaperCode": "CS405L",
+        "officialSubjectCode": "CS405L",
+        "title": "Artificial Intelligence & Deep Learning Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "LAB"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            41
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS405L",
+        "officialSubjectName": "Artificial Intelligence & Deep Learning Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-015",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS406L",
+      "sourceSubjectCode": "CS406L",
+      "detailedHeadingCode": "CS406L",
+      "sourceLabel": "Distributed Systems Lab",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-015",
+        "semester": 4,
+        "printedPaperCode": "CS406L",
+        "officialSubjectCode": "CS406L",
+        "title": "Distributed Systems Lab",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "LAB"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            43
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": null,
+        "externalMarks": 50,
+        "passingMarks": null,
+        "internalMarksNote": "null denotes blank/not separately stated, not invented zero"
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS406L",
+        "officialSubjectName": "Distributed Systems Lab",
+        "contextKey": null,
+        "unitType": "LAB",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-016",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS407P",
+      "sourceSubjectCode": "CS407P",
+      "detailedHeadingCode": "CS407P",
+      "sourceLabel": "Major Project / Internship (Industry or Research)",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-016",
+        "semester": 4,
+        "printedPaperCode": "CS407P",
+        "officialSubjectCode": "CS407P",
+        "title": "Major Project / Internship (Industry or Research)",
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PROJECT"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            45
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 4,
+        "maxMarks": 100,
+        "internalMarks": 30,
+        "externalMarks": 70,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS407P",
+        "officialSubjectName": "Major Project / Internship (Industry or Research)",
+        "contextKey": null,
+        "unitType": "PROJECT",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [
+        "MSC-CS-09"
+      ],
+      "importAllowed": false
+    },
+    {
+      "researchRowId": "MSC-CS-2025-III-IV-017",
+      "semesterNumber": 4,
+      "printedPaperCode": "CS408",
+      "sourceSubjectCode": "CS408",
+      "detailedHeadingCode": "CS408",
+      "sourceLabel": "Research Methodologies",
+      "originalResearchRow": {
+        "rowId": "MSC-CS-2025-III-IV-017",
+        "semester": 4,
+        "printedPaperCode": "CS408",
+        "officialSubjectCode": "CS408",
+        "title": "Research Methodologies",
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "sourceRef": "P07-CS-III-IV",
+        "rowKind": "PAPER"
+      },
+      "sourceReferences": [
+        {
+          "sourceId": "PDF03",
+          "pages": [
+            1,
+            46
+          ]
+        }
+      ],
+      "assessment": {
+        "credits": 2,
+        "maxMarks": 50,
+        "internalMarks": 15,
+        "externalMarks": 35,
+        "passingMarks": null,
+        "internalMarksNote": null
+      },
+      "proposedMapping": {
+        "officialSubjectCode": "CS408",
+        "officialSubjectName": "Research Methodologies",
+        "contextKey": null,
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": null,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "blockingFindingIds": [
+        "MSC-CS-03"
+      ],
+      "importAllowed": false
+    }
+  ],
+  "semesterTotals": [
+    {
+      "semesterNumber": 1,
+      "assignmentCandidates": 8,
+      "selectedPapers": 8,
+      "selectionPathsChecked": 1,
+      "credits": 24,
+      "maxMarks": 600,
+      "printedCredits": 24,
+      "printedMaxMarks": 600
+    },
+    {
+      "semesterNumber": 2,
+      "assignmentCandidates": 8,
+      "selectedPapers": 8,
+      "selectionPathsChecked": 1,
+      "credits": 24,
+      "maxMarks": 600,
+      "printedCredits": 24,
+      "printedMaxMarks": 600
+    },
+    {
+      "semesterNumber": 3,
+      "assignmentCandidates": 12,
+      "selectedPapers": 9,
+      "selectionPathsChecked": 6,
+      "credits": 24,
+      "maxMarks": 600,
+      "printedCredits": 24,
+      "printedMaxMarks": 600
+    },
+    {
+      "semesterNumber": 4,
+      "assignmentCandidates": 10,
+      "selectedPapers": 8,
+      "selectionPathsChecked": 3,
+      "credits": 24,
+      "maxMarks": 600,
+      "printedCredits": 24,
+      "printedMaxMarks": 600
+    }
+  ],
+  "programTotals": {
+    "credits": 96,
+    "maxMarks": 2400
+  },
+  "findings": [
+    {
+      "id": "MSC-CS-01",
+      "status": "OPEN",
+      "issue": "CS301 structure table vs CS301T detailed heading",
+      "sourcePages": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "MSC-CS-02",
+      "status": "OPEN",
+      "issue": "CS401 structure table vs CS401T detailed heading",
+      "sourcePages": [
+        1,
+        29
+      ]
+    },
+    {
+      "id": "MSC-CS-03",
+      "status": "OPEN",
+      "issue": "CS408 structure Semester IV vs detailed heading Semester III; detailed marks 15 internal + 35 external, table only total 50",
+      "sourcePages": [
+        1,
+        46
+      ]
+    },
+    {
+      "id": "MSC-CS-04",
+      "status": "OPEN",
+      "issue": "Passing marks not established by reviewed structure or paper headings; retain null, no inference"
+    },
+    {
+      "id": "MSC-CS-05",
+      "status": "RESOLVED_FOR_STRUCTURE_TABLES",
+      "issue": "Original PDF access and structure-table visual review completed; not a full academic certification"
+    },
+    {
+      "id": "MSC-CS-06",
+      "status": "OPEN",
+      "issue": "Affiliated college applicability requires course-specific confirmation; approval minutes mention consultation with affiliated colleges but do not establish each offering scope"
+    },
+    {
+      "id": "MSC-CS-07",
+      "status": "OPEN",
+      "issue": "CS309 is a credit-bearing activity with a choice of activity, not a non-credit paper. V14 classification and preservation of activity requirement need confirmation"
+    },
+    {
+      "id": "MSC-CS-08",
+      "status": "OPEN",
+      "issue": "CS304A SWAYAM heading provides credits/marks but no specific course selection/completion rules; determine whether additional mandatory requirements apply"
+    },
+    {
+      "id": "MSC-CS-09",
+      "status": "OPEN",
+      "issue": "CS308L combined theory/practical hours are one officially coded lab; retain single assignment and source hour detail; no split. Confirm model mapping and CS407P project/internship alternative preservation"
+    },
+    {
+      "id": "MSC-CS-10",
+      "status": "OPEN",
+      "issue": "Proposed context key and mandatory flags are not yet approved as final canonical identity/governance mappings; actual database/DTO checks not executed"
+    }
+  ],
+  "notes": [
+    "This is an evidence-backed research candidate, not a canonical import payload.",
+    "Eight elective options replace three selection slots; never import slots as subjects.",
+    "CS301/CS401 code choices and CS408 semester/assessment conflict are deliberately unresolved.",
+    "Null context keys and mandatory flags must be resolved before any canonical conversion.",
+    "Original PDF hashes identify the supplied copies; no independent server-byte authentication performed."
+  ]
+}

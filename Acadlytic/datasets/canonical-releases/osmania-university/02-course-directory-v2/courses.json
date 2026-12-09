@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "courses": [
+    {
+      "code": "OU-BSC-MPCS",
+      "name": "Bachelor of Science (Mathematics, Physics, Computer Science)",
+      "degreeType": "UG",
+      "courseFamily": "B.SC.",
+      "variantName": "Mathematics - Physics - Computer Science (MPCs)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-15",
+        "OU-UG-ALMANAC",
+        "OU-UG-AFF-2026"
+      ]
+    },
+    {
+      "code": "OU-BSC-BZC",
+      "name": "Bachelor of Science (Botany, Zoology, Chemistry)",
+      "degreeType": "UG",
+      "courseFamily": "B.SC.",
+      "variantName": "Botany - Zoology - Chemistry (BZC)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-LIST-03",
+        "OU-UG-ALMANAC",
+        "OU-UG-AFF-2026"
+      ]
+    },
+    {
+      "code": "OU-BCOM-GEN",
+      "name": "Bachelor of Commerce (General)",
+      "degreeType": "UG",
+      "courseFamily": "B.COM.",
+      "variantName": "General",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-SYLLABI",
+        "OU-UG-LIST-OLD",
+        "OU-UG-ALMANAC",
+        "OU-UG-AFF-2026"
+      ]
+    },
+    {
+      "code": "OU-BCOM-CA",
+      "name": "Bachelor of Commerce (Computer Applications)",
+      "degreeType": "UG",
+      "courseFamily": "B.COM.",
+      "variantName": "Computer Applications",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-SYLLABI",
+        "OU-UG-LIST-15",
+        "OU-UG-ALMANAC",
+        "OU-UG-AFF-2026"
+      ]
+    },
+    {
+      "code": "OU-BCOM-BA",
+      "name": "Bachelor of Commerce (Business Analytics)",
+      "degreeType": "UG",
+      "courseFamily": "B.COM.",
+      "variantName": "Business Analytics",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-SYLLABI",
+        "OU-BA-INTRO",
+        "OU-UG-ALMANAC"
+      ]
+    },
+    {
+      "code": "OU-BCA-REG",
+      "name": "Bachelor of Computer Applications",
+      "degreeType": "UG",
+      "courseFamily": "BCA",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-UG-ALMANAC",
+        "OU-UG-AFF-2026",
+        "OU-UG-CALENDAR"
+      ]
+    },
+    {
+      "code": "OU-MCA-REG",
+      "name": "Master of Computer Applications",
+      "degreeType": "PG",
+      "courseFamily": "MCA",
+      "variantName": "Regular",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-MCA-AFF",
+        "OU-MCA-CALENDAR"
+      ]
+    },
+    {
+      "code": "OU-MBA-DAY",
+      "name": "Master of Business Administration (Day)",
+      "degreeType": "PG",
+      "courseFamily": "MBA",
+      "variantName": "Day",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-MBA-LIST",
+        "OU-MBA-EXAM"
+      ]
+    },
+    {
+      "code": "OU-LLB-3Y",
+      "name": "Bachelor of Laws (3-Year LL.B.)",
+      "degreeType": "UG",
+      "courseFamily": "LL.B.",
+      "variantName": "3-Year LL.B.",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-LAW-AFF",
+        "OU-LAW-CALENDAR"
+      ]
+    },
+    {
+      "code": "OU-BALLB-5Y",
+      "name": "Bachelor of Arts, Bachelor of Laws (5-Year Integrated)",
+      "degreeType": "UG",
+      "courseFamily": "LL.B.",
+      "variantName": "B.A. LL.B. (5-Year Integrated)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 10,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-LAW-AFF",
+        "OU-LAW-CALENDAR"
+      ]
+    },
+    {
+      "code": "OU-BCOMLLB-5Y",
+      "name": "Bachelor of Commerce, Bachelor of Laws (5-Year Integrated)",
+      "degreeType": "UG",
+      "courseFamily": "LL.B.",
+      "variantName": "B.Com. LL.B. (5-Year Integrated)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 10,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-LAW-AFF",
+        "OU-LAW-CALENDAR"
+      ]
+    },
+    {
+      "code": "OU-BBALLB-5Y",
+      "name": "Bachelor of Business Administration, Bachelor of Laws (5-Year Integrated)",
+      "degreeType": "UG",
+      "courseFamily": "LL.B.",
+      "variantName": "B.B.A. LL.B. (5-Year Integrated)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 10,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "OU-LAW-AFF",
+        "OU-LAW-CALENDAR"
+      ]
+    }
+  ]
+}

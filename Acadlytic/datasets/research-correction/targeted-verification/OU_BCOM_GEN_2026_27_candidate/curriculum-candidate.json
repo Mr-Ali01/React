@@ -1,0 +1,1061 @@
+{
+  "courseCode": "OU-BCOM-GEN",
+  "scheme": "CBCS 2026-27",
+  "durationSemesters": 6,
+  "importAllowed": false,
+  "status": "RESEARCH_ONLY",
+  "sources": [
+    {
+      "id": "GEN",
+      "filename": "1.B.Com.(Gen) I, II, III, IV, V & VI Sem-26-27 (2) (2) (1).pdf",
+      "sha256": "d25a37045c4ef792be7b8cabfe9b0a2772c34d82f1d37c92f0d48ba1ea23277e",
+      "pages": 95,
+      "provenance": "User-supplied original university syllabus PDF; structure tables visually inspected"
+    }
+  ],
+  "semesters": [
+    {
+      "semester": 1,
+      "slots": [
+        {
+          "sourceCode": "AEC1",
+          "title": "English (First Language)",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "SLS1",
+          "title": "Second Language",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": null,
+          "source": {
+            "id": "GEN",
+            "page": 2
+          },
+          "languageChoiceUnresolved": true
+        },
+        {
+          "sourceCode": "MJR101",
+          "title": "Financial Accounting-I",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR102",
+          "title": "Business Organization and Management",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR103",
+          "title": "Business Economics",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        }
+      ],
+      "printedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "conditionalSlotMarks": 500
+    },
+    {
+      "semester": 2,
+      "slots": [
+        {
+          "sourceCode": "AEC2",
+          "title": "English (First Language)",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "SLS2",
+          "title": "Second Language",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": null,
+          "source": {
+            "id": "GEN",
+            "page": 2
+          },
+          "languageChoiceUnresolved": true
+        },
+        {
+          "sourceCode": "MJR201",
+          "title": "Financial Accounting-II",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR202",
+          "title": "Business Laws",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR203",
+          "title": "Banking and Financial Services",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        }
+      ],
+      "printedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "conditionalSlotMarks": 500
+    },
+    {
+      "semester": 3,
+      "slots": [
+        {
+          "sourceCode": "AEC3",
+          "title": "English (First Language)",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "SLS3",
+          "title": "Second Language",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": null,
+          "source": {
+            "id": "GEN",
+            "page": 2
+          },
+          "languageChoiceUnresolved": true
+        },
+        {
+          "sourceCode": "MJR301",
+          "title": "Advanced Accounting",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR302",
+          "title": "Business Statistics-I",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR303",
+          "title": "Auditing",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        }
+      ],
+      "printedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "conditionalSlotMarks": 500
+    },
+    {
+      "semester": 4,
+      "slots": [
+        {
+          "sourceCode": "AEC4",
+          "title": "English (First Language)",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "SLS4",
+          "title": "Second Language",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": null,
+          "source": {
+            "id": "GEN",
+            "page": 2
+          },
+          "languageChoiceUnresolved": true
+        },
+        {
+          "sourceCode": "MJR401",
+          "title": "Corporate Accounting",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR402",
+          "title": "Business Statistics-II",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        },
+        {
+          "sourceCode": "MJR403",
+          "title": "Income Tax",
+          "credits": 5,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 80,
+            "I": 20
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": "THEORY",
+          "source": {
+            "id": "GEN",
+            "page": 2
+          }
+        }
+      ],
+      "printedCredits": 23,
+      "calculatedSlotCredits": 23,
+      "conditionalSlotMarks": 500
+    },
+    {
+      "semester": 5,
+      "slots": [
+        {
+          "slotCode": "MJR501",
+          "selectionCount": 1,
+          "credits": 5,
+          "source": {
+            "id": "GEN",
+            "page": 2
+          },
+          "options": [
+            {
+              "sourceCode": "MJR501",
+              "title": "Cost Accounting",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 2
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": 38
+            },
+            {
+              "sourceCode": "MJR501",
+              "title": "Financial Planning & Performance",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 2
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": 40
+            },
+            {
+              "sourceCode": "MJR501",
+              "title": "International Financial Reporting-I",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 2
+              },
+              "optionLabel": "c",
+              "detailedCodeEvidence": 42
+            }
+          ]
+        },
+        {
+          "slotCode": "MJR502",
+          "selectionCount": 1,
+          "credits": 5,
+          "source": {
+            "id": "GEN",
+            "page": 2
+          },
+          "options": [
+            {
+              "sourceCode": "MJR502",
+              "title": "Business Ethics & Corporate Governance",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 2
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": 44
+            },
+            {
+              "sourceCode": "MJR502",
+              "title": "Advanced Corporate Accounting",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 2
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": 47
+            },
+            {
+              "sourceCode": "MJR502",
+              "title": "Financial Management",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 2
+              },
+              "optionLabel": "c",
+              "detailedCodeEvidence": 49
+            }
+          ]
+        },
+        {
+          "slotCode": "MDC503",
+          "selectionCount": 1,
+          "credits": 4,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "MDC503",
+              "title": "Introduction to Accounting",
+              "credits": 4,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": 52
+            },
+            {
+              "sourceCode": "MDC503",
+              "title": "Principles of Management",
+              "credits": 4,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": 55
+            }
+          ],
+          "offeredToOtherStudents": true,
+          "applicability": "UNRESOLVED"
+        },
+        {
+          "slotCode": "SEC1",
+          "selectionCount": 1,
+          "credits": 2,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "SEC1",
+              "title": "Communication Skills",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "SEC1",
+              "title": "Professional Development Skills",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "SEC1",
+              "title": "Entrepreneurship & Startups",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "c",
+              "detailedCodeEvidence": null
+            }
+          ]
+        },
+        {
+          "slotCode": "SEC2",
+          "selectionCount": 1,
+          "credits": 2,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "SEC2",
+              "title": "Professional Development Skills",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "SEC2",
+              "title": "Communication Skills",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "SEC2",
+              "title": "Entrepreneurship & Startups",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "c",
+              "detailedCodeEvidence": null
+            }
+          ]
+        },
+        {
+          "slotCode": "VAC1",
+          "selectionCount": 1,
+          "credits": 2,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "VAC1",
+              "title": "Environmental Science",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "VAC1",
+              "title": "Cyber Security & Laws",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": null
+            }
+          ]
+        }
+      ],
+      "printedCredits": 20,
+      "calculatedSlotCredits": 20,
+      "conditionalSlotMarks": 450
+    },
+    {
+      "semester": 6,
+      "slots": [
+        {
+          "slotCode": "MJR601",
+          "selectionCount": 1,
+          "credits": 5,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "MJR601",
+              "title": "Management Accounting",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": 75
+            },
+            {
+              "sourceCode": "MJR601",
+              "title": "Financial Control",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": 78
+            },
+            {
+              "sourceCode": "MJR601",
+              "title": "International Financial Reporting-II",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "c",
+              "detailedCodeEvidence": 80
+            }
+          ]
+        },
+        {
+          "slotCode": "MJR602",
+          "selectionCount": 1,
+          "credits": 5,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "MJR602",
+              "title": "Theory and Practice of GST",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "T": 50,
+                "P": 35,
+                "I": 15
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": null,
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": 82
+            },
+            {
+              "sourceCode": "MJR602",
+              "title": "International Auditing",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": 84
+            },
+            {
+              "sourceCode": "MJR602",
+              "title": "Financial Decision Making",
+              "credits": 5,
+              "maxMarks": 100,
+              "assessmentComponents": {
+                "U": 80,
+                "I": 20
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "c",
+              "detailedCodeEvidence": 86
+            }
+          ]
+        },
+        {
+          "sourceCode": "RMP603",
+          "title": "Research Methodology and Project Report Writing",
+          "credits": 4,
+          "maxMarks": 100,
+          "assessmentComponents": {
+            "U": 40,
+            "I": 10,
+            "PR": 25,
+            "IS": 15,
+            "VV": 10
+          },
+          "passingMarks": null,
+          "unitTypeCandidate": null,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          }
+        },
+        {
+          "slotCode": "SEC3",
+          "selectionCount": 1,
+          "credits": 2,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "SEC3",
+              "title": "Fundamentals of AI Tools",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "SEC3",
+              "title": "Ability Skills (Competitive Mathematics)",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": null
+            }
+          ]
+        },
+        {
+          "slotCode": "SEC4",
+          "selectionCount": 1,
+          "credits": 2,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "SEC4",
+              "title": "Computerized Accounting",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "SEC4",
+              "title": "E-filing of Tax Returns and Digital Tax Compliance",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": null
+            }
+          ],
+          "departmentSpecified": true
+        },
+        {
+          "slotCode": "VAC2",
+          "selectionCount": 1,
+          "credits": 2,
+          "source": {
+            "id": "GEN",
+            "page": 3
+          },
+          "options": [
+            {
+              "sourceCode": "VAC2",
+              "title": "Cyber Security & Laws",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "a",
+              "detailedCodeEvidence": null
+            },
+            {
+              "sourceCode": "VAC2",
+              "title": "Environmental Science",
+              "credits": 2,
+              "maxMarks": 50,
+              "assessmentComponents": {
+                "U": 40,
+                "I": 10
+              },
+              "passingMarks": null,
+              "unitTypeCandidate": "THEORY",
+              "source": {
+                "id": "GEN",
+                "page": 3
+              },
+              "optionLabel": "b",
+              "detailedCodeEvidence": null
+            }
+          ]
+        }
+      ],
+      "printedCredits": 20,
+      "calculatedSlotCredits": 20,
+      "conditionalSlotMarks": 450
+    }
+  ],
+  "printedProgramCredits": 132,
+  "calculatedSlotCredits": 132,
+  "conditionalSlotMarks": 2900,
+  "rules": [
+    {
+      "page": 3,
+      "rule": "Same a/b/c option continuity from Semester V to VI for SEC and Major/MDC; exact pairing unresolved; SEC option cardinalities differ."
+    },
+    {
+      "page": 4,
+      "rule": "Non-CGPA NSS/NCC/Sports/Extra Curricular up to 6; summer internship up to 4; exclude from 132 CGPA credits."
+    }
+  ],
+  "blockers": [
+    "MDC503 offered to other students yet counted in 132; own student applicability unresolved",
+    "Cross-semester option continuity not represented in V14",
+    "Combined assessment and RMP components must not be artificially split",
+    "Language options and department-specified choices need confirmation",
+    "MDC503(a) detailed paper code MJR503(a) conflicts with table",
+    "SEC4(b) detailed paper code printed SEC4(a)",
+    "Passing marks and offering scope not independently established"
+  ],
+  "mappingNote": "Source codes retained as printed base slot codes; option labels separate; detailed page references are evidence, not fabricated official codes. Marks are conditional table arithmetic, not certified student totals."
+}

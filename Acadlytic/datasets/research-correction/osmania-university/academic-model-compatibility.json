@@ -1,0 +1,55 @@
+{
+  "review": "Static review of four supplied services only; migration, DTO constraints and runtime not independently tested",
+  "requirements": [
+    {
+      "requirement": "University-scoped code + context identity",
+      "classification": "SUPPORTED_WITH_EVIDENCE_BASED_MAPPING",
+      "reference": "CentralAcademicCatalogService.java:207–225"
+    },
+    {
+      "requirement": "Same-semester effective code uniqueness and elective assignment",
+      "classification": "SUPPORTED_AS_IMPLEMENTED",
+      "reference": "CentralAcademicCatalogService.java:359–398"
+    },
+    {
+      "requirement": "Semester-local elective feasibility; cross-semester continuity not represented by this service",
+      "classification": "REQUIRES_MODEL_EXTENSION",
+      "reference": "CentralAcademicCatalogService.java:330–346,478–510"
+    },
+    {
+      "requirement": "All contiguous semesters, nonempty assignments, elective feasibility",
+      "classification": "SUPPORTED_AS_IMPLEMENTED",
+      "reference": "CentralAcademicCatalogService.java:478–510"
+    },
+    {
+      "requirement": "Nonnegative credits; noncredit zero; nullable passing marks with bounds",
+      "classification": "SUPPORTED_AS_IMPLEMENTED",
+      "reference": "CentralAcademicCatalogService.java:525–543"
+    },
+    {
+      "requirement": "Publication requires verified official status and active university/course",
+      "classification": "SUPPORTED_AS_IMPLEMENTED",
+      "reference": "CentralAcademicCatalogService.java:426–452"
+    },
+    {
+      "requirement": "Adoption requires published verified template and complete structure; active matching university and offering scope",
+      "classification": "SUPPORTED_AS_IMPLEMENTED",
+      "reference": "CourseAdoptionService.java:231–265,419–435"
+    },
+    {
+      "requirement": "Affiliation reassignment blocked after adoption",
+      "classification": "SUPPORTED_AS_IMPLEMENTED",
+      "reference": "UniversityMasterService.java:140–172"
+    },
+    {
+      "requirement": "Deviation restricted to official adopted draft assignment and numeric target; not a substitute for missing rules",
+      "classification": "SUPPORTED_AS_IMPLEMENTED",
+      "reference": "AcademicDeviationService.java:74–115,237–283"
+    },
+    {
+      "requirement": "Combined assessment, apprenticeship alternatives, conditional pedagogy, Major/Minor, MOOC dependencies",
+      "classification": "REQUIRES_OWNER_DECISION",
+      "reference": "CentralAcademicCatalogService.java:350–398,478–510; no enforcement of these rules demonstrated in supplied services"
+    }
+  ]
+}

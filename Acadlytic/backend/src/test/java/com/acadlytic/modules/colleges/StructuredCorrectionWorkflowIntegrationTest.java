@@ -1,6 +1,10 @@
 package com.acadlytic.modules.colleges;
 
 import com.acadlytic.common.exception.AppException;
+import com.acadlytic.modules.academic.dto.CreateUniversityRequest;
+import com.acadlytic.modules.academic.dto.UniversityResponse;
+import com.acadlytic.modules.academic.entity.UniversityType;
+import com.acadlytic.modules.academic.service.UniversityMasterService;
 import com.acadlytic.modules.auth.entity.Role;
 import com.acadlytic.modules.auth.entity.User;
 import com.acadlytic.modules.auth.entity.UserStatus;
@@ -12,7 +16,9 @@ import com.acadlytic.modules.colleges.dto.DocumentReviewAction;
 import com.acadlytic.modules.colleges.dto.DocumentReviewDecisionRequest;
 import com.acadlytic.modules.colleges.dto.DocumentReviewHistoryItemResponse;
 import com.acadlytic.modules.colleges.dto.MyApplicationResponse;
+import com.acadlytic.modules.colleges.dto.RegisterCollegeRequest;
 import com.acadlytic.modules.colleges.dto.ReviewDecisionAction;
+import com.acadlytic.modules.colleges.dto.SuperAdminCollegeDetailResponse;
 import com.acadlytic.modules.colleges.dto.ReviewDecisionRequest;
 import com.acadlytic.modules.colleges.dto.UpdateApplicationRequest;
 import com.acadlytic.modules.colleges.entity.College;
@@ -33,7 +39,9 @@ import com.acadlytic.modules.colleges.repository.CollegeRegistrationDocumentRepo
 import com.acadlytic.modules.colleges.repository.CollegeRegistrationRepository;
 import com.acadlytic.modules.colleges.repository.CollegeRepository;
 import com.acadlytic.modules.colleges.service.CollegeLifecycleService;
+import com.acadlytic.modules.colleges.service.CollegeManagementService;
 import com.acadlytic.modules.colleges.service.CollegeOnboardingService;
+import com.acadlytic.modules.colleges.service.CollegeRegistrationService;
 import com.acadlytic.modules.colleges.service.CollegeReviewService;
 import com.acadlytic.modules.colleges.storage.DocumentStorageService;
 import com.acadlytic.modules.colleges.storage.StoredFileMetadata;
@@ -46,6 +54,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.mock.web.MockHttpServletRequest;
 import org.springframework.mock.web.MockMultipartFile;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.context.SecurityContextHolder;
@@ -69,6 +78,9 @@ class StructuredCorrectionWorkflowIntegrationTest extends AbstractMySqlIntegrati
     @Autowired private CollegeReviewService collegeReviewService;
     @Autowired private CollegeOnboardingService collegeOnboardingService;
     @Autowired private CollegeLifecycleService collegeLifecycleService;
+    @Autowired private CollegeRegistrationService collegeRegistrationService;
+    @Autowired private CollegeManagementService collegeManagementService;
+    @Autowired private UniversityMasterService universityService;
     @Autowired private CollegeRepository collegeRepository;
     @Autowired private CollegeRegistrationRepository registrationRepository;
     @Autowired private CollegeRegistrationDocumentRepository documentRepository;
@@ -367,6 +379,125 @@ class StructuredCorrectionWorkflowIntegrationTest extends AbstractMySqlIntegrati
     void abandonedCleanupMatchesCollegeOwner() {
         int processed = collegeLifecycleService.cleanupAbandonedRegistrations();
         assertThat(processed).isGreaterThanOrEqualTo(0);
+    }
+
+    @Test
+    @DisplayName("TV-06: Structured affiliation persists across registration, draft updates, correction, resubmission, and approval")
+    void structuredAffiliationPersistsAcrossRegistrationCorrectionResubmissionAndApproval() {
+        authenticateAs(superAdmin);
+        String uid = String.valueOf(System.nanoTime());
+        UniversityResponse univ = universityService.createUniversity(
+                new CreateUniversityRequest(
+                        "OU_TV06_" + uid.substring(Math.max(0, uid.length() - 6)),
+                        "Osmania University " + uid,
+                        "OU",
+                        "Hyderabad",
+                        UniversityType.STATE),
+                new MockHttpServletRequest());
+
+        SecurityContextHolder.clearContext();
+        String cCode = "TV06" + uid.substring(Math.max(0, uid.length() - 5));
+        var regResp = collegeRegistrationService.register(new RegisterCollegeRequest(
+                "TV06 College " + cCode,
+                cCode,
+                "Osmania University",
+                "100 Campus Road",
+                null,
+                "Hyderabad",
+                "Telangana",
+                "India",
+                "500001",
+                null,
+                "+919876543210",
+                "Owner",
+                "User",
+                "tv06+" + cCode + "@example.com",
+                "StrongPass#2026!",
+                univ.id(),
+                "Official OU affiliation request note"),
+                "127.0.0.1");
+
+        College created = collegeRepository.findById(regResp.collegeId()).orElseThrow();
+        assertThat(created.getUniversityId()).isEqualTo(univ.id());
+        assertThat(created.getAffiliationRequestNote()).isEqualTo("Official OU affiliation request note");
+
+        User owner = userRepository.findByEmailAndEmailReleasedFalse("tv06+" + cCode + "@example.com").orElseThrow();
+        owner.setEmailVerifiedAt(Instant.now());
+        userRepository.saveAndFlush(owner);
+
+        // Upload 2 mandatory docs and submit v1 for review
+        authenticateAs(owner);
+        Long v1DraftVer = registrationRepository.findFirstByCollegeIdOrderByVersionNumberDesc(created.getId())
+                .orElseThrow().getVersion();
+        var doc1 = collegeOnboardingService.uploadDocument(
+                new MockMultipartFile("file", "aff_tv06.pdf", "application/pdf", PDF_BYTES),
+                DocumentCategory.UNIVERSITY_AFFILIATION_CERTIFICATE, null, v1DraftVer);
+        Long afterDoc1Ver = registrationRepository.findFirstByCollegeIdOrderByVersionNumberDesc(created.getId())
+                .orElseThrow().getVersion();
+        var doc2 = collegeOnboardingService.uploadDocument(
+                new MockMultipartFile("file", "sig_tv06.pdf", "application/pdf", PDF_BYTES),
+                DocumentCategory.AUTHORIZED_SIGNATORY_ID, null, afterDoc1Ver);
+        Long beforeSubmit1Ver = registrationRepository.findFirstByCollegeIdOrderByVersionNumberDesc(created.getId())
+                .orElseThrow().getVersion();
+        collegeOnboardingService.submitApplicationForReview(beforeSubmit1Ver, null);
+
+        // Super Admin issues REQUEST_ACTION (INFO_ISSUE on legalName)
+        authenticateAs(superAdmin);
+        College afterSubmit = collegeRepository.findById(created.getId()).orElseThrow();
+        collegeReviewService.recordDocumentDecision(created.getId(), doc1.id(),
+                new DocumentReviewDecisionRequest(DocumentReviewAction.ACCEPT, null, null,
+                        documentRepository.findById(doc1.id()).orElseThrow().getVersion()));
+        collegeReviewService.recordDocumentDecision(created.getId(), doc2.id(),
+                new DocumentReviewDecisionRequest(DocumentReviewAction.ACCEPT, null, null,
+                        documentRepository.findById(doc2.id()).orElseThrow().getVersion()));
+        collegeReviewService.recordDecision(created.getId(), new ReviewDecisionRequest(
+                ReviewDecisionAction.REQUEST_ACTION,
+                afterSubmit.getVersion(),
+                null,
+                null,
+                List.of(new CorrectionRequestInput(
+                        CorrectionTargetType.INFO_ISSUE, null, null, "legalName",
+                        "Verify legal name", "Update legal name and confirm affiliation", false))
+        ));
+
+        // Owner starts correction draft, updates legacy affiliatedUniversityName, and resubmits
+        authenticateAs(owner);
+        collegeOnboardingService.createCorrectionDraft();
+        MyApplicationResponse correctionApp = collegeOnboardingService.getMyApplication();
+        assertThat(correctionApp.correctionRequests()).hasSize(1);
+        collegeOnboardingService.updateDraftProfile(new UpdateApplicationRequest(
+                "TV06 College Updated " + cCode,
+                "100 Campus Road", null, "Hyderabad", "Telangana", "India", "500001",
+                null, "+919876543210", "Updated Legacy Text Only",
+                correctionApp.currentRevision().draftVersion(),
+                null
+        ));
+        Long beforeSubmit2Ver = registrationRepository.findFirstByCollegeIdOrderByVersionNumberDesc(created.getId())
+                .orElseThrow().getVersion();
+        collegeOnboardingService.submitApplicationForReview(beforeSubmit2Ver, null);
+
+        // Super Admin approves v2
+        authenticateAs(superAdmin);
+        College beforeApprove = collegeRepository.findById(created.getId()).orElseThrow();
+        collegeReviewService.recordDecision(created.getId(), new ReviewDecisionRequest(
+                ReviewDecisionAction.APPROVE,
+                beforeApprove.getVersion(),
+                "Approved after correction",
+                null
+        ));
+
+        // Verify structured affiliation survived entire lifecycle intact and is exposed for reconciliation
+        College approved = collegeRepository.findById(created.getId()).orElseThrow();
+        assertThat(approved.getApprovalStatus()).isEqualTo(CollegeApprovalStatus.APPROVED);
+        assertThat(approved.getUniversityId()).isEqualTo(univ.id());
+        assertThat(approved.getAffiliationRequestNote()).isEqualTo("Official OU affiliation request note");
+
+        SuperAdminCollegeDetailResponse saDetail = collegeManagementService.getCollegeById(created.getId());
+        assertThat(saDetail.universityId()).isEqualTo(univ.id());
+        assertThat(saDetail.universityCode()).isEqualTo(univ.code());
+        assertThat(saDetail.universityName()).isEqualTo(univ.name());
+        assertThat(saDetail.affiliatedUniversityName()).isEqualTo("Updated Legacy Text Only");
+        assertThat(saDetail.affiliationLockedByAdoptedCourses()).isFalse();
     }
 
     private User createUser(String email, Role role, Long collegeId) {

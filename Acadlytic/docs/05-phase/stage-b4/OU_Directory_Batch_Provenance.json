@@ -1,0 +1,292 @@
+{
+  "scope": "Derived atomic execution input; no new academic claims or authorization",
+  "universityCount": 1,
+  "courseCount": 52,
+  "sourcesCount": 31,
+  "parents": [
+    {
+      "directory": "01-university-master-v2",
+      "datasetId": "OU-01-UNIVERSITY-MASTER",
+      "releaseVersion": 2,
+      "manifestSha256": "5493c9afbe2ed40c589c7de3b405eaa94b706e292e021c47bf50787f4e0943ac",
+      "academicCertificationRef": "ACADLYTIC-OU-DIRECTORY-20261209-01"
+    },
+    {
+      "directory": "02-course-directory-v2",
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "releaseVersion": 2,
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "academicCertificationRef": "ACADLYTIC-OU-DIRECTORY-20261209-01"
+    },
+    {
+      "directory": "03-directory-expansion-v2",
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "releaseVersion": 2,
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "academicCertificationRef": "ACADLYTIC-OU-DIRECTORY-20261209-02"
+    }
+  ],
+  "courseOrigins": {
+    "OU-BSC-MPCS": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BSC-BZC": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BCOM-GEN": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BCOM-CA": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BCOM-BA": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BCA-REG": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-MCA-REG": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-MBA-DAY": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-LLB-3Y": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BALLB-5Y": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BCOMLLB-5Y": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BBALLB-5Y": {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "manifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "releaseVersion": 2
+    },
+    "OU-BA-HEP": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BA-EPP": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BSC-MPC": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BSC-MSCS": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BSC-BBC": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BCOM-HONS": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BBA-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BBA-BA": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BBA-RET": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MA-ENG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MA-ECO": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MA-HIS": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MA-POL": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-CS": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-DS": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-MATH": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-PHY": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-CHEM": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MCOM-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BE-CSE": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BE-ECE": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BE-EEE": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BE-MECH": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BE-CIVIL": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BED-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BPHARM-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BHMCT-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSW-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MA-TEL": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MA-PSY": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-BOT": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-ZOO": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-MIC": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MSC-ELE": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BE-IT": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-LLM-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MED-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-BPED-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MPED-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    },
+    "OU-MPHARM-REG": {
+      "datasetId": "OU-03-DIRECTORY-EXPANSION",
+      "manifestSha256": "1070259d477df6aa9f0004edc0e6be1f2bae21acacb19cf6f5bd014af29ca02b",
+      "releaseVersion": 2
+    }
+  },
+  "batchManifestSha256": "d78c2095b2d099658169b7f48fec54f4e73ee595ccb3518b1ef55f796e4713bd"
+}

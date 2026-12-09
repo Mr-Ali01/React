@@ -27,7 +27,6 @@ export const CourseDetailPage: React.FC = () => {
   const {
     data: course,
     isLoading,
-    isError,
     error,
     refetch,
   } = useCourseDetail(Number.isFinite(numericCourseId) ? numericCourseId : null);
@@ -58,7 +57,7 @@ export const CourseDetailPage: React.FC = () => {
     );
   }
 
-  if (isError || !course) {
+  if (!course) {
     return (
       <PageContainer title="Course Details & Curriculum Versions">
         <ErrorState

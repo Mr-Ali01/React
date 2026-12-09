@@ -1,0 +1,2 @@
+# Combined targeted verification
+Research-only evidence candidates; NOT canonical or import-ready. Extract under datasets/research-correction/targeted-verification/. Existing approved correction v1.2 remains unchanged. Source PDFs are not bundled; retain originals separately. BCom marks are conditional slot arithmetic including MDC. BCA only approved/revised I–IV rows; V–VI tentative evidence not imported. No complete semantic or original research-row crosswalk certified. Earlier MSc candidate included unchanged if available.

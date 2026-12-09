@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedDate": "2026-12-08",
+  "baseline": {
+    "canonicalCourses": 64,
+    "primaryResearchRows": 824,
+    "supplementaryElectives": 16,
+    "cfFindingsCount": 31,
+    "expectedIrFindingsCount": 97,
+    "locallyDocumentedIrFindingsCount": 32,
+    "unresolvedIrFindingRefsCount": 65
+  },
+  "workstreams": [
+    {
+      "id": "WS-01",
+      "name": "Technical Integrity and Programmatic Validation",
+      "rootCause": "Missing standalone row-mapping registers for Parts 01-04 (277 rows) and one reusable offline validator"
+    },
+    {
+      "id": "WS-02",
+      "name": "Academic Provenance and Scheme Applicability",
+      "rootCause": "Original PDF visual verification blocked/pending; historical/proposed/current schemes and offering scopes unverified"
+    },
+    {
+      "id": "WS-03",
+      "name": "Academic Row Mapping and Subject Identity",
+      "rootCause": "824 primary rows need unified machine-readable register; blanket dispositions and missing/duplicate codes need resolution"
+    },
+    {
+      "id": "WS-04",
+      "name": "Academic Totals and Regulation Reconciliation",
+      "rootCause": "Printed vs calculated Credit/CIE discrepancies (B.Com Hons 132/136, M.A. Eng 90/96, EEE Sem IV CIE 330/255, Gen Eng 6-sem vs 4-sem)"
+    },
+    {
+      "id": "WS-05",
+      "name": "V14 Compatibility and Canonical Readiness",
+      "rootCause": "Unsupported advanced rules (cross-semester electives, AEDP apprenticeships, MOOC substitution, conditional B.Ed pedagogy)"
+    }
+  ],
+  "consolidatedFindings": [
+    {
+      "id": "CONS-57B-01",
+      "workstream": "WS-01",
+      "originalRefs": [
+        "CF-57B-09",
+        "CF-57B-19"
+      ],
+      "severity": "HIGH",
+      "ownerDecisionRequired": false,
+      "requiredCorrection": "Create reusable offline validator and Part 01-04 row-mapping registers (277 rows)"
+    },
+    {
+      "id": "CONS-57B-02",
+      "workstream": "WS-02",
+      "originalRefs": [
+        "CF-57B-01",
+        "CF-57B-04",
+        "CF-57B-10",
+        "CF-57B-16",
+        "CF-57B-21",
+        "CF-57B-30",
+        "IR-57-P01-01",
+        "IR-57-P01-02",
+        "IR-57-P03-03",
+        "IR-57-P07-01",
+        "IR-57-P08-04",
+        "IR-57-P09-01"
+      ],
+      "severity": "HIGH",
+      "ownerDecisionRequired": false,
+      "requiredCorrection": "Acquire and visually verify original OU PDFs; resolve scheme/batch applicability"
+    },
+    {
+      "id": "CONS-57B-03",
+      "workstream": "WS-03",
+      "originalRefs": [
+        "CF-57B-06",
+        "IR-57-P02-02",
+        "IR-57-P04-02"
+      ],
+      "severity": "HIGH",
+      "ownerDecisionRequired": true,
+      "requiredCorrection": "Unify 824-row mapping register; resolve missing/duplicate official codes (MCA PEC413, BFSI AEC)"
+    },
+    {
+      "id": "CONS-57B-04",
+      "workstream": "WS-04",
+      "originalRefs": [
+        "CF-57B-08",
+        "IR-57-P04-01",
+        "IR-57-P06-02",
+        "IR-57-P07-02",
+        "IR-57-P08-01",
+        "IR-57-P08-02"
+      ],
+      "severity": "HIGH",
+      "ownerDecisionRequired": false,
+      "requiredCorrection": "Reconcile B.Com Hons 132/136, M.A. Eng 90/96, EEE CIE 330/255, General English 6-sem vs 4-sem"
+    },
+    {
+      "id": "CONS-57B-05",
+      "workstream": "WS-05",
+      "originalRefs": [
+        "CF-57B-29",
+        "IR-57-P02-04",
+        "IR-57-P03-01",
+        "IR-57-P04-03",
+        "IR-57-P05-03",
+        "IR-57-P06-03",
+        "IR-57-P07-03",
+        "IR-57-P08-03",
+        "IR-57-P09-02"
+      ],
+      "severity": "HIGH",
+      "ownerDecisionRequired": true,
+      "requiredCorrection": "Owner decision on unsupported advanced rules vs incremental V14-compatible rollout (e.g. OU-MSC-CS)"
+    }
+  ],
+  "unresolvedFindingReferences": [
+    "IR-57-P01-04",
+    "IR-57-P01-05",
+    "IR-57-P01-06",
+    "IR-57-P02-05",
+    "IR-57-P02-06",
+    "IR-57-P02-07",
+    "IR-57-P02-08",
+    "IR-57-P02-09",
+    "IR-57-P02-10",
+    "IR-57-P03-05",
+    "IR-57-P03-06",
+    "IR-57-P03-07",
+    "IR-57-P03-08",
+    "IR-57-P03-09",
+    "IR-57-P04-04",
+    "IR-57-P04-05",
+    "IR-57-P04-06",
+    "IR-57-P04-07",
+    "IR-57-P04-08",
+    "IR-57-P04-09",
+    "IR-57-P04-10",
+    "IR-57-P05-06",
+    "IR-57-P05-07",
+    "IR-57-P05-08",
+    "IR-57-P05-09",
+    "IR-57-P05-10",
+    "IR-57-P05-11",
+    "IR-57-P05-12",
+    "IR-57-P05-13",
+    "IR-57-P06-04",
+    "IR-57-P06-05",
+    "IR-57-P06-06",
+    "IR-57-P06-07",
+    "IR-57-P06-08",
+    "IR-57-P06-09",
+    "IR-57-P06-10",
+    "IR-57-P06-11",
+    "IR-57-P07-04",
+    "IR-57-P07-05",
+    "IR-57-P07-06",
+    "IR-57-P07-07",
+    "IR-57-P07-08",
+    "IR-57-P07-09",
+    "IR-57-P07-10",
+    "IR-57-P07-11",
+    "IR-57-P07-12",
+    "IR-57-P08-05",
+    "IR-57-P08-06",
+    "IR-57-P08-07",
+    "IR-57-P08-08",
+    "IR-57-P08-09",
+    "IR-57-P08-10",
+    "IR-57-P08-11",
+    "IR-57-P08-12",
+    "IR-57-P08-13",
+    "IR-57-P09-04",
+    "IR-57-P09-05",
+    "IR-57-P09-06",
+    "IR-57-P09-07",
+    "IR-57-P09-08",
+    "IR-57-P09-09",
+    "IR-57-P09-10",
+    "IR-57-P09-11",
+    "IR-57-P09-12",
+    "IR-57-P09-13"
+  ]
+}

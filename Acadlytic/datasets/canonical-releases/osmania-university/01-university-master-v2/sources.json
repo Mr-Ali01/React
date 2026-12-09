@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "sources": [
+    {
+      "sourceId": "OU-PROFILE",
+      "publishingAuthority": "Osmania University",
+      "title": "Osmania University — University Profile",
+      "url": "https://www.osmania.ac.in/universityprofile.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UGC-AISHE",
+      "publishingAuthority": "University Grants Commission",
+      "title": "UGC list of universities (AISHE)",
+      "url": "https://www.ugc.gov.in/pdfnews/5597699_List-of-UniversitiesAISHE.pdf#page=19",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "TG-CHANCELLOR",
+      "publishingAuthority": "Government of Telangana",
+      "title": "Universities for which the Governor is Chancellor",
+      "url": "https://governor.telangana.gov.in/aschancellor.do",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "releases": [
+    {
+      "datasetId": "OU-01-UNIVERSITY-MASTER",
+      "releaseVersion": 2,
+      "releaseType": "UNIVERSITY_ONLY",
+      "relativeDirectory": "datasets/canonical-releases/osmania-university/01-university-master-v2",
+      "universityCount": 1,
+      "courseCount": 0,
+      "previousProposedManifestSha256": "4360f30558057ba8f5080bf60ed18ef1b0274c4f08dfb7a3774cd1f48ef9dbd0",
+      "finalManifestSha256": "5493c9afbe2ed40c589c7de3b405eaa94b706e292e021c47bf50787f4e0943ac",
+      "payloadSha256": {
+        "sources.json": "9adaea586e90fcc6192baee56ffce39656d73d959e52683a7af7d95402a55f8b",
+        "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd"
+      }
+    },
+    {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "releaseVersion": 2,
+      "releaseType": "DIRECTORY_ONLY",
+      "relativeDirectory": "datasets/canonical-releases/osmania-university/02-course-directory-v2",
+      "universityCount": 1,
+      "courseCount": 12,
+      "previousProposedManifestSha256": "80bacceff2872239c047042c7f0b690c434ef26ac0a1031a84fc4330d6471b2f",
+      "finalManifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "payloadSha256": {
+        "courses.json": "01fc6f6ea419b5cade9fd6b3bae2b9f7fd95664c2fa402d1cf9621b0f3689479",
+        "sources.json": "9583a08bc6b8f924b68b008121969cece0231cc8ce11f1949846834b9fe4e5ce",
+        "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd"
+      }
+    }
+  ],
+  "status": "FINALIZED_DIRECTORY_PAYLOADS_FOR_REVIEW_AND_FUTURE_AUTHORIZED_DRY_RUN",
+  "databaseMutations": 0,
+  "academicCurriculaCertified": 0,
+  "productionExecutionAuthorized": false
+}

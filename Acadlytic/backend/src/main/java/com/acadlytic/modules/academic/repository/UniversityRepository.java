@@ -15,6 +15,9 @@ import java.util.Optional;
 
 public interface UniversityRepository extends JpaRepository<University, Long> {
 
+    Optional<University> findByCode(String code);
+
+
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("SELECT u FROM University u WHERE u.id = :id")
     Optional<University> findByIdWithLock(@Param("id") Long id);

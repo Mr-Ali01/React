@@ -1,0 +1,53 @@
+{
+  "reference": "ACADLYTIC-OU-DIRECTORY-20261209-01",
+  "date": "2026-12-09",
+  "recordType": "PROJECT_OWNER_DIRECTORY_LEVEL_ACCEPTANCE_RECORD",
+  "ownerMessageExact": "ok next start karte hai",
+  "context": "Immediately following recommendation to approve one University master and 12 recommended Courses and finalize canonical release.",
+  "interpretation": "Project-owner go-ahead for finalization of the reviewed initial directory scope only. This record is a local project decision reference, not an Osmania University certificate, independent academic authority attestation, or trusted execution authorization. Owner may correct this interpretation before further use.",
+  "basis": "Existing directory review v1.0 and its official-source evidence; no fresh academic research performed in this step.",
+  "sourceReviewZipSha256": "216031a2cf971d36b0552bdc7ddd371cf6e52306a4bd2d220904cde47c3a4f90",
+  "scope": {
+    "university": 1,
+    "courses": 12,
+    "heldCourses": 52,
+    "subjects": 0,
+    "curricula": 0
+  },
+  "limitations": [
+    "Programme-directory evidence only; no certification of specific college affiliation, current sanction, curriculum or admission batch.",
+    "Some PDF evidence in prior review was available as indexed text only; page images not obtained.",
+    "Real execution remains fail-closed; separate trusted authorization, approval of fingerprint, verified backup and maintenance window are mandatory."
+  ],
+  "releases": [
+    {
+      "datasetId": "OU-01-UNIVERSITY-MASTER",
+      "releaseVersion": 2,
+      "releaseType": "UNIVERSITY_ONLY",
+      "relativeDirectory": "datasets/canonical-releases/osmania-university/01-university-master-v2",
+      "universityCount": 1,
+      "courseCount": 0,
+      "previousProposedManifestSha256": "4360f30558057ba8f5080bf60ed18ef1b0274c4f08dfb7a3774cd1f48ef9dbd0",
+      "finalManifestSha256": "5493c9afbe2ed40c589c7de3b405eaa94b706e292e021c47bf50787f4e0943ac",
+      "payloadSha256": {
+        "sources.json": "9adaea586e90fcc6192baee56ffce39656d73d959e52683a7af7d95402a55f8b",
+        "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd"
+      }
+    },
+    {
+      "datasetId": "OU-02-COURSE-DIRECTORY",
+      "releaseVersion": 2,
+      "releaseType": "DIRECTORY_ONLY",
+      "relativeDirectory": "datasets/canonical-releases/osmania-university/02-course-directory-v2",
+      "universityCount": 1,
+      "courseCount": 12,
+      "previousProposedManifestSha256": "80bacceff2872239c047042c7f0b690c434ef26ac0a1031a84fc4330d6471b2f",
+      "finalManifestSha256": "bd3b213e3b3a8e7f03640772e135e12b64557de10c67e1a64273e2f88d0766d5",
+      "payloadSha256": {
+        "courses.json": "01fc6f6ea419b5cade9fd6b3bae2b9f7fd95664c2fa402d1cf9621b0f3689479",
+        "sources.json": "9583a08bc6b8f924b68b008121969cece0231cc8ce11f1949846834b9fe4e5ce",
+        "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd"
+      }
+    }
+  ]
+}

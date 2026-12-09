@@ -32,6 +32,7 @@ import com.acadlytic.modules.academic.entity.AcademicUnitType;
 import com.acadlytic.modules.academic.entity.CentralCourseOfferingScope;
 import com.acadlytic.modules.academic.entity.CourseDegreeType;
 import com.acadlytic.modules.academic.entity.CurriculumRequirementType;
+import com.acadlytic.modules.academic.entity.CurriculumStatus;
 import com.acadlytic.modules.academic.entity.CurriculumSubject;
 import com.acadlytic.modules.academic.entity.CustomizationOrigin;
 import com.acadlytic.modules.academic.entity.DeviationAuthorizationStatus;
@@ -91,6 +92,8 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
+import java.util.concurrent.TimeUnit;
+import org.springframework.http.HttpStatus;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
@@ -605,6 +608,240 @@ class CentralAcademicAndAdoptionIntegrationTest extends AbstractMySqlIntegration
         } finally {
             pool.shutdownNow();
         }
+    }
+
+    @Test
+    void concurrentCentralCurriculumArchivalVersusAdoptionMaintainsConsistentState() throws Exception {
+        User superAdmin = createUser(null, Role.SUPER_ADMIN);
+        authenticateAs(superAdmin);
+
+        UniversityResponse univ = universityService.createUniversity(
+                new CreateUniversityRequest("ARCH" + shortId(), "Archival Univ", "AU", "Hyderabad", UniversityType.STATE),
+                mockReq());
+        CentralCourseResponse cc = centralCatalogService.createCentralCourse(
+                new CreateCentralCourseRequest(univ.id(), "BCA_AR", "BCA", CourseDegreeType.UG, "BCA", null, CentralCourseOfferingScope.AFFILIATED_COLLEGE, 2),
+                mockReq());
+        CentralSubjectResponse cs1 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ.id(), "AR101", "Sub 1", "AR1", AcademicUnitType.THEORY), mockReq());
+        CentralSubjectResponse cs2 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ.id(), "AR102", "Sub 2", "AR1", AcademicUnitType.LAB), mockReq());
+        CentralSubjectResponse cs3 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ.id(), "AR201", "Sub 3", "AR2", AcademicUnitType.THEORY), mockReq());
+        CentralCurriculumDetailResponse t1 = createAndPublishCentralTemplate(cc.id(), "CBCS", cs1.id(), cs2.id(), cs3.id());
+
+        College college = createApprovedCollege(univ.id());
+        User owner = createUser(college.getId(), Role.COLLEGE_OWNER);
+
+        CountDownLatch ready = new CountDownLatch(2);
+        CountDownLatch start = new CountDownLatch(1);
+        ExecutorService pool = Executors.newFixedThreadPool(2);
+        try {
+            Future<Boolean> adoptFuture = pool.submit(() -> {
+                authenticateAs(owner);
+                ready.countDown();
+                if (!start.await(10, TimeUnit.SECONDS)) {
+                    throw new IllegalStateException("Start latch timed out");
+                }
+                try {
+                    adoptionService.adoptCourse(new AdoptCourseRequest(cc.id(), t1.id()), mockReq());
+                    return true;
+                } catch (AppException ex) {
+                    return false;
+                } finally {
+                    SecurityContextHolder.clearContext();
+                }
+            });
+            Future<Boolean> archiveFuture = pool.submit(() -> {
+                authenticateAs(superAdmin);
+                ready.countDown();
+                if (!start.await(10, TimeUnit.SECONDS)) {
+                    throw new IllegalStateException("Start latch timed out");
+                }
+                try {
+                    centralCatalogService.archiveCentralCurriculum(
+                            t1.id(), new CurriculumVersionRequest(t1.version()), mockReq());
+                    return true;
+                } finally {
+                    SecurityContextHolder.clearContext();
+                }
+            });
+            assertThat(ready.await(10, TimeUnit.SECONDS)).isTrue();
+            start.countDown();
+            boolean adopted = adoptFuture.get(15, TimeUnit.SECONDS);
+            assertThat(archiveFuture.get(15, TimeUnit.SECONDS)).isTrue();
+            assertThat(courseRepository.existsByCollegeIdAndCentralCourseId(college.getId(), cc.id())).isEqualTo(adopted);
+            assertThat(curriculumRepository.countByCollegeId(college.getId())).isEqualTo(adopted ? 1L : 0L);
+            authenticateAs(superAdmin);
+            assertThat(centralCatalogService.getCentralCurriculumDetail(t1.id()).status())
+                    .isEqualTo(CurriculumStatus.ARCHIVED);
+        } finally {
+            SecurityContextHolder.clearContext();
+            pool.shutdownNow();
+            pool.awaitTermination(5, TimeUnit.SECONDS);
+        }
+    }
+
+    @Test
+    void crossUniversityAdoptionRejectedWithZeroPersistence() {
+        User superAdmin = createUser(null, Role.SUPER_ADMIN);
+        authenticateAs(superAdmin);
+
+        UniversityResponse univ1 = universityService.createUniversity(
+                new CreateUniversityRequest("U1_" + shortId(), "University One", "U1", "Hyderabad", UniversityType.STATE),
+                mockReq());
+        UniversityResponse univ2 = universityService.createUniversity(
+                new CreateUniversityRequest("U2_" + shortId(), "University Two", "U2", "Warangal", UniversityType.STATE),
+                mockReq());
+        CentralCourseResponse cc = centralCatalogService.createCentralCourse(
+                new CreateCentralCourseRequest(univ1.id(), "XUNIV", "Cross Univ Course", CourseDegreeType.UG, "XUNIV", null, CentralCourseOfferingScope.AFFILIATED_COLLEGE, 2),
+                mockReq());
+        CentralSubjectResponse cs1 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ1.id(), "XU101", "Sub 1", "XU1", AcademicUnitType.THEORY), mockReq());
+        CentralSubjectResponse cs2 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ1.id(), "XU102", "Sub 2", "XU1", AcademicUnitType.LAB), mockReq());
+        CentralSubjectResponse cs3 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ1.id(), "XU201", "Sub 3", "XU2", AcademicUnitType.THEORY), mockReq());
+        CentralCurriculumDetailResponse t1 = createAndPublishCentralTemplate(cc.id(), "CBCS", cs1.id(), cs2.id(), cs3.id());
+
+        College collegeInUniv2 = createApprovedCollege(univ2.id());
+        User owner = createUser(collegeInUniv2.getId(), Role.COLLEGE_OWNER);
+        authenticateAs(owner);
+
+        assertThatThrownBy(() -> adoptionService.adoptCourse(new AdoptCourseRequest(cc.id(), t1.id()), mockReq()))
+                .isInstanceOf(AppException.class)
+                .satisfies(ex -> {
+                    AppException appEx = (AppException) ex;
+                    assertThat(appEx.getStatus()).isEqualTo(HttpStatus.FORBIDDEN);
+                    assertThat(appEx.getErrorCode()).isEqualTo("CENTRAL_COURSE_UNIVERSITY_MISMATCH");
+                });
+
+        assertThat(courseRepository.existsByCollegeIdAndCentralCourseId(collegeInUniv2.getId(), cc.id())).isFalse();
+        assertThat(curriculumRepository.countByCollegeId(collegeInUniv2.getId())).isZero();
+        assertThat(subjectRepository.countByCollegeIdAndStatus(collegeInUniv2.getId(), AcademicRecordStatus.ACTIVE)).isZero();
+    }
+
+    @Test
+    void exactDeviationAuthorizationBindingAndSingleUseEnforcement() {
+        User superAdmin = createUser(null, Role.SUPER_ADMIN);
+        authenticateAs(superAdmin);
+
+        UniversityResponse univ = universityService.createUniversity(
+                new CreateUniversityRequest("BIND" + shortId(), "Binding Univ", "BU", "Hyderabad", UniversityType.STATE),
+                mockReq());
+        CentralCourseResponse cc = centralCatalogService.createCentralCourse(
+                new CreateCentralCourseRequest(univ.id(), "BIND_C", "Binding Course", CourseDegreeType.UG, "BIND", null, CentralCourseOfferingScope.AFFILIATED_COLLEGE, 2),
+                mockReq());
+        CentralSubjectResponse cs1 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ.id(), "BD101", "Subject One", "BD1", AcademicUnitType.THEORY), mockReq());
+        CentralSubjectResponse cs2 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ.id(), "BD102", "Lab Two", "BD1", AcademicUnitType.LAB), mockReq());
+        CentralSubjectResponse cs3 = centralCatalogService.createCentralSubject(
+                new CreateCentralSubjectRequest(univ.id(), "BD201", "Elective Three", "BD2", AcademicUnitType.THEORY), mockReq());
+        CentralCurriculumDetailResponse t1 = createAndPublishCentralTemplate(cc.id(), "CBCS", cs1.id(), cs2.id(), cs3.id());
+
+        College college1 = createApprovedCollege(univ.id());
+        User owner1 = createUser(college1.getId(), Role.COLLEGE_OWNER);
+        College college2 = createApprovedCollege(univ.id());
+        User owner2 = createUser(college2.getId(), Role.COLLEGE_OWNER);
+
+        authenticateAs(owner1);
+        CourseDetailResponse adopted1 = adoptionService.adoptCourse(new AdoptCourseRequest(cc.id(), t1.id()), mockReq());
+        Long curId1 = adopted1.curricula().get(0).id();
+        CurriculumDetailResponse detail1 = curriculumService.getCurriculumDetail(curId1);
+        var sem1 = detail1.semesters().get(0);
+        var core1 = sem1.subjects().stream().filter(s -> s.effectiveCode().equals("BD101")).findFirst().orElseThrow();
+        var lab1 = sem1.subjects().stream().filter(s -> s.effectiveCode().equals("BD102")).findFirst().orElseThrow();
+
+        authenticateAs(owner2);
+        CourseDetailResponse adopted2 = adoptionService.adoptCourse(new AdoptCourseRequest(cc.id(), t1.id()), mockReq());
+        Long curId2 = adopted2.curricula().get(0).id();
+
+        // Mismatched college / curriculum rejected at authorization time
+        authenticateAs(superAdmin);
+        assertThatThrownBy(() -> deviationService.authorizeDeviation(
+                college2.getId(), curId1,
+                new AuthorizeDeviationRequest(core1.id(), DeviationTargetField.CREDITS, "5.00", "Mismatch", "REF-1"),
+                mockReq()))
+                .isInstanceOf(AppException.class)
+                .satisfies(ex -> assertThat(((AppException) ex).getStatus()).isEqualTo(HttpStatus.NOT_FOUND));
+
+        assertThatThrownBy(() -> deviationService.authorizeDeviation(
+                college1.getId(), curId2,
+                new AuthorizeDeviationRequest(core1.id(), DeviationTargetField.CREDITS, "5.00", "Mismatch", "REF-2"),
+                mockReq()))
+                .isInstanceOf(AppException.class)
+                .satisfies(ex -> assertThat(((AppException) ex).getStatus()).isEqualTo(HttpStatus.NOT_FOUND));
+
+        // Authorize exact (college1, curId1, core1, CREDITS, "5.00")
+        var authResp = deviationService.authorizeDeviation(
+                college1.getId(), curId1,
+                new AuthorizeDeviationRequest(core1.id(), DeviationTargetField.CREDITS, "5.00", "BOS Approval", "OU-BOS-55"),
+                mockReq());
+        assertThat(authResp.status()).isEqualTo(DeviationAuthorizationStatus.ACTIVE);
+
+        authenticateAs(owner1);
+        // Mismatched assignment (lab1) rejected
+        assertThatThrownBy(() -> configService.updateAssignment(
+                sem1.id(), lab1.id(),
+                new UpdateCurriculumSubjectRequest(
+                        null, AcademicUnitType.LAB, CurriculumRequirementType.CORE, null,
+                        new BigDecimal("5.00"), new BigDecimal("50.00"), new BigDecimal("20.00"), 2,
+                        detail1.version(), lab1.version()),
+                mockReq()))
+                .isInstanceOf(AppException.class)
+                .satisfies(ex -> assertThat(((AppException) ex).getErrorCode()).isEqualTo("OFFICIAL_VALUE_LOCKED"));
+
+        // Mismatched field (MAX_MARKS changed instead of CREDITS) rejected
+        assertThatThrownBy(() -> configService.updateAssignment(
+                sem1.id(), core1.id(),
+                new UpdateCurriculumSubjectRequest(
+                        null, AcademicUnitType.THEORY, CurriculumRequirementType.CORE, null,
+                        new BigDecimal("4.00"), new BigDecimal("120.00"), new BigDecimal("40.00"), 1,
+                        detail1.version(), core1.version()),
+                mockReq()))
+                .isInstanceOf(AppException.class)
+                .satisfies(ex -> assertThat(((AppException) ex).getErrorCode()).isEqualTo("OFFICIAL_VALUE_LOCKED"));
+
+        // Mismatched requested value (CREDITS = 6.00 instead of 5.00) rejected
+        assertThatThrownBy(() -> configService.updateAssignment(
+                sem1.id(), core1.id(),
+                new UpdateCurriculumSubjectRequest(
+                        null, AcademicUnitType.THEORY, CurriculumRequirementType.CORE, null,
+                        new BigDecimal("6.00"), new BigDecimal("100.00"), new BigDecimal("40.00"), 1,
+                        detail1.version(), core1.version()),
+                mockReq()))
+                .isInstanceOf(AppException.class)
+                .satisfies(ex -> assertThat(((AppException) ex).getErrorCode()).isEqualTo("OFFICIAL_VALUE_LOCKED"));
+
+        // Exact authorized value (CREDITS = 5.00) succeeds and consumes authorization
+        var mutated = configService.updateAssignment(
+                sem1.id(), core1.id(),
+                new UpdateCurriculumSubjectRequest(
+                        null, AcademicUnitType.THEORY, CurriculumRequirementType.CORE, null,
+                        new BigDecimal("5.00"), new BigDecimal("100.00"), new BigDecimal("40.00"), 1,
+                        detail1.version(), core1.version()),
+                mockReq());
+        assertThat(mutated.data().credits()).isEqualByComparingTo("5.00");
+
+        var consumed = deviationRepository.findById(authResp.id()).orElseThrow();
+        assertThat(consumed.getStatus()).isEqualTo(DeviationAuthorizationStatus.CONSUMED);
+        assertThat(consumed.getConsumedAt()).isNotNull();
+        assertThat(deviationService.listActiveForCollegeCurriculum(curId1)).isEmpty();
+
+        // Single-use enforcement: subsequent reuse/override attempt is rejected
+        assertThatThrownBy(() -> configService.updateAssignment(
+                sem1.id(), core1.id(),
+                new UpdateCurriculumSubjectRequest(
+                        null, AcademicUnitType.THEORY, CurriculumRequirementType.CORE, null,
+                        new BigDecimal("4.50"), new BigDecimal("100.00"), new BigDecimal("40.00"), 1,
+                        mutated.curriculumVersion(), mutated.data().version()),
+                mockReq()))
+                .isInstanceOf(AppException.class)
+                .satisfies(ex -> assertThat(((AppException) ex).getErrorCode()).isEqualTo("OFFICIAL_VALUE_LOCKED"));
+
+        CurriculumSubject persisted = curriculumSubjectRepository.findById(core1.id()).orElseThrow();
+        assertThat(persisted.getCredits()).isEqualByComparingTo("5.00");
+        assertThat(persisted.getCustomizationOrigin()).isEqualTo(CustomizationOrigin.DEVIATION_AUTHORIZED);
     }
 
     private CentralCurriculumDetailResponse createAndPublishCentralTemplate(

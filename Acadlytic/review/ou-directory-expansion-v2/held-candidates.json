@@ -1,0 +1,266 @@
+[
+  {
+    "code": "OU-BA-HPS",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-BA-HPS",
+      "name": "Bachelor of Arts (History, Political Science, Sociology)",
+      "degreeType": "UG",
+      "courseFamily": "B.A.",
+      "variantName": "History - Political Science - Sociology",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    "evidence": "Historical directory lists MOOC variant; confirm current exact offering.",
+    "sourceRefs": [
+      "OU-BA-HPS-HIST"
+    ]
+  },
+  {
+    "code": "OU-BA-MSE",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-BA-MSE",
+      "name": "Bachelor of Arts (Mathematics, Statistics, Economics)",
+      "degreeType": "UG",
+      "courseFamily": "B.A.",
+      "variantName": "Mathematics - Statistics - Economics",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    "evidence": "Historical listing only; current exact combination not confirmed.",
+    "sourceRefs": [
+      "OU-BA-MSE-HIST"
+    ]
+  },
+  {
+    "code": "OU-BSC-MECS",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-BSC-MECS",
+      "name": "Bachelor of Science (Mathematics, Electronics, Computer Science)",
+      "degreeType": "UG",
+      "courseFamily": "B.Sc.",
+      "variantName": "Mathematics - Electronics - Computer Science (MECs)",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    "evidence": "Electronics syllabus does not establish exact three-subject combination.",
+    "sourceRefs": [
+      "OU-UG-CURRENT"
+    ]
+  },
+  {
+    "code": "OU-BSC-BMC",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-BSC-BMC",
+      "name": "Bachelor of Science (Biochemistry, Microbiology, Chemistry)",
+      "degreeType": "UG",
+      "courseFamily": "B.Sc.",
+      "variantName": "Biochemistry - Microbiology - Chemistry",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    "evidence": "Exact combination not established from retrieved official directory.",
+    "sourceRefs": [
+      "OU-UG-CURRENT"
+    ]
+  },
+  {
+    "code": "OU-BCOM-BFSI",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-BCOM-BFSI",
+      "name": "Bachelor of Commerce (Banking, Financial Services and Insurance)",
+      "degreeType": "UG",
+      "courseFamily": "B.Com.",
+      "variantName": "BFSI",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    "evidence": "Six-semester degree confirmed; exact affiliated offering still not established; apprenticeship is Curriculum hold, not directory exclusion by itself.",
+    "sourceRefs": [
+      "OU-BFSI-2026"
+    ]
+  },
+  {
+    "code": "OU-BBA-TTM",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-BBA-TTM",
+      "name": "Bachelor of Business Administration (Tourism and Travel Management)",
+      "degreeType": "UG",
+      "courseFamily": "BBA",
+      "variantName": "Tourism and Travel Management",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 6,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-UG-01",
+        "SRC-DOST-01"
+      ]
+    },
+    "evidence": "Guideline title Tourism and Hospitality Operations differs from Tourism and Travel Management.",
+    "sourceRefs": [
+      "OU-BBA-GUIDE"
+    ]
+  },
+  {
+    "code": "OU-MA-JMC",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-MA-JMC",
+      "name": "Master of Arts (Journalism and Mass Communication)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Journalism and Mass Communication",
+      "offeringScope": "CAMPUS_ONLY",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-PG-01"
+      ]
+    },
+    "evidence": "CPGET rows 74–83 contradict CAMPUS_ONLY; propose affiliated eligibility after scope correction approval.",
+    "sourceRefs": [
+      "OU-CPGET-2026"
+    ]
+  },
+  {
+    "code": "OU-ME-STR",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-ME-STR",
+      "name": "Master of Engineering (Structural Engineering)",
+      "degreeType": "PG",
+      "courseFamily": "M.E.",
+      "variantName": "Structural Engineering",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-ENG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    "evidence": "ME family confirmed; exact structural engineering affiliated offering unresolved.",
+    "sourceRefs": [
+      "OU-CAL-HM",
+      "OU-AFF-CURRENT"
+    ]
+  },
+  {
+    "code": "OU-MLISC-REG",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-MLISC-REG",
+      "name": "Master of Library and Information Science",
+      "degreeType": "PG",
+      "courseFamily": "M.Li.Sc.",
+      "variantName": "Regular",
+      "offeringScope": "CAMPUS_ONLY",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-PG-01"
+      ]
+    },
+    "evidence": "Jogipet PG Centre listing contradicts literal CAMPUS_ONLY; V14 scope needs review.",
+    "sourceRefs": [
+      "OU-PG-LIST-2025-P4",
+      "OU-CAL-CURRENT"
+    ]
+  },
+  {
+    "code": "OU-MA-HIN",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-MA-HIN",
+      "name": "Master of Arts (Hindi)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Hindi",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    "evidence": "Only explicitly identified affiliated college is autonomous in retrieved list; standard affiliated scope not established.",
+    "sourceRefs": [
+      "OU-CPGET-2026"
+    ]
+  },
+  {
+    "code": "OU-MA-PUB",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-MA-PUB",
+      "name": "Master of Arts (Public Administration)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Public Administration",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    "evidence": "Retrieved rows 107–112 campus/constituent only; standard affiliated scope unresolved.",
+    "sourceRefs": [
+      "OU-CPGET-2026"
+    ]
+  },
+  {
+    "code": "OU-MA-SOC",
+    "disposition": "HOLD",
+    "originalCandidate": {
+      "code": "OU-MA-SOC",
+      "name": "Master of Arts (Sociology)",
+      "degreeType": "PG",
+      "courseFamily": "M.A.",
+      "variantName": "Sociology",
+      "offeringScope": "AFFILIATED_COLLEGE",
+      "durationSemesters": 4,
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-OU-PG-01",
+        "SRC-OU-AFF-01"
+      ]
+    },
+    "evidence": "Retrieved rows 113–116 campus/constituent only; standard affiliated scope unresolved.",
+    "sourceRefs": [
+      "OU-CPGET-2026"
+    ]
+  }
+]

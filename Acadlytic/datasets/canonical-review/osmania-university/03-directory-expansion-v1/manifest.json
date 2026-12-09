@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "OU-03-DIRECTORY-EXPANSION",
+  "releaseVersion": 1,
+  "academicCertificationRef": null,
+  "universityCode": "OU",
+  "releaseType": "DIRECTORY_ONLY",
+  "status": "PROPOSED",
+  "synthetic": false,
+  "includedFiles": [
+    "courses.json",
+    "sources.json",
+    "university.json"
+  ],
+  "checksums": {
+    "courses.json": "fe541c9c3b29f539b0ab6c5fff1a4aed17643ed5a8ddeff2e1636b891a03e90b",
+    "sources.json": "f5040e1c5d58fe39e8bca0eae5f7a80fe967084ee35893385077eba40a3783ba",
+    "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd"
+  }
+}

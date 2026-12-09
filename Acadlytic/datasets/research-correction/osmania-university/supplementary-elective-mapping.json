@@ -1,0 +1,1350 @@
+{
+  "entries": [
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/0",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 5,
+        "group": "PE-I",
+        "printedCode": "PE 501 CE",
+        "title": "Ground Water Hydrology",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 7
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE 501 CE",
+      "sourceLabel": "Ground Water Hydrology",
+      "semesterNumber": 5,
+      "electiveGroupReference": "PE-I",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/1",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 5,
+        "group": "PE-I",
+        "printedCode": "PE 502 CE",
+        "title": "Traffic & Road Safety Engineering",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 7
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE 502 CE",
+      "sourceLabel": "Traffic & Road Safety Engineering",
+      "semesterNumber": 5,
+      "electiveGroupReference": "PE-I",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/2",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 5,
+        "group": "PE-I",
+        "printedCode": "PE 503 CE",
+        "title": "Green Building Technologies",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 7
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE 503 CE",
+      "sourceLabel": "Green Building Technologies",
+      "semesterNumber": 5,
+      "electiveGroupReference": "PE-I",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/3",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 5,
+        "group": "PE-I",
+        "printedCode": "PE 504 CE",
+        "title": "Advanced Sustainable Materials",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 7
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE 504 CE",
+      "sourceLabel": "Advanced Sustainable Materials",
+      "semesterNumber": 5,
+      "electiveGroupReference": "PE-I",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/4",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 6,
+        "group": "PE-II",
+        "printedCode": "PE601 CE",
+        "title": "Pre Engineering Buildings",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 8
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE601 CE",
+      "sourceLabel": "Pre Engineering Buildings",
+      "semesterNumber": 6,
+      "electiveGroupReference": "PE-II",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/5",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 6,
+        "group": "PE-II",
+        "printedCode": "PE602 CE",
+        "title": "Geospatial Technology",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 8
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE602 CE",
+      "sourceLabel": "Geospatial Technology",
+      "semesterNumber": 6,
+      "electiveGroupReference": "PE-II",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/6",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 6,
+        "group": "PE-II",
+        "printedCode": "PE603 CE",
+        "title": "Urban Transportation & Planning",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 8
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE603 CE",
+      "sourceLabel": "Urban Transportation & Planning",
+      "semesterNumber": 6,
+      "electiveGroupReference": "PE-II",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/7",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 6,
+        "group": "PE-II",
+        "printedCode": "PE604CE",
+        "title": "Environmental Impact Assessment",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 8
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE604CE",
+      "sourceLabel": "Environmental Impact Assessment",
+      "semesterNumber": 6,
+      "electiveGroupReference": "PE-II",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/8",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 7,
+        "group": "PE-III",
+        "printedCode": "PE701CE",
+        "title": "Prestressed Concrete",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 9
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE701CE",
+      "sourceLabel": "Prestressed Concrete",
+      "semesterNumber": 7,
+      "electiveGroupReference": "PE-III",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/9",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 7,
+        "group": "PE-III",
+        "printedCode": "PE702 CE",
+        "title": "Ground Improvement Techniques",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 9
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE702 CE",
+      "sourceLabel": "Ground Improvement Techniques",
+      "semesterNumber": 7,
+      "electiveGroupReference": "PE-III",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/10",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 7,
+        "group": "PE-III",
+        "printedCode": "PE703 CE",
+        "title": "Finite Element Method",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 9
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE703 CE",
+      "sourceLabel": "Finite Element Method",
+      "semesterNumber": 7,
+      "electiveGroupReference": "PE-III",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/11",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 7,
+        "group": "PE-III",
+        "printedCode": "PE704CE",
+        "title": "Intelligent Transport Systems",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 9
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE704CE",
+      "sourceLabel": "Intelligent Transport Systems",
+      "semesterNumber": 7,
+      "electiveGroupReference": "PE-III",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/12",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 8,
+        "group": "PE-IV",
+        "printedCode": "PE801 CE",
+        "title": "Retrofitting and Rehabilitation of Structures",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 11
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE801 CE",
+      "sourceLabel": "Retrofitting and Rehabilitation of Structures",
+      "semesterNumber": 8,
+      "electiveGroupReference": "PE-IV",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/13",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 8,
+        "group": "PE-IV",
+        "printedCode": "PE 802 CE",
+        "title": "Airport & Railway Engineering",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 11
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE 802 CE",
+      "sourceLabel": "Airport & Railway Engineering",
+      "semesterNumber": 8,
+      "electiveGroupReference": "PE-IV",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/14",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 8,
+        "group": "PE-IV",
+        "printedCode": "PE803 CE",
+        "title": "Watershed Management",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 11
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE803 CE",
+      "sourceLabel": "Watershed Management",
+      "semesterNumber": 8,
+      "electiveGroupReference": "PE-IV",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    },
+    {
+      "researchRowId": "P08:research/elective-options-excerpt.json#/options/15",
+      "originalValues": {
+        "courseCode": "OU-BE-CIVIL",
+        "semester": 8,
+        "group": "PE-IV",
+        "printedCode": "PE804 CE",
+        "title": "Construction Equipment & Automation",
+        "sourceRef": "P08-CIVIL",
+        "printedPage": 11
+      },
+      "courseCodes": [
+        "OU-BE-CIVIL"
+      ],
+      "sourceRefs": [
+        "P08-CIVIL"
+      ],
+      "codeCandidate": "PE804 CE",
+      "sourceLabel": "Construction Equipment & Automation",
+      "semesterNumber": 8,
+      "electiveGroupReference": "PE-IV",
+      "credits": null,
+      "maxMarks": null,
+      "importAllowed": false,
+      "primaryDisposition": "BLOCKED_INCOMPLETE_SOURCE"
+    }
+  ],
+  "nestedOptions": [
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#5",
+      "options": [
+        "Telugu",
+        "Hindi",
+        "Urdu"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#10",
+      "options": [
+        "Telugu",
+        "Hindi",
+        "Urdu"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#15",
+      "options": [
+        "Telugu",
+        "Hindi",
+        "Urdu"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#20",
+      "options": [
+        "Telugu",
+        "Hindi",
+        "Urdu"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#21",
+      "options": [
+        {
+          "track": "M",
+          "papers": [
+            {
+              "code": "MJR501(M)",
+              "name": "Product Management",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR502(M)",
+              "name": "Brand Management",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "F",
+          "papers": [
+            {
+              "code": "MJR501(F)",
+              "name": "Security Analysis and Portfolio Management",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR502(F)",
+              "name": "Financial Markets and Services",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "HR",
+          "papers": [
+            {
+              "code": "MJR501(HR)",
+              "name": "Organizational Development",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR502(HR)",
+              "name": "Performance Appraisal Management",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "BA",
+          "papers": [
+            {
+              "code": "MJR501(BA)",
+              "name": "Introduction to Business Analytics",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR502(BA)",
+              "name": "Data Analytics for Business Decisions",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "CS",
+          "papers": [
+            {
+              "code": "MJR501(CS)",
+              "name": "Management Information Systems",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR502(CS)",
+              "name": "Enterprise Systems",
+              "creditsCandidate": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#22",
+      "options": [
+        "Banking and Digital Services",
+        "Digital Marketing",
+        "Fundamental of Advertising"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#23",
+      "options": [
+        "Entrepreneurship & Start-ups",
+        "Business Communication Skills",
+        "Professional Development Skills"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#24",
+      "options": [
+        "Excel for Business Decision Making",
+        "Fundamentals of AI",
+        "Ability Skills – Competitive Mathematics"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#25",
+      "options": [
+        "Indian Knowledge System for Business Management",
+        "ESG (Environmental, Social & Governance)",
+        "Cyber Security & Cyber Laws",
+        "Environmental Science"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#26",
+      "options": [
+        {
+          "track": "M",
+          "papers": [
+            {
+              "code": "MJR601(M)",
+              "name": "Retail Marketing",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR602(M)",
+              "name": "Services Marketing",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "F",
+          "papers": [
+            {
+              "code": "MJR601(F)",
+              "name": "International Finance",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR602(F)",
+              "name": "Financial Risk Analysis",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "HR",
+          "papers": [
+            {
+              "code": "MJR601(HR)",
+              "name": "Talent Management",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR602(HR)",
+              "name": "Compensation Management",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "BA",
+          "papers": [
+            {
+              "code": "MJR601(BA)",
+              "name": "Predictive Modelling",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR602(BA)",
+              "name": "AI for Business Modelling",
+              "creditsCandidate": 5
+            }
+          ]
+        },
+        {
+          "track": "CS",
+          "papers": [
+            {
+              "code": "MJR601(CS)",
+              "name": "E-commerce platforms",
+              "creditsCandidate": 5
+            },
+            {
+              "code": "MJR602(CS)",
+              "name": "Enterprise IT Governance",
+              "creditsCandidate": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#27",
+      "options": [
+        "Entrepreneurship & Startups",
+        "Business Communication Skills",
+        "Professional Development Skills"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#28",
+      "options": [
+        "Excel for Business Decision Making",
+        "Spreadsheet Modeling",
+        "Data Story Telling"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BBA-REG/CBCS-2025-26.json#29",
+      "options": [
+        "Indian Knowledge System for Business Management",
+        "ESG (Environmental, Social & Governance)",
+        "Cyber Security & Cyber Laws",
+        "Environmental Science"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#21",
+      "options": [
+        "Cost Accounting",
+        "Financial Planning & Performance",
+        "International Financial Reporting-I"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#22",
+      "options": [
+        "Business Ethics & Corporate Governance",
+        "Advanced Corporate Accounting",
+        "Financial Management"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#23",
+      "options": [
+        "Introduction to Accounting",
+        "Principles of Management"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#24",
+      "options": [
+        "Communication Skills",
+        "Professional Development Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#25",
+      "options": [
+        "Professional Development Skills",
+        "Communication Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#26",
+      "options": [
+        "Environmental Science",
+        "Cyber Security & Laws"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#27",
+      "options": [
+        "Management Accounting",
+        "Financial Control",
+        "International Financial Reporting-II"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#28",
+      "options": [
+        "Theory and Practice of GST",
+        "International Auditing",
+        "Financial Decision Making"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#30",
+      "options": [
+        "Fundamentals of AI Tools",
+        "Ability Skills (Competitive Mathematics)"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#31",
+      "options": [
+        "Computerized Accounting",
+        "E-filing of Tax Returns and Digital Tax Compliance"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-BCOM-GEN/CBCS-2026-27.json#32",
+      "options": [
+        "Cyber Security & Laws",
+        "Environmental Science"
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-MCA-REG/2023-24-III-IV.json#5",
+      "options": [
+        {
+          "sourceCode": "PEC311",
+          "sourceTitle": "Software Quality & Testing"
+        },
+        {
+          "sourceCode": "PEC312",
+          "sourceTitle": "Distributed Systems"
+        },
+        {
+          "sourceCode": "PEC313",
+          "sourceTitle": "Internet of Things"
+        },
+        {
+          "sourceCode": "PEC314",
+          "sourceTitle": "Image Processing"
+        }
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-MCA-REG/2023-24-III-IV.json#6",
+      "options": [
+        {
+          "sourceCode": "PEC321",
+          "sourceTitle": "Network Security"
+        },
+        {
+          "sourceCode": "PEC322",
+          "sourceTitle": "Cyber Security"
+        },
+        {
+          "sourceCode": "PEC323",
+          "sourceTitle": "Information Retrieval System"
+        },
+        {
+          "sourceCode": "PEC324",
+          "sourceTitle": "Natural Language Processing"
+        }
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-MCA-REG/2023-24-III-IV.json#11",
+      "options": [
+        {
+          "sourceCode": "PEC411",
+          "sourceTitle": "Block Chain Technologies"
+        },
+        {
+          "sourceCode": "PEC412",
+          "sourceTitle": "Big Data Analytics"
+        },
+        {
+          "sourceCode": "PEC413",
+          "sourceTitle": "Cloud Computing"
+        },
+        {
+          "sourceCode": "PEC413",
+          "sourceTitle": "Deep Learning"
+        }
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-MCA-REG/2023-24-III-IV.json#12",
+      "options": [
+        {
+          "sourceCode": "PEC421",
+          "sourceTitle": "Distributed Database Systems"
+        },
+        {
+          "sourceCode": "PEC422",
+          "sourceTitle": "Digital Forensics"
+        },
+        {
+          "sourceCode": "PEC423",
+          "sourceTitle": "Optimization Techniques"
+        },
+        {
+          "sourceCode": "PEC424",
+          "sourceTitle": "Enterprise Architecture"
+        }
+      ]
+    },
+    {
+      "parentRowId": "P02:research/OU-MCA-REG/2023-24-III-IV.json#13",
+      "options": [
+        {
+          "sourceCode": "OE 431",
+          "sourceTitle": "Professional Ethics"
+        },
+        {
+          "sourceCode": "OE 432",
+          "sourceTitle": "Constitution of India"
+        },
+        {
+          "sourceCode": "OE 433",
+          "sourceTitle": "Disaster Management"
+        },
+        {
+          "sourceCode": "OE 434",
+          "sourceTitle": "Organization Behaviour"
+        },
+        {
+          "sourceCode": "OE 435",
+          "sourceTitle": "Intellectual Property & Cyber Law"
+        },
+        {
+          "sourceCode": "OE 436",
+          "sourceTitle": "Environmental Science"
+        }
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#1",
+      "options": [
+        "Cost Accounting",
+        "Business Economics",
+        "Management Information Systems"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#2",
+      "options": [
+        "Business Ethics & Corporate Governance",
+        "Auditing",
+        "Mobile Applications"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#3",
+      "options": [
+        "Introduction to Accounting",
+        "Principles of Management"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#4",
+      "options": [
+        "Communication Skills",
+        "Professional Development Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#5",
+      "options": [
+        "Professional Development Skills",
+        "Communication Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#6",
+      "options": [
+        "Environmental Science",
+        "Cyber Security & Laws"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#7",
+      "options": [
+        "Management Accounting",
+        "Ecommerce",
+        "Multimedia Systems"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#8",
+      "options": [
+        "Theory and Practice of GST",
+        "International Auditing",
+        "Data Analytics"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#10",
+      "options": [
+        "Fundamentals of AI Tools",
+        "Ability Skills (Competitive Mathematics)"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#11",
+      "options": [
+        "Computerized Accounting",
+        "E-filing of Tax Returns and Digital Tax Compliance"
+      ]
+    },
+    {
+      "parentRowId": "P03:research/OU-BCOM-CA/CBCS-2026-27-V-VI.json#12",
+      "options": [
+        "Cyber Security & Laws",
+        "Environmental Science"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#21",
+      "options": [
+        "Cost Accounting",
+        "Business Economics",
+        "International Financial Reporting-I"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#22",
+      "options": [
+        "Business Ethics & Corporate Governance",
+        "Advanced Data Visualization",
+        "Financial Management"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#23",
+      "options": [
+        "Introduction to Accounting",
+        "Principles of Management"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#24",
+      "options": [
+        "Communication Skills",
+        "Professional Development Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#25",
+      "options": [
+        "Professional Development Skills",
+        "Communication Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#26",
+      "options": [
+        "Environmental Science",
+        "Cyber Security & Laws"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#27",
+      "options": [
+        "Management Accounting",
+        "Auditing",
+        "International Financial Reporting-II"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#28",
+      "options": [
+        "Advanced Corporate Accounting",
+        "Business Applications of Emerging Technologies",
+        "Investment management"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#30",
+      "options": [
+        "Fundamentals of AI Tools",
+        "Ability Skills (Competitive Mathematics)"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#31",
+      "options": [
+        "Computerized Accounting",
+        "E-filing of Tax Returns and Digital Tax Compliance"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BA/CBCS-2026-27.json#32",
+      "options": [
+        "Cyber Security & Laws",
+        "Environmental Science"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BFSI/CBCS-2026-27.json#16",
+      "options": [
+        "Digital Literacy",
+        "Personal Financial Planning and Wealth"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-BFSI/CBCS-2026-27.json#23",
+      "options": [
+        "Fundamentals of AI",
+        "Digital Banking Products"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#21",
+      "options": [
+        "Cost Accounting",
+        "Financial Planning & Performance",
+        "International Financial Reporting-I"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#22",
+      "options": [
+        "Foreign Trade",
+        "Business Ethics & Corporate Governance",
+        "Investment Instruments"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#23",
+      "options": [
+        "Introduction to Accounting",
+        "Principles of Management"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#24",
+      "options": [
+        "Communication Skills",
+        "Professional Development Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#25",
+      "options": [
+        "Professional Development Skills",
+        "Communication Skills",
+        "Entrepreneurship & Startups"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#26",
+      "options": [
+        "Environmental Science",
+        "Cyber Security & Laws"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#27",
+      "options": [
+        "Management Accounting",
+        "Financial Control",
+        "International Financial Reporting-II"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#28",
+      "options": [
+        "Theory and Practice of GST",
+        "Project & Relationship Management",
+        "Accounting Standards"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#30",
+      "options": [
+        "Computerized Accounting",
+        "E-filing of Tax Returns and Digital Tax Compliance"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#31",
+      "options": [
+        "Computerized Accounting",
+        "E-filing of Tax Returns"
+      ]
+    },
+    {
+      "parentRowId": "P04:research/OU-BCOM-HONS/CBCS-2026-27.json#32",
+      "options": [
+        "Cyber Security & Laws",
+        "Environmental Science"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#15",
+      "options": [
+        "Communication Skills",
+        "Professional Skills"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#16",
+      "options": [
+        "Basic Quality Management",
+        "Advanced Computer Skills"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#22",
+      "options": [
+        "Leadership and Management Skills",
+        "Universal Human Values"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#23",
+      "options": [
+        "Business Policy & Strategy",
+        "Business Law"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#30",
+      "options": [
+        "Big Data Analytics",
+        "Data Warehousing & Data Mining"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#31",
+      "options": [
+        "Financial Markets and Services (F)",
+        "Brand Management (M)",
+        "Organizational Development (HR)"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#32",
+      "options": [
+        "Financial Analytics – I (F)",
+        "Marketing Analytics – I (M)",
+        "HR Analytics – I (HR)"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#35",
+      "options": [
+        "Business Intelligence & Data Visualization",
+        "Business Analytics Programming"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#36",
+      "options": [
+        "Banking (F)",
+        "Buyer Behaviour (M)",
+        "Leadership and Change Management (HR)"
+      ]
+    },
+    {
+      "parentRowId": "P05:research/OU-BBA-BA/CBCS-2021-22.json#37",
+      "options": [
+        "Financial Analytics – II (F)",
+        "Marketing Analytics – II (M)",
+        "HR Analytics – II (HR)"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-ENG-2025.json#16",
+      "options": [
+        "Academic and Professional Writing (SB)",
+        "Ancient Indian Literatures in Translation (IKS)",
+        "SWAYAM Courses",
+        "Modern European Literatures in Translation"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-ENG-2025.json#17",
+      "options": [
+        "Cultural Studies",
+        "Literature & Environment",
+        "South Asian Literatures",
+        "Introduction to Discourse Analysis"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-ENG-2025.json#22",
+      "options": [
+        "Literature and Film",
+        "Literature and Marginalization",
+        "English Language Teaching: Curriculum Development, Teaching and Evaluation (SB)",
+        "Australian Literature"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-TEL-UNDATED.json#4",
+      "options": [
+        "Bala Vyakaranam",
+        "Praudha Vyakaranam"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-TEL-UNDATED.json#5",
+      "options": [
+        "Telangana Charitra Samskruti",
+        "Telugu Natakam"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-TEL-UNDATED.json#10",
+      "options": [
+        "Chandassu – Alamkaralu",
+        "Telugu Journalism"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-TEL-UNDATED.json#11",
+      "options": [
+        "Samskruta Sahitya Parichayam",
+        "Telugu Sahitya Prakriyalu"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-TEL-UNDATED.json#16",
+      "options": [
+        "Telugu Parishodhana",
+        "Kathanika - PaThyamshalu"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MA-TEL-UNDATED.json#22",
+      "options": [
+        "Telangana Sahitya VaitaLikulu",
+        "Bharatiya Sahitya VaitaLikulu"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MSC-CS-2025-III-IV.json#3",
+      "options": [
+        "Cryptography and Network Security",
+        "Quantum Computing"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MSC-CS-2025-III-IV.json#4",
+      "options": [
+        "Swayam Course",
+        "Blockchain and Smart Contracts",
+        "Cloud Computing"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MSC-CS-2025-III-IV.json#12",
+      "options": [
+        "Natural Language Processing (NLP)",
+        "Ethical Hacking",
+        "Data Engineering Using ML Ops"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json#3",
+      "options": [
+        "Cell and Molecular Biotechnology",
+        "Microbial Proteomics"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json#4",
+      "options": [
+        "Entrepreneurship in Microbial Sciences",
+        "Applied Biotechnology"
+      ]
+    },
+    {
+      "parentRowId": "P07:research/curriculum-evidence/MSC-MIC-2022-PROPOSED.json#10",
+      "options": [
+        "Microbial Ecology: Host Microbe Interactions",
+        "Bioinformatics and Nanotechnology"
+      ]
+    }
+  ],
+  "additionalBEDOptions": {
+    "sourceRef": "P09-BED",
+    "slot": "EDN-25",
+    "semester": 4,
+    "selectCount": 1,
+    "options": [
+      {
+        "printedPaperCode": "EDN-25A",
+        "title": "Guidance and Counseling",
+        "credits": 2,
+        "maxMarks": 50
+      },
+      {
+        "printedPaperCode": "EDN-25B",
+        "title": "Early Childhood Care and Education (ECCE)",
+        "credits": 2,
+        "maxMarks": 50
+      },
+      {
+        "printedPaperCode": "EDN-25C",
+        "title": "Work Experience and Vocational Education",
+        "credits": 2,
+        "maxMarks": 50
+      },
+      {
+        "printedPaperCode": "EDN-25D",
+        "title": "Citizenship Education, Sustainability and Environment Education",
+        "credits": 2,
+        "maxMarks": 50
+      }
+    ]
+  }
+}

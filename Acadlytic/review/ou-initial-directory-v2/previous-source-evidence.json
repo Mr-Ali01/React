@@ -1,0 +1,157 @@
+{
+  "sources": [
+    {
+      "sourceId": "OU-PROFILE",
+      "publishingAuthority": "Osmania University",
+      "title": "Osmania University — University Profile",
+      "url": "https://www.osmania.ac.in/universityprofile.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Current university profile and public institutional identity."
+    },
+    {
+      "sourceId": "UGC-AISHE",
+      "publishingAuthority": "University Grants Commission",
+      "title": "UGC list of universities (AISHE)",
+      "url": "https://www.ugc.gov.in/pdfnews/5597699_List-of-UniversitiesAISHE.pdf#page=19",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed table row 335: Osmania University, Hyderabad, State Public University, U-0027. Historical classification, corroborated by current profile and Telangana government listing. Page image unavailable."
+    },
+    {
+      "sourceId": "TG-CHANCELLOR",
+      "publishingAuthority": "Government of Telangana",
+      "title": "Universities for which the Governor is Chancellor",
+      "url": "https://governor.telangana.gov.in/aschancellor.do",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Current official list includes Osmania University in Hyderabad."
+    },
+    {
+      "sourceId": "OU-UG-SYLLABI",
+      "publishingAuthority": "Osmania University",
+      "title": "OU UG Syllabus",
+      "url": "https://osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Lists full I–VI semester syllabi of B.Com General, CA, Honours, BA and four additional commerce streams. Not proof of each college affiliation."
+    },
+    {
+      "sourceId": "OU-UG-CALENDAR",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Calendar",
+      "url": "https://www.osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26 / 2026-27",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "UG all-combination almanacs; regular three-year UG cycle supported by IV and VI semester listings; MCA II year IV semester also listed on official calendar mirror."
+    },
+    {
+      "sourceId": "OU-UG-ALMANAC",
+      "publishingAuthority": "Osmania University",
+      "title": "Revised Almanac of BA/BBA/BCA/B.Sc/B.Com (all combinations)/BSW IV and VI semesters",
+      "url": "https://www.osmania.ac.in/Almanacs2025/1303UG%20Revised.pdf#page=1",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed notice addressed to constituent and affiliated colleges, confirms IV and VI semesters of named UG families. Page image not obtained."
+    },
+    {
+      "sourceId": "OU-UG-AFF-2026",
+      "publishingAuthority": "Osmania University",
+      "title": "OU notice on introduction/conversion of UG courses",
+      "url": "https://www.osmania.ac.in/AcademicInfo2026/419_new%20courses.pdf#page=1",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed notice addresses existing BA/B.Com/B.Sc/BBA/BCA offerings in affiliated and autonomous colleges. No proof of specific college sanctions."
+    },
+    {
+      "sourceId": "OU-UG-LIST-15",
+      "publishingAuthority": "Osmania University",
+      "title": "OU 2025 UG college-wise course listing, page 15",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/UG%20College_Wise_Course.pdf#page=15",
+      "academicYear": "2025 listing",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed table has B.Sc Mathematics/Physics/Computer Science and B.Com Computer Application. Page image retrieval unavailable."
+    },
+    {
+      "sourceId": "OU-UG-LIST-03",
+      "publishingAuthority": "Osmania University",
+      "title": "OU 2025 UG college-wise course listing, page 3",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/UG%20College_Wise_Course.pdf#page=3",
+      "academicYear": "2025 listing",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed table has B.Sc Botany/Zoology/Chemistry. Page image retrieval unavailable."
+    },
+    {
+      "sourceId": "OU-UG-LIST-OLD",
+      "publishingAuthority": "Osmania University",
+      "title": "OU UG college-wise course combinations, page 4",
+      "url": "https://osmania.ac.in/Courses%20collegewise/UG%20COURSES.pdf#page=4",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Older indexed college-wise listing explicitly shows B.Com General. Current UG syllabus corroborates ongoing programme."
+    },
+    {
+      "sourceId": "OU-BA-INTRO",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Annual Report — introduction of B.Com Business Analytics",
+      "url": "https://osmania.ac.in/Annual%20Reports/103nd%20Annual%20Report.pdf#page=220",
+      "academicYear": "2020-21",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed annual report expressly records constituent and affiliated college introduction from 2020-21; current UG syllabus confirms six semesters."
+    },
+    {
+      "sourceId": "OU-MCA-AFF",
+      "publishingAuthority": "Osmania University",
+      "title": "OU MCA affiliation inspection notice",
+      "url": "https://www.osmania.ac.in/AcademicInfo2025/40_MCA%20course.pdf#page=1",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed official notice identifies existing MCA colleges for affiliation extension inspection; not a final grant to a particular college."
+    },
+    {
+      "sourceId": "OU-MCA-CALENDAR",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Calendar (official library mirror)",
+      "url": "https://library.osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Revised almanac of MCA II Year IV Semester dated 03-08-2026 establishes four-semester cycle."
+    },
+    {
+      "sourceId": "OU-MBA-LIST",
+      "publishingAuthority": "Osmania University",
+      "title": "OU 2025 other courses college-wise listing, page 1",
+      "url": "https://www.osmania.ac.in/OU%20Courses%202025/Other%20courses%20College_Wise_Course.pdf#page=1",
+      "academicYear": "2025 listing",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed table names MBA(Day) at named non-campus colleges including Aurora PG College."
+    },
+    {
+      "sourceId": "OU-MBA-EXAM",
+      "publishingAuthority": "Osmania University",
+      "title": "OU News Archives",
+      "url": "https://www.osmania.ac.in/news-archives.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "June 2026 notice explicitly addresses affiliated MBA colleges and semesters I–IV."
+    },
+    {
+      "sourceId": "OU-LAW-AFF",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Information — affiliation and examination notices",
+      "url": "https://www.osmania.ac.in/academic-information.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Indexed official notices identify LL.B 3YDC, BA LLB, BBA LLB, B.Com LLB 5YDC, including extension of provisional affiliation to affiliated colleges and 2026-27 first-semester examination."
+    },
+    {
+      "sourceId": "OU-LAW-CALENDAR",
+      "publishingAuthority": "Osmania University",
+      "title": "OU Academic Calendar — law almanac",
+      "url": "https://osmania.ac.in/academic-calender.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-09",
+      "evidenceNote": "Law almanac explicitly lists LL.B 3YDC through VI, integrated BA/B.Com/BBA LLB through X."
+    }
+  ]
+}

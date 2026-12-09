@@ -1,0 +1,3231 @@
+{
+  "schemaVersion": "1.0.0",
+  "package": "Acadlytic_OU_Research_Part09",
+  "generatedDate": "2026-12-08",
+  "totalRows": 115,
+  "dispositionCounts": {
+    "REQUIRES_DATA_CORRECTION": 115
+  },
+  "entries": [
+    {
+      "researchRowId": "P09-BALLB-001",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-002",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Indian History",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-003",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Political Science \u2013 [incomplete title]",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-004",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Legal Language and Legal Writing",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-005",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "History of Courts, Legislatures and Legal Profession in India",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-006",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "English II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-007",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Political Science II (Foundations of Political Obligation)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-008",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Psychology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-009",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Torts",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-010",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Consumer Protection Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-011",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Sociology I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-012",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Political Science III (International Relations and Organisations)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-013",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Economics I (General Principles)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-014",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Contract I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-015",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Family Law I (Hindu Law)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-016",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Sociology II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-017",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Economics II (Indian Economics)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-018",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Studies",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-019",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Contract II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-020",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Family Law II (Muslim Law and Other Personal Laws)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-021",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Criminal Law I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-022",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Constitutional Law I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-023",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Corporate Law I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-024",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-025",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Evidence",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-026",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Criminal Law II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-027",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Constitutional Law II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-028",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Corporate Law II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-029",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Jurisprudence",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-030",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Property",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-031",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Labour Law I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-032",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Public International Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-033",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Administrative Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-034",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Insurance",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-035",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 7,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Intellectual Property Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S7",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-036",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Labour Law II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-037",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Interpretation of Statutes",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-038",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Private International Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-039",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Land Laws",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-040",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 8,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Citizenship and Emigration Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S8",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-041",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 9,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Civil Procedure Code and Law of Limitation",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S9",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-042",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 9,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Criminal Procedure Code, Law of Juvenile Justice and Probation of Offenders",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S9",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-043",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 9,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Banking and Negotiable Instruments",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S9",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-044",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 9,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Alternate Dispute Resolution",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S9",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-045",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 9,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Ethics and Professional Accounting System",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S9",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-046",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 10,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Taxation",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S10",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-047",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 10,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Information Technology Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S10",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-048",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 10,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Optional paper",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S10",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-049",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 10,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Drafting, Pleadings and Conveyancing",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S10",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BALLB-050",
+      "sourceFile": "curriculum-evidence\\BALLB.json",
+      "courseCode": "curriculum-evidence\\BALLB.json",
+      "semesterNumber": 10,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Moot Courts, Observation of Trial, Pre-Trial Preparations and Internship",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BALLB.json-S10",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-001",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Philosophical Foundations of Education",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-002",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Whole Child Development and Child Psychology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-003",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Measurement and Assessment in Teaching",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-004",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Pedagogy as Science and Art",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-005",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Content-cum-Pedagogy of School Subject I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-006",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Content-cum-Pedagogy of School Subject II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-007",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Yoga, Health and Wellbeing",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-008",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "School Study Project",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S1",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-009",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Sociological Foundations of Education",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-010",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Advanced Educational Psychology",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-011",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Art (Visual and Performance) in Education",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-012",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "School Leadership and Management",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-013",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Content-cum-Pedagogy of School Subject III",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-014",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Content-cum-Pedagogy of School Subject IV",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-015",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Understanding Indian Ethos and Knowledge Systems",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-016",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Peer Teaching/Microteaching and Learning Resources Development",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S2",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-017",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Preparatory Work for Teaching Practice and Internship",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S3",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-018",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Pedagogy of School Subject Method I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S3",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 6,
+        "maxMarks": 150,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-019",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Pedagogy of School Subject Method II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S3",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 6,
+        "maxMarks": 150,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-020",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Post Internship",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S3",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 6,
+        "maxMarks": 150,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-021",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Disability Studies and Special Education",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S4",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-022",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "History and Policies of Education in India",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S4",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-023",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Digital Technologies and Artificial Intelligence in Education",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S4",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-024",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Educational Research and Basic Statistics",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S4",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-025",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Elective selection",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S4",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-026",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Community Engagement and Service Education",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S4",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 2,
+        "maxMarks": 50,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-BED-027",
+      "sourceFile": "curriculum-evidence\\BED.json",
+      "courseCode": "curriculum-evidence\\BED.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Pedagogy-Based Action Research",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\BED.json-S4",
+        "unitType": null,
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 4,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-001",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Contract I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-002",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Family Law I (Hindu Law)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-003",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Constitutional Law I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-004",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Torts including motor vehicle accidents and consumer protection laws",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-005",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Environmental Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-006",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Contract II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-007",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Family Law II (Muslim Law and other personal laws)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-008",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Constitutional Law II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-009",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Crimes",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-010",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 2,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Evidence",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S2",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-011",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Jurisprudence",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-012",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Property",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-013",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Administrative Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-014",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Company Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-015",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 3,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Labour Law I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S3",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-016",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Labour Law II",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-017",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Public International Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-018",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Interpretation of Statutes",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-019",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Land Laws",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-020",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 4,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Intellectual Property Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S4",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-021",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Civil Procedure Code and Law of Limitation",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-022",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Criminal Procedure Code, Law of Juvenile Justice and Probation of Offenders",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-023",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Banking and Negotiable Instruments",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-024",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Alternate Dispute Resolution",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-025",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 5,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Professional Ethics and Professional Accounting System",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S5",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-026",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Law of Taxation",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-027",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Information Technology Law",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-028",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Optional paper",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-029",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Drafting, Pleadings and Conveyancing",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-LLB-030",
+      "sourceFile": "curriculum-evidence\\LLB.json",
+      "courseCode": "curriculum-evidence\\LLB.json",
+      "semesterNumber": 6,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Moot Courts, Observation of Trial, Pre-Trial Preparations and Internship",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\LLB.json-S6",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MLISC-001",
+      "sourceFile": "curriculum-evidence\\MLISC.json",
+      "courseCode": "curriculum-evidence\\MLISC.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Library & Society",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MLISC.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MLISC-002",
+      "sourceFile": "curriculum-evidence\\MLISC.json",
+      "courseCode": "curriculum-evidence\\MLISC.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Library Classification (Theory)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MLISC.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MLISC-003",
+      "sourceFile": "curriculum-evidence\\MLISC.json",
+      "courseCode": "curriculum-evidence\\MLISC.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Library Cataloguing (Theory)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MLISC.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MLISC-004",
+      "sourceFile": "curriculum-evidence\\MLISC.json",
+      "courseCode": "curriculum-evidence\\MLISC.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Information Processing (Practice I)",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MLISC.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": 5,
+        "maxMarks": 100,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MSW-001",
+      "sourceFile": "curriculum-evidence\\MSW.json",
+      "courseCode": "curriculum-evidence\\MSW.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Individual, Society and Social Work Profession",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MSW.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MSW-002",
+      "sourceFile": "curriculum-evidence\\MSW.json",
+      "courseCode": "curriculum-evidence\\MSW.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Social Case Work",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MSW.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MSW-003",
+      "sourceFile": "curriculum-evidence\\MSW.json",
+      "courseCode": "curriculum-evidence\\MSW.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Social Development & Sustainable Development",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MSW.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    },
+    {
+      "researchRowId": "P09-MSW-004",
+      "sourceFile": "curriculum-evidence\\MSW.json",
+      "courseCode": "curriculum-evidence\\MSW.json",
+      "semesterNumber": 1,
+      "sourceReference": "SRC-OU-AFF-01",
+      "originalOfficialCode": null,
+      "sourceLabel": "Social Work Practicals I",
+      "proposedMapping": {
+        "officialSubjectCode": null,
+        "contextKey": "curriculum-evidence\\MSW.json-S1",
+        "unitType": "THEORY",
+        "requirementType": "CORE",
+        "isMandatoryOfficial": true,
+        "credits": null,
+        "maxMarks": null,
+        "passingMarks": null,
+        "electiveGroupReference": null
+      },
+      "primaryDisposition": "REQUIRES_DATA_CORRECTION",
+      "secondaryBlockers": [
+        "originalPdfVisualVerification: BLOCKED"
+      ],
+      "reason": "Professional research extract; PDF verification & regulatory/model checks pending",
+      "relatedFindingIds": [
+        "IR-57-P09-01"
+      ]
+    }
+  ]
+}
