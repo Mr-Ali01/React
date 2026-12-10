@@ -22,6 +22,8 @@ import type {
   CurriculumSummaryResponse,
   CurriculumVersionRequest,
   ElectiveGroupResponse,
+  InlineCreateCurriculumSubjectRequest,
+  InlineReplaceCurriculumSubjectRequest,
   SemesterDetailResponse,
   SubjectListParams,
   SubjectResponse,
@@ -161,6 +163,17 @@ export const academicService = {
     return response.data.data;
   },
 
+  reopenCurriculum: async (
+    curriculumId: number,
+    payload: CurriculumVersionRequest
+  ): Promise<CurriculumDetailResponse> => {
+    const response = await apiClient.post<ApiResponse<CurriculumDetailResponse>>(
+      `/academic/curricula/${curriculumId}/reopen`,
+      payload
+    );
+    return response.data.data;
+  },
+
   archiveCurriculum: async (
     curriculumId: number,
     payload: CurriculumVersionRequest
@@ -264,6 +277,17 @@ export const academicService = {
     return response.data.data;
   },
 
+  createAndAssignSubject: async (
+    semesterId: number,
+    payload: InlineCreateCurriculumSubjectRequest
+  ): Promise<CurriculumMutationResponse<CurriculumSubjectResponse>> => {
+    const response = await apiClient.post<ApiResponse<CurriculumMutationResponse<CurriculumSubjectResponse>>>(
+      `/academic/semesters/${semesterId}/subjects/inline`,
+      payload
+    );
+    return response.data.data;
+  },
+
   updateAssignment: async (
     semesterId: number,
     assignmentId: number,
@@ -271,6 +295,18 @@ export const academicService = {
   ): Promise<CurriculumMutationResponse<CurriculumSubjectResponse>> => {
     const response = await apiClient.put<ApiResponse<CurriculumMutationResponse<CurriculumSubjectResponse>>>(
       `/academic/semesters/${semesterId}/subjects/${assignmentId}`,
+      payload
+    );
+    return response.data.data;
+  },
+
+  replaceAssignmentWithNewSubject: async (
+    semesterId: number,
+    assignmentId: number,
+    payload: InlineReplaceCurriculumSubjectRequest
+  ): Promise<CurriculumMutationResponse<CurriculumSubjectResponse>> => {
+    const response = await apiClient.put<ApiResponse<CurriculumMutationResponse<CurriculumSubjectResponse>>>(
+      `/academic/semesters/${semesterId}/subjects/${assignmentId}/replace-inline`,
       payload
     );
     return response.data.data;

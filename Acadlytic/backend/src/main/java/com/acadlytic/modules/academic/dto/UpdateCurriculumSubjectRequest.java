@@ -13,8 +13,14 @@ import jakarta.validation.constraints.Size;
 import java.math.BigDecimal;
 
 public record UpdateCurriculumSubjectRequest(
+        @Positive(message = "Replacement subject ID must be positive.")
+        Long replacementSubjectId,
+
         @Size(max = 32, message = "Assignment code must not exceed 32 characters.")
         String assignmentCode,
+
+        @Size(max = 200, message = "Assignment name must not exceed 200 characters.")
+        String assignmentName,
 
         @NotNull(message = "Academic unit type is required.")
         AcademicUnitType unitType,
@@ -52,4 +58,18 @@ public record UpdateCurriculumSubjectRequest(
         @Min(value = 0, message = "Expected assignment version must be non-negative.")
         Long expectedVersion
 ) {
+    public UpdateCurriculumSubjectRequest(
+            String assignmentCode,
+            AcademicUnitType unitType,
+            CurriculumRequirementType requirementType,
+            Long electiveGroupId,
+            BigDecimal credits,
+            BigDecimal maxMarks,
+            BigDecimal passingMarks,
+            Integer displayOrder,
+            Long expectedCurriculumVersion,
+            Long expectedVersion) {
+        this(null, assignmentCode, null, unitType, requirementType, electiveGroupId,
+                credits, maxMarks, passingMarks, displayOrder, expectedCurriculumVersion, expectedVersion);
+    }
 }

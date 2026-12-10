@@ -259,10 +259,12 @@ export const AcademicDeviationsPage: React.FC = () => {
           </div>
         </div>
 
-        <Alert variant="info">
-          Governance boundary: Super Admin grants one-time scoped deviation authorization only. The
-          College Owner/Admin remains responsible for applying the authorized change. Mandatory
-          official subject removal and requirement-type changes cannot be authorized.
+        <Alert variant="warning">
+          <strong>Academic Deviation Authorization Retired (BD-59-02):</strong> Routine
+          official-value locks have been retired. College Owner/Admin users can independently modify
+          local curriculum credits, marks, and subject assignments without requesting a deviation
+          authorization. New authorization grants are disabled; existing historical records remain
+          readable below.
         </Alert>
 
         {feedback && (
@@ -367,6 +369,7 @@ export const AcademicDeviationsPage: React.FC = () => {
               )}
 
               <form onSubmit={handleAuthorizeSubmit} className="space-y-3">
+                <fieldset disabled className="space-y-3 opacity-60">
                 <Select
                   label="Official Subject Assignment *"
                   value={selectedSubjectId}
@@ -464,12 +467,13 @@ export const AcademicDeviationsPage: React.FC = () => {
                 <Button
                   type="submit"
                   className="w-full"
-                  disabled={!selectedSubject || authorizeMutation.isPending}
+                  disabled
                   isLoading={authorizeMutation.isPending}
                 >
                   <Plus className="mr-1.5 h-4 w-4" />
-                  Grant One-Time Authorization
+                  Authorization Retired
                 </Button>
+                </fieldset>
               </form>
             </Card>
 

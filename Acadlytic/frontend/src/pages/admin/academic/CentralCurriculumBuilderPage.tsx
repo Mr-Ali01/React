@@ -1,11 +1,14 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
+  AlertTriangle,
   Archive,
   ArrowLeft,
   BookOpen,
   CheckCircle2,
   ChevronRight,
+  Copy,
+  Edit,
   ExternalLink,
   Home,
   Lock,
@@ -13,6 +16,7 @@ import {
   Search,
   Send,
   ShieldCheck,
+  Trash2,
 } from 'lucide-react';
 import { clsx } from 'clsx';
 import { PageContainer } from '@/components/layout/PageContainer';
@@ -34,12 +38,22 @@ import {
   useAssignCentralSubject,
   useCentralCurriculumDetail,
   useCentralSubjects,
+  useCloneCentralCurriculum,
+  useDeleteCentralElectiveGroup,
   useIsCentralCurriculumMutating,
+  useMarkCentralCurriculumAsDefault,
   usePublishCentralCurriculum,
+  useRemoveCentralAssignment,
+  useUpdateCentralAssignment,
+  useUpdateCentralElectiveGroup,
   useVerifyCentralCurriculum,
 } from '@/hooks/useCentralAcademic';
 import type { AcademicUnitType, CurriculumRequirementType } from '@/types/academic';
-import type { CentralSubjectResponse } from '@/types/centralAcademic';
+import type {
+  CentralCurriculumSubjectResponse,
+  CentralElectiveGroupResponse,
+  CentralSubjectResponse,
+} from '@/types/centralAcademic';
 
 export const CentralCurriculumBuilderPage: React.FC = () => {
   const { curriculumId } = useParams<{ curriculumId: string }>();
@@ -52,17 +66,23 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
     isValidId
   );
   const { data: subjectsPage } = useCentralSubjects(
-    { universityId: curriculum?.universityId, status: 'ACTIVE', page: 0, size: 200 },
-    Boolean(curriculum?.universityId)
+    { status: 'ACTIVE', page: 0, size: 200 },
+    Boolean(curriculum)
   );
 
   const isMutating = useIsCentralCurriculumMutating(numericId);
   const addSemester = useAddCentralSemester(numericId);
   const addElectiveGroup = useAddCentralElectiveGroup(numericId);
+  const updateElectiveGroup = useUpdateCentralElectiveGroup(numericId);
+  const deleteElectiveGroup = useDeleteCentralElectiveGroup(numericId);
   const assignSubject = useAssignCentralSubject(numericId);
+  const updateAssignment = useUpdateCentralAssignment(numericId);
+  const removeAssignment = useRemoveCentralAssignment(numericId);
   const verifyCurriculum = useVerifyCentralCurriculum(numericId);
+  const markAsDefault = useMarkCentralCurriculumAsDefault(numericId);
   const publishCurriculum = usePublishCentralCurriculum(numericId);
   const archiveCurriculum = useArchiveCentralCurriculum(numericId);
+  const cloneCurriculum = useCloneCentralCurriculum(curriculum?.centralCourseId ?? 0);
 
   const [selectedSemesterId, setSelectedSemesterId] = useState<number | null>(null);
   const [subjectSearch, setSubjectSearch] = useState('');
@@ -84,16 +104,19 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
   const [semNumber, setSemNumber] = useState('1');
   const [semName, setSemName] = useState('Semester 1');
 
-  // Add Elective Group Modal State
+  // Add / Edit Elective Group Modal State
   const [isGroupModalOpen, setIsGroupModalOpen] = useState(false);
+  const [editingGroup, setEditingGroup] = useState<CentralElectiveGroupResponse | null>(null);
   const [egCode, setEgCode] = useState('');
   const [egName, setEgName] = useState('');
   const [egMin, setEgMin] = useState('1');
   const [egMax, setEgMax] = useState('1');
   const [egCredits, setEgCredits] = useState('3.00');
 
-  // Assign Subject Modal State
+  // Assign / Edit Subject Modal State
   const [assigningSubject, setAssigningSubject] = useState<CentralSubjectResponse | null>(null);
+  const [editingAssignment, setEditingAssignment] =
+    useState<CentralCurriculumSubjectResponse | null>(null);
   const [assignCode, setAssignCode] = useState('');
   const [assignUnitType, setAssignUnitType] = useState<AcademicUnitType>('THEORY');
   const [assignReqType, setAssignReqType] = useState<CurriculumRequirementType>('CORE');
@@ -104,8 +127,14 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
   const [assignPassingMarks, setAssignPassingMarks] = useState('40.00');
   const [assignDisplayOrder, setAssignDisplayOrder] = useState('1');
 
+  // Clone Modal State
+  const [isCloneModalOpen, setIsCloneModalOpen] = useState(false);
+  const [cloneLabel, setCloneLabel] = useState('');
+
   // Lifecycle Confirm State
-  const [confirmAction, setConfirmAction] = useState<'verify' | 'publish' | 'archive' | null>(null);
+  const [confirmAction, setConfirmAction] = useState<
+    'verify' | 'markDefault' | 'publish' | 'archive' | null
+  >(null);
 
   const semesters = curriculum?.semesters ?? [];
   const activeSemester = useMemo(() => {
@@ -212,26 +241,62 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
     }
   };
 
-  const handleAddElectiveGroupSubmit = async (e: React.FormEvent) => {
+  const handleSaveElectiveGroupSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!activeSemester) return;
     setFeedback(null);
     try {
-      await addElectiveGroup.mutateAsync({
-        semesterId: activeSemester.id,
-        payload: {
-          code: egCode.trim().toUpperCase(),
-          name: egName.trim(),
-          minSelectCount: Number(egMin),
-          maxSelectCount: Number(egMax),
-          requiredCredits: Number(egCredits),
-          expectedCurriculumVersion: curriculum.version,
-        },
-      });
+      const basePayload = {
+        code: egCode.trim().toUpperCase(),
+        name: egName.trim(),
+        minSelectCount: Number(egMin),
+        maxSelectCount: Number(egMax),
+        requiredCredits: Number(egCredits),
+        expectedCurriculumVersion: curriculum.version,
+      };
+      if (editingGroup) {
+        await updateElectiveGroup.mutateAsync({
+          semesterId: activeSemester.id,
+          groupId: editingGroup.id,
+          payload: basePayload,
+        });
+        setFeedback({ type: 'success', message: 'Elective group updated.' });
+      } else {
+        await addElectiveGroup.mutateAsync({
+          semesterId: activeSemester.id,
+          payload: basePayload,
+        });
+        setFeedback({ type: 'success', message: 'Elective group added.' });
+      }
       setIsGroupModalOpen(false);
+      setEditingGroup(null);
       setEgCode('');
       setEgName('');
-      setFeedback({ type: 'success', message: 'Elective group added.' });
+    } catch (err) {
+      handleMutationError(err);
+    }
+  };
+
+  const handleOpenEditGroup = (eg: CentralElectiveGroupResponse) => {
+    setEditingGroup(eg);
+    setEgCode(eg.code);
+    setEgName(eg.name);
+    setEgMin(String(eg.minSelectCount));
+    setEgMax(String(eg.maxSelectCount));
+    setEgCredits(String(eg.requiredCredits));
+    setIsGroupModalOpen(true);
+  };
+
+  const handleDeleteGroup = async (eg: CentralElectiveGroupResponse) => {
+    if (!activeSemester) return;
+    setFeedback(null);
+    try {
+      await deleteElectiveGroup.mutateAsync({
+        semesterId: activeSemester.id,
+        groupId: eg.id,
+        expectedCurriculumVersion: curriculum.version,
+      });
+      setFeedback({ type: 'success', message: `Deleted elective group ${eg.code}.` });
     } catch (err) {
       handleMutationError(err);
     }
@@ -242,6 +307,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
       setFeedback({ type: 'error', message: 'Add a semester first before assigning subjects.' });
       return;
     }
+    setEditingAssignment(null);
     setAssigningSubject(subject);
     setAssignCode('');
     setAssignUnitType(subject.defaultUnitType);
@@ -254,33 +320,105 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
     setAssignDisplayOrder(String(activeSemester.subjects.length + 1));
   };
 
+  const handleOpenEditAssignment = (item: CentralCurriculumSubjectResponse) => {
+    setAssigningSubject(null);
+    setEditingAssignment(item);
+    setAssignCode(item.officialAssignmentCode ?? '');
+    setAssignUnitType(item.unitType);
+    setAssignReqType(item.requirementType);
+    // Find matching elective group by checking which group exists in activeSemester if ELECTIVE
+    setAssignGroupId('');
+    setAssignMandatory(item.isMandatoryOfficial);
+    setAssignCredits(String(item.credits));
+    setAssignMaxMarks(item.maxMarks != null ? String(item.maxMarks) : '');
+    setAssignPassingMarks(item.passingMarks != null ? String(item.passingMarks) : '');
+    setAssignDisplayOrder(String(item.displayOrder));
+  };
+
   const handleAssignSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!activeSemester || !assigningSubject) return;
+    if (!activeSemester || (!assigningSubject && !editingAssignment)) return;
     setFeedback(null);
     try {
-      await assignSubject.mutateAsync({
+      if (editingAssignment) {
+        await updateAssignment.mutateAsync({
+          semesterId: activeSemester.id,
+          assignmentId: editingAssignment.id,
+          payload: {
+            officialAssignmentCode: assignCode.trim() ? assignCode.trim().toUpperCase() : null,
+            unitType: assignUnitType,
+            requirementType: assignReqType,
+            centralElectiveGroupId:
+              assignReqType === 'ELECTIVE' && assignGroupId ? Number(assignGroupId) : null,
+            isMandatoryOfficial: assignMandatory,
+            credits: assignReqType === 'NON_CREDIT' ? 0 : Number(assignCredits),
+            maxMarks: assignMaxMarks.trim() ? Number(assignMaxMarks) : null,
+            passingMarks: assignPassingMarks.trim() ? Number(assignPassingMarks) : null,
+            displayOrder: Number(assignDisplayOrder),
+            expectedCurriculumVersion: curriculum.version,
+          },
+        });
+        setEditingAssignment(null);
+        setFeedback({ type: 'success', message: 'Subject assignment updated.' });
+      } else if (assigningSubject) {
+        await assignSubject.mutateAsync({
+          semesterId: activeSemester.id,
+          payload: {
+            centralSubjectId: assigningSubject.id,
+            officialAssignmentCode: assignCode.trim() ? assignCode.trim().toUpperCase() : null,
+            unitType: assignUnitType,
+            requirementType: assignReqType,
+            centralElectiveGroupId:
+              assignReqType === 'ELECTIVE' && assignGroupId ? Number(assignGroupId) : null,
+            isMandatoryOfficial: assignMandatory,
+            credits: assignReqType === 'NON_CREDIT' ? 0 : Number(assignCredits),
+            maxMarks: assignMaxMarks.trim() ? Number(assignMaxMarks) : null,
+            passingMarks: assignPassingMarks.trim() ? Number(assignPassingMarks) : null,
+            displayOrder: Number(assignDisplayOrder),
+            expectedCurriculumVersion: curriculum.version,
+          },
+        });
+        setAssigningSubject(null);
+        setFeedback({
+          type: 'success',
+          message: `Assigned ${assigningSubject.officialCode} to ${activeSemester.name}.`,
+        });
+      }
+    } catch (err) {
+      handleMutationError(err);
+    }
+  };
+
+  const handleRemoveAssignment = async (item: CentralCurriculumSubjectResponse) => {
+    if (!activeSemester) return;
+    setFeedback(null);
+    try {
+      await removeAssignment.mutateAsync({
         semesterId: activeSemester.id,
+        assignmentId: item.id,
+        expectedCurriculumVersion: curriculum.version,
+      });
+      setFeedback({ type: 'success', message: `Removed ${item.effectiveCode}.` });
+    } catch (err) {
+      handleMutationError(err);
+    }
+  };
+
+  const handleCloneSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!cloneLabel.trim()) return;
+    setFeedback(null);
+    try {
+      const cloned = await cloneCurriculum.mutateAsync({
+        curriculumId: curriculum.id,
         payload: {
-          centralSubjectId: assigningSubject.id,
-          officialAssignmentCode: assignCode.trim() ? assignCode.trim().toUpperCase() : null,
-          unitType: assignUnitType,
-          requirementType: assignReqType,
-          centralElectiveGroupId:
-            assignReqType === 'ELECTIVE' && assignGroupId ? Number(assignGroupId) : null,
-          isMandatoryOfficial: assignMandatory,
-          credits: assignReqType === 'NON_CREDIT' ? 0 : Number(assignCredits),
-          maxMarks: assignMaxMarks.trim() ? Number(assignMaxMarks) : null,
-          passingMarks: assignPassingMarks.trim() ? Number(assignPassingMarks) : null,
-          displayOrder: Number(assignDisplayOrder),
-          expectedCurriculumVersion: curriculum.version,
+          versionLabel: cloneLabel.trim(),
+          universityId: curriculum.universityId,
+          platformDefault: curriculum.verificationStatus === 'PLATFORM_DEFAULT',
         },
       });
-      setAssigningSubject(null);
-      setFeedback({
-        type: 'success',
-        message: `Assigned ${assigningSubject.officialCode} to ${activeSemester.name}.`,
-      });
+      setIsCloneModalOpen(false);
+      navigate(`/admin/central-catalog/curricula/${cloned.id}`);
     } catch (err) {
       handleMutationError(err);
     }
@@ -294,6 +432,9 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
       if (confirmAction === 'verify') {
         await verifyCurriculum.mutateAsync(payload);
         setFeedback({ type: 'success', message: 'Template marked as VERIFIED_OFFICIAL.' });
+      } else if (confirmAction === 'markDefault') {
+        await markAsDefault.mutateAsync(payload);
+        setFeedback({ type: 'success', message: 'Template marked as PLATFORM_DEFAULT.' });
       } else if (confirmAction === 'publish') {
         await publishCurriculum.mutateAsync(payload);
         setFeedback({ type: 'success', message: 'Template published successfully.' });
@@ -376,16 +517,26 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
 
           <div className="flex flex-wrap items-center gap-2">
             {isDraft && curriculum.verificationStatus === 'UNVERIFIED' && (
-              <Button
-                variant="outline"
-                disabled={isMutating}
-                onClick={() => setConfirmAction('verify')}
-              >
-                <ShieldCheck className="mr-1.5 h-4 w-4 text-emerald-600" />
-                Verify Official
-              </Button>
+              <>
+                <Button
+                  variant="outline"
+                  disabled={isMutating}
+                  onClick={() => setConfirmAction('markDefault')}
+                >
+                  <CheckCircle2 className="mr-1.5 h-4 w-4 text-primary" />
+                  Mark Platform Default
+                </Button>
+                <Button
+                  variant="outline"
+                  disabled={isMutating}
+                  onClick={() => setConfirmAction('verify')}
+                >
+                  <ShieldCheck className="mr-1.5 h-4 w-4 text-emerald-600" />
+                  Verify Official
+                </Button>
+              </>
             )}
-            {isDraft && curriculum.verificationStatus === 'VERIFIED_OFFICIAL' && (
+            {isDraft && curriculum.verificationStatus !== 'UNVERIFIED' && (
               <Button disabled={isMutating} onClick={() => setConfirmAction('publish')}>
                 <Send className="mr-1.5 h-4 w-4" />
                 Publish Curriculum
@@ -401,12 +552,28 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
                 Archive
               </Button>
             )}
+            <Button
+              variant="outline"
+              disabled={isMutating || cloneCurriculum.isPending}
+              onClick={() => {
+                setCloneLabel(`${curriculum.versionLabel} (Rev ${curriculum.versionNumber + 1})`);
+                setIsCloneModalOpen(true);
+              }}
+            >
+              <Copy className="mr-1.5 h-4 w-4" />
+              Clone to New Draft
+            </Button>
           </div>
         </div>
 
-        {!isDraft && (
+        {curriculum.status === 'PUBLISHED' && (
           <Alert variant="info">
-            This central curriculum template is immutable. Structure, subjects, elective groups, and credits are read-only.
+            This central curriculum template is published and immutable to protect college adoption provenance. Use <strong>Clone to New Draft</strong> to prepare a new revision for future selections.
+          </Alert>
+        )}
+        {curriculum.status === 'ARCHIVED' && (
+          <Alert variant="warning">
+            This central curriculum template is archived and cannot be edited or newly adopted. Use <strong>Clone to New Draft</strong> to create a new editable draft.
           </Alert>
         )}
 
@@ -586,15 +753,37 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
                       {activeSemester.electiveGroups.map((eg) => (
                         <div
                           key={eg.id}
-                          className="rounded-lg border border-line bg-subtle/40 p-2.5 text-xs"
+                          className="rounded-lg border border-line bg-subtle/40 p-2.5 text-xs flex items-start justify-between gap-2"
                         >
-                          <div className="font-semibold text-content-primary">
-                            {eg.code} — {eg.name}
+                          <div>
+                            <div className="font-semibold text-content-primary">
+                              {eg.code} — {eg.name}
+                            </div>
+                            <div className="text-content-secondary mt-0.5">
+                              Select {eg.minSelectCount}–{eg.maxSelectCount} · Required Credits:{' '}
+                              <strong>{eg.requiredCredits}</strong>
+                            </div>
                           </div>
-                          <div className="text-content-secondary mt-0.5">
-                            Select {eg.minSelectCount}–{eg.maxSelectCount} · Required Credits:{' '}
-                            <strong>{eg.requiredCredits}</strong>
-                          </div>
+                          {isDraft && (
+                            <div className="flex items-center gap-1 shrink-0">
+                              <button
+                                type="button"
+                                title="Edit Elective Group"
+                                onClick={() => handleOpenEditGroup(eg)}
+                                className="p-1 text-content-secondary hover:text-primary"
+                              >
+                                <Edit className="h-3.5 w-3.5" />
+                              </button>
+                              <button
+                                type="button"
+                                title="Delete Elective Group"
+                                onClick={() => handleDeleteGroup(eg)}
+                                className="p-1 text-content-secondary hover:text-rose-600"
+                              >
+                                <Trash2 className="h-3.5 w-3.5" />
+                              </button>
+                            </div>
+                          )}
                         </div>
                       ))}
                     </div>
@@ -617,6 +806,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
                           <th className="px-3 py-2">Unit / Req</th>
                           <th className="px-3 py-2">Credits</th>
                           <th className="px-3 py-2">Marks</th>
+                          {isDraft && <th className="px-3 py-2 text-right">Actions</th>}
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-line">
@@ -646,6 +836,26 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
                                 ? `${item.passingMarks ?? '—'} / ${item.maxMarks}`
                                 : '—'}
                             </td>
+                            {isDraft && (
+                              <td className="px-3 py-2 text-right whitespace-nowrap">
+                                <button
+                                  type="button"
+                                  title="Edit Assignment"
+                                  onClick={() => handleOpenEditAssignment(item)}
+                                  className="p-1 text-content-secondary hover:text-primary mr-1"
+                                >
+                                  <Edit className="h-3.5 w-3.5" />
+                                </button>
+                                <button
+                                  type="button"
+                                  title="Remove Assignment"
+                                  onClick={() => handleRemoveAssignment(item)}
+                                  className="p-1 text-content-secondary hover:text-rose-600"
+                                >
+                                  <Trash2 className="h-3.5 w-3.5" />
+                                </button>
+                              </td>
+                            )}
                           </tr>
                         ))}
                       </tbody>
@@ -681,7 +891,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
                 </div>
                 <div className="flex justify-between">
                   <dt className="text-content-secondary">Template Version</dt>
-                  <dd className="font-mono">v{curriculum.version}</dd>
+                  <dd className="font-mono">v{curriculum.versionNumber}</dd>
                 </div>
               </dl>
               {curriculum.syllabusSourceTitle && (
@@ -706,41 +916,63 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
 
             <Card className="p-4 space-y-2.5">
               <h2 className="text-sm font-semibold text-content-primary">Publication Readiness</h2>
-              <ul className="space-y-2 text-xs">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2
-                    className={clsx(
-                      'h-4 w-4 shrink-0',
-                      summaryStats.configuredSemesters === curriculum.durationSemesters
-                        ? 'text-emerald-600'
-                        : 'text-content-secondary/40'
-                    )}
-                  />
-                  <span>All {curriculum.durationSemesters} semesters configured</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2
-                    className={clsx(
-                      'h-4 w-4 shrink-0',
-                      summaryStats.configuredSemesters > 0 && summaryStats.emptySemesters === 0
-                        ? 'text-emerald-600'
-                        : 'text-content-secondary/40'
-                    )}
-                  />
-                  <span>Each semester has at least 1 assignment</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2
-                    className={clsx(
-                      'h-4 w-4 shrink-0',
-                      curriculum.verificationStatus === 'VERIFIED_OFFICIAL'
-                        ? 'text-emerald-600'
-                        : 'text-content-secondary/40'
-                    )}
-                  />
-                  <span>Marked VERIFIED_OFFICIAL</span>
-                </li>
-              </ul>
+              {curriculum.status === 'ARCHIVED' ? (
+                <p className="text-xs text-content-secondary">
+                  Archived template — retired from future college selection. Clone to create a new draft.
+                </p>
+              ) : curriculum.readiness ? (
+                curriculum.readiness.ready ? (
+                  <div className="flex items-center gap-2 text-xs text-emerald-600 font-medium">
+                    <CheckCircle2 className="h-4 w-4 shrink-0" />
+                    <span>All structural, elective, and provenance checks passed. Ready to publish.</span>
+                  </div>
+                ) : (
+                  <ul className="space-y-2 text-xs">
+                    {curriculum.readiness.issues.map((issue, idx) => (
+                      <li key={`${issue.code}-${idx}`} className="flex items-start gap-2 text-amber-700 dark:text-amber-300">
+                        <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5" />
+                        <span>{issue.message}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )
+              ) : (
+                <ul className="space-y-2 text-xs">
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2
+                      className={clsx(
+                        'h-4 w-4 shrink-0',
+                        summaryStats.configuredSemesters === curriculum.durationSemesters
+                          ? 'text-emerald-600'
+                          : 'text-content-secondary/40'
+                      )}
+                    />
+                    <span>All {curriculum.durationSemesters} semesters configured</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2
+                      className={clsx(
+                        'h-4 w-4 shrink-0',
+                        summaryStats.configuredSemesters > 0 && summaryStats.emptySemesters === 0
+                          ? 'text-emerald-600'
+                          : 'text-content-secondary/40'
+                      )}
+                    />
+                    <span>Each semester has at least 1 assignment</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2
+                      className={clsx(
+                        'h-4 w-4 shrink-0',
+                        curriculum.verificationStatus !== 'UNVERIFIED'
+                          ? 'text-emerald-600'
+                          : 'text-content-secondary/40'
+                      )}
+                    />
+                    <span>Marked {VERIFICATION_STATUS_LABELS[curriculum.verificationStatus]}</span>
+                  </li>
+                </ul>
+              )}
             </Card>
           </div>
         </div>
@@ -780,14 +1012,17 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
         </form>
       </Modal>
 
-      {/* Add Elective Group Modal */}
+      {/* Add / Edit Elective Group Modal */}
       <Modal
         isOpen={isGroupModalOpen}
-        onClose={() => setIsGroupModalOpen(false)}
-        title="Add Central Elective Group"
+        onClose={() => {
+          setIsGroupModalOpen(false);
+          setEditingGroup(null);
+        }}
+        title={editingGroup ? `Edit Elective Group ${editingGroup.code}` : 'Add Central Elective Group'}
         size="md"
       >
-        <form onSubmit={handleAddElectiveGroupSubmit} className="space-y-4">
+        <form onSubmit={handleSaveElectiveGroupSubmit} className="space-y-4">
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Input
               label="Group Code *"
@@ -835,18 +1070,25 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
             <Button type="button" variant="outline" onClick={() => setIsGroupModalOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" isLoading={addElectiveGroup.isPending}>
-              Add Elective Group
+            <Button type="submit" isLoading={addElectiveGroup.isPending || updateElectiveGroup.isPending}>
+              {editingGroup ? 'Save Elective Group' : 'Add Elective Group'}
             </Button>
           </div>
         </form>
       </Modal>
 
-      {/* Assign Central Subject Modal */}
+      {/* Assign / Edit Central Subject Modal */}
       <Modal
-        isOpen={Boolean(assigningSubject)}
-        onClose={() => setAssigningSubject(null)}
-        title={`Assign ${assigningSubject?.officialCode ?? ''} — ${assigningSubject?.officialName ?? ''}`}
+        isOpen={Boolean(assigningSubject) || Boolean(editingAssignment)}
+        onClose={() => {
+          setAssigningSubject(null);
+          setEditingAssignment(null);
+        }}
+        title={
+          editingAssignment
+            ? `Edit ${editingAssignment.effectiveCode} — ${editingAssignment.officialSubjectName}`
+            : `Assign ${assigningSubject?.officialCode ?? ''} — ${assigningSubject?.officialName ?? ''}`
+        }
         size="lg"
       >
         <form onSubmit={handleAssignSubmit} className="space-y-4">
@@ -943,8 +1185,36 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
             <Button type="button" variant="outline" onClick={() => setAssigningSubject(null)}>
               Cancel
             </Button>
-            <Button type="submit" isLoading={assignSubject.isPending}>
-              Assign Subject
+            <Button
+              type="submit"
+              isLoading={assignSubject.isPending || updateAssignment.isPending}
+            >
+              {editingAssignment ? 'Save Assignment' : 'Assign Subject'}
+            </Button>
+          </div>
+        </form>
+      </Modal>
+
+      {/* Clone Central Curriculum Modal */}
+      <Modal
+        isOpen={isCloneModalOpen}
+        onClose={() => setIsCloneModalOpen(false)}
+        title="Clone Template to New Draft"
+        size="sm"
+      >
+        <form onSubmit={handleCloneSubmit} className="space-y-4">
+          <Input
+            label="New Version Label *"
+            value={cloneLabel}
+            onChange={(e) => setCloneLabel(e.target.value)}
+            required
+          />
+          <div className="flex justify-end gap-2 pt-2 border-t border-line">
+            <Button type="button" variant="outline" onClick={() => setIsCloneModalOpen(false)}>
+              Cancel
+            </Button>
+            <Button type="submit" isLoading={cloneCurriculum.isPending}>
+              Clone Draft
             </Button>
           </div>
         </form>
@@ -957,27 +1227,36 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
         title={
           confirmAction === 'verify'
             ? 'Verify Official Template?'
-            : confirmAction === 'publish'
-              ? 'Publish Central Curriculum?'
-              : 'Archive Central Curriculum?'
+            : confirmAction === 'markDefault'
+              ? 'Mark as Platform Default?'
+              : confirmAction === 'publish'
+                ? 'Publish Central Curriculum?'
+                : 'Archive Central Curriculum?'
         }
         message={
           confirmAction === 'verify'
             ? 'Marks this draft template as VERIFIED_OFFICIAL so it can be published.'
-            : confirmAction === 'publish'
-              ? 'Server-side publication validates all semesters, assignments, and elective feasibility. Published templates become immutable.'
-              : 'Archiving makes this template read-only historical reference.'
+            : confirmAction === 'markDefault'
+              ? 'Marks this draft template as PLATFORM_DEFAULT so it can be published for global college selection.'
+              : confirmAction === 'publish'
+                ? 'Server-side publication validates all semesters, assignments, and elective feasibility. Published templates become immutable.'
+                : 'Archiving makes this template read-only historical reference.'
         }
         confirmLabel={
           confirmAction === 'verify'
             ? 'Verify Official'
-            : confirmAction === 'publish'
-              ? 'Publish'
-              : 'Archive'
+            : confirmAction === 'markDefault'
+              ? 'Mark Platform Default'
+              : confirmAction === 'publish'
+                ? 'Publish'
+                : 'Archive'
         }
         confirmVariant={confirmAction === 'archive' ? 'danger' : 'primary'}
         isLoading={
-          verifyCurriculum.isPending || publishCurriculum.isPending || archiveCurriculum.isPending
+          verifyCurriculum.isPending ||
+          markAsDefault.isPending ||
+          publishCurriculum.isPending ||
+          archiveCurriculum.isPending
         }
       />
     </PageContainer>

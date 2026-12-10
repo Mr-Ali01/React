@@ -16,7 +16,9 @@ import type {
 } from '@/types/centralAcademic';
 
 const centralCourseSchema = z.object({
-  universityId: z.coerce.number().int().positive('Owning university is required.'),
+  universityId: z
+    .union([z.coerce.number().int().positive(), z.literal(''), z.null(), z.undefined()])
+    .optional(),
   code: z
     .string()
     .trim()
@@ -80,7 +82,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const universityOptions = [
-    { value: '', label: 'Select University...' },
+    { value: '', label: 'Global Course (No specific university)' },
     ...universities.map((u) => ({ value: String(u.id), label: `${u.name} (${u.code})` })),
   ];
 
@@ -92,7 +94,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
   } = useForm<CentralCourseFormValues>({
     resolver: zodResolver(centralCourseSchema),
     defaultValues: {
-      universityId: defaultUniversityId ?? (universities[0]?.id || 0),
+      universityId: defaultUniversityId ?? '',
       code: '',
       name: '',
       degreeType: 'UG',
@@ -108,7 +110,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
       setSubmitError(null);
       if (initialCourse) {
         reset({
-          universityId: initialCourse.universityId,
+          universityId: initialCourse.universityId ?? '',
           code: initialCourse.code,
           name: initialCourse.name,
           degreeType: initialCourse.degreeType,
@@ -119,7 +121,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
         });
       } else {
         reset({
-          universityId: defaultUniversityId ?? (universities[0]?.id || 0),
+          universityId: defaultUniversityId ?? '',
           code: '',
           name: '',
           degreeType: 'UG',
@@ -130,7 +132,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
         });
       }
     }
-  }, [isOpen, initialCourse, defaultUniversityId, universities, reset]);
+  }, [isOpen, initialCourse, defaultUniversityId, reset]);
 
   const handleFormSubmit = async (values: CentralCourseFormValues) => {
     setSubmitError(null);
@@ -149,8 +151,8 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
       title={isEdit ? `Edit Central Course — ${initialCourse?.code}` : 'Add Central Course'}
       description={
         isEdit
-          ? 'Update permitted central course metadata. University, code, degree category, and course family are locked.'
-          : 'Define an official university central course that affiliated colleges can discover and adopt.'
+          ? 'Update permitted central course metadata. Course scope, code, degree category, and course family are locked; manage university associations from each University page.'
+          : 'Define a globally reusable central course. Optionally associate an initial university or keep it global.'
       }
       size="lg"
     >
@@ -158,7 +160,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
         {submitError && <Alert variant="error">{submitError}</Alert>}
 
         <Select
-          label="Owning University *"
+          label={isEdit ? 'Course Ownership Scope' : 'Initial University Association (Optional)'}
           options={universityOptions}
           disabled={isEdit || isSubmitting}
           error={errors.universityId?.message}

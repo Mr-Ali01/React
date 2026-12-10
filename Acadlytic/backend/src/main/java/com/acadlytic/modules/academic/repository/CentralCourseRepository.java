@@ -26,13 +26,22 @@ public interface CentralCourseRepository extends JpaRepository<CentralCourse, Lo
 
     Optional<CentralCourse> findByIdAndUniversityId(Long id, Long universityId);
 
+    Optional<CentralCourse> findByCode(String code);
+
+    boolean existsByCode(String code);
+
+    boolean existsByCodeAndIdNot(String code, Long id);
+
     boolean existsByUniversityId(Long universityId);
 
     boolean existsByUniversityIdAndCode(Long universityId, String code);
 
     @Query("""
         SELECT c FROM CentralCourse c
-        WHERE (:universityId IS NULL OR c.universityId = :universityId)
+        WHERE (:universityId IS NULL OR EXISTS (
+                SELECT 1 FROM UniversityCentralCourse ucc
+                WHERE ucc.centralCourseId = c.id AND ucc.universityId = :universityId
+              ))
           AND (:status IS NULL OR c.status = :status)
           AND (:degreeType IS NULL OR c.degreeType = :degreeType)
           AND (:courseFamily IS NULL OR LOWER(c.courseFamily) = LOWER(:courseFamily))

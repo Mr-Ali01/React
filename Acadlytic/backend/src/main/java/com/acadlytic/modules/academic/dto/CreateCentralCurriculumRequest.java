@@ -12,5 +12,17 @@ public record CreateCentralCurriculumRequest(
         @Size(max = 64) String academicYearRef,
         @NotNull @Min(1) @Max(20) Integer durationSemesters,
         @Size(max = 255) String syllabusSourceTitle,
-        @Size(max = 512) String syllabusSourceUrl
-) {}
+        @Size(max = 512) String syllabusSourceUrl,
+        Long universityId,
+        Boolean platformDefault
+) {
+    public CreateCentralCurriculumRequest(
+            String versionLabel,
+            String schemeLabel,
+            String academicYearRef,
+            Integer durationSemesters,
+            String syllabusSourceTitle,
+            String syllabusSourceUrl) {
+        this(versionLabel, schemeLabel, academicYearRef, durationSemesters, syllabusSourceTitle, syllabusSourceUrl, null, null);
+    }
+}

@@ -7,7 +7,7 @@ import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
 public record CreateCentralSubjectRequest(
-        @NotNull Long universityId,
+        Long universityId,
         @NotBlank @Size(min = 2, max = 32)
         @Pattern(regexp = "^[A-Za-z0-9_-]+$", message = "Official code must be alphanumeric with _ or -")
         String officialCode,

@@ -43,6 +43,9 @@ public class CurriculumSubject {
     @Column(name = "assignment_code", length = 32)
     private String assignmentCode;
 
+    @Column(name = "assignment_name", length = 200)
+    private String assignmentName;
+
     @Column(name = "snapshot_subject_code", nullable = false, length = 32)
     private String snapshotSubjectCode;
 
@@ -52,6 +55,10 @@ public class CurriculumSubject {
     @Generated(event = {EventType.INSERT, EventType.UPDATE})
     @Column(name = "effective_code", nullable = false, length = 32, insertable = false, updatable = false)
     private String effectiveCode;
+
+    @Generated(event = {EventType.INSERT, EventType.UPDATE})
+    @Column(name = "effective_name", nullable = false, length = 200, insertable = false, updatable = false)
+    private String effectiveName;
 
     @Enumerated(EnumType.STRING)
     @Column(name = "unit_type", nullable = false, length = 20)
@@ -174,9 +181,10 @@ public class CurriculumSubject {
         return assignmentCode;
     }
 
-    public void setAssignmentCode(String assignmentCode) {
-        this.assignmentCode = assignmentCode;
-    }
+    public void setAssignmentCode(String assignmentCode) { this.assignmentCode = assignmentCode; }
+    public String getAssignmentName() { return assignmentName; }
+    public void setAssignmentName(String assignmentName) { this.assignmentName = assignmentName; }
+    public String getEffectiveName() { return effectiveName; }
 
     public String getSnapshotSubjectCode() {
         return snapshotSubjectCode;

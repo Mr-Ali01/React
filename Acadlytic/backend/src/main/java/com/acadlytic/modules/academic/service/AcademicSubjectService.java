@@ -39,6 +39,7 @@ public class AcademicSubjectService {
     private final CourseRepository courseRepository;
     private final SubjectRepository subjectRepository;
     private final CurriculumSubjectRepository curriculumSubjectRepository;
+    private final CentralSubjectContributionService contributionService;
     private final AcademicMapper mapper;
 
     public AcademicSubjectService(
@@ -46,11 +47,13 @@ public class AcademicSubjectService {
             CourseRepository courseRepository,
             SubjectRepository subjectRepository,
             CurriculumSubjectRepository curriculumSubjectRepository,
+            CentralSubjectContributionService contributionService,
             AcademicMapper mapper) {
         this.tenantSupport = tenantSupport;
         this.courseRepository = courseRepository;
         this.subjectRepository = subjectRepository;
         this.curriculumSubjectRepository = curriculumSubjectRepository;
+        this.contributionService = contributionService;
         this.mapper = mapper;
     }
 
@@ -99,10 +102,11 @@ public class AcademicSubjectService {
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public SubjectResponse createSubject(CreateSubjectRequest request, HttpServletRequest httpRequest) {
         College college = tenantSupport.requireLockedEligibleCollege();
-        if (!courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(college.getId())) {
+        if (courseRepository.countByCollegeIdAndStatus(college.getId(), AcademicRecordStatus.ACTIVE) == 0
+                && !courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(college.getId())) {
             throw new AppException(
                     "COLLEGE_COURSE_ADOPTION_REQUIRED",
-                    "Please adopt at least one course from the central university catalog before creating local subjects or labs.",
+                    "Please select or create at least one active course before creating local subjects or labs.",
                     HttpStatus.CONFLICT);
         }
         String code = tenantSupport.normalizeRequiredCode(request.code());
@@ -123,6 +127,8 @@ public class AcademicSubjectService {
         subject.setStatus(AcademicRecordStatus.ACTIVE);
 
         Subject saved = subjectRepository.saveAndFlush(subject);
+
+        contributionService.suggestGlobalSubjectIfAbsent(saved, httpRequest);
 
         Map<String, Object> meta = new LinkedHashMap<>();
         meta.put("subjectId", saved.getId());
@@ -152,12 +158,6 @@ public class AcademicSubjectService {
         String newName = tenantSupport.normalizeRequiredText(request.name());
 
         if (!subject.getCode().equals(newCode)) {
-            if (subject.getCentralSubjectId() != null) {
-                throw new AppException(
-                        "CENTRAL_SUBJECT_CODE_LOCKED",
-                        "Code of a centrally adopted subject cannot be modified.",
-                        HttpStatus.CONFLICT);
-            }
             if (curriculumSubjectRepository.existsBySubjectIdAndCollegeId(subject.getId(), college.getId())) {
                 throw new AppException(
                         "SUBJECT_IN_USE",
@@ -177,6 +177,8 @@ public class AcademicSubjectService {
         subject.setDefaultUnitType(request.defaultUnitType());
 
         Subject saved = subjectRepository.saveAndFlush(subject);
+
+        contributionService.suggestGlobalSubjectIfAbsent(saved, httpRequest);
 
         Map<String, Object> meta = new LinkedHashMap<>();
         meta.put("subjectId", saved.getId());
@@ -212,6 +214,8 @@ public class AcademicSubjectService {
         AcademicRecordStatus previous = subject.getStatus();
         subject.setStatus(request.status());
         Subject saved = subjectRepository.saveAndFlush(subject);
+
+        contributionService.suggestGlobalSubjectIfAbsent(saved, httpRequest);
 
         Map<String, Object> meta = new LinkedHashMap<>();
         meta.put("subjectId", saved.getId());

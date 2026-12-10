@@ -2,13 +2,18 @@ import { apiClient } from './api';
 import type { ApiResponse, PageResponse } from '@/types';
 import type { CurriculumVersionRequest, UpdateAcademicStatusRequest } from '@/types/academic';
 import type {
+  ApproveCentralSubjectRequest,
+  AssociateUniversityCourseRequest,
   AuthorizeDeviationRequest,
   CentralCourseListParams,
   CentralCourseResponse,
   CentralCurriculumDetailResponse,
   CentralCurriculumSummaryResponse,
   CentralSubjectListParams,
+  CentralSubjectRequestListParams,
+  CentralSubjectRequestResponse,
   CentralSubjectResponse,
+  CloneCentralCurriculumRequest,
   CreateCentralCourseRequest,
   CreateCentralCurriculumRequest,
   CreateCentralCurriculumSubjectRequest,
@@ -17,14 +22,22 @@ import type {
   CreateCentralSubjectRequest,
   CreateUniversityRequest,
   DeviationAuthorizationResponse,
+  MatchCentralSubjectRequest,
   ReconcileCollegeUniversityRequest,
   ReconcileCollegeUniversityResponse,
+  RejectCentralSubjectRequest,
   SuperAdminDeviationCurriculumResponse,
   SuperAdminDeviationSubjectResponse,
+  UniversityCentralCourseResponse,
   UniversityListParams,
   UniversityResponse,
   UpdateCentralCourseRequest,
+  UpdateCentralCurriculumRequest,
+  UpdateCentralCurriculumSubjectRequest,
+  UpdateCentralElectiveGroupRequest,
+  UpdateCentralSemesterRequest,
   UpdateCentralSubjectRequest,
+  UpdateUniversityCourseAssociationRequest,
   UpdateUniversityRequest,
 } from '@/types/centralAcademic';
 
@@ -160,6 +173,54 @@ export const centralAcademicService = {
     });
   },
 
+  getCentralCourse: async (id: number): Promise<CentralCourseResponse> => {
+    const response = await apiClient.get<ApiResponse<CentralCourseResponse>>(
+      `/super-admin/central-catalog/courses/${id}`
+    );
+    return response.data.data!;
+  },
+
+  listUniversityCourses: async (
+    universityId: number
+  ): Promise<UniversityCentralCourseResponse[]> => {
+    const response = await apiClient.get<ApiResponse<UniversityCentralCourseResponse[]>>(
+      `/super-admin/universities/${universityId}/courses`
+    );
+    return response.data.data!;
+  },
+
+  associateUniversityCourse: async (
+    universityId: number,
+    payload: AssociateUniversityCourseRequest
+  ): Promise<UniversityCentralCourseResponse> => {
+    const response = await apiClient.post<ApiResponse<UniversityCentralCourseResponse>>(
+      `/super-admin/universities/${universityId}/courses`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  updateUniversityCourseAssociation: async (
+    universityId: number,
+    associationId: number,
+    payload: UpdateUniversityCourseAssociationRequest
+  ): Promise<UniversityCentralCourseResponse> => {
+    const response = await apiClient.patch<ApiResponse<UniversityCentralCourseResponse>>(
+      `/super-admin/universities/${universityId}/courses/${associationId}`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  removeUniversityCourseAssociation: async (
+    universityId: number,
+    associationId: number
+  ): Promise<void> => {
+    await apiClient.delete<ApiResponse<void>>(
+      `/super-admin/universities/${universityId}/courses/${associationId}`
+    );
+  },
+
   // ==========================================
   // Central Subjects (A6)
   // ==========================================
@@ -291,6 +352,125 @@ export const centralAcademicService = {
     return response.data.data!;
   },
 
+  markCentralCurriculumAsDefault: async (
+    curriculumId: number,
+    payload: CurriculumVersionRequest
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.post<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/mark-default`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  updateCentralCurriculum: async (
+    curriculumId: number,
+    payload: UpdateCentralCurriculumRequest
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.put<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  deleteDraftCentralCurriculum: async (
+    curriculumId: number,
+    expectedVersion: number
+  ): Promise<void> => {
+    await apiClient.delete<ApiResponse<void>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}`,
+      { params: { expectedVersion } }
+    );
+  },
+
+  cloneCentralCurriculum: async (
+    curriculumId: number,
+    payload: CloneCentralCurriculumRequest
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.post<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/clone`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  updateCentralSemester: async (
+    curriculumId: number,
+    semesterId: number,
+    payload: UpdateCentralSemesterRequest
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.put<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/semesters/${semesterId}`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  deleteCentralSemester: async (
+    curriculumId: number,
+    semesterId: number,
+    expectedCurriculumVersion: number
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.delete<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/semesters/${semesterId}`,
+      { params: { expectedCurriculumVersion } }
+    );
+    return response.data.data!;
+  },
+
+  updateCentralElectiveGroup: async (
+    curriculumId: number,
+    semesterId: number,
+    groupId: number,
+    payload: UpdateCentralElectiveGroupRequest
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.put<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/semesters/${semesterId}/elective-groups/${groupId}`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  deleteCentralElectiveGroup: async (
+    curriculumId: number,
+    semesterId: number,
+    groupId: number,
+    expectedCurriculumVersion: number
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.delete<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/semesters/${semesterId}/elective-groups/${groupId}`,
+      { params: { expectedCurriculumVersion } }
+    );
+    return response.data.data!;
+  },
+
+  updateCentralAssignment: async (
+    curriculumId: number,
+    semesterId: number,
+    assignmentId: number,
+    payload: UpdateCentralCurriculumSubjectRequest
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.put<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/semesters/${semesterId}/subjects/${assignmentId}`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  removeCentralAssignment: async (
+    curriculumId: number,
+    semesterId: number,
+    assignmentId: number,
+    expectedCurriculumVersion: number
+  ): Promise<CentralCurriculumDetailResponse> => {
+    const response = await apiClient.delete<ApiResponse<CentralCurriculumDetailResponse>>(
+      `/super-admin/central-catalog/curricula/${curriculumId}/semesters/${semesterId}/subjects/${assignmentId}`,
+      { params: { expectedCurriculumVersion } }
+    );
+    return response.data.data!;
+  },
+
   publishCentralCurriculum: async (
     curriculumId: number,
     payload: CurriculumVersionRequest
@@ -354,6 +534,63 @@ export const centralAcademicService = {
   ): Promise<DeviationAuthorizationResponse> => {
     const response = await apiClient.post<ApiResponse<DeviationAuthorizationResponse>>(
       `/super-admin/colleges/${collegeId}/curricula/${curriculumId}/deviations`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  listSubjectRequests: async (
+    params?: CentralSubjectRequestListParams
+  ): Promise<PageResponse<CentralSubjectRequestResponse>> => {
+    const cleanParams: Record<string, unknown> = {
+      page: params?.page ?? 0,
+      size: params?.size ?? 20,
+    };
+    if (params?.status) cleanParams.status = params.status;
+    if (params?.unitType) cleanParams.unitType = params.unitType;
+    if (params?.search?.trim()) cleanParams.search = params.search.trim();
+    const response = await apiClient.get<ApiResponse<PageResponse<CentralSubjectRequestResponse>>>(
+      '/super-admin/central-catalog/subject-requests',
+      { params: cleanParams }
+    );
+    return response.data.data!;
+  },
+
+  getPendingSubjectRequestCount: async (): Promise<number> => {
+    const response = await apiClient.get<ApiResponse<{ pendingCount: number }>>(
+      '/super-admin/central-catalog/subject-requests/pending-count'
+    );
+    return response.data.data?.pendingCount ?? 0;
+  },
+
+  approveSubjectRequest: async (
+    id: number,
+    payload: ApproveCentralSubjectRequest
+  ): Promise<CentralSubjectRequestResponse> => {
+    const response = await apiClient.post<ApiResponse<CentralSubjectRequestResponse>>(
+      `/super-admin/central-catalog/subject-requests/${id}/approve`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  matchSubjectRequest: async (
+    id: number,
+    payload: MatchCentralSubjectRequest
+  ): Promise<CentralSubjectRequestResponse> => {
+    const response = await apiClient.post<ApiResponse<CentralSubjectRequestResponse>>(
+      `/super-admin/central-catalog/subject-requests/${id}/match`,
+      payload
+    );
+    return response.data.data!;
+  },
+
+  rejectSubjectRequest: async (
+    id: number,
+    payload: RejectCentralSubjectRequest
+  ): Promise<CentralSubjectRequestResponse> => {
+    const response = await apiClient.post<ApiResponse<CentralSubjectRequestResponse>>(
+      `/super-admin/central-catalog/subject-requests/${id}/reject`,
       payload
     );
     return response.data.data!;

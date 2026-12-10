@@ -22,11 +22,14 @@ public class CentralCurriculum {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "university_id", nullable = false)
+    @Column(name = "university_id")
     private Long universityId;
 
     @Column(name = "central_course_id", nullable = false)
     private Long centralCourseId;
+
+    @Column(name = "cloned_from_central_curriculum_id")
+    private Long clonedFromCentralCurriculumId;
 
     @Column(name = "version_number", nullable = false)
     private Integer versionNumber;
@@ -91,6 +94,8 @@ public class CentralCurriculum {
     public void setUniversityId(Long universityId) { this.universityId = universityId; }
     public Long getCentralCourseId() { return centralCourseId; }
     public void setCentralCourseId(Long centralCourseId) { this.centralCourseId = centralCourseId; }
+    public Long getClonedFromCentralCurriculumId() { return clonedFromCentralCurriculumId; }
+    public void setClonedFromCentralCurriculumId(Long clonedFromCentralCurriculumId) { this.clonedFromCentralCurriculumId = clonedFromCentralCurriculumId; }
     public Integer getVersionNumber() { return versionNumber; }
     public void setVersionNumber(Integer versionNumber) { this.versionNumber = versionNumber; }
     public String getVersionLabel() { return versionLabel; }

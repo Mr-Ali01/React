@@ -19,6 +19,8 @@ import type {
   CreateSubjectRequest,
   CurriculumDetailResponse,
   CurriculumMutationResponse,
+  InlineCreateCurriculumSubjectRequest,
+  InlineReplaceCurriculumSubjectRequest,
   SubjectListParams,
   UpdateAcademicStatusRequest,
   UpdateCourseRequest,
@@ -473,6 +475,15 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
       }),
   });
 
+  const reopenCurriculum = useMutation({
+    mutationFn: ({ id, payload }: { id: number; payload: { expectedCurriculumVersion: number } }) =>
+      runCoordinated(id, async (capturedGen) => {
+        const res = await academicService.reopenCurriculum(id, payload);
+        await syncFullCurriculum(res, capturedGen);
+        return res;
+      }),
+  });
+
   const archiveCurriculum = useMutation({
     mutationFn: ({ id, payload }: { id: number; payload: { expectedCurriculumVersion: number } }) =>
       runCoordinated(id, async (capturedGen) => {
@@ -632,6 +643,26 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
       }),
   });
 
+  const createAndAssignSubject = useMutation({
+    mutationFn: ({
+      id,
+      semesterId,
+      payload,
+    }: {
+      id: number;
+      semesterId: number;
+      payload: InlineCreateCurriculumSubjectRequest;
+    }) =>
+      runCoordinated(id, async (capturedGen) => {
+        const res = await academicService.createAndAssignSubject(semesterId, payload);
+        await syncPartialMutation(res, capturedGen);
+        if (isSameAuthContext(collegeId, capturedGen)) {
+          await queryClient.invalidateQueries({ queryKey: queryKeys.academic.subjectsRoot(collegeId) });
+        }
+        return res;
+      }),
+  });
+
   const updateAssignment = useMutation({
     mutationFn: ({
       id,
@@ -647,6 +678,32 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
       runCoordinated(id, async (capturedGen) => {
         const res = await academicService.updateAssignment(semesterId, assignmentId, payload);
         await syncPartialMutation(res, capturedGen);
+        return res;
+      }),
+  });
+
+  const replaceAssignmentWithNewSubject = useMutation({
+    mutationFn: ({
+      id,
+      semesterId,
+      assignmentId,
+      payload,
+    }: {
+      id: number;
+      semesterId: number;
+      assignmentId: number;
+      payload: InlineReplaceCurriculumSubjectRequest;
+    }) =>
+      runCoordinated(id, async (capturedGen) => {
+        const res = await academicService.replaceAssignmentWithNewSubject(
+          semesterId,
+          assignmentId,
+          payload
+        );
+        await syncPartialMutation(res, capturedGen);
+        if (isSameAuthContext(collegeId, capturedGen)) {
+          await queryClient.invalidateQueries({ queryKey: queryKeys.academic.subjectsRoot(collegeId) });
+        }
         return res;
       }),
   });
@@ -689,6 +746,7 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
     cloneCurriculum,
     refreshSnapshots,
     publishCurriculum,
+    reopenCurriculum,
     archiveCurriculum,
     deleteDraftCurriculum,
     createSemester,
@@ -698,7 +756,9 @@ export const useCurriculumCoordinator = (curriculumId: number | null) => {
     updateElectiveGroup,
     deleteElectiveGroup,
     assignSubject,
+    createAndAssignSubject,
     updateAssignment,
+    replaceAssignmentWithNewSubject,
     removeAssignment,
   };
 };

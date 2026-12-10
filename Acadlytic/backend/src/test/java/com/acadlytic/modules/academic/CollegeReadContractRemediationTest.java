@@ -40,6 +40,7 @@ import com.acadlytic.modules.academic.repository.CurriculumSubjectRepository;
 import com.acadlytic.modules.academic.repository.ElectiveGroupRepository;
 import com.acadlytic.modules.academic.repository.SemesterRepository;
 import com.acadlytic.modules.academic.repository.SubjectRepository;
+import com.acadlytic.modules.academic.repository.UniversityCentralCourseRepository;
 import com.acadlytic.modules.academic.repository.UniversityRepository;
 import com.acadlytic.modules.academic.service.AcademicDeviationService;
 import com.acadlytic.modules.academic.service.AcademicMapper;
@@ -79,6 +80,7 @@ class CollegeReadContractRemediationTest {
     @Mock private AcademicTenantSupport tenantSupport;
     @Mock private CentralAcademicCatalogService centralCatalogService;
     @Mock private UniversityRepository universityRepository;
+    @Mock private UniversityCentralCourseRepository universityCentralCourseRepository;
     @Mock private CentralCourseRepository centralCourseRepository;
     @Mock private CentralSubjectRepository centralSubjectRepository;
     @Mock private CentralCurriculumRepository centralCurriculumRepository;
@@ -121,7 +123,8 @@ class CollegeReadContractRemediationTest {
                 semesterRepository,
                 electiveGroupRepository,
                 subjectRepository,
-                curriculumSubjectRepository);
+                curriculumSubjectRepository,
+                universityCentralCourseRepository);
         deviationService = new AcademicDeviationService(
                 deviationRepository,
                 collegeRepository,
@@ -154,7 +157,7 @@ class CollegeReadContractRemediationTest {
         assertThatThrownBy(() -> adoptionService.previewCentralCurriculum(31L))
                 .isInstanceOf(AppException.class)
                 .satisfies(ex -> assertThat(((AppException) ex).getErrorCode())
-                        .isEqualTo("COLLEGE_UNIVERSITY_NOT_RECONCILED"));
+                        .isEqualTo("CENTRAL_CURRICULUM_NOT_FOUND"));
 
         College college = new College();
         college.setId(10L);
@@ -181,11 +184,11 @@ class CollegeReadContractRemediationTest {
         when(centralCourseRepository.findById(11L)).thenReturn(Optional.of(cc));
 
         // Cross-university rejected
-        cc.setUniversityId(2L);
+        template.setUniversityId(2L);
         assertThatThrownBy(() -> adoptionService.previewCentralCurriculum(31L))
                 .isInstanceOf(AppException.class)
                 .satisfies(ex -> assertThat(((AppException) ex).getStatus()).isEqualTo(HttpStatus.FORBIDDEN));
-        cc.setUniversityId(1L);
+        template.setUniversityId(1L);
 
         // Ineligible offering scope rejected
         cc.setOfferingScope(CentralCourseOfferingScope.CAMPUS_ONLY);
@@ -374,7 +377,7 @@ class CollegeReadContractRemediationTest {
         assertThat(blockedUnrec.universityReconciled()).isFalse();
         assertThat(blockedUnrec.manualSubjectCreationAllowed()).isFalse();
         assertThat(blockedUnrec.manualSubjectCreationBlockedReason())
-                .isEqualTo("COLLEGE_UNIVERSITY_NOT_RECONCILED");
+                .isEqualTo("COLLEGE_COURSE_ADOPTION_REQUIRED");
 
         unreconciled.setUniversityId(1L);
         AcademicSummaryResponse blockedNoAdopt = summaryService.getSummary();

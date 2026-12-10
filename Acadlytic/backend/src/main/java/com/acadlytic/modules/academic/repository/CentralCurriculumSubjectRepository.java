@@ -4,6 +4,7 @@ import com.acadlytic.modules.academic.entity.CentralCurriculumSubject;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface CentralCurriculumSubjectRepository extends JpaRepository<CentralCurriculumSubject, Long> {
 
@@ -19,5 +20,11 @@ public interface CentralCurriculumSubjectRepository extends JpaRepository<Centra
 
     boolean existsByCentralSemesterIdAndEffectiveCode(Long centralSemesterId, String effectiveCode);
 
+    Optional<CentralCurriculumSubject> findByIdAndCentralCurriculumId(Long id, Long centralCurriculumId);
+
+    boolean existsByCentralSemesterIdAndEffectiveCodeAndIdNot(Long centralSemesterId, String effectiveCode, Long id);
+
     long countByCentralSemesterId(Long centralSemesterId);
+
+    void deleteAllByCentralCurriculumId(Long centralCurriculumId);
 }

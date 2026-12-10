@@ -25,6 +25,7 @@ public class GenericAcademicDatasetImporter {
 
     private final UniversityRepository universityRepository;
     private final CentralCourseRepository centralCourseRepository;
+    private final UniversityCentralCourseRepository universityCentralCourseRepository;
     private final CentralSubjectRepository centralSubjectRepository;
     private final CentralCurriculumRepository centralCurriculumRepository;
     private final CentralSemesterRepository centralSemesterRepository;
@@ -38,6 +39,7 @@ public class GenericAcademicDatasetImporter {
     public GenericAcademicDatasetImporter(
             UniversityRepository universityRepository,
             CentralCourseRepository centralCourseRepository,
+            UniversityCentralCourseRepository universityCentralCourseRepository,
             CentralSubjectRepository centralSubjectRepository,
             CentralCurriculumRepository centralCurriculumRepository,
             CentralSemesterRepository centralSemesterRepository,
@@ -46,6 +48,7 @@ public class GenericAcademicDatasetImporter {
             JdbcTemplate jdbcTemplate, PlatformTransactionManager transactionManager, ObjectProvider<ImportExecutionPolicy> policies) {
         this.universityRepository = universityRepository;
         this.centralCourseRepository = centralCourseRepository;
+        this.universityCentralCourseRepository = universityCentralCourseRepository;
         this.centralSubjectRepository = centralSubjectRepository;
         this.centralCurriculumRepository = centralCurriculumRepository;
         this.centralSemesterRepository = centralSemesterRepository;
@@ -57,7 +60,7 @@ public class GenericAcademicDatasetImporter {
     }
 
     public record VerifiedDbTarget(String schema, String hostname, int port, String version, String serverUuid, String endpoint, String migrationFingerprint) {
-        public String description() { return schema + " @ " + endpoint + " [server=" + serverUuid + ", host=" + hostname + ", internalPort=" + port + ", MySQL=" + version + ", Flyway=14, historySha256=" + migrationFingerprint + "]"; }
+        public String description() { return schema + " @ " + endpoint + " [server=" + serverUuid + ", host=" + hostname + ", internalPort=" + port + ", MySQL=" + version + ", Flyway=15, historySha256=" + migrationFingerprint + "]"; }
     }
 
     public VerifiedDbTarget verifyActualDatabaseTarget(String expectedSchema) {
@@ -87,7 +90,7 @@ public class GenericAcademicDatasetImporter {
                     fingerprint.append(next).append(':').append(checksum).append('\n');
                     next++;
                 }
-                if (next != 15) throw new TargetGuardException("Exactly V1-V14 required");
+                if (next != 16) throw new TargetGuardException("Exactly V1-V15 required");
             }
             return new VerifiedDbTarget(schema, hostname, port, version, uuid, endpoint, DatasetContractReader.sha256Hex(fingerprint.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8)));
         }
@@ -213,9 +216,12 @@ public class GenericAcademicDatasetImporter {
         Set<String> dbSubjects = new HashSet<>();
         if (existingUniv.isPresent()) {
             Long uid = existingUniv.get().getId();
-            centralCourseRepository.findAllByUniversityId(uid).forEach(c -> dbCourses.add(c.getCode()));
-            centralSubjectRepository.findAllByUniversityId(uid).forEach(s -> dbSubjects.add(s.getOfficialCode() + "::" + s.getContextKey()));
+            for (UniversityCentralCourse ucc : universityCentralCourseRepository.findAllByUniversityIdOrderByIdAsc(uid)) {
+                if (ucc.getSourceCourseCode() != null) dbCourses.add(ucc.getSourceCourseCode());
+            }
         }
+        centralCourseRepository.findAll().forEach(c -> dbCourses.add(c.getCode()));
+        centralSubjectRepository.findAll().forEach(s -> dbSubjects.add(s.getOfficialCode() + "::" + s.getContextKey()));
         List<String> errors = validator.validate(bundle, mode == ImportMode.EXECUTE && !executionPolicy.isDisposableTarget(target), dbCourses, dbSubjects);
         if (!errors.isEmpty()) return report(bundle, mode, target, auth, plan, false, errors, List.of(), "NOT_EXECUTED_VALIDATION", "DENIED");
         errors = validateCollationAndDependencies(bundle, existingUniv);
@@ -235,20 +241,32 @@ public class GenericAcademicDatasetImporter {
         if (existingUniv.isPresent()) {
             University u = existingUniv.get();
             if (!u.getCode().equals(bundle.university().code())) errors.add("University code collides under database collation");
-            for (CentralCourse c : centralCourseRepository.findAllByUniversityId(u.getId())) {
-                courseWeights.put(weight.apply(c.getCode()), c.getCode());
-                durations.put(c.getCode(), c.getDurationSemesters()); courseStatus.put(c.getCode(), c.getStatus());
-            }
-            for (CentralSubject sub : centralSubjectRepository.findAllByUniversityId(u.getId())) {
-                String key = sub.getOfficialCode() + "::" + sub.getContextKey();
-                subjectWeights.put(weight.apply(sub.getOfficialCode()) + ":" + weight.apply(sub.getContextKey()), key);
-                subjectStatus.put(key, sub.getStatus()); subjectNames.put(key, sub.getOfficialName());
+        }
+        for (CentralCourse c : centralCourseRepository.findAll()) {
+            courseWeights.put(weight.apply(c.getCode()), c.getCode());
+            durations.put(c.getCode(), c.getDurationSemesters()); courseStatus.put(c.getCode(), c.getStatus());
+        }
+        if (existingUniv.isPresent()) {
+            for (UniversityCentralCourse ucc : universityCentralCourseRepository.findAllByUniversityIdOrderByIdAsc(existingUniv.get().getId())) {
+                if (ucc.getSourceCourseCode() != null) {
+                    centralCourseRepository.findById(ucc.getCentralCourseId()).ifPresent(c -> {
+                        courseWeights.put(weight.apply(ucc.getSourceCourseCode()), ucc.getSourceCourseCode());
+                        durations.put(ucc.getSourceCourseCode(), c.getDurationSemesters());
+                        courseStatus.put(ucc.getSourceCourseCode(), c.getStatus());
+                    });
+                }
             }
         }
+        for (CentralSubject sub : centralSubjectRepository.findAll()) {
+            String key = sub.getOfficialCode() + "::" + sub.getContextKey();
+            subjectWeights.put(weight.apply(sub.getOfficialCode()) + ":" + weight.apply(sub.getContextKey()), key);
+            subjectStatus.put(key, sub.getStatus()); subjectNames.put(key, sub.getOfficialName());
+        }
         for (CoursePayload c : bundle.courses()) {
-            if (!durations.containsKey(c.code()) && bundle.university().status() != AcademicRecordStatus.ACTIVE) errors.add("New course requires an active university: " + c.code());
-            String prior = courseWeights.putIfAbsent(weight.apply(c.code()), c.code());
-            if (prior != null && !prior.equals(c.code())) errors.add("Course identity collides under database collation: " + c.code());
+            String canonical = toCanonicalCourseCode(bundle.university().code(), c.code());
+            if (!durations.containsKey(c.code()) && !durations.containsKey(canonical) && bundle.university().status() != AcademicRecordStatus.ACTIVE) errors.add("New course requires an active university: " + c.code());
+            String prior = courseWeights.putIfAbsent(weight.apply(canonical), canonical);
+            if (prior != null && !prior.equals(canonical) && !prior.equals(c.code())) errors.add("Course identity collides under database collation: " + c.code());
             durations.putIfAbsent(c.code(), c.durationSemesters()); courseStatus.putIfAbsent(c.code(), c.status());
         }
         for (SubjectPayload sub : bundle.subjects()) {
@@ -261,8 +279,15 @@ public class GenericAcademicDatasetImporter {
         for (CurriculumFile c : bundle.curricula()) {
             if (!Objects.equals(durations.get(c.courseCode()), c.durationSemesters())) errors.add("Curriculum duration differs from parent course: " + c.courseCode());
             // Enforce active parents and subjects for NEW graphs only. Identical existing historical graphs are not reset.
-            boolean existing = existingUniv.flatMap(u -> centralCourseRepository.findAllByUniversityId(u.getId()).stream().filter(x -> x.getCode().equals(c.courseCode())).findFirst())
-                    .map(course -> centralCurriculumRepository.findAllByCentralCourseIdOrderByVersionNumberDesc(course.getId()).stream().anyMatch(v -> Objects.equals(v.getVersionNumber(), c.versionNumber()))).orElse(false);
+            boolean existing = existingUniv.flatMap(u -> universityCentralCourseRepository.findAllByUniversityIdOrderByIdAsc(u.getId()).stream()
+                    .map(ucc -> centralCourseRepository.findById(ucc.getCentralCourseId()).orElse(null))
+                    .filter(Objects::nonNull)
+                    .filter(x -> x.getCode().equals(toCanonicalCourseCode(u.getCode(), c.courseCode())) || x.getCode().equals(c.courseCode()))
+                    .findFirst())
+                    .map(course -> centralCurriculumRepository.findAllByCentralCourseIdOrderByVersionNumberDesc(course.getId()).stream()
+                            .anyMatch(v -> Objects.equals(v.getUniversityId(), existingUniv.get().getId())
+                                    && Objects.equals(v.getVersionNumber(), c.versionNumber())))
+                    .orElse(false);
             if (!existing && (bundle.university().status() != AcademicRecordStatus.ACTIVE || courseStatus.get(c.courseCode()) != AcademicRecordStatus.ACTIVE)) errors.add("New curriculum requires active university and course");
             for (SemesterPayload sem : c.semesters()) {
                 Set<String> groups = new HashSet<>(), effective = new HashSet<>();
@@ -317,19 +342,34 @@ public class GenericAcademicDatasetImporter {
         }
 
         Map<String, CentralCourse> existingCoursesMap = new HashMap<>();
+        Map<String, CentralCourse> globalCoursesByCode = new HashMap<>();
+        centralCourseRepository.findAll().forEach(c -> globalCoursesByCode.put(c.getCode().toUpperCase(Locale.ROOT), c));
         if (univId != null) {
-            centralCourseRepository.findAllByUniversityId(univId).stream()
-                    .forEach(c -> existingCoursesMap.put(c.getCode().toUpperCase(Locale.ROOT), c));
+            for (UniversityCentralCourse ucc : universityCentralCourseRepository.findAllByUniversityIdOrderByIdAsc(univId)) {
+                CentralCourse cc = centralCourseRepository.findById(ucc.getCentralCourseId()).orElse(null);
+                if (cc != null) {
+                    existingCoursesMap.put(cc.getCode().toUpperCase(Locale.ROOT), cc);
+                    if (ucc.getSourceCourseCode() != null) {
+                        existingCoursesMap.put(ucc.getSourceCourseCode().toUpperCase(Locale.ROOT), cc);
+                    }
+                }
+            }
         }
         for (CoursePayload cp : bundle.courses()) {
+            String canonical = toCanonicalCourseCode(up.code(), cp.code());
             CentralCourse ex = existingCoursesMap.get(cp.code().toUpperCase(Locale.ROOT));
+            if (ex == null) {
+                ex = globalCoursesByCode.get(canonical);
+            }
             if (ex != null) {
-                if (!Objects.equals(ex.getCode(), cp.code()) || !Objects.equals(ex.getName(), cp.name()) || ex.getDegreeType() != cp.degreeType()
+                boolean codeMatches = Objects.equals(ex.getCode(), canonical) || Objects.equals(ex.getCode(), cp.code());
+                if (!codeMatches || !Objects.equals(ex.getName(), cp.name()) || ex.getDegreeType() != cp.degreeType()
                         || !Objects.equals(ex.getDurationSemesters(), cp.durationSemesters())
                         || ex.getOfferingScope() != cp.offeringScope() || !Objects.equals(ex.getCourseFamily(), cp.courseFamily()) || !Objects.equals(ex.getVariantName(), cp.variantName()) || ex.getStatus() != cp.status()) {
                     plan.add("CentralCourse", up.code() + "/" + cp.code(), OperationType.REJECT_CONFLICT, "REJECT_CONFLICT");
                     conflicts.add("CentralCourse conflict: " + cp.code());
                 } else {
+                    existingCoursesMap.put(cp.code().toUpperCase(Locale.ROOT), ex);
                     plan.add("CentralCourse", up.code() + "/" + cp.code(), OperationType.SKIP_IDENTICAL, "SKIP_IDENTICAL");
                 }
             } else {
@@ -338,10 +378,8 @@ public class GenericAcademicDatasetImporter {
         }
 
         Map<String, CentralSubject> existingSubjectsMap = new HashMap<>();
-        if (univId != null) {
-            centralSubjectRepository.findAllByUniversityId(univId).stream()
-                    .forEach(s -> existingSubjectsMap.put(s.getOfficialCode().toUpperCase(Locale.ROOT) + "::" + s.getContextKey().toUpperCase(Locale.ROOT), s));
-        }
+        centralSubjectRepository.findAll().stream()
+                .forEach(s -> existingSubjectsMap.put(s.getOfficialCode().toUpperCase(Locale.ROOT) + "::" + s.getContextKey().toUpperCase(Locale.ROOT), s));
         for (SubjectPayload sp : bundle.subjects()) {
             String key = sp.officialCode().toUpperCase(Locale.ROOT) + "::" + sp.contextKey().toUpperCase(Locale.ROOT);
             CentralSubject ex = existingSubjectsMap.get(key);
@@ -360,10 +398,12 @@ public class GenericAcademicDatasetImporter {
         Map<CurriculumFile, Optional<CentralCurriculum>> curriculumPlan = new LinkedHashMap<>();
         for (CurriculumFile cur : bundle.curricula()) {
             String identity = up.code() + "/" + cur.courseCode() + "/v" + cur.versionNumber();
-            CentralCourse parentCourse = existingCoursesMap.get(cur.courseCode());
-            Optional<CentralCurriculum> exCur = parentCourse != null
+            CentralCourse parentCourse = existingCoursesMap.get(cur.courseCode().toUpperCase(Locale.ROOT));
+            Optional<CentralCurriculum> exCur = (parentCourse != null && univId != null)
                     ? centralCurriculumRepository.findAllByCentralCourseIdOrderByVersionNumberDesc(parentCourse.getId()).stream()
-                            .filter(c -> Objects.equals(c.getVersionNumber(), cur.versionNumber())).findFirst()
+                            .filter(c -> Objects.equals(c.getUniversityId(), univId)
+                                    && Objects.equals(c.getVersionNumber(), cur.versionNumber()))
+                            .findFirst()
                     : Optional.empty();
             curriculumPlan.put(cur, exCur);
             if (exCur.isPresent()) {
@@ -398,10 +438,12 @@ public class GenericAcademicDatasetImporter {
         existingCoursesMap.forEach((k, v) -> courseIdMap.put(k, v.getId()));
         for (CoursePayload cp : bundle.courses()) {
             String ck = cp.code().toUpperCase(Locale.ROOT);
-            if (!courseIdMap.containsKey(ck)) {
+            String canonical = toCanonicalCourseCode(up.code(), cp.code());
+            Long courseId = courseIdMap.get(ck);
+            if (courseId == null) {
                 CentralCourse c = new CentralCourse();
-                c.setUniversityId(finalUnivId);
-                c.setCode(cp.code());
+                c.setUniversityId(null);
+                c.setCode(canonical);
                 c.setName(cp.name());
                 c.setDegreeType(cp.degreeType());
                 c.setCourseFamily(cp.courseFamily());
@@ -409,7 +451,16 @@ public class GenericAcademicDatasetImporter {
                 c.setOfferingScope(cp.offeringScope());
                 c.setDurationSemesters(cp.durationSemesters());
                 c.setStatus(cp.status());
-                courseIdMap.put(ck, centralCourseRepository.save(c).getId());
+                courseId = centralCourseRepository.save(c).getId();
+                courseIdMap.put(ck, courseId);
+            }
+            if (!universityCentralCourseRepository.existsByUniversityIdAndCentralCourseId(finalUnivId, courseId)) {
+                UniversityCentralCourse ucc = new UniversityCentralCourse();
+                ucc.setUniversityId(finalUnivId);
+                ucc.setCentralCourseId(courseId);
+                ucc.setSourceCourseCode(cp.code());
+                ucc.setStatus(cp.status());
+                universityCentralCourseRepository.save(ucc);
             }
         }
 
@@ -419,7 +470,7 @@ public class GenericAcademicDatasetImporter {
             String sk = sp.officialCode().toUpperCase(Locale.ROOT) + "::" + sp.contextKey().toUpperCase(Locale.ROOT);
             if (!subjectIdMap.containsKey(sk)) {
                 CentralSubject s = new CentralSubject();
-                s.setUniversityId(finalUnivId);
+                s.setUniversityId(null);
                 s.setOfficialCode(sp.officialCode());
                 s.setOfficialName(sp.officialName());
                 s.setContextKey(sp.contextKey());
@@ -536,7 +587,7 @@ public class GenericAcademicDatasetImporter {
             Map<String, AssignmentPayload> expectedBySubject = new HashMap<>();
             for (AssignmentPayload a : expected.assignments()) expectedBySubject.put(a.officialSubjectCode() + "::" + a.contextKey(), a);
             for (CentralCurriculumSubject ea : existingAssignments) {
-                CentralSubject linked = centralSubjectRepository.findByIdAndUniversityId(ea.getCentralSubjectId(), ex.getUniversityId()).orElse(null);
+                CentralSubject linked = centralSubjectRepository.findById(ea.getCentralSubjectId()).orElse(null);
                 if (linked == null) return at + "missing subject identity";
                 String key = linked.getOfficialCode() + "::" + linked.getContextKey();
                 AssignmentPayload pa = expectedBySubject.remove(key);
@@ -551,6 +602,14 @@ public class GenericAcademicDatasetImporter {
             if (!expectedBySubject.isEmpty()) return at + "missing assignment identities";
         }
         return null;
+    }
+
+    private static String toCanonicalCourseCode(String universityCode, String sourceCode) {
+        String prefix = universityCode.toUpperCase(Locale.ROOT) + "-";
+        String upper = sourceCode.toUpperCase(Locale.ROOT);
+        return upper.startsWith(prefix) && upper.length() > prefix.length()
+                ? upper.substring(prefix.length())
+                : upper;
     }
 
     private static final class ImportPlan {

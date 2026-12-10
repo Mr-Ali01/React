@@ -146,6 +146,14 @@ public class AcademicTenantSupport {
         return rawText == null ? "" : rawText.trim();
     }
 
+    public String normalizeNullableText(String rawText) {
+        if (rawText == null) {
+            return null;
+        }
+        String trimmed = rawText.trim();
+        return trimmed.isEmpty() ? null : trimmed;
+    }
+
     public void recordAudit(
             AuditEventType eventType,
             Long collegeId,

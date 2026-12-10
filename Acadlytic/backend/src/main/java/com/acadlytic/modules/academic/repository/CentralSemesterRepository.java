@@ -14,5 +14,9 @@ public interface CentralSemesterRepository extends JpaRepository<CentralSemester
 
     boolean existsByCentralCurriculumIdAndSemesterNumber(Long centralCurriculumId, Integer semesterNumber);
 
+    boolean existsByCentralCurriculumIdAndSemesterNumberAndIdNot(Long centralCurriculumId, Integer semesterNumber, Long id);
+
     long countByCentralCurriculumId(Long centralCurriculumId);
+
+    void deleteAllByCentralCurriculumId(Long centralCurriculumId);
 }

@@ -11,7 +11,9 @@ import {
   Home,
   Layers,
   MapPin,
+  Plus,
   Power,
+  Trash2,
 } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { EmptyState, KpiCard, StatusBadge } from '@/components/dashboard';
@@ -30,8 +32,11 @@ import {
   UNIVERSITY_TYPE_LABELS,
 } from '@/components/central-academic/centralAcademicLabels';
 import {
+  useAssociateUniversityCourse,
   useCentralCourses,
   useCentralSubjects,
+  useRemoveUniversityCourseAssociation,
+  useUniversityCourses,
   useUniversityDetail,
   useUpdateUniversity,
   useUpdateUniversityStatus,
@@ -48,13 +53,18 @@ export const UniversityDetailPage: React.FC = () => {
     isValidId
   );
   const { data: coursesPage } = useCentralCourses({ universityId: numericId, page: 0, size: 50 }, isValidId);
+  const { data: allGlobalCoursesPage } = useCentralCourses({ page: 0, size: 100, status: 'ACTIVE' }, isValidId);
+  const { data: universityCourses = [] } = useUniversityCourses(numericId, isValidId);
   const { data: subjectsPage } = useCentralSubjects({ universityId: numericId, page: 0, size: 1 }, isValidId);
 
   const updateUniversity = useUpdateUniversity();
   const updateUniversityStatus = useUpdateUniversityStatus();
+  const associateCourse = useAssociateUniversityCourse(numericId);
+  const removeCourseAssociation = useRemoveUniversityCourseAssociation(numericId);
 
   const [isEditOpen, setIsEditOpen] = useState(false);
   const [isStatusModalOpen, setIsStatusModalOpen] = useState(false);
+  const [selectedGlobalCourseId, setSelectedGlobalCourseId] = useState('');
   const [feedback, setFeedback] = useState<{ type: 'success' | 'error'; message: string } | null>(
     null
   );
@@ -370,6 +380,115 @@ export const UniversityDetailPage: React.FC = () => {
                   <dd className="font-mono text-content-primary">v{university.version}</dd>
                 </div>
               </dl>
+            </Card>
+
+            <Card className="p-5 space-y-4">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <h3 className="text-sm font-semibold text-content-primary">
+                    Associated Global Courses ({universityCourses.length})
+                  </h3>
+                  <p className="text-xs text-content-secondary">
+                    Associate reusable global courses with this university without duplicating course master records.
+                  </p>
+                </div>
+                <div className="flex items-center gap-2">
+                  <select
+                    aria-label="Select global course to associate"
+                    value={selectedGlobalCourseId}
+                    onChange={(e) => setSelectedGlobalCourseId(e.target.value)}
+                    className="rounded-lg border border-line bg-surface px-2.5 py-1.5 text-xs text-content-primary"
+                  >
+                    <option value="">Select global course...</option>
+                    {(allGlobalCoursesPage?.content ?? [])
+                      .filter((gc) => !universityCourses.some((uc) => uc.centralCourseId === gc.id))
+                      .map((gc) => (
+                        <option key={gc.id} value={String(gc.id)}>
+                          {gc.code} — {gc.name}
+                        </option>
+                      ))}
+                  </select>
+                  <Button
+                    size="sm"
+                    disabled={!selectedGlobalCourseId || associateCourse.isPending}
+                    isLoading={associateCourse.isPending}
+                    onClick={async () => {
+                      if (!selectedGlobalCourseId) return;
+                      setFeedback(null);
+                      try {
+                        await associateCourse.mutateAsync({
+                          centralCourseId: Number(selectedGlobalCourseId),
+                        });
+                        setSelectedGlobalCourseId('');
+                        setFeedback({
+                          type: 'success',
+                          message: 'Course associated with university successfully.',
+                        });
+                      } catch (err) {
+                        setFeedback({
+                          type: 'error',
+                          message: getCentralAcademicErrorMessage(err),
+                        });
+                      }
+                    }}
+                  >
+                    <Plus className="mr-1 h-3.5 w-3.5" />
+                    Associate
+                  </Button>
+                </div>
+              </div>
+              {universityCourses.length > 0 && (
+                <div className="divide-y divide-line rounded-lg border border-line">
+                  {universityCourses.map((uc) => (
+                    <div
+                      key={uc.id}
+                      className="flex items-center justify-between gap-3 px-3 py-2 text-xs"
+                    >
+                      <div>
+                        <span className="font-mono font-semibold text-primary">
+                          {uc.courseCode ?? `#${uc.centralCourseId}`}
+                        </span>{' '}
+                        <span className="font-medium text-content-primary">
+                          {uc.courseName ?? 'Global Course'}
+                        </span>
+                        {uc.sourceCourseCode && (
+                          <span className="ml-2 text-content-secondary">
+                            (Source: {uc.sourceCourseCode})
+                          </span>
+                        )}
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <StatusBadge
+                          variant={uc.status === 'ACTIVE' ? 'success' : 'neutral'}
+                          label={RECORD_STATUS_LABELS[uc.status]}
+                        />
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          disabled={removeCourseAssociation.isPending}
+                          onClick={async () => {
+                            setFeedback(null);
+                            try {
+                              await removeCourseAssociation.mutateAsync(uc.id);
+                              setFeedback({
+                                type: 'success',
+                                message: 'Course association removed.',
+                              });
+                            } catch (err) {
+                              setFeedback({
+                                type: 'error',
+                                message: getCentralAcademicErrorMessage(err),
+                              });
+                            }
+                          }}
+                        >
+                          <Trash2 className="h-3.5 w-3.5 text-red-500" />
+                        </Button>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
             </Card>
 
             <Card className="p-5 space-y-2">

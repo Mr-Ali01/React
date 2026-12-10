@@ -11,6 +11,8 @@ import com.acadlytic.modules.academic.dto.CurriculumSubjectResponse;
 import com.acadlytic.modules.academic.dto.CurriculumVersionRequest;
 import com.acadlytic.modules.academic.dto.DeviationAuthorizationResponse;
 import com.acadlytic.modules.academic.dto.ElectiveGroupResponse;
+import com.acadlytic.modules.academic.dto.InlineCreateCurriculumSubjectRequest;
+import com.acadlytic.modules.academic.dto.InlineReplaceCurriculumSubjectRequest;
 import com.acadlytic.modules.academic.dto.SemesterDetailResponse;
 import com.acadlytic.modules.academic.dto.UpdateCurriculumRequest;
 import com.acadlytic.modules.academic.dto.UpdateCurriculumSubjectRequest;
@@ -119,6 +121,17 @@ public class AcademicCurriculumController {
         return ApiResponse.success(
                 "Curriculum published successfully.",
                 curriculumService.publishCurriculum(curriculumId, request, httpRequest));
+    }
+
+    @PostMapping("/curricula/{curriculumId}/reopen")
+    @Operation(summary = "Reopen an unused PUBLISHED curriculum as DRAFT")
+    public ApiResponse<CurriculumDetailResponse> reopenCurriculum(
+            @PathVariable Long curriculumId,
+            @Valid @RequestBody CurriculumVersionRequest request,
+            HttpServletRequest httpRequest) {
+        return ApiResponse.success(
+                "Curriculum reopened as DRAFT successfully.",
+                curriculumService.reopenToDraft(curriculumId, request, httpRequest));
     }
 
     @PostMapping("/curricula/{curriculumId}/archive")
@@ -230,6 +243,18 @@ public class AcademicCurriculumController {
                 configService.assignSubject(semesterId, request, httpRequest));
     }
 
+    @PostMapping("/semesters/{semesterId}/subjects/inline")
+    @ResponseStatus(HttpStatus.CREATED)
+    @Operation(summary = "Create a local subject or lab and assign it to a DRAFT semester in one transaction")
+    public ApiResponse<CurriculumMutationResponse<CurriculumSubjectResponse>> createAndAssignSubject(
+            @PathVariable Long semesterId,
+            @Valid @RequestBody InlineCreateCurriculumSubjectRequest request,
+            HttpServletRequest httpRequest) {
+        return ApiResponse.success(
+                "Local subject created and assigned successfully.",
+                configService.createAndAssignSubject(semesterId, request, httpRequest));
+    }
+
     @PutMapping("/semesters/{semesterId}/subjects/{assignmentId}")
     @Operation(summary = "Update a subject or lab assignment inside a DRAFT semester")
     public ApiResponse<CurriculumMutationResponse<CurriculumSubjectResponse>> updateAssignment(
@@ -240,6 +265,18 @@ public class AcademicCurriculumController {
         return ApiResponse.success(
                 "Subject assignment updated successfully.",
                 configService.updateAssignment(semesterId, assignmentId, request, httpRequest));
+    }
+
+    @PutMapping("/semesters/{semesterId}/subjects/{assignmentId}/replace-inline")
+    @Operation(summary = "Create a new local subject or lab and replace an assignment's subject in one transaction")
+    public ApiResponse<CurriculumMutationResponse<CurriculumSubjectResponse>> replaceAssignmentWithNewSubject(
+            @PathVariable Long semesterId,
+            @PathVariable Long assignmentId,
+            @Valid @RequestBody InlineReplaceCurriculumSubjectRequest request,
+            HttpServletRequest httpRequest) {
+        return ApiResponse.success(
+                "Local subject created and assignment updated successfully.",
+                configService.replaceAssignmentWithNewSubject(semesterId, assignmentId, request, httpRequest));
     }
 
     @DeleteMapping("/semesters/{semesterId}/subjects/{assignmentId}")

@@ -6,11 +6,15 @@ import { queryKeys } from '@/services/queryKeys';
 import { useAuthStore } from '@/stores/authStore';
 import type { CurriculumVersionRequest, UpdateAcademicStatusRequest } from '@/types/academic';
 import type {
+  ApproveCentralSubjectRequest,
+  AssociateUniversityCourseRequest,
   AuthorizeDeviationRequest,
   CentralCourseListParams,
   CentralCourseResponse,
   CentralCurriculumDetailResponse,
   CentralSubjectListParams,
+  CentralSubjectRequestListParams,
+  CloneCentralCurriculumRequest,
   CreateCentralCourseRequest,
   CreateCentralCurriculumRequest,
   CreateCentralCurriculumSubjectRequest,
@@ -18,10 +22,17 @@ import type {
   CreateCentralSemesterRequest,
   CreateCentralSubjectRequest,
   CreateUniversityRequest,
+  MatchCentralSubjectRequest,
   ReconcileCollegeUniversityRequest,
+  RejectCentralSubjectRequest,
   UniversityListParams,
   UpdateCentralCourseRequest,
+  UpdateCentralCurriculumRequest,
+  UpdateCentralCurriculumSubjectRequest,
+  UpdateCentralElectiveGroupRequest,
+  UpdateCentralSemesterRequest,
   UpdateCentralSubjectRequest,
+  UpdateUniversityCourseAssociationRequest,
   UpdateUniversityRequest,
 } from '@/types/centralAcademic';
 
@@ -246,32 +257,86 @@ export function useCentralCourses(params: CentralCourseListParams = {}, enabled 
   });
 }
 
-/**
- * Backend exposes paginated GET /api/v1/super-admin/central-catalog/courses (max size=100)
- * without a dedicated GET .../courses/{id} endpoint. Paginate through pages when needed
- * so courses beyond the first 100 are still resolved reliably on direct URL entry/refresh.
- */
 export function useCentralCourseById(courseId: number, enabled = true) {
   const { enabled: isSuperAdmin, authGeneration } = useSuperAdminQueryAccess();
   return useQuery<CentralCourseResponse | null>({
     queryKey: [...queryKeys.centralAcademic.coursesRoot(), 'by-id', courseId] as const,
     queryFn: () =>
-      runGuardedSuperAdminQuery(authGeneration, async () => {
-        const firstPage = await centralAcademicService.listCentralCourses({ page: 0, size: 100 });
-        const foundFirst = firstPage.content.find((c) => c.id === courseId);
-        if (foundFirst) return foundFirst;
-        const totalPages = Math.max(1, firstPage.totalPages ?? 1);
-        for (let page = 1; page < totalPages; page += 1) {
-          if (!isSameSuperAdminAuthContext(authGeneration)) {
-            throw new Error('AUTH_CONTEXT_CHANGED');
-          }
-          const nextPage = await centralAcademicService.listCentralCourses({ page, size: 100 });
-          const found = nextPage.content.find((c) => c.id === courseId);
-          if (found) return found;
-        }
-        return null;
-      }),
+      runGuardedSuperAdminQuery(authGeneration, () =>
+        centralAcademicService.getCentralCourse(courseId)
+      ),
     enabled: isSuperAdmin && enabled && courseId > 0,
+  });
+}
+
+export function useUniversityCourses(universityId: number, enabled = true) {
+  const { enabled: isSuperAdmin, authGeneration } = useSuperAdminQueryAccess();
+  return useQuery({
+    queryKey: [...queryKeys.centralAcademic.universitiesRoot(), universityId, 'courses'] as const,
+    queryFn: () =>
+      runGuardedSuperAdminQuery(authGeneration, () =>
+        centralAcademicService.listUniversityCourses(universityId)
+      ),
+    enabled: isSuperAdmin && enabled && universityId > 0,
+  });
+}
+
+export function useAssociateUniversityCourse(universityId: number) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (payload: AssociateUniversityCourseRequest) =>
+      runGuardedSuperAdminMutation(
+        () => centralAcademicService.associateUniversityCourse(universityId, payload),
+        async () => {
+          await queryClient.invalidateQueries({
+            queryKey: queryKeys.centralAcademic.universitiesRoot(),
+          });
+          await queryClient.invalidateQueries({
+            queryKey: queryKeys.centralAcademic.coursesRoot(),
+          });
+        }
+      ),
+  });
+}
+
+export function useUpdateUniversityCourseAssociation(universityId: number) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: ({
+      associationId,
+      payload,
+    }: {
+      associationId: number;
+      payload: UpdateUniversityCourseAssociationRequest;
+    }) =>
+      runGuardedSuperAdminMutation(
+        () =>
+          centralAcademicService.updateUniversityCourseAssociation(
+            universityId,
+            associationId,
+            payload
+          ),
+        async () => {
+          await queryClient.invalidateQueries({
+            queryKey: queryKeys.centralAcademic.universitiesRoot(),
+          });
+        }
+      ),
+  });
+}
+
+export function useRemoveUniversityCourseAssociation(universityId: number) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: (associationId: number) =>
+      runGuardedSuperAdminMutation(
+        () => centralAcademicService.removeUniversityCourseAssociation(universityId, associationId),
+        async () => {
+          await queryClient.invalidateQueries({
+            queryKey: queryKeys.centralAcademic.universitiesRoot(),
+          });
+        }
+      ),
   });
 }
 
@@ -521,6 +586,147 @@ export function useArchiveCentralCurriculum(curriculumId: number) {
   );
 }
 
+export function useMarkCentralCurriculumAsDefault(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(curriculumId, (payload: CurriculumVersionRequest) =>
+    centralAcademicService.markCentralCurriculumAsDefault(curriculumId, payload)
+  );
+}
+
+export function useUpdateCentralCurriculum(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(curriculumId, (payload: UpdateCentralCurriculumRequest) =>
+    centralAcademicService.updateCentralCurriculum(curriculumId, payload)
+  );
+}
+
+export function useDeleteDraftCentralCurriculum(centralCourseId: number) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: ({ id, expectedVersion }: { id: number; expectedVersion: number }) =>
+      runGuardedSuperAdminMutation(
+        () => centralAcademicService.deleteDraftCentralCurriculum(id, expectedVersion),
+        async () => {
+          await queryClient.invalidateQueries({
+            queryKey: queryKeys.centralAcademic.courseCurricula(centralCourseId),
+          });
+          await queryClient.invalidateQueries({
+            queryKey: queryKeys.centralAcademic.coursesRoot(),
+          });
+        }
+      ),
+  });
+}
+
+export function useCloneCentralCurriculum(centralCourseId: number) {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: ({
+      curriculumId,
+      payload,
+    }: {
+      curriculumId: number;
+      payload: CloneCentralCurriculumRequest;
+    }) =>
+      runGuardedSuperAdminMutation(
+        () => centralAcademicService.cloneCentralCurriculum(curriculumId, payload),
+        async (cloned) => {
+          queryClient.setQueryData(queryKeys.centralAcademic.curriculumDetail(cloned.id), cloned);
+          await queryClient.invalidateQueries({
+            queryKey: queryKeys.centralAcademic.courseCurricula(centralCourseId),
+          });
+        }
+      ),
+  });
+}
+
+export function useUpdateCentralSemester(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(
+    curriculumId,
+    ({ semesterId, payload }: { semesterId: number; payload: UpdateCentralSemesterRequest }) =>
+      centralAcademicService.updateCentralSemester(curriculumId, semesterId, payload)
+  );
+}
+
+export function useDeleteCentralSemester(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(
+    curriculumId,
+    ({ semesterId, expectedCurriculumVersion }: { semesterId: number; expectedCurriculumVersion: number }) =>
+      centralAcademicService.deleteCentralSemester(curriculumId, semesterId, expectedCurriculumVersion)
+  );
+}
+
+export function useUpdateCentralElectiveGroup(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(
+    curriculumId,
+    ({
+      semesterId,
+      groupId,
+      payload,
+    }: {
+      semesterId: number;
+      groupId: number;
+      payload: UpdateCentralElectiveGroupRequest;
+    }) => centralAcademicService.updateCentralElectiveGroup(curriculumId, semesterId, groupId, payload)
+  );
+}
+
+export function useDeleteCentralElectiveGroup(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(
+    curriculumId,
+    ({
+      semesterId,
+      groupId,
+      expectedCurriculumVersion,
+    }: {
+      semesterId: number;
+      groupId: number;
+      expectedCurriculumVersion: number;
+    }) =>
+      centralAcademicService.deleteCentralElectiveGroup(
+        curriculumId,
+        semesterId,
+        groupId,
+        expectedCurriculumVersion
+      )
+  );
+}
+
+export function useUpdateCentralAssignment(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(
+    curriculumId,
+    ({
+      semesterId,
+      assignmentId,
+      payload,
+    }: {
+      semesterId: number;
+      assignmentId: number;
+      payload: UpdateCentralCurriculumSubjectRequest;
+    }) =>
+      centralAcademicService.updateCentralAssignment(curriculumId, semesterId, assignmentId, payload)
+  );
+}
+
+export function useRemoveCentralAssignment(curriculumId: number) {
+  return useLockedCentralCurriculumMutation(
+    curriculumId,
+    ({
+      semesterId,
+      assignmentId,
+      expectedCurriculumVersion,
+    }: {
+      semesterId: number;
+      assignmentId: number;
+      expectedCurriculumVersion: number;
+    }) =>
+      centralAcademicService.removeCentralAssignment(
+        curriculumId,
+        semesterId,
+        assignmentId,
+        expectedCurriculumVersion
+      )
+  );
+}
+
 // ==========================================
 // Academic Deviations (A8)
 // ==========================================
@@ -574,6 +780,73 @@ export function useAuthorizeDeviation(collegeId: number, curriculumId: number) {
           await queryClient.invalidateQueries({
             queryKey: queryKeys.centralAcademic.deviations(collegeId, curriculumId),
           });
+        }
+      ),
+  });
+}
+
+export function useCentralSubjectRequests(params: CentralSubjectRequestListParams) {
+  const { enabled: isSuperAdmin, authGeneration } = useSuperAdminQueryAccess();
+  return useQuery({
+    queryKey: ['centralAcademic', 'subjectRequests', params],
+    queryFn: () =>
+      runGuardedSuperAdminQuery(authGeneration, () =>
+        centralAcademicService.listSubjectRequests(params)
+      ),
+    enabled: isSuperAdmin,
+  });
+}
+
+export function usePendingSubjectRequestCount() {
+  const { enabled: isSuperAdmin, authGeneration } = useSuperAdminQueryAccess();
+  return useQuery({
+    queryKey: ['centralAcademic', 'subjectRequests', 'pendingCount'],
+    queryFn: () =>
+      runGuardedSuperAdminQuery(authGeneration, () =>
+        centralAcademicService.getPendingSubjectRequestCount()
+      ),
+    enabled: isSuperAdmin,
+    staleTime: 30_000,
+  });
+}
+
+export function useApproveCentralSubjectRequest() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: ({ id, payload }: { id: number; payload: ApproveCentralSubjectRequest }) =>
+      runGuardedSuperAdminMutation(
+        () => centralAcademicService.approveSubjectRequest(id, payload),
+        async () => {
+          await Promise.all([
+            queryClient.invalidateQueries({ queryKey: ['centralAcademic', 'subjectRequests'] }),
+            queryClient.invalidateQueries({ queryKey: queryKeys.centralAcademic.subjectsRoot() }),
+          ]);
+        }
+      ),
+  });
+}
+
+export function useMatchCentralSubjectRequest() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: ({ id, payload }: { id: number; payload: MatchCentralSubjectRequest }) =>
+      runGuardedSuperAdminMutation(
+        () => centralAcademicService.matchSubjectRequest(id, payload),
+        async () => {
+          await queryClient.invalidateQueries({ queryKey: ['centralAcademic', 'subjectRequests'] });
+        }
+      ),
+  });
+}
+
+export function useRejectCentralSubjectRequest() {
+  const queryClient = useQueryClient();
+  return useMutation({
+    mutationFn: ({ id, payload }: { id: number; payload: RejectCentralSubjectRequest }) =>
+      runGuardedSuperAdminMutation(
+        () => centralAcademicService.rejectSubjectRequest(id, payload),
+        async () => {
+          await queryClient.invalidateQueries({ queryKey: ['centralAcademic', 'subjectRequests'] });
         }
       ),
   });

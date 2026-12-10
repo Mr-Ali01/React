@@ -134,11 +134,35 @@ export type ElectiveGroupFormValues = z.output<typeof electiveGroupFormSchema>;
 
 export const curriculumSubjectFormSchema = z
   .object({
-    subjectId: z.coerce.number().int().positive('Please select a catalog subject or lab.'),
+    createInline: z.boolean().optional().default(false),
+    subjectId: z.coerce.number().int().min(0).optional().default(0),
+    inlineSubjectCode: z
+      .string()
+      .trim()
+      .max(32, 'Subject code must not exceed 32 characters.')
+      .optional()
+      .default(''),
+    inlineSubjectName: z
+      .string()
+      .trim()
+      .max(200, 'Subject name must not exceed 200 characters.')
+      .optional()
+      .default(''),
+    inlineDefaultUnitType: z
+      .enum(['THEORY', 'PRACTICAL', 'LAB', 'PROJECT', 'SEMINAR'])
+      .optional()
+      .default('THEORY'),
     assignmentCode: z
       .string()
       .trim()
       .max(32, 'Assignment code must not exceed 32 characters.')
+      .transform((val) => (val === '' ? null : val)),
+    assignmentName: z
+      .string()
+      .trim()
+      .max(200, 'Assignment name must not exceed 200 characters.')
+      .optional()
+      .default('')
       .transform((val) => (val === '' ? null : val)),
     unitType: z.enum(['THEORY', 'PRACTICAL', 'LAB', 'PROJECT', 'SEMINAR']),
     requirementType: z.enum(['CORE', 'ELECTIVE', 'NON_CREDIT']),
@@ -155,6 +179,28 @@ export const curriculumSubjectFormSchema = z
       .min(1, 'Display order must be at least 1.'),
   })
   .superRefine((data, ctx) => {
+    if (data.createInline) {
+      if (!data.inlineSubjectCode || data.inlineSubjectCode.trim().length === 0) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: 'New subject/lab code is required.',
+          path: ['inlineSubjectCode'],
+        });
+      }
+      if (!data.inlineSubjectName || data.inlineSubjectName.trim().length === 0) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: 'New subject/lab name is required.',
+          path: ['inlineSubjectName'],
+        });
+      }
+    } else if (!data.subjectId || data.subjectId <= 0) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: 'Please select a catalog subject or lab.',
+        path: ['subjectId'],
+      });
+    }
     if (data.requirementType === 'NON_CREDIT' && data.credits !== 0) {
       ctx.addIssue({
         code: z.ZodIssueCode.custom,

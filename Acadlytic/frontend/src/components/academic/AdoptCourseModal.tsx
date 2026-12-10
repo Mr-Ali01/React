@@ -315,6 +315,9 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
                               <StatusBadge label={course.variantName} variant="neutral" />
                             )}
                             <StatusBadge label={DEGREE_LABELS[course.degreeType]} variant="info" />
+                            {course.universityMapped && (
+                              <StatusBadge label="University-Mapped" variant="success" />
+                            )}
                           </div>
                           <div className="flex flex-wrap items-center gap-3 text-xs text-content-secondary">
                             <span className="inline-flex items-center gap-1">
@@ -390,7 +393,14 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
               <ArrowLeft className="h-3.5 w-3.5 mr-1" />
               Back to Course Selector
             </Button>
-            <StatusBadge label="Verified Official Template" variant="success" />
+            <StatusBadge
+              label={
+                selectedTemplate.verificationStatus === 'PLATFORM_DEFAULT'
+                  ? 'Platform Default Template'
+                  : 'Verified Official Template'
+              }
+              variant="success"
+            />
           </div>
 
           {submitError && <Alert variant="error">{submitError}</Alert>}

@@ -43,6 +43,8 @@ public interface CurriculumRepository extends JpaRepository<Curriculum, Long> {
     boolean existsByCourseIdAndSourceCentralCurriculumIdAndClonedFromCurriculumIdIsNull(
             Long courseId, Long sourceCentralCurriculumId);
 
+    boolean existsBySourceCentralCurriculumId(Long sourceCentralCurriculumId);
+
     long countByCollegeIdAndStatus(Long collegeId, CurriculumStatus status);
 
     long countByCollegeId(Long collegeId);

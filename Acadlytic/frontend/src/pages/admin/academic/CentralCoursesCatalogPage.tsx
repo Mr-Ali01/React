@@ -151,7 +151,10 @@ export const CentralCoursesCatalogPage: React.FC = () => {
       setFeedback({ type: 'success', message: `Updated central course "${values.name.trim()}".` });
     } else {
       await createCourse.mutateAsync({
-        universityId: values.universityId,
+        universityId:
+          values.universityId != null && values.universityId !== ''
+            ? Number(values.universityId)
+            : null,
         code: values.code.trim().toUpperCase(),
         name: values.name.trim(),
         degreeType: values.degreeType,
@@ -236,7 +239,7 @@ export const CentralCoursesCatalogPage: React.FC = () => {
                   Central Courses Catalog
                 </h1>
                 <p className="text-sm text-content-secondary">
-                  Manage authoritative university courses, variants, offering scopes, and templates.
+                  Manage global central courses, variants, offering scopes, and curriculum templates.
                 </p>
               </div>
             </div>
@@ -247,7 +250,6 @@ export const CentralCoursesCatalogPage: React.FC = () => {
               setEditingCourse(null);
               setIsModalOpen(true);
             }}
-            disabled={universities.length === 0}
           >
             <Plus className="mr-1.5 h-4 w-4" />
             Add Course
@@ -457,7 +459,9 @@ export const CentralCoursesCatalogPage: React.FC = () => {
                           {OFFERING_SCOPE_LABELS[c.offeringScope]}
                         </td>
                         <td className="px-4 py-3 text-xs font-medium text-content-primary">
-                          {universityMap.get(c.universityId) ?? `University #${c.universityId}`}
+                          {c.universityId != null
+                            ? (universityMap.get(c.universityId) ?? `University #${c.universityId}`)
+                            : 'Global'}
                         </td>
                         <td className="px-4 py-3">
                           <StatusBadge

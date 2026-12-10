@@ -9,6 +9,7 @@ import org.springframework.data.jpa.repository.Lock;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
+import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 
@@ -20,10 +21,19 @@ public interface CentralCurriculumRepository extends JpaRepository<CentralCurric
 
     List<CentralCurriculum> findAllByCentralCourseIdOrderByVersionNumberDesc(Long centralCourseId);
 
+    List<CentralCurriculum> findAllByCentralCourseIdAndUniversityIdOrderByVersionNumberDesc(
+            Long centralCourseId,
+            Long universityId);
+
     List<CentralCurriculum> findAllByCentralCourseIdAndStatusAndVerificationStatusOrderByVersionNumberDesc(
             Long centralCourseId,
             CurriculumStatus status,
             CentralTemplateVerificationStatus verificationStatus);
+
+    List<CentralCurriculum> findAllByCentralCourseIdAndStatusAndVerificationStatusInOrderByVersionNumberDesc(
+            Long centralCourseId,
+            CurriculumStatus status,
+            Collection<CentralTemplateVerificationStatus> verificationStatuses);
 
     boolean existsByCentralCourseId(Long centralCourseId);
 

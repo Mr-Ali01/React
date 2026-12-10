@@ -5,11 +5,13 @@ import { clsx } from 'clsx';
 import { useAuthStore } from '@/stores/authStore';
 import { useAppStore } from '@/stores/appStore';
 import { getNavigationGroupsForUser, NavItem } from '@/config/navigation';
+import { usePendingSubjectRequestCount } from '@/hooks/useCentralAcademic';
 
 export const Sidebar: React.FC = () => {
   const { user, isAuthenticated } = useAuthStore();
   const { sidebarOpen, setSidebarOpen, sidebarCollapsed } = useAppStore();
   const location = useLocation();
+  const { data: pendingSubjectRequests = 0 } = usePendingSubjectRequestCount();
   const [expandedGroups, setExpandedGroups] = useState<Record<string, boolean>>({
     'sa-settings': true,
     'sa-academic-catalog': true,
@@ -71,14 +73,19 @@ export const Sidebar: React.FC = () => {
                     onClick={() => setSidebarOpen(false)}
                     className={({ isActive }) =>
                       clsx(
-                        'block rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors',
+                        'flex items-center justify-between rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors',
                         isActive
                           ? 'bg-nav-active text-nav-active-text font-semibold'
                           : 'text-content-secondary hover:bg-subtle hover:text-content-primary'
                       )
                     }
                   >
-                    {child.label}
+                    <span>{child.label}</span>
+                    {child.id === 'sa-central-subject-requests' && pendingSubjectRequests > 0 && (
+                      <span className="ml-1.5 rounded-full bg-amber-500/20 px-1.5 py-0.5 text-[10px] font-semibold text-amber-500">
+                        {pendingSubjectRequests}
+                      </span>
+                    )}
                   </NavLink>
                 ) : (
                   <span

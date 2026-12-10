@@ -63,6 +63,8 @@ public class AcademicCurriculumService {
     private final ElectiveFeasibilityValidator feasibilityValidator;
     private final AcademicCreditCalculator creditCalculator;
     private final AcademicMapper mapper;
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    private CurriculumUsageCheckPort usageCheckPort;
 
     public AcademicCurriculumService(
             AcademicTenantSupport tenantSupport,
@@ -110,12 +112,6 @@ public class AcademicCurriculumService {
             throw new AppException(
                     "COURSE_INACTIVE",
                     "Cannot create a curriculum for an inactive course.",
-                    HttpStatus.CONFLICT);
-        }
-        if (course.getCentralCourseId() != null) {
-            throw new AppException(
-                    "CENTRAL_TEMPLATE_ADOPTION_REQUIRED",
-                    "Blank curriculum creation is not permitted for centrally adopted courses. Adopt an official university template or clone an existing curriculum version.",
                     HttpStatus.CONFLICT);
         }
 
@@ -166,14 +162,6 @@ public class AcademicCurriculumService {
                 "STALE_CURRICULUM_VERSION",
                 "Curriculum has been modified by another administrator. Please refresh and retry.");
 
-        if (curriculum.getSourceCentralCurriculumId() != null
-                && !curriculum.getDurationSemesters().equals(request.durationSemesters())) {
-            throw new AppException(
-                    "OFFICIAL_CURRICULUM_DURATION_LOCKED",
-                    "Duration semesters of an adopted central curriculum cannot be modified.",
-                    HttpStatus.CONFLICT);
-        }
-
         List<Semester> semesters = semesterRepository.findByCurriculumIdAndCollegeIdOrderBySemesterNumberAsc(
                 curriculum.getId(), college.getId());
         int maxConfiguredSemester = semesters.stream()
@@ -198,6 +186,47 @@ public class AcademicCurriculumService {
         meta.put("version", saved.getVersion());
         meta.put("durationSemesters", saved.getDurationSemesters());
         tenantSupport.recordAudit(AuditEventType.ACADEMIC_CURRICULUM_UPDATED, college.getId(), httpRequest, meta);
+
+        return assembleCurriculumDetail(saved, college.getId());
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CurriculumDetailResponse reopenToDraft(
+            Long curriculumId,
+            CurriculumVersionRequest request,
+            HttpServletRequest httpRequest) {
+        College college = tenantSupport.requireLockedEligibleCollege();
+        Curriculum curriculum = curriculumRepository.findByIdAndCollegeIdWithLock(curriculumId, college.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Curriculum not found.", HttpStatus.NOT_FOUND));
+
+        if (curriculum.getStatus() != CurriculumStatus.PUBLISHED) {
+            throw new AppException(
+                    "CURRICULUM_NOT_PUBLISHED",
+                    "Only PUBLISHED curricula can be reopened as DRAFT.",
+                    HttpStatus.CONFLICT);
+        }
+
+        tenantSupport.verifyExpectedVersion(
+                curriculum.getVersion(),
+                request.expectedCurriculumVersion(),
+                "STALE_CURRICULUM_VERSION",
+                "Curriculum has been modified by another administrator. Please refresh and retry.");
+
+        if (usageCheckPort != null && usageCheckPort.hasOperationalUsage(college.getId(), curriculum.getId())) {
+            throw new AppException(
+                    "CURRICULUM_IN_OPERATIONAL_USE",
+                    "This published curriculum already has operational student or result records. Clone it to create a new editable draft instead.",
+                    HttpStatus.CONFLICT);
+        }
+
+        curriculum.setStatus(CurriculumStatus.DRAFT);
+        curriculum.setPublishedAt(null);
+        Curriculum saved = curriculumRepository.saveAndFlush(curriculum);
+
+        Map<String, Object> meta = new LinkedHashMap<>();
+        meta.put("curriculumId", saved.getId());
+        meta.put("version", saved.getVersion());
+        tenantSupport.recordAudit(AuditEventType.ACADEMIC_CURRICULUM_REOPENED, college.getId(), httpRequest, meta);
 
         return assembleCurriculumDetail(saved, college.getId());
     }
@@ -297,25 +326,15 @@ public class AcademicCurriculumService {
             clonedCs.setSubjectId(srcCs.getSubjectId());
             clonedCs.setElectiveGroupId(srcCs.getElectiveGroupId() == null ? null : groupIdMap.get(srcCs.getElectiveGroupId()));
             clonedCs.setAssignmentCode(srcCs.getAssignmentCode());
+            clonedCs.setAssignmentName(srcCs.getAssignmentName());
             clonedCs.setSnapshotSubjectCode(srcCs.getSnapshotSubjectCode());
             clonedCs.setSnapshotSubjectName(srcCs.getSnapshotSubjectName());
             clonedCs.setUnitType(srcCs.getUnitType());
             clonedCs.setRequirementType(srcCs.getRequirementType());
-            if (srcCs.getSourceCentralCsId() != null
-                    && (srcCs.getCustomizationOrigin() == CustomizationOrigin.DEVIATION_AUTHORIZED
-                    || decimalChanged(srcCs.getOfficialCredits(), srcCs.getCredits())
-                    || decimalChanged(srcCs.getOfficialMaxMarks(), srcCs.getMaxMarks())
-                    || decimalChanged(srcCs.getOfficialPassingMarks(), srcCs.getPassingMarks()))) {
-                clonedCs.setCredits(srcCs.getOfficialCredits());
-                clonedCs.setMaxMarks(srcCs.getOfficialMaxMarks());
-                clonedCs.setPassingMarks(srcCs.getOfficialPassingMarks());
-                clonedCs.setCustomizationOrigin(CustomizationOrigin.OFFICIAL_ADOPTED);
-            } else {
-                clonedCs.setCredits(srcCs.getCredits());
-                clonedCs.setMaxMarks(srcCs.getMaxMarks());
-                clonedCs.setPassingMarks(srcCs.getPassingMarks());
-                clonedCs.setCustomizationOrigin(srcCs.getCustomizationOrigin());
-            }
+            clonedCs.setCredits(srcCs.getCredits());
+            clonedCs.setMaxMarks(srcCs.getMaxMarks());
+            clonedCs.setPassingMarks(srcCs.getPassingMarks());
+            clonedCs.setCustomizationOrigin(srcCs.getCustomizationOrigin());
             clonedCs.setDisplayOrder(srcCs.getDisplayOrder());
             clonedCs.setSourceCentralCsId(srcCs.getSourceCentralCsId());
             clonedCs.setOfficialSubjectCode(srcCs.getOfficialSubjectCode());
@@ -714,20 +733,6 @@ public class AcademicCurriculumService {
                             "ELECTIVE_GROUP_NOT_ALLOWED",
                             "Semester " + sem.getSemesterNumber() + " non-elective subject " + eff + " cannot reference an elective group.",
                             HttpStatus.BAD_REQUEST);
-                }
-                if (cs.getSourceCentralCsId() != null
-                        && (decimalChanged(cs.getOfficialCredits(), cs.getCredits())
-                        || decimalChanged(cs.getOfficialMaxMarks(), cs.getMaxMarks())
-                        || decimalChanged(cs.getOfficialPassingMarks(), cs.getPassingMarks()))) {
-                    boolean hasProvenance = cs.getCustomizationOrigin() == CustomizationOrigin.DEVIATION_AUTHORIZED
-                            && deviationAuthorizationRepository.existsByCollegeIdAndCurriculumIdAndCurriculumSubjectIdAndStatus(
-                                    collegeId, curriculum.getId(), cs.getId(), DeviationAuthorizationStatus.CONSUMED);
-                    if (!hasProvenance) {
-                        throw new AppException(
-                                "UNSUPPORTED_OFFICIAL_DEVIATION",
-                                "Semester " + sem.getSemesterNumber() + " subject " + eff + " has official value deviations without valid authorization provenance.",
-                                HttpStatus.CONFLICT);
-                    }
                 }
             }
         }

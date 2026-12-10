@@ -2052,7 +2052,39 @@ Phase 03 is formally **`APPROVED`** on `2026-11-29` (see `docs/04-phase/Acadlyti
   - **Phase 13 — Final MVP Verification:** Modernization of 59 legacy frontend tests (`onboarding-dashboard.test.tsx`, `super-admin-review.test.tsx` failing on legacy selectors/superseded workflows), full frontend/backend regression suites, and unexecuted boundary/error/concurrency/cross-tenant/accessibility/document-publication edge cases.
   - **Future UI Refinement Backlog:** Unselected Round 2 pages, shared UI primitive theme polish, non-blocking visual polish, and unimplemented Round 2 essential-refinement proposals (e.g., role-specific dashboard query gating, invitation error placement).
 - **Authoritative Ownership Model:** `V10` Tenant Ownership Architecture (`TO-01`–`TO-05`) remains the authoritative ownership and access control model.
-- **Next Planned Milestone:** **Phase 05 — Academic Structure (Programs, Semesters, Subjects, Credits)** — Development hold **`RELEASED`**, Planning status **`READY_TO_START`**, Implementation status **`NOT_STARTED`**.
+- **Next Planned Milestone (Superseded upon Phase 05 Closure):** Phase 05 — Academic Structure (`APPROVED & CLOSED` on `2026-12-10`, see below).
+
+### Phase 05 — Academic Structure (`APPROVED & CLOSED` — 2026-12-10)
+
+- **Formal Closure:** Explicitly approved and closed by the project owner on `2026-12-10`.
+- **Completed Modules & Refinements:**
+  - **Modules 5.1–5.4:** Foundation college academic schema (`V13`), CRUD APIs, Curriculum Builder UI, and Stage A verification.
+  - **Modules 5.5–5.6:** Central Academic Management schema (`V14`), University master, Central Catalog, affiliation reconciliation, Curriculum adoption, and Group A/B/C UI refinements.
+  - **Module 5.7 (5.7A–5.7C):** Osmania University source audit/research dataset (`824` research rows, `16` supplementary elective mappings, `177` findings), generic multi-university importer (`V14`–`V15` compatible), and controlled directory import (`1` Osmania University, `52` active Courses).
+  - **Module 5.8 (5.8-A/B):** Consolidated technical verification and targeted remediation (`120/120` baseline + TV-01–TV-06).
+  - **Global Academic Catalog & Independent College Management Refinement (`V15` — `BD-59-01`–`05`, `IG-59-01`–`12`):**
+    - Decoupled `central_courses` and `central_subjects` from mandatory University ownership (`university_id NULL`) via M:N `university_central_courses`.
+    - Retired mandatory routine academic deviation authorization (`410 GONE`); Colleges manage `DRAFT` curricula directly while preserving `PUBLISHED`/`ARCHIVED` historical Subject identity snapshots (`snapshot_subject_code`, `snapshot_subject_name`, `effective_code`).
+    - Protected Osmania University's `52` imported Courses via canonical identity mapping (`OU-*` normalization) and `university_central_courses` provenance.
+  - **Independent Subject Customization & Global Catalog Contribution (`V16` — `BD-59-06`–`12`, `RF-SC-01`–`04`):**
+    - Assignment-level Subject name and paper code customization (`assignment_name`, generated `effective_name`, `assignment_code`, generated `effective_code`) and Subject replacement preserving adopted template provenance (`source_central_cs_id`, `official_subject_*`).
+    - Transactional inline local Subject/Lab creation and inline replacement directly inside the Curriculum Builder (`POST /api/v1/academic/semesters/{semesterId}/subjects/inline`, `PUT .../replace-inline`), immediately usable without Super Admin approval.
+    - Automatic global catalog contribution (`central_subject_requests`) upon local Subject creation when no equivalent global Subject exists (validated across code, normalized name, context, and unit type), with atomic `INSERT ... ON DUPLICATE KEY UPDATE` consolidation (`uq_csr_pending_dedup`) and `SUPER_ADMIN`-only `Subject Requests` review UI (`/admin/central-catalog/subject-requests`, Approve & Create Global / Match Existing / Reject with reason, pending-count badge) without auto-overwriting existing College records or implying official University syllabus certification.
+- **Final Verification & Cutover Evidence:**
+  - **V15 Refinement Verification:** `19/19` focused backend PASS, `51/51` frontend PASS, `75 passed, 1 skipped` consolidated run, clean backend compile, `tsc -b`, and Vite build.
+  - **V16 Customization & Migration Verification:** `2/2` focused Testcontainers MySQL tests PASS (`V16SubjectCustomizationMigrationTest`, `IndependentSubjectCustomizationIntegrationTest`), `tsc -b` (`0` errors), and Vite build PASS (`22.19s`).
+  - **Manual Acceptance (Project-Owner-Reported):** V15 manual acceptance `20/20 PASS` (subsequently identified customization gap resolved in V16); V16 manual acceptance `8/8 PASS` (`0` FAIL, `0` PENDING).
+  - **Database & Runtime Baseline:** Both `localhost:3306/acadlytic` and `acadlytic_manual_verify` successfully migrated to **V16** on MySQL `8.4.0` (`30` base tables, `16` successful Flyway migrations, `2` triggers). `application.yml` default `spring.flyway.target` updated to `${FLYWAY_TARGET:16}` with `app.flyway.v16.cutover-authorized` fail-closed (`false`). Original `acadlytic` preserves `1` University, `52` global Courses, `52` `university_central_courses` associations, `10` Colleges, `12` Users, `16` College Registrations, and `0` FK orphans.
+  - **Preserved Backup & Source Archive:** Pre-V16 DB dump `C:\Users\91846\Documents\dumps\acadlytic_pre_v16.sql` (`190,670` bytes, SHA-256 `23AD3C7F9299B91097C8D36B94BCD3E4A4005A75D36145E5DC418CD91349BFFB`); complete V16 source archive `C:\Users\91846\Documents\dumps\acadlytic_v16_complete_source_snapshot_20261210.zip` (`1,771,652` bytes, SHA-256 `9da5c35bb2e89821386541a006c61fe20112d0081da2e1ad0ed9cbc7073f07a8`).
+- **Recorded Technical Limitations:**
+  1. Exact standalone V15-compatible rollback source is unavailable in Git history (`2266441` is pre-V15) or prior archives; explicitly accepted by the project owner.
+  2. Legacy `DEVIATION_AUTHORIZED` enum/origin terminology remains in internal persistence/audit records and must not reintroduce mandatory central approval.
+  3. Unexpected contribution-processing failure recovery and simultaneous-request behaviour are not exhaustively verified beyond atomic SQL consolidation and focused integration coverage.
+  4. `CurriculumUsageCheckPort` (`DefaultCurriculumUsageCheckService`) must be integrated with actual operational student/enrollment usage in Phase 06 before relying on historical operational-usage protection.
+  5. Comprehensive full-project regression verification remains deferred until MVP completion (Phase 13).
+- **Development Status & Next Planned Phase:**
+  - **Phase 05 — Academic Structure:** `APPROVED & CLOSED` (`2026-12-10`).
+  - **Next Planned Phase:** **Phase 06 — Student Records & Enrollment** (`NOT_STARTED`).
 
 # 14. IMPORTANT PROJECT BOUNDARIES
 

@@ -2,13 +2,16 @@ package com.acadlytic.modules.academic.service;
 
 import com.acadlytic.common.dto.PageResponse;
 import com.acadlytic.common.exception.AppException;
+import com.acadlytic.modules.academic.dto.AssociateUniversityCourseRequest;
 import com.acadlytic.modules.academic.dto.CentralCourseResponse;
 import com.acadlytic.modules.academic.dto.CentralCurriculumDetailResponse;
+import com.acadlytic.modules.academic.dto.CentralCurriculumReadinessResponse;
 import com.acadlytic.modules.academic.dto.CentralCurriculumSubjectResponse;
 import com.acadlytic.modules.academic.dto.CentralCurriculumSummaryResponse;
 import com.acadlytic.modules.academic.dto.CentralElectiveGroupResponse;
 import com.acadlytic.modules.academic.dto.CentralSemesterDetailResponse;
 import com.acadlytic.modules.academic.dto.CentralSubjectResponse;
+import com.acadlytic.modules.academic.dto.CloneCentralCurriculumRequest;
 import com.acadlytic.modules.academic.dto.CreateCentralCourseRequest;
 import com.acadlytic.modules.academic.dto.CreateCentralCurriculumRequest;
 import com.acadlytic.modules.academic.dto.CreateCentralCurriculumSubjectRequest;
@@ -18,7 +21,13 @@ import com.acadlytic.modules.academic.dto.CreateCentralSubjectRequest;
 import com.acadlytic.modules.academic.dto.CurriculumVersionRequest;
 import com.acadlytic.modules.academic.dto.UpdateAcademicStatusRequest;
 import com.acadlytic.modules.academic.dto.UpdateCentralCourseRequest;
+import com.acadlytic.modules.academic.dto.UpdateCentralCurriculumRequest;
+import com.acadlytic.modules.academic.dto.UpdateCentralCurriculumSubjectRequest;
+import com.acadlytic.modules.academic.dto.UpdateCentralElectiveGroupRequest;
+import com.acadlytic.modules.academic.dto.UpdateCentralSemesterRequest;
 import com.acadlytic.modules.academic.dto.UpdateCentralSubjectRequest;
+import com.acadlytic.modules.academic.dto.UpdateUniversityCourseAssociationRequest;
+import com.acadlytic.modules.academic.dto.UniversityCentralCourseResponse;
 import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
 import com.acadlytic.modules.academic.entity.CentralCourse;
 import com.acadlytic.modules.academic.entity.CentralCurriculum;
@@ -31,6 +40,7 @@ import com.acadlytic.modules.academic.entity.CourseDegreeType;
 import com.acadlytic.modules.academic.entity.CurriculumRequirementType;
 import com.acadlytic.modules.academic.entity.CurriculumStatus;
 import com.acadlytic.modules.academic.entity.University;
+import com.acadlytic.modules.academic.entity.UniversityCentralCourse;
 import com.acadlytic.modules.academic.repository.CentralCourseRepository;
 import com.acadlytic.modules.academic.repository.CentralCurriculumRepository;
 import com.acadlytic.modules.academic.repository.CentralCurriculumSubjectRepository;
@@ -38,6 +48,8 @@ import com.acadlytic.modules.academic.repository.CentralElectiveGroupRepository;
 import com.acadlytic.modules.academic.repository.CentralSemesterRepository;
 import com.acadlytic.modules.academic.repository.CentralSubjectRepository;
 import com.acadlytic.modules.academic.repository.CourseRepository;
+import com.acadlytic.modules.academic.repository.CurriculumRepository;
+import com.acadlytic.modules.academic.repository.UniversityCentralCourseRepository;
 import com.acadlytic.modules.academic.repository.UniversityRepository;
 import com.acadlytic.modules.auth.entity.AuditEventType;
 import com.acadlytic.modules.auth.entity.AuditOutcome;
@@ -56,9 +68,11 @@ import org.springframework.transaction.annotation.Transactional;
 import java.math.BigDecimal;
 import java.time.Instant;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Objects;
 import java.util.stream.Collectors;
 
 @Service
@@ -72,6 +86,8 @@ public class CentralAcademicCatalogService {
     private final CentralElectiveGroupRepository centralElectiveGroupRepository;
     private final CentralCurriculumSubjectRepository centralCurriculumSubjectRepository;
     private final CourseRepository courseRepository;
+    private final CurriculumRepository curriculumRepository;
+    private final UniversityCentralCourseRepository universityCentralCourseRepository;
     private final ElectiveFeasibilityValidator feasibilityValidator;
     private final AuditEventService auditEventService;
     private final SecurityContextService securityContextService;
@@ -86,6 +102,8 @@ public class CentralAcademicCatalogService {
             CentralElectiveGroupRepository centralElectiveGroupRepository,
             CentralCurriculumSubjectRepository centralCurriculumSubjectRepository,
             CourseRepository courseRepository,
+            CurriculumRepository curriculumRepository,
+            UniversityCentralCourseRepository universityCentralCourseRepository,
             ElectiveFeasibilityValidator feasibilityValidator,
             AuditEventService auditEventService,
             SecurityContextService securityContextService,
@@ -98,6 +116,8 @@ public class CentralAcademicCatalogService {
         this.centralElectiveGroupRepository = centralElectiveGroupRepository;
         this.centralCurriculumSubjectRepository = centralCurriculumSubjectRepository;
         this.courseRepository = courseRepository;
+        this.curriculumRepository = curriculumRepository;
+        this.universityCentralCourseRepository = universityCentralCourseRepository;
         this.feasibilityValidator = feasibilityValidator;
         this.auditEventService = auditEventService;
         this.securityContextService = securityContextService;
@@ -116,19 +136,29 @@ public class CentralAcademicCatalogService {
         return PageResponse.from(res.map(c -> toCourseResponse(c, false)));
     }
 
+    @Transactional(readOnly = true)
+    public CentralCourseResponse getCentralCourse(Long id) {
+        CentralCourse cc = centralCourseRepository.findById(id)
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
+        return toCourseResponse(cc, isCourseCurriculumReady(cc.getId()));
+    }
+
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public CentralCourseResponse createCentralCourse(CreateCentralCourseRequest req, HttpServletRequest httpRequest) {
-        University univ = universityRepository.findByIdWithLock(req.universityId())
-                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
-        if (univ.getStatus() != AcademicRecordStatus.ACTIVE) {
-            throw new AppException("UNIVERSITY_INACTIVE", "Cannot create central course under an inactive university.", HttpStatus.CONFLICT);
+        University univ = null;
+        if (req.universityId() != null) {
+            univ = universityRepository.findByIdWithLock(req.universityId())
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+            if (univ.getStatus() != AcademicRecordStatus.ACTIVE) {
+                throw new AppException("UNIVERSITY_INACTIVE", "Cannot associate course under an inactive university.", HttpStatus.CONFLICT);
+            }
         }
         String code = req.code().trim().toUpperCase(Locale.ROOT);
-        if (centralCourseRepository.existsByUniversityIdAndCode(univ.getId(), code)) {
-            throw new AppException("CENTRAL_COURSE_CODE_ALREADY_EXISTS", "A central course with this code already exists in the university.", HttpStatus.CONFLICT);
+        if (centralCourseRepository.existsByCode(code)) {
+            throw new AppException("CENTRAL_COURSE_CODE_ALREADY_EXISTS", "A central course with this code already exists in the global catalog.", HttpStatus.CONFLICT);
         }
         CentralCourse cc = new CentralCourse();
-        cc.setUniversityId(univ.getId());
+        cc.setUniversityId(null);
         cc.setCode(code);
         cc.setName(req.name().trim());
         cc.setDegreeType(req.degreeType());
@@ -139,7 +169,20 @@ public class CentralAcademicCatalogService {
         cc.setStatus(AcademicRecordStatus.ACTIVE);
         CentralCourse saved = centralCourseRepository.saveAndFlush(cc);
 
-        audit(AuditEventType.CENTRAL_COURSE_CREATED, httpRequest, Map.of("centralCourseId", saved.getId(), "universityId", univ.getId(), "code", saved.getCode()));
+        if (univ != null) {
+            UniversityCentralCourse assoc = new UniversityCentralCourse();
+            assoc.setUniversityId(univ.getId());
+            assoc.setCentralCourseId(saved.getId());
+            assoc.setSourceCourseCode(saved.getCode());
+            assoc.setStatus(AcademicRecordStatus.ACTIVE);
+            universityCentralCourseRepository.saveAndFlush(assoc);
+        }
+
+        Map<String, Object> auditMeta = new HashMap<>();
+        auditMeta.put("centralCourseId", saved.getId());
+        auditMeta.put("code", saved.getCode());
+        if (univ != null) auditMeta.put("universityId", univ.getId());
+        audit(AuditEventType.CENTRAL_COURSE_CREATED, httpRequest, auditMeta);
         return toCourseResponse(saved, false);
     }
 
@@ -167,7 +210,9 @@ public class CentralAcademicCatalogService {
     public CentralCourseResponse updateCentralCourseStatus(Long id, UpdateAcademicStatusRequest req, HttpServletRequest httpRequest) {
         CentralCourse preCheck = centralCourseRepository.findById(id)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
-        universityRepository.findByIdWithLock(preCheck.getUniversityId());
+        if (preCheck.getUniversityId() != null) {
+            universityRepository.findByIdWithLock(preCheck.getUniversityId());
+        }
         CentralCourse cc = centralCourseRepository.findByIdWithLock(id)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
         if (!cc.getVersion().equals(req.expectedVersion())) {
@@ -189,8 +234,91 @@ public class CentralAcademicCatalogService {
         if (centralCurriculumRepository.existsByCentralCourseId(id) || courseRepository.existsByCentralCourseId(id)) {
             throw new AppException("CENTRAL_COURSE_IN_USE", "Central course cannot be deleted because templates or college adoptions exist.", HttpStatus.CONFLICT);
         }
+        universityCentralCourseRepository.deleteAll(
+                universityCentralCourseRepository.findAllByCentralCourseIdOrderByIdAsc(id));
         centralCourseRepository.delete(cc);
         audit(AuditEventType.CENTRAL_COURSE_DELETED, httpRequest, Map.of("centralCourseId", id, "code", cc.getCode()));
+    }
+
+    @Transactional(readOnly = true)
+    public List<UniversityCentralCourseResponse> listUniversityCourses(Long universityId) {
+        if (!universityRepository.existsById(universityId)) {
+            throw new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND);
+        }
+        List<UniversityCentralCourse> links = universityCentralCourseRepository.findAllByUniversityIdOrderByIdAsc(universityId);
+        if (links.isEmpty()) return List.of();
+        Map<Long, CentralCourse> courseMap = centralCourseRepository
+                .findAllById(links.stream().map(UniversityCentralCourse::getCentralCourseId).toList())
+                .stream().collect(Collectors.toMap(CentralCourse::getId, c -> c));
+        return links.stream().map(l -> toAssociationResponse(l, courseMap.get(l.getCentralCourseId()))).toList();
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public UniversityCentralCourseResponse associateUniversityCourse(
+            Long universityId, AssociateUniversityCourseRequest req, HttpServletRequest httpRequest) {
+        University univ = universityRepository.findByIdWithLock(universityId)
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+        CentralCourse cc = centralCourseRepository.findByIdWithLock(req.centralCourseId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
+        if (universityCentralCourseRepository.existsByUniversityIdAndCentralCourseId(univ.getId(), cc.getId())) {
+            throw new AppException("UNIVERSITY_COURSE_ALREADY_ASSOCIATED", "This global course is already associated with the university.", HttpStatus.CONFLICT);
+        }
+        String srcCode = (req.sourceCourseCode() != null && !req.sourceCourseCode().isBlank())
+                ? req.sourceCourseCode().trim().toUpperCase(Locale.ROOT)
+                : null;
+        if (srcCode != null && universityCentralCourseRepository.existsByUniversityIdAndSourceCourseCodeAndCentralCourseIdNot(univ.getId(), srcCode, cc.getId())) {
+            throw new AppException("SOURCE_COURSE_CODE_CONFLICT", "Source course code already mapped in this university.", HttpStatus.CONFLICT);
+        }
+        validateDefaultCurriculumReference(univ.getId(), cc.getId(), req.defaultCentralCurriculumId());
+
+        UniversityCentralCourse ucc = new UniversityCentralCourse();
+        ucc.setUniversityId(univ.getId());
+        ucc.setCentralCourseId(cc.getId());
+        ucc.setSourceCourseCode(srcCode);
+        ucc.setStatus(AcademicRecordStatus.ACTIVE);
+        ucc.setDefaultCentralCurriculumId(req.defaultCentralCurriculumId());
+        UniversityCentralCourse saved = universityCentralCourseRepository.saveAndFlush(ucc);
+
+        audit(AuditEventType.UNIVERSITY_COURSE_ASSOCIATED, httpRequest, Map.of(
+                "universityId", univ.getId(), "centralCourseId", cc.getId(), "associationId", saved.getId()));
+        return toAssociationResponse(saved, cc);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public UniversityCentralCourseResponse updateUniversityCourseAssociation(
+            Long universityId, Long associationId, UpdateUniversityCourseAssociationRequest req, HttpServletRequest httpRequest) {
+        UniversityCentralCourse ucc = universityCentralCourseRepository.findById(associationId)
+                .filter(a -> a.getUniversityId().equals(universityId))
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University course association not found.", HttpStatus.NOT_FOUND));
+        if (!ucc.getVersion().equals(req.expectedVersion())) {
+            throw new AppException("STALE_ACADEMIC_VERSION", "University course association has been modified.", HttpStatus.CONFLICT);
+        }
+        CentralCourse cc = centralCourseRepository.findById(ucc.getCentralCourseId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
+        String srcCode = (req.sourceCourseCode() != null && !req.sourceCourseCode().isBlank())
+                ? req.sourceCourseCode().trim().toUpperCase(Locale.ROOT)
+                : null;
+        if (srcCode != null && universityCentralCourseRepository.existsByUniversityIdAndSourceCourseCodeAndCentralCourseIdNot(universityId, srcCode, cc.getId())) {
+            throw new AppException("SOURCE_COURSE_CODE_CONFLICT", "Source course code already mapped in this university.", HttpStatus.CONFLICT);
+        }
+        validateDefaultCurriculumReference(universityId, cc.getId(), req.defaultCentralCurriculumId());
+        ucc.setStatus(req.status());
+        ucc.setSourceCourseCode(srcCode);
+        ucc.setDefaultCentralCurriculumId(req.defaultCentralCurriculumId());
+        UniversityCentralCourse saved = universityCentralCourseRepository.saveAndFlush(ucc);
+        audit(AuditEventType.UNIVERSITY_COURSE_UPDATED, httpRequest, Map.of(
+                "universityId", universityId, "centralCourseId", cc.getId(), "status", saved.getStatus().name()));
+        return toAssociationResponse(saved, cc);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public void removeUniversityCourseAssociation(Long universityId, Long associationId, HttpServletRequest httpRequest) {
+        UniversityCentralCourse ucc = universityCentralCourseRepository.findById(associationId)
+                .filter(a -> a.getUniversityId().equals(universityId))
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University course association not found.", HttpStatus.NOT_FOUND));
+        universityCentralCourseRepository.delete(ucc);
+        audit(AuditEventType.UNIVERSITY_COURSE_UPDATED, httpRequest, Map.of(
+                "universityId", universityId, "centralCourseId", ucc.getCentralCourseId(), "action", "REMOVED"));
     }
 
     @Transactional(readOnly = true)
@@ -205,18 +333,22 @@ public class CentralAcademicCatalogService {
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public CentralSubjectResponse createCentralSubject(CreateCentralSubjectRequest req, HttpServletRequest httpRequest) {
-        University univ = universityRepository.findByIdWithLock(req.universityId())
-                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
-        if (univ.getStatus() != AcademicRecordStatus.ACTIVE) {
-            throw new AppException("UNIVERSITY_INACTIVE", "Cannot create central subject under an inactive university.", HttpStatus.CONFLICT);
+        Long univId = null;
+        if (req.universityId() != null) {
+            University univ = universityRepository.findByIdWithLock(req.universityId())
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+            if (univ.getStatus() != AcademicRecordStatus.ACTIVE) {
+                throw new AppException("UNIVERSITY_INACTIVE", "Cannot create central subject under an inactive university.", HttpStatus.CONFLICT);
+            }
+            univId = univ.getId();
         }
         String code = req.officialCode().trim().toUpperCase(Locale.ROOT);
         String ctx = req.contextKey().trim().toUpperCase(Locale.ROOT);
-        if (centralSubjectRepository.existsByUniversityIdAndOfficialCodeAndContextKey(univ.getId(), code, ctx)) {
+        if (centralSubjectRepository.existsByOfficialCodeAndContextKey(code, ctx)) {
             throw new AppException("CENTRAL_SUBJECT_CODE_ALREADY_EXISTS", "A central subject with this official code and context already exists.", HttpStatus.CONFLICT);
         }
         CentralSubject cs = new CentralSubject();
-        cs.setUniversityId(univ.getId());
+        cs.setUniversityId(null);
         cs.setOfficialCode(code);
         cs.setOfficialName(req.officialName().trim());
         cs.setContextKey(ctx);
@@ -275,14 +407,23 @@ public class CentralAcademicCatalogService {
             Long centralCourseId, CreateCentralCurriculumRequest req, HttpServletRequest httpRequest) {
         CentralCourse cc = centralCourseRepository.findByIdWithLock(centralCourseId)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
-        University univ = universityRepository.findByIdWithLock(cc.getUniversityId())
-                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
-        if (univ.getStatus() != AcademicRecordStatus.ACTIVE || cc.getStatus() != AcademicRecordStatus.ACTIVE) {
-            throw new AppException("CENTRAL_COURSE_INACTIVE", "Cannot create curriculum template under an inactive university or central course.", HttpStatus.CONFLICT);
+        Long templateUnivId = req.universityId();
+        if (Boolean.TRUE.equals(req.platformDefault()) && templateUnivId != null) {
+            throw new AppException("VALIDATION_ERROR", "Platform default templates must be global (universityId must be null).", HttpStatus.BAD_REQUEST);
+        }
+        if (templateUnivId != null) {
+            University univ = universityRepository.findByIdWithLock(templateUnivId)
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+            if (univ.getStatus() != AcademicRecordStatus.ACTIVE) {
+                throw new AppException("UNIVERSITY_INACTIVE", "Cannot create curriculum template under an inactive university.", HttpStatus.CONFLICT);
+            }
+        }
+        if (cc.getStatus() != AcademicRecordStatus.ACTIVE) {
+            throw new AppException("CENTRAL_COURSE_INACTIVE", "Cannot create curriculum template under an inactive central course.", HttpStatus.CONFLICT);
         }
         int nextVer = centralCurriculumRepository.findMaxVersionNumber(centralCourseId) + 1;
         CentralCurriculum c = new CentralCurriculum();
-        c.setUniversityId(cc.getUniversityId());
+        c.setUniversityId(templateUnivId);
         c.setCentralCourseId(centralCourseId);
         c.setVersionNumber(nextVer);
         c.setVersionLabel(req.versionLabel().trim());
@@ -291,11 +432,192 @@ public class CentralAcademicCatalogService {
         c.setDurationSemesters(req.durationSemesters());
         c.setSyllabusSourceTitle(req.syllabusSourceTitle() != null && !req.syllabusSourceTitle().isBlank() ? req.syllabusSourceTitle().trim() : null);
         c.setSyllabusSourceUrl(req.syllabusSourceUrl() != null && !req.syllabusSourceUrl().isBlank() ? req.syllabusSourceUrl().trim() : null);
-        c.setVerificationStatus(CentralTemplateVerificationStatus.UNVERIFIED);
+        c.setVerificationStatus(Boolean.TRUE.equals(req.platformDefault())
+                ? CentralTemplateVerificationStatus.PLATFORM_DEFAULT
+                : CentralTemplateVerificationStatus.UNVERIFIED);
         c.setStatus(CurriculumStatus.DRAFT);
         CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(c);
 
+        // BR-04: Automatically generate 1..durationSemesters CentralSemester rows
+        for (int sNum = 1; sNum <= saved.getDurationSemesters(); sNum++) {
+            CentralSemester sem = new CentralSemester();
+            sem.setUniversityId(saved.getUniversityId());
+            sem.setCentralCurriculumId(saved.getId());
+            sem.setSemesterNumber(sNum);
+            sem.setName("Semester " + sNum);
+            centralSemesterRepository.save(sem);
+        }
+        centralSemesterRepository.flush();
+
         audit(AuditEventType.CENTRAL_CURRICULUM_CREATED, httpRequest, Map.of("centralCurriculumId", saved.getId(), "centralCourseId", centralCourseId, "versionNumber", nextVer));
+        return assembleDetail(saved);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse updateCentralCurriculum(
+            Long curriculumId, UpdateCentralCurriculumRequest req, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
+        if (c.getVerificationStatus() == CentralTemplateVerificationStatus.PLATFORM_DEFAULT && req.universityId() != null) {
+            throw new AppException("VALIDATION_ERROR", "Platform default templates must be global (universityId must be null).", HttpStatus.BAD_REQUEST);
+        }
+        if (req.universityId() != null) {
+            University univ = universityRepository.findByIdWithLock(req.universityId())
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+            if (univ.getStatus() != AcademicRecordStatus.ACTIVE) {
+                throw new AppException("UNIVERSITY_INACTIVE", "Target university is inactive.", HttpStatus.CONFLICT);
+            }
+        }
+        int oldDur = c.getDurationSemesters();
+        int newDur = req.durationSemesters();
+        if (newDur < oldDur) {
+            List<CentralSemester> extra = centralSemesterRepository
+                    .findAllByCentralCurriculumIdOrderBySemesterNumberAsc(c.getId()).stream()
+                    .filter(s -> s.getSemesterNumber() > newDur)
+                    .toList();
+            for (CentralSemester s : extra) {
+                if (centralCurriculumSubjectRepository.countByCentralSemesterId(s.getId()) > 0
+                        || !centralElectiveGroupRepository.findAllByCentralSemesterIdOrderByIdAsc(s.getId()).isEmpty()) {
+                    throw new AppException("SEMESTER_IN_USE", "Cannot shrink duration: Semester " + s.getSemesterNumber() + " contains assignments or elective groups.", HttpStatus.CONFLICT);
+                }
+            }
+            centralSemesterRepository.deleteAll(extra);
+        } else if (newDur > oldDur) {
+            for (int sNum = oldDur + 1; sNum <= newDur; sNum++) {
+                if (!centralSemesterRepository.existsByCentralCurriculumIdAndSemesterNumber(c.getId(), sNum)) {
+                    CentralSemester sem = new CentralSemester();
+                    sem.setUniversityId(req.universityId());
+                    sem.setCentralCurriculumId(c.getId());
+                    sem.setSemesterNumber(sNum);
+                    sem.setName("Semester " + sNum);
+                    centralSemesterRepository.save(sem);
+                }
+            }
+        }
+        c.setUniversityId(req.universityId());
+        c.setVersionLabel(req.versionLabel().trim());
+        c.setSchemeLabel(req.schemeLabel().trim());
+        c.setAcademicYearRef(req.academicYearRef() != null && !req.academicYearRef().isBlank() ? req.academicYearRef().trim() : null);
+        c.setDurationSemesters(newDur);
+        c.setSyllabusSourceTitle(req.syllabusSourceTitle() != null && !req.syllabusSourceTitle().isBlank() ? req.syllabusSourceTitle().trim() : null);
+        c.setSyllabusSourceUrl(req.syllabusSourceUrl() != null && !req.syllabusSourceUrl().isBlank() ? req.syllabusSourceUrl().trim() : null);
+        CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_UPDATED, httpRequest, Map.of("centralCurriculumId", saved.getId(), "version", saved.getVersion()));
+        return assembleDetail(saved);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public void deleteDraftCentralCurriculum(Long curriculumId, Long expectedVersion, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, expectedVersion);
+        if (curriculumRepository.existsBySourceCentralCurriculumId(c.getId())) {
+            throw new AppException("CENTRAL_CURRICULUM_IN_USE", "Cannot delete template referenced by college curricula.", HttpStatus.CONFLICT);
+        }
+        centralCurriculumSubjectRepository.deleteAllByCentralCurriculumId(c.getId());
+        centralElectiveGroupRepository.deleteAllByCentralCurriculumId(c.getId());
+        centralSemesterRepository.deleteAllByCentralCurriculumId(c.getId());
+        centralCurriculumRepository.delete(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_DELETED, httpRequest, Map.of("centralCurriculumId", curriculumId));
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse cloneCentralCurriculum(
+            Long sourceCurriculumId, CloneCentralCurriculumRequest req, HttpServletRequest httpRequest) {
+        CentralCurriculum source = centralCurriculumRepository.findByIdWithLock(sourceCurriculumId)
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central curriculum template not found.", HttpStatus.NOT_FOUND));
+        CentralCourse cc = centralCourseRepository.findByIdWithLock(source.getCentralCourseId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
+        if (cc.getStatus() != AcademicRecordStatus.ACTIVE) {
+            throw new AppException("CENTRAL_COURSE_INACTIVE", "Cannot clone template under an inactive central course.", HttpStatus.CONFLICT);
+        }
+        Long targetUnivId = req.universityId() != null ? req.universityId() : source.getUniversityId();
+        if (Boolean.TRUE.equals(req.platformDefault()) && req.universityId() == null) {
+            targetUnivId = null;
+        }
+        if (Boolean.TRUE.equals(req.platformDefault()) && targetUnivId != null) {
+            throw new AppException("VALIDATION_ERROR", "Platform default templates must be global (universityId must be null).", HttpStatus.BAD_REQUEST);
+        }
+        if (targetUnivId != null) {
+            University univ = universityRepository.findByIdWithLock(targetUnivId)
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+            if (univ.getStatus() != AcademicRecordStatus.ACTIVE) {
+                throw new AppException("UNIVERSITY_INACTIVE", "Target university is inactive.", HttpStatus.CONFLICT);
+            }
+        }
+        int nextVer = centralCurriculumRepository.findMaxVersionNumber(cc.getId()) + 1;
+        CentralCurriculum clone = new CentralCurriculum();
+        clone.setUniversityId(targetUnivId);
+        clone.setCentralCourseId(cc.getId());
+        clone.setClonedFromCentralCurriculumId(source.getId());
+        clone.setVersionNumber(nextVer);
+        clone.setVersionLabel(req.versionLabel().trim());
+        clone.setSchemeLabel(source.getSchemeLabel());
+        clone.setAcademicYearRef(source.getAcademicYearRef());
+        clone.setDurationSemesters(source.getDurationSemesters());
+        clone.setSyllabusSourceTitle(source.getSyllabusSourceTitle());
+        clone.setSyllabusSourceUrl(source.getSyllabusSourceUrl());
+        clone.setVerificationStatus(Boolean.TRUE.equals(req.platformDefault())
+                ? CentralTemplateVerificationStatus.PLATFORM_DEFAULT
+                : (targetUnivId == null && source.getVerificationStatus() == CentralTemplateVerificationStatus.PLATFORM_DEFAULT
+                        ? CentralTemplateVerificationStatus.PLATFORM_DEFAULT
+                        : CentralTemplateVerificationStatus.UNVERIFIED));
+        clone.setStatus(CurriculumStatus.DRAFT);
+        CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(clone);
+
+        List<CentralSemester> srcSems = centralSemesterRepository.findAllByCentralCurriculumIdOrderBySemesterNumberAsc(source.getId());
+        Map<Long, CentralSemester> semMap = new HashMap<>();
+        for (CentralSemester ss : srcSems) {
+            CentralSemester ns = new CentralSemester();
+            ns.setUniversityId(saved.getUniversityId());
+            ns.setCentralCurriculumId(saved.getId());
+            ns.setSemesterNumber(ss.getSemesterNumber());
+            ns.setName(ss.getName());
+            ns = centralSemesterRepository.saveAndFlush(ns);
+            semMap.put(ss.getId(), ns);
+        }
+
+        List<CentralElectiveGroup> srcGroups = centralElectiveGroupRepository.findAllByCentralCurriculumIdOrderByCentralSemesterIdAscIdAsc(source.getId());
+        Map<Long, CentralElectiveGroup> groupMap = new HashMap<>();
+        for (CentralElectiveGroup sg : srcGroups) {
+            CentralSemester ns = semMap.get(sg.getCentralSemesterId());
+            CentralElectiveGroup ng = new CentralElectiveGroup();
+            ng.setUniversityId(saved.getUniversityId());
+            ng.setCentralCurriculumId(saved.getId());
+            ng.setCentralSemesterId(ns.getId());
+            ng.setCode(sg.getCode());
+            ng.setName(sg.getName());
+            ng.setMinSelectCount(sg.getMinSelectCount());
+            ng.setMaxSelectCount(sg.getMaxSelectCount());
+            ng.setRequiredCredits(sg.getRequiredCredits());
+            ng = centralElectiveGroupRepository.saveAndFlush(ng);
+            groupMap.put(sg.getId(), ng);
+        }
+
+        List<CentralCurriculumSubject> srcAssigns = centralCurriculumSubjectRepository
+                .findAllByCentralCurriculumIdOrderByCentralSemesterIdAscDisplayOrderAscIdAsc(source.getId());
+        for (CentralCurriculumSubject sa : srcAssigns) {
+            CentralSemester ns = semMap.get(sa.getCentralSemesterId());
+            CentralElectiveGroup ng = sa.getCentralElectiveGroupId() != null ? groupMap.get(sa.getCentralElectiveGroupId()) : null;
+            CentralCurriculumSubject na = new CentralCurriculumSubject();
+            na.setUniversityId(saved.getUniversityId());
+            na.setCentralCurriculumId(saved.getId());
+            na.setCentralSemesterId(ns.getId());
+            na.setCentralSubjectId(sa.getCentralSubjectId());
+            na.setCentralElectiveGroupId(ng != null ? ng.getId() : null);
+            na.setOfficialAssignmentCode(sa.getOfficialAssignmentCode());
+            na.setOfficialSubjectCode(sa.getOfficialSubjectCode());
+            na.setOfficialSubjectName(sa.getOfficialSubjectName());
+            na.setUnitType(sa.getUnitType());
+            na.setRequirementType(sa.getRequirementType());
+            na.setIsMandatoryOfficial(sa.getIsMandatoryOfficial());
+            na.setCredits(sa.getCredits());
+            na.setMaxMarks(sa.getMaxMarks());
+            na.setPassingMarks(sa.getPassingMarks());
+            na.setDisplayOrder(sa.getDisplayOrder());
+            centralCurriculumSubjectRepository.save(na);
+        }
+        centralCurriculumSubjectRepository.flush();
+
+        audit(AuditEventType.CENTRAL_CURRICULUM_CLONED, httpRequest, Map.of(
+                "centralCurriculumId", saved.getId(), "clonedFromId", source.getId(), "versionNumber", nextVer));
         return assembleDetail(saved);
     }
 
@@ -319,6 +641,37 @@ public class CentralAcademicCatalogService {
         c.setVersion(c.getVersion() + 1);
         centralCurriculumRepository.saveAndFlush(c);
         audit(AuditEventType.CENTRAL_CURRICULUM_STRUCTURE_UPDATED, httpRequest, Map.of("centralCurriculumId", c.getId(), "action", "ADD_SEMESTER", "semesterNumber", req.semesterNumber()));
+        return assembleDetail(c);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse updateCentralSemester(
+            Long curriculumId, Long semesterId, UpdateCentralSemesterRequest req, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
+        CentralSemester sem = centralSemesterRepository.findByIdAndCentralCurriculumId(semesterId, c.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central semester not found in curriculum.", HttpStatus.NOT_FOUND));
+        sem.setName(req.name().trim());
+        centralSemesterRepository.saveAndFlush(sem);
+        c.setVersion(c.getVersion() + 1);
+        centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_STRUCTURE_UPDATED, httpRequest, Map.of("centralCurriculumId", c.getId(), "action", "UPDATE_SEMESTER", "semesterId", semesterId));
+        return assembleDetail(c);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse deleteCentralSemester(
+            Long curriculumId, Long semesterId, Long expectedCurriculumVersion, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, expectedCurriculumVersion);
+        CentralSemester sem = centralSemesterRepository.findByIdAndCentralCurriculumId(semesterId, c.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central semester not found in curriculum.", HttpStatus.NOT_FOUND));
+        if (centralCurriculumSubjectRepository.countByCentralSemesterId(sem.getId()) > 0
+                || !centralElectiveGroupRepository.findAllByCentralSemesterIdOrderByIdAsc(sem.getId()).isEmpty()) {
+            throw new AppException("SEMESTER_IN_USE", "Remove assignments and elective groups before deleting semester.", HttpStatus.CONFLICT);
+        }
+        centralSemesterRepository.delete(sem);
+        c.setVersion(c.getVersion() + 1);
+        centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_STRUCTURE_UPDATED, httpRequest, Map.of("centralCurriculumId", c.getId(), "action", "DELETE_SEMESTER", "semesterId", semesterId));
         return assembleDetail(c);
     }
 
@@ -353,13 +706,59 @@ public class CentralAcademicCatalogService {
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse updateCentralElectiveGroup(
+            Long curriculumId, Long semesterId, Long groupId, UpdateCentralElectiveGroupRequest req, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
+        CentralSemester sem = centralSemesterRepository.findByIdAndCentralCurriculumId(semesterId, c.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central semester not found in curriculum.", HttpStatus.NOT_FOUND));
+        CentralElectiveGroup eg = centralElectiveGroupRepository.findByIdAndCentralSemesterId(groupId, sem.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central elective group not found in semester.", HttpStatus.NOT_FOUND));
+        if (req.maxSelectCount() < req.minSelectCount()) {
+            throw new AppException("VALIDATION_ERROR", "maxSelectCount must be >= minSelectCount.", HttpStatus.BAD_REQUEST);
+        }
+        String code = req.code().trim().toUpperCase(Locale.ROOT);
+        if (centralElectiveGroupRepository.existsByCentralSemesterIdAndCodeAndIdNot(sem.getId(), code, eg.getId())) {
+            throw new AppException("ELECTIVE_GROUP_CODE_ALREADY_EXISTS", "Elective group code already exists in semester.", HttpStatus.CONFLICT);
+        }
+        eg.setCode(code);
+        eg.setName(req.name().trim());
+        eg.setMinSelectCount(req.minSelectCount());
+        eg.setMaxSelectCount(req.maxSelectCount());
+        eg.setRequiredCredits(req.requiredCredits());
+        centralElectiveGroupRepository.saveAndFlush(eg);
+
+        c.setVersion(c.getVersion() + 1);
+        centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_STRUCTURE_UPDATED, httpRequest, Map.of("centralCurriculumId", c.getId(), "action", "UPDATE_ELECTIVE_GROUP", "groupId", groupId));
+        return assembleDetail(c);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse deleteCentralElectiveGroup(
+            Long curriculumId, Long semesterId, Long groupId, Long expectedCurriculumVersion, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, expectedCurriculumVersion);
+        CentralSemester sem = centralSemesterRepository.findByIdAndCentralCurriculumId(semesterId, c.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central semester not found in curriculum.", HttpStatus.NOT_FOUND));
+        CentralElectiveGroup eg = centralElectiveGroupRepository.findByIdAndCentralSemesterId(groupId, sem.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central elective group not found in semester.", HttpStatus.NOT_FOUND));
+        if (centralCurriculumSubjectRepository.existsByCentralElectiveGroupId(eg.getId())) {
+            throw new AppException("ELECTIVE_GROUP_IN_USE", "Remove or reassign elective subjects before deleting this elective group.", HttpStatus.CONFLICT);
+        }
+        centralElectiveGroupRepository.delete(eg);
+        c.setVersion(c.getVersion() + 1);
+        centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_STRUCTURE_UPDATED, httpRequest, Map.of("centralCurriculumId", c.getId(), "action", "DELETE_ELECTIVE_GROUP", "groupId", groupId));
+        return assembleDetail(c);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public CentralCurriculumDetailResponse assignCentralSubject(
             Long curriculumId, Long semesterId, CreateCentralCurriculumSubjectRequest req, HttpServletRequest httpRequest) {
         CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
         CentralSemester sem = centralSemesterRepository.findByIdAndCentralCurriculumId(semesterId, c.getId())
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central semester not found in curriculum.", HttpStatus.NOT_FOUND));
-        CentralSubject subj = centralSubjectRepository.findByIdAndUniversityId(req.centralSubjectId(), c.getUniversityId())
-                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central subject not found for this university.", HttpStatus.NOT_FOUND));
+        CentralSubject subj = centralSubjectRepository.findById(req.centralSubjectId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central subject not found.", HttpStatus.NOT_FOUND));
         if (subj.getStatus() != AcademicRecordStatus.ACTIVE) {
             throw new AppException("SUBJECT_INACTIVE", "Cannot assign an inactive central subject.", HttpStatus.CONFLICT);
         }
@@ -410,12 +809,87 @@ public class CentralAcademicCatalogService {
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse updateCentralAssignment(
+            Long curriculumId, Long semesterId, Long assignmentId, UpdateCentralCurriculumSubjectRequest req, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
+        CentralSemester sem = centralSemesterRepository.findByIdAndCentralCurriculumId(semesterId, c.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central semester not found in curriculum.", HttpStatus.NOT_FOUND));
+        CentralCurriculumSubject ccs = centralCurriculumSubjectRepository.findByIdAndCentralCurriculumId(assignmentId, c.getId())
+                .filter(a -> a.getCentralSemesterId().equals(sem.getId()))
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central subject assignment not found.", HttpStatus.NOT_FOUND));
+        validateCreditsAndMarks(req.requirementType(), req.credits(), req.maxMarks(), req.passingMarks());
+        if (req.requirementType() == CurriculumRequirementType.ELECTIVE) {
+            if (req.centralElectiveGroupId() == null) {
+                throw new AppException("VALIDATION_ERROR", "Elective assignments must specify centralElectiveGroupId.", HttpStatus.BAD_REQUEST);
+            }
+            centralElectiveGroupRepository.findByIdAndCentralSemesterId(req.centralElectiveGroupId(), sem.getId())
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central elective group not found in semester.", HttpStatus.NOT_FOUND));
+        } else if (req.centralElectiveGroupId() != null) {
+            throw new AppException("VALIDATION_ERROR", "Only ELECTIVE assignments may specify centralElectiveGroupId.", HttpStatus.BAD_REQUEST);
+        }
+        String assignCode = (req.officialAssignmentCode() != null && !req.officialAssignmentCode().isBlank())
+                ? req.officialAssignmentCode().trim().toUpperCase(Locale.ROOT)
+                : null;
+        String effective = assignCode != null ? assignCode : ccs.getOfficialSubjectCode();
+        if (centralCurriculumSubjectRepository.existsByCentralSemesterIdAndEffectiveCodeAndIdNot(sem.getId(), effective, ccs.getId())) {
+            throw new AppException("EFFECTIVE_SUBJECT_CODE_CONFLICT", "Effective official code conflicts with another assignment in this semester.", HttpStatus.CONFLICT);
+        }
+        ccs.setCentralElectiveGroupId(req.centralElectiveGroupId());
+        ccs.setOfficialAssignmentCode(assignCode);
+        ccs.setUnitType(req.unitType());
+        ccs.setRequirementType(req.requirementType());
+        ccs.setIsMandatoryOfficial(req.isMandatoryOfficial());
+        ccs.setCredits(req.credits());
+        ccs.setMaxMarks(req.maxMarks());
+        ccs.setPassingMarks(req.passingMarks());
+        ccs.setDisplayOrder(req.displayOrder());
+        centralCurriculumSubjectRepository.saveAndFlush(ccs);
+
+        c.setVersion(c.getVersion() + 1);
+        centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_STRUCTURE_UPDATED, httpRequest, Map.of("centralCurriculumId", c.getId(), "action", "UPDATE_ASSIGNMENT", "assignmentId", assignmentId));
+        return assembleDetail(c);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse removeCentralAssignment(
+            Long curriculumId, Long semesterId, Long assignmentId, Long expectedCurriculumVersion, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, expectedCurriculumVersion);
+        CentralSemester sem = centralSemesterRepository.findByIdAndCentralCurriculumId(semesterId, c.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central semester not found in curriculum.", HttpStatus.NOT_FOUND));
+        CentralCurriculumSubject ccs = centralCurriculumSubjectRepository.findByIdAndCentralCurriculumId(assignmentId, c.getId())
+                .filter(a -> a.getCentralSemesterId().equals(sem.getId()))
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central subject assignment not found.", HttpStatus.NOT_FOUND));
+        centralCurriculumSubjectRepository.delete(ccs);
+        c.setVersion(c.getVersion() + 1);
+        centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_STRUCTURE_UPDATED, httpRequest, Map.of("centralCurriculumId", c.getId(), "action", "REMOVE_ASSIGNMENT", "assignmentId", assignmentId));
+        return assembleDetail(c);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public CentralCurriculumDetailResponse verifyCentralCurriculum(
             Long curriculumId, CurriculumVersionRequest req, HttpServletRequest httpRequest) {
         CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
+        if (c.getUniversityId() == null) {
+            throw new AppException("VALIDATION_ERROR", "Global templates without a specific university cannot be marked as Verified Official; mark as Platform Default instead.", HttpStatus.BAD_REQUEST);
+        }
         c.setVerificationStatus(CentralTemplateVerificationStatus.VERIFIED_OFFICIAL);
         CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(c);
         audit(AuditEventType.CENTRAL_CURRICULUM_VERIFIED, httpRequest, Map.of("centralCurriculumId", saved.getId(), "version", saved.getVersion()));
+        return assembleDetail(saved);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CentralCurriculumDetailResponse markAsPlatformDefault(
+            Long curriculumId, CurriculumVersionRequest req, HttpServletRequest httpRequest) {
+        CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
+        if (c.getUniversityId() != null) {
+            throw new AppException("VALIDATION_ERROR", "Only global templates (without a specific university) can be marked as Platform Default.", HttpStatus.BAD_REQUEST);
+        }
+        c.setVerificationStatus(CentralTemplateVerificationStatus.PLATFORM_DEFAULT);
+        CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(c);
+        audit(AuditEventType.CENTRAL_CURRICULUM_UPDATED, httpRequest, Map.of("centralCurriculumId", saved.getId(), "verificationStatus", "PLATFORM_DEFAULT"));
         return assembleDetail(saved);
     }
 
@@ -424,14 +898,17 @@ public class CentralAcademicCatalogService {
             Long curriculumId, CurriculumVersionRequest req, HttpServletRequest httpRequest) {
         CentralCurriculum preCheck = centralCurriculumRepository.findById(curriculumId)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central curriculum template not found.", HttpStatus.NOT_FOUND));
-        University univ = universityRepository.findByIdWithLock(preCheck.getUniversityId())
-                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+        University univ = null;
+        if (preCheck.getUniversityId() != null) {
+            univ = universityRepository.findByIdWithLock(preCheck.getUniversityId())
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
+        }
         CentralCourse cc = centralCourseRepository.findByIdWithLock(preCheck.getCentralCourseId())
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
         CentralCurriculum c = centralCurriculumRepository.findByIdWithLock(curriculumId)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central curriculum template not found.", HttpStatus.NOT_FOUND));
 
-        if (univ.getStatus() != AcademicRecordStatus.ACTIVE || cc.getStatus() != AcademicRecordStatus.ACTIVE) {
+        if ((univ != null && univ.getStatus() != AcademicRecordStatus.ACTIVE) || cc.getStatus() != AcademicRecordStatus.ACTIVE) {
             throw new AppException("CENTRAL_COURSE_INACTIVE", "Cannot publish template under an inactive university or central course.", HttpStatus.CONFLICT);
         }
         if (c.getStatus() != CurriculumStatus.DRAFT) {
@@ -440,8 +917,8 @@ public class CentralAcademicCatalogService {
         if (!c.getVersion().equals(req.expectedCurriculumVersion())) {
             throw new AppException("STALE_CENTRAL_CURRICULUM_VERSION", "Central curriculum has been modified. Refresh and retry.", HttpStatus.CONFLICT);
         }
-        if (c.getVerificationStatus() != CentralTemplateVerificationStatus.VERIFIED_OFFICIAL) {
-            throw new AppException("CENTRAL_TEMPLATE_UNVERIFIED", "Central curriculum template must be VERIFIED_OFFICIAL before publication.", HttpStatus.CONFLICT);
+        if (c.getVerificationStatus() == CentralTemplateVerificationStatus.UNVERIFIED) {
+            throw new AppException("CENTRAL_TEMPLATE_UNVERIFIED", "Central curriculum template must be marked as PLATFORM_DEFAULT or VERIFIED_OFFICIAL before publication.", HttpStatus.CONFLICT);
         }
 
         validateCentralStructureComplete(c);
@@ -449,6 +926,22 @@ public class CentralAcademicCatalogService {
         c.setStatus(CurriculumStatus.PUBLISHED);
         c.setPublishedAt(Instant.now());
         CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(c);
+        if (saved.getUniversityId() != null) {
+            universityCentralCourseRepository
+                    .findByUniversityIdAndCentralCourseId(saved.getUniversityId(), saved.getCentralCourseId())
+                    .ifPresent(ucc -> {
+                        Long currentDefaultId = ucc.getDefaultCentralCurriculumId();
+                        boolean shouldPromote = currentDefaultId == null
+                                || centralCurriculumRepository.findById(currentDefaultId)
+                                        .map(prev -> prev.getStatus() != CurriculumStatus.PUBLISHED
+                                                || prev.getVersionNumber() < saved.getVersionNumber())
+                                        .orElse(true);
+                        if (shouldPromote) {
+                            ucc.setDefaultCentralCurriculumId(saved.getId());
+                            universityCentralCourseRepository.saveAndFlush(ucc);
+                        }
+                    });
+        }
         audit(AuditEventType.CENTRAL_CURRICULUM_PUBLISHED, httpRequest, Map.of("centralCurriculumId", saved.getId(), "versionNumber", saved.getVersionNumber()));
         return assembleDetail(saved);
     }
@@ -458,7 +951,9 @@ public class CentralAcademicCatalogService {
             Long curriculumId, CurriculumVersionRequest req, HttpServletRequest httpRequest) {
         CentralCurriculum preCheck = centralCurriculumRepository.findById(curriculumId)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central curriculum template not found.", HttpStatus.NOT_FOUND));
-        universityRepository.findByIdWithLock(preCheck.getUniversityId());
+        if (preCheck.getUniversityId() != null) {
+            universityRepository.findByIdWithLock(preCheck.getUniversityId());
+        }
         centralCourseRepository.findByIdWithLock(preCheck.getCentralCourseId());
         CentralCurriculum c = centralCurriculumRepository.findByIdWithLock(curriculumId)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central curriculum template not found.", HttpStatus.NOT_FOUND));
@@ -471,6 +966,25 @@ public class CentralAcademicCatalogService {
         c.setStatus(CurriculumStatus.ARCHIVED);
         c.setArchivedAt(Instant.now());
         CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(c);
+        if (saved.getUniversityId() != null) {
+            universityCentralCourseRepository
+                    .findByUniversityIdAndCentralCourseId(saved.getUniversityId(), saved.getCentralCourseId())
+                    .filter(ucc -> saved.getId().equals(ucc.getDefaultCentralCurriculumId()))
+                    .ifPresent(ucc -> {
+                        Long replacementId = centralCurriculumRepository
+                                .findAllByCentralCourseIdAndStatusAndVerificationStatusInOrderByVersionNumberDesc(
+                                        saved.getCentralCourseId(),
+                                        CurriculumStatus.PUBLISHED,
+                                        List.of(CentralTemplateVerificationStatus.VERIFIED_OFFICIAL, CentralTemplateVerificationStatus.PLATFORM_DEFAULT))
+                                .stream()
+                                .filter(t -> saved.getUniversityId().equals(t.getUniversityId()))
+                                .map(CentralCurriculum::getId)
+                                .findFirst()
+                                .orElse(null);
+                        ucc.setDefaultCentralCurriculumId(replacementId);
+                        universityCentralCourseRepository.saveAndFlush(ucc);
+                    });
+        }
         audit(AuditEventType.CENTRAL_CURRICULUM_ARCHIVED, httpRequest, Map.of("centralCurriculumId", saved.getId(), "versionNumber", saved.getVersionNumber()));
         return assembleDetail(saved);
     }
@@ -544,9 +1058,82 @@ public class CentralAcademicCatalogService {
 
     private boolean isCourseCurriculumReady(Long centralCourseId) {
         return !centralCurriculumRepository
-                .findAllByCentralCourseIdAndStatusAndVerificationStatusOrderByVersionNumberDesc(
-                        centralCourseId, CurriculumStatus.PUBLISHED, CentralTemplateVerificationStatus.VERIFIED_OFFICIAL)
+                .findAllByCentralCourseIdAndStatusAndVerificationStatusInOrderByVersionNumberDesc(
+                        centralCourseId,
+                        CurriculumStatus.PUBLISHED,
+                        List.of(CentralTemplateVerificationStatus.VERIFIED_OFFICIAL, CentralTemplateVerificationStatus.PLATFORM_DEFAULT))
                 .isEmpty();
+    }
+
+    private CentralCurriculumReadinessResponse evaluateReadiness(
+            CentralCurriculum c,
+            List<CentralSemester> sems,
+            List<CentralElectiveGroup> groups,
+            List<CentralCurriculumSubject> subjs) {
+        List<CentralCurriculumReadinessResponse.ReadinessIssue> issues = new ArrayList<>();
+        if (sems.size() != c.getDurationSemesters()) {
+            issues.add(new CentralCurriculumReadinessResponse.ReadinessIssue(
+                    "CURRICULUM_INCOMPLETE_SEMESTERS", null, null,
+                    "All " + c.getDurationSemesters() + " semesters must be configured (" + sems.size() + " present)."));
+        }
+        Map<Long, List<CentralCurriculumSubject>> subjsBySem = subjs.stream()
+                .collect(Collectors.groupingBy(CentralCurriculumSubject::getCentralSemesterId));
+        Map<Long, Integer> semNumberById = sems.stream()
+                .collect(Collectors.toMap(CentralSemester::getId, CentralSemester::getSemesterNumber));
+        for (int i = 0; i < sems.size(); i++) {
+            CentralSemester s = sems.get(i);
+            if (!s.getSemesterNumber().equals(i + 1)) {
+                issues.add(new CentralCurriculumReadinessResponse.ReadinessIssue(
+                        "CURRICULUM_INCOMPLETE_SEMESTERS", s.getSemesterNumber(), null,
+                        "Semesters must be numbered contiguously from 1 to " + c.getDurationSemesters() + "."));
+            }
+            if (subjsBySem.getOrDefault(s.getId(), List.of()).isEmpty()) {
+                issues.add(new CentralCurriculumReadinessResponse.ReadinessIssue(
+                        "CURRICULUM_EMPTY_SEMESTER", s.getSemesterNumber(), null,
+                        "Semester " + s.getSemesterNumber() + " must have at least one subject assignment."));
+            }
+        }
+        Map<Long, List<BigDecimal>> creditsByGroup = subjs.stream()
+                .filter(s -> s.getRequirementType() == CurriculumRequirementType.ELECTIVE && s.getCentralElectiveGroupId() != null)
+                .collect(Collectors.groupingBy(CentralCurriculumSubject::getCentralElectiveGroupId,
+                        Collectors.mapping(CentralCurriculumSubject::getCredits, Collectors.toList())));
+        long cumulativeWork = 0L;
+        for (CentralElectiveGroup eg : groups) {
+            Integer semNum = semNumberById.get(eg.getCentralSemesterId());
+            String semLabel = semNum != null ? "Semester " + semNum : "Semester";
+            List<BigDecimal> opts = creditsByGroup.getOrDefault(eg.getId(), List.of());
+            try {
+                cumulativeWork = feasibilityValidator.validateSingleGroup(
+                        new ElectiveFeasibilityValidator.ElectiveGroupCheckInput(
+                                semLabel, eg.getCode(), eg.getMinSelectCount(), eg.getMaxSelectCount(), eg.getRequiredCredits(), opts),
+                        cumulativeWork);
+            } catch (AppException ex) {
+                issues.add(new CentralCurriculumReadinessResponse.ReadinessIssue(
+                        ex.getErrorCode(), semNum, eg.getCode(), ex.getMessage()));
+            }
+        }
+        if (c.getVerificationStatus() == CentralTemplateVerificationStatus.UNVERIFIED) {
+            issues.add(new CentralCurriculumReadinessResponse.ReadinessIssue(
+                    "CENTRAL_TEMPLATE_UNVERIFIED", null, null,
+                    "Template must be marked as Platform Default or Verified Official before publishing."));
+        }
+        return new CentralCurriculumReadinessResponse(issues.isEmpty(), issues);
+    }
+
+    private void validateDefaultCurriculumReference(Long universityId, Long centralCourseId, Long defaultCurriculumId) {
+        if (defaultCurriculumId == null) return;
+        CentralCurriculum cur = centralCurriculumRepository.findById(defaultCurriculumId)
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Default central curriculum not found.", HttpStatus.NOT_FOUND));
+        if (!cur.getCentralCourseId().equals(centralCourseId)) {
+            throw new AppException("VALIDATION_ERROR", "Default curriculum does not belong to the selected global course.", HttpStatus.BAD_REQUEST);
+        }
+        if (cur.getUniversityId() != null && !cur.getUniversityId().equals(universityId)) {
+            throw new AppException("VALIDATION_ERROR", "Default curriculum belongs to a different university.", HttpStatus.BAD_REQUEST);
+        }
+        if (cur.getStatus() != CurriculumStatus.PUBLISHED
+                || cur.getVerificationStatus() == CentralTemplateVerificationStatus.UNVERIFIED) {
+            throw new AppException("CENTRAL_TEMPLATE_NOT_ELIGIBLE", "Default curriculum must be PUBLISHED and eligible.", HttpStatus.CONFLICT);
+        }
     }
 
     private CentralCurriculumDetailResponse assembleDetail(CentralCurriculum c) {
@@ -574,11 +1161,30 @@ public class CentralAcademicCatalogService {
                         subjsBySem.getOrDefault(s.getId(), List.of())))
                 .toList();
 
+        CentralCurriculumReadinessResponse readiness = evaluateReadiness(c, sems, groups, subjs);
+
         return new CentralCurriculumDetailResponse(
                 c.getId(), c.getUniversityId(), c.getCentralCourseId(), c.getVersionNumber(),
                 c.getVersionLabel(), c.getSchemeLabel(), c.getAcademicYearRef(), c.getDurationSemesters(),
                 c.getSyllabusSourceTitle(), c.getSyllabusSourceUrl(), c.getVerificationStatus(),
-                c.getStatus(), c.getVersion(), semDtos);
+                c.getStatus(), c.getVersion(), semDtos, c.getClonedFromCentralCurriculumId(), readiness);
+    }
+
+    private static UniversityCentralCourseResponse toAssociationResponse(UniversityCentralCourse ucc, CentralCourse cc) {
+        return new UniversityCentralCourseResponse(
+                ucc.getId(),
+                ucc.getUniversityId(),
+                ucc.getCentralCourseId(),
+                cc != null ? cc.getCode() : null,
+                cc != null ? cc.getName() : null,
+                cc != null ? cc.getDegreeType() : null,
+                cc != null ? cc.getCourseFamily() : null,
+                cc != null ? cc.getVariantName() : null,
+                cc != null ? cc.getDurationSemesters() : null,
+                ucc.getSourceCourseCode(),
+                ucc.getStatus(),
+                ucc.getDefaultCentralCurriculumId(),
+                ucc.getVersion());
     }
 
     private void audit(AuditEventType type, HttpServletRequest httpRequest, Map<String, Object> meta) {

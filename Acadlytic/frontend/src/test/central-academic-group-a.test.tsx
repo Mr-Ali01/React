@@ -24,7 +24,6 @@ import type {
   CentralCurriculumDetailResponse,
   CentralCurriculumSummaryResponse,
   CentralSubjectResponse,
-  DeviationAuthorizationResponse,
   UniversityResponse,
 } from '@/types/centralAcademic';
 
@@ -37,6 +36,11 @@ vi.mock('@/services/centralAcademicService', () => ({
     updateUniversityStatus: vi.fn(),
     reconcileCollegeUniversity: vi.fn(),
     listCentralCourses: vi.fn(),
+    getCentralCourse: vi.fn(),
+    listUniversityCourses: vi.fn(),
+    associateUniversityCourse: vi.fn(),
+    updateUniversityCourseAssociation: vi.fn(),
+    removeUniversityCourseAssociation: vi.fn(),
     createCentralCourse: vi.fn(),
     updateCentralCourse: vi.fn(),
     updateCentralCourseStatus: vi.fn(),
@@ -48,10 +52,20 @@ vi.mock('@/services/centralAcademicService', () => ({
     listCentralCurricula: vi.fn(),
     getCentralCurriculumDetail: vi.fn(),
     createCentralCurriculum: vi.fn(),
+    updateCentralCurriculum: vi.fn(),
+    deleteDraftCentralCurriculum: vi.fn(),
+    cloneCentralCurriculum: vi.fn(),
     addCentralSemester: vi.fn(),
+    updateCentralSemester: vi.fn(),
+    deleteCentralSemester: vi.fn(),
     addCentralElectiveGroup: vi.fn(),
+    updateCentralElectiveGroup: vi.fn(),
+    deleteCentralElectiveGroup: vi.fn(),
     assignCentralSubject: vi.fn(),
+    updateCentralAssignment: vi.fn(),
+    removeCentralAssignment: vi.fn(),
     verifyCentralCurriculum: vi.fn(),
+    markCentralCurriculumAsDefault: vi.fn(),
     publishCentralCurriculum: vi.fn(),
     archiveCentralCurriculum: vi.fn(),
     listCollegeDeviationCurricula: vi.fn(),
@@ -256,6 +270,8 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
       last: true,
     });
     vi.mocked(centralAcademicService.getUniversity).mockResolvedValue(sampleUniversity);
+    vi.mocked(centralAcademicService.listUniversityCourses).mockResolvedValue([]);
+    vi.mocked(centralAcademicService.getCentralCourse).mockResolvedValue(sampleCourse);
     vi.mocked(centralAcademicService.listCentralCourses).mockResolvedValue({
       content: [sampleCourse],
       page: 0,
@@ -417,7 +433,7 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
       ['/admin/central-catalog/curricula/31']
     );
     expect(
-      await screen.findByText(/This central curriculum template is immutable/i)
+      await screen.findByText(/published and archived templates cannot be edited/i)
     ).toBeInTheDocument();
   });
 
@@ -479,21 +495,7 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
     ).toBeInTheDocument();
   });
 
-  it('A8: grants scoped deviation authorization and excludes unsupported deviation targets', async () => {
-    const sampleDeviation: DeviationAuthorizationResponse = {
-      id: 50,
-      collegeId: 10,
-      curriculumId: 12,
-      curriculumSubjectId: 300,
-      targetField: 'CREDITS',
-      authorizedValue: '5.00',
-      reason: 'OU BOS Circular',
-      provenanceRef: 'OU-BOS-2026-01',
-      authorizedByUserId: 1,
-      authorizedAt: '2026-12-07T10:00:00Z',
-      consumedAt: null,
-      status: 'ACTIVE',
-    };
+  it('A8: displays BD-59-02 retirement notice and disables new deviation authorization submissions', async () => {
     vi.mocked(centralAcademicService.listCollegeDeviationCurricula).mockResolvedValue([
       {
         curriculumId: 12,
@@ -508,32 +510,14 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
         sourceSchemeLabel: 'CBCS',
       },
     ]);
-    vi.mocked(centralAcademicService.listCollegeDeviationSubjects).mockResolvedValue([
-      {
-        curriculumSubjectId: 300,
-        semesterId: 100,
-        semesterNumber: 1,
-        semesterName: 'Semester 1',
-        assignmentCode: 'CS101',
-        effectiveCode: 'CS101',
-        officialSubjectCode: 'CS101',
-        officialSubjectName: 'Programming in C',
-        localSubjectName: 'Programming in C',
-        unitType: 'THEORY',
-        requirementType: 'CORE',
-        officialCredits: 4,
-        credits: 4,
-        officialMaxMarks: 100,
-        maxMarks: 100,
-        officialPassingMarks: 40,
-        passingMarks: 40,
-        isMandatoryOfficial: true,
-      },
-    ]);
+    vi.mocked(centralAcademicService.listCollegeDeviationSubjects).mockResolvedValue([]);
     vi.mocked(centralAcademicService.listDeviations).mockResolvedValue([]);
-    vi.mocked(centralAcademicService.authorizeDeviation).mockResolvedValue(sampleDeviation);
 
     renderWithQuery(<AcademicDeviationsPage />);
+    expect(
+      await screen.findByText(/Academic Deviation Authorization Retired \(BD-59-02\)/i)
+    ).toBeInTheDocument();
+
     const collegeSelect = await screen.findByLabelText(/Approved College/i);
     await waitFor(() => expect(collegeSelect.querySelectorAll('option').length).toBeGreaterThan(1));
 
@@ -545,36 +529,8 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
     fireEvent.change(curriculumSelect, { target: { value: '12' } });
 
     await screen.findByText(/Authorize Official Value Deviation/i);
-    expect(screen.queryByText(/MANDATORY_EXCLUSION/i)).not.toBeInTheDocument();
-    expect(screen.queryByText(/REQUIREMENT_TYPE/i)).not.toBeInTheDocument();
-
-    const subjectSelect = await screen.findByLabelText(/Official Subject Assignment/i);
-    await waitFor(() => expect(subjectSelect.querySelectorAll('option').length).toBeGreaterThan(1));
-    fireEvent.change(subjectSelect, { target: { value: '300' } });
-
-    expect(await screen.findByText(/Official \(Credits\):/i)).toBeInTheDocument();
-    expect(screen.getAllByText('4.00').length).toBeGreaterThanOrEqual(2);
-
-    fireEvent.change(screen.getByLabelText(/Authorized Value/i), { target: { value: '5.00' } });
-    fireEvent.change(screen.getByLabelText(/Reason/i), { target: { value: 'OU BOS Circular' } });
-    fireEvent.change(screen.getByLabelText(/Academic Provenance Reference/i), {
-      target: { value: 'OU-BOS-2026-01' },
-    });
-    fireEvent.click(screen.getByRole('button', { name: /Grant One-Time Authorization/i }));
-
-    await waitFor(() => {
-      expect(centralAcademicService.authorizeDeviation).toHaveBeenCalledWith(10, 12, {
-        curriculumSubjectId: 300,
-        targetField: 'CREDITS',
-        authorizedValue: '5.00',
-        reason: 'OU BOS Circular',
-        provenanceRef: 'OU-BOS-2026-01',
-      });
-    });
-
-    // Changing college resets dependent curriculum and subject selection
-    fireEvent.change(collegeSelect, { target: { value: '' } });
-    expect(screen.queryByText(/Authorize Official Value Deviation/i)).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Authorization Retired/i })).toBeDisabled();
+    expect(centralAcademicService.authorizeDeviation).not.toHaveBeenCalled();
   });
 
   it('Security & Navigation: enables Group A Super Admin nav items, keeps Regulations/Grading deferred, and blocks COLLEGE_OWNER', async () => {
@@ -691,7 +647,7 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
     );
     expect(await screen.findByText('Invalid Course ID')).toBeInTheDocument();
 
-    // 2. Course located on page 2 (>100 courses)
+    // 2. Course located directly via getCentralCourse(215)
     cleanup();
     const page2Course: CentralCourseResponse = {
       ...sampleCourse,
@@ -702,27 +658,9 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
       courseFamily: 'MTECH',
       durationSemesters: 4,
     };
-    vi.mocked(centralAcademicService.listCentralCourses).mockImplementation(async (params) => {
-      if ((params?.page ?? 0) === 0) {
-        return {
-          content: [],
-          page: 0,
-          size: 100,
-          totalElements: 101,
-          totalPages: 2,
-          first: true,
-          last: false,
-        };
-      }
-      return {
-        content: [page2Course],
-        page: 1,
-        size: 100,
-        totalElements: 101,
-        totalPages: 2,
-        first: false,
-        last: true,
-      };
+    vi.mocked(centralAcademicService.getCentralCourse).mockImplementation(async (id) => {
+      if (id === 215) return page2Course;
+      throw new ApiError('Central course not found.', { status: 404, errorCode: 'RESOURCE_NOT_FOUND' });
     });
 
     renderWithQuery(
@@ -733,24 +671,18 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
     );
     expect(await screen.findByText(/M\.Tech Computer Science/i)).toBeInTheDocument();
 
-    // 3. Not found when absent across all pages
+    // 3. Not found when getCentralCourse rejects with 404
     cleanup();
-    vi.mocked(centralAcademicService.listCentralCourses).mockResolvedValue({
-      content: [],
-      page: 0,
-      size: 100,
-      totalElements: 0,
-      totalPages: 1,
-      first: true,
-      last: true,
-    });
+    vi.mocked(centralAcademicService.getCentralCourse).mockRejectedValue(
+      new ApiError('Central course not found.', { status: 404, errorCode: 'RESOURCE_NOT_FOUND' })
+    );
     renderWithQuery(
       <Routes>
         <Route path="/admin/central-catalog/courses/:courseId" element={<CentralCourseDetailPage />} />
       </Routes>,
       ['/admin/central-catalog/courses/999']
     );
-    expect(await screen.findByText('Central Course Not Found')).toBeInTheDocument();
+    expect(await screen.findByText('Central course not found.')).toBeInTheDocument();
   });
 
   it('CF-A04: discards stale authGeneration responses, resets locks on logout, and recovers from 409 version conflicts', async () => {

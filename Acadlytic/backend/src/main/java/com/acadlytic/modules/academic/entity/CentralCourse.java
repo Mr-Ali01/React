@@ -22,7 +22,7 @@ public class CentralCourse {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "university_id", nullable = false)
+    @Column(name = "university_id")
     private Long universityId;
 
     @Column(name = "code", nullable = false, length = 32)

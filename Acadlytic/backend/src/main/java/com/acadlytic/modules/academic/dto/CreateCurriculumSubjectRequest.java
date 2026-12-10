@@ -20,6 +20,9 @@ public record CreateCurriculumSubjectRequest(
         @Size(max = 32, message = "Assignment code must not exceed 32 characters.")
         String assignmentCode,
 
+        @Size(max = 200, message = "Assignment name must not exceed 200 characters.")
+        String assignmentName,
+
         @NotNull(message = "Academic unit type is required.")
         AcademicUnitType unitType,
 
@@ -52,4 +55,18 @@ public record CreateCurriculumSubjectRequest(
         @Min(value = 0, message = "Expected curriculum version must be non-negative.")
         Long expectedCurriculumVersion
 ) {
+    public CreateCurriculumSubjectRequest(
+            Long subjectId,
+            String assignmentCode,
+            AcademicUnitType unitType,
+            CurriculumRequirementType requirementType,
+            Long electiveGroupId,
+            BigDecimal credits,
+            BigDecimal maxMarks,
+            BigDecimal passingMarks,
+            Integer displayOrder,
+            Long expectedCurriculumVersion) {
+        this(subjectId, assignmentCode, null, unitType, requirementType, electiveGroupId,
+                credits, maxMarks, passingMarks, displayOrder, expectedCurriculumVersion);
+    }
 }

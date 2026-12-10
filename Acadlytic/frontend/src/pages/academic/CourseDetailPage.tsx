@@ -71,10 +71,10 @@ export const CourseDetailPage: React.FC = () => {
   const isAdoptedCourse = Boolean(course?.centralCourseId != null);
   const matchedCentralCourse = course
     ? (centralCatalog ?? []).find((entry) =>
-        course.centralCourseId != null
-          ? entry.course.id === course.centralCourseId
-          : entry.course.adopted && entry.course.code.toUpperCase() === course.code.toUpperCase()
-      ) ?? null
+      course.centralCourseId != null
+        ? entry.course.id === course.centralCourseId
+        : entry.course.adopted && entry.course.code.toUpperCase() === course.code.toUpperCase()
+    ) ?? null
     : null;
   const hasEligibleCentralTemplates = Boolean(
     matchedCentralCourse && matchedCentralCourse.publishedTemplates.length > 0
@@ -193,16 +193,14 @@ export const CourseDetailPage: React.FC = () => {
                   Adopt New Template
                 </Button>
               )}
-              {!isAdoptedCourse && (
-                <Button
-                  type="button"
-                  disabled={!isCourseActive}
-                  onClick={() => setCreateCurrOpen(true)}
-                >
-                  <Plus className="h-4 w-4 mr-1.5" />
-                  Create Curriculum Version
-                </Button>
-              )}
+              <Button
+                type="button"
+                disabled={!isCourseActive}
+                onClick={() => setCreateCurrOpen(true)}
+              >
+                <Plus className="h-4 w-4 mr-1.5" />
+                Create Curriculum Version
+              </Button>
             </div>
           </div>
         </Card>
@@ -222,17 +220,17 @@ export const CourseDetailPage: React.FC = () => {
                       : 'Create your first draft curriculum version to configure semesters, subjects, and credits.'
                   }
                   action={
-                    isAdoptedCourse ? (
-                      hasEligibleCentralTemplates ? (
+                    <div className="flex flex-wrap justify-center gap-2">
+                      {isAdoptedCourse && hasEligibleCentralTemplates && (
                         <Button
                           type="button"
+                          variant="secondary"
                           disabled={!isCourseActive}
                           onClick={() => setAdoptTemplateOpen(true)}
                         >
                           Adopt New Template
                         </Button>
-                      ) : undefined
-                    ) : (
+                      )}
                       <Button
                         type="button"
                         disabled={!isCourseActive}
@@ -240,7 +238,7 @@ export const CourseDetailPage: React.FC = () => {
                       >
                         Create Curriculum Version
                       </Button>
-                    )
+                    </div>
                   }
                 />
               ) : (
@@ -405,7 +403,7 @@ export const CourseDetailPage: React.FC = () => {
         isOpen={editCourseOpen}
         onClose={() => setEditCourseOpen(false)}
         course={course}
-        onSubmitCreate={async () => {}}
+        onSubmitCreate={async () => { }}
         onSubmitUpdate={async (values, capturedVersion) => {
           await updateCourse.mutateAsync({
             courseId: course.id,

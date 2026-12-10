@@ -8,7 +8,9 @@ import type { AcademicUnitType } from '@/types/academic';
 import type { CentralSubjectResponse, UniversityResponse } from '@/types/centralAcademic';
 
 const centralSubjectSchema = z.object({
-  universityId: z.coerce.number().int().positive('Owning university is required.'),
+  universityId: z
+    .union([z.coerce.number().int().positive(), z.literal(''), z.null(), z.undefined()])
+    .optional(),
   officialCode: z
     .string()
     .trim()
@@ -60,7 +62,7 @@ export const CentralSubjectFormModal: React.FC<CentralSubjectFormModalProps> = (
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const universityOptions = [
-    { value: '', label: 'Select University...' },
+    { value: '', label: 'Global Subject (No specific university)' },
     ...universities.map((u) => ({ value: String(u.id), label: `${u.name} (${u.code})` })),
   ];
 
@@ -72,7 +74,7 @@ export const CentralSubjectFormModal: React.FC<CentralSubjectFormModalProps> = (
   } = useForm<CentralSubjectFormValues>({
     resolver: zodResolver(centralSubjectSchema),
     defaultValues: {
-      universityId: defaultUniversityId ?? (universities[0]?.id || 0),
+      universityId: defaultUniversityId ?? '',
       officialCode: '',
       officialName: '',
       contextKey: 'COMMON',
@@ -85,7 +87,7 @@ export const CentralSubjectFormModal: React.FC<CentralSubjectFormModalProps> = (
       setSubmitError(null);
       if (initialSubject) {
         reset({
-          universityId: initialSubject.universityId,
+          universityId: initialSubject.universityId ?? '',
           officialCode: initialSubject.officialCode,
           officialName: initialSubject.officialName,
           contextKey: initialSubject.contextKey,
@@ -93,7 +95,7 @@ export const CentralSubjectFormModal: React.FC<CentralSubjectFormModalProps> = (
         });
       } else {
         reset({
-          universityId: defaultUniversityId ?? (universities[0]?.id || 0),
+          universityId: defaultUniversityId ?? '',
           officialCode: '',
           officialName: '',
           contextKey: 'COMMON',
@@ -101,7 +103,7 @@ export const CentralSubjectFormModal: React.FC<CentralSubjectFormModalProps> = (
         });
       }
     }
-  }, [isOpen, initialSubject, defaultUniversityId, defaultUnitType, universities, reset]);
+  }, [isOpen, initialSubject, defaultUniversityId, defaultUnitType, reset]);
 
   const handleFormSubmit = async (values: CentralSubjectFormValues) => {
     setSubmitError(null);
@@ -131,7 +133,7 @@ export const CentralSubjectFormModal: React.FC<CentralSubjectFormModalProps> = (
         {submitError && <Alert variant="error">{submitError}</Alert>}
 
         <Select
-          label="Owning University *"
+          label="University Scope (Optional)"
           options={universityOptions}
           disabled={isEdit || isSubmitting}
           error={errors.universityId?.message}

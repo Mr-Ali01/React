@@ -121,6 +121,12 @@ export const SUPER_ADMIN_NAV_GROUPS: NavGroup[] = [
             available: true,
           },
           {
+            id: 'sa-central-subject-requests',
+            label: 'Subject Requests',
+            to: '/admin/central-catalog/subject-requests',
+            available: true,
+          },
+          {
             id: 'sa-regulations',
             label: 'Regulations',
             to: '/admin/academic-catalog/regulations',

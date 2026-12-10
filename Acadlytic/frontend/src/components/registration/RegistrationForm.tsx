@@ -25,7 +25,6 @@ import { Input } from '@/components/ui/Input';
 import { PasswordInput } from '@/components/ui/PasswordInput';
 import { Button } from '@/components/ui/Button';
 import { Alert } from '@/components/ui/Alert';
-import { Select } from '@/components/ui/Select';
 import {
   RegisterCollegeFormValues,
   STEP_1_FIELDS,
@@ -108,11 +107,13 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
     refetch: refetchUniversities,
   } = usePublicUniversities();
   const [universitySearch, setUniversitySearch] = useState('');
+  const [universityDropdownOpen, setUniversityDropdownOpen] = useState(false);
 
   const watchedPassword = watch('password');
   const watchedEmail = watch('adminEmail');
   const watchedSelectionMode = watch('universitySelectionMode') ?? 'listed';
   const watchedUniversityId = watch('universityId');
+  const watchedAffiliatedUniversityName = watch('affiliatedUniversityName') ?? '';
   const allValues = watch();
 
   const filteredUniversities = React.useMemo(() => {
@@ -446,42 +447,22 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
                 <GraduationCap className="h-4 w-4 text-primary" />
                 University Affiliation *
               </span>
-              <div className="flex items-center gap-2 text-xs">
+              {watchedSelectionMode === 'not_listed' && (
                 <button
                   type="button"
                   disabled={isPending}
                   onClick={() => {
                     setValue('universitySelectionMode', 'listed', { shouldValidate: false });
                     setValue('affiliationRequestNote', '', { shouldValidate: false });
-                    if (!watchedUniversityId) {
-                      setValue('affiliatedUniversityName', '', { shouldValidate: false });
-                    }
-                  }}
-                  className={`rounded-md px-2.5 py-1 font-medium transition-colors ${
-                    watchedSelectionMode === 'listed'
-                      ? 'bg-primary text-white'
-                      : 'bg-surface border border-line text-content-secondary hover:text-content-primary'
-                  }`}
-                >
-                  Select Listed University
-                </button>
-                <button
-                  type="button"
-                  disabled={isPending}
-                  onClick={() => {
-                    setValue('universitySelectionMode', 'not_listed', { shouldValidate: false });
-                    setValue('universityId', null, { shouldValidate: false });
                     setValue('affiliatedUniversityName', '', { shouldValidate: false });
+                    setUniversitySearch('');
+                    setUniversityDropdownOpen(true);
                   }}
-                  className={`rounded-md px-2.5 py-1 font-medium transition-colors ${
-                    watchedSelectionMode === 'not_listed'
-                      ? 'bg-primary text-white'
-                      : 'bg-surface border border-line text-content-secondary hover:text-content-primary'
-                  }`}
+                  className="rounded-md px-2.5 py-1 text-xs font-medium bg-surface border border-line text-content-secondary hover:text-content-primary transition-colors"
                 >
-                  University not listed
+                  Choose Listed University
                 </button>
-              </div>
+              )}
             </div>
 
             {watchedSelectionMode === 'listed' ? (
@@ -490,75 +471,144 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
                   <Alert variant="error">
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                       <span>
-                        Failed to load active universities. Retry or choose &quot;University not
-                        listed&quot; if your university is unavailable.
+                        Failed to load active universities. Retry or choose &quot;Other
+                        University&quot; if your university is unavailable.
                       </span>
-                      <Button
-                        type="button"
-                        size="sm"
-                        variant="outline"
-                        onClick={() => refetchUniversities()}
-                      >
-                        <RefreshCw className="h-3.5 w-3.5 mr-1" />
-                        Retry
-                      </Button>
+                      <div className="flex items-center gap-2">
+                        <Button
+                          type="button"
+                          size="sm"
+                          variant="outline"
+                          onClick={() => refetchUniversities()}
+                        >
+                          <RefreshCw className="h-3.5 w-3.5 mr-1" />
+                          Retry
+                        </Button>
+                        <Button
+                          type="button"
+                          size="sm"
+                          variant="outline"
+                          onClick={() => {
+                            setValue('universitySelectionMode', 'not_listed', {
+                              shouldValidate: false,
+                            });
+                            setValue('universityId', null, { shouldValidate: false });
+                          }}
+                        >
+                          Other University
+                        </Button>
+                      </div>
                     </div>
                   </Alert>
                 ) : (
-                  <>
+                  <div className="relative">
                     <Input
-                      label="Search University"
-                      placeholder="Search by university name, short name, or code..."
-                      value={universitySearch}
-                      onChange={(e) => setUniversitySearch(e.target.value)}
-                      leadingIcon={<Search className="h-4 w-4" />}
-                      disabled={isPending || universitiesLoading}
-                    />
-                    <Select
                       label="Affiliated University"
-                      value={watchedUniversityId ? String(watchedUniversityId) : ''}
-                      disabled={isPending || universitiesLoading}
-                      error={errors.affiliatedUniversityName?.message || errors.universityId?.message}
-                      options={[
-                        {
-                          value: '',
-                          label: universitiesLoading
-                            ? 'Loading active universities...'
-                            : (publicUniversities?.length ?? 0) === 0
-                              ? 'No universities listed in catalog'
-                              : filteredUniversities.length === 0
-                                ? 'No matching universities found'
-                                : 'Select an active university...',
-                        },
-                        ...filteredUniversities.map((u) => ({
-                          value: String(u.id),
-                          label: `${u.name} (${u.code})${u.location ? ` — ${u.location}` : ''}`,
-                        })),
-                      ]}
+                      role="combobox"
+                      aria-expanded={universityDropdownOpen}
+                      aria-autocomplete="list"
+                      placeholder={
+                        universitiesLoading
+                          ? 'Loading active universities...'
+                          : 'Search or select affiliated university...'
+                      }
+                      value={
+                        universityDropdownOpen
+                          ? universitySearch
+                          : watchedUniversityId
+                            ? watchedAffiliatedUniversityName
+                            : universitySearch
+                      }
+                      onFocus={() => setUniversityDropdownOpen(true)}
+                      onBlur={() => {
+                        setTimeout(() => setUniversityDropdownOpen(false), 150);
+                      }}
                       onChange={(e) => {
-                        const raw = e.target.value;
-                        if (!raw) {
+                        setUniversitySearch(e.target.value);
+                        setUniversityDropdownOpen(true);
+                        if (watchedUniversityId) {
                           setValue('universityId', null, { shouldValidate: true });
                           setValue('affiliatedUniversityName', '', { shouldValidate: true });
-                          return;
                         }
-                        const id = Number(raw);
-                        const match = (publicUniversities ?? []).find((u) => u.id === id);
-                        setValue('universityId', id, { shouldValidate: true });
-                        setValue('affiliatedUniversityName', match?.name ?? '', {
-                          shouldValidate: true,
-                        });
-                        setValue('affiliationRequestNote', '', { shouldValidate: false });
                       }}
+                      leadingIcon={<Search className="h-4 w-4" />}
+                      error={errors.affiliatedUniversityName?.message || errors.universityId?.message}
+                      disabled={isPending || universitiesLoading}
                     />
-                    {!universitiesLoading && (publicUniversities?.length ?? 0) === 0 && (
-                      <p className="text-xs text-content-secondary">
-                        The central university catalog is currently empty. Click{' '}
-                        <strong>University not listed</strong> above to enter your affiliation
-                        details manually.
-                      </p>
+                    {universityDropdownOpen && !universitiesLoading && (
+                      <div
+                        role="listbox"
+                        aria-label="Affiliated Universities"
+                        className="absolute z-20 mt-1 max-h-60 w-full overflow-y-auto rounded-lg border border-line bg-surface shadow-lg divide-y divide-line"
+                      >
+                        {filteredUniversities.length === 0 ? (
+                          <div className="px-3 py-2.5 text-xs text-content-secondary">
+                            No matching universities found
+                            {universitySearch.trim() ? ` for "${universitySearch.trim()}"` : ''}.
+                          </div>
+                        ) : (
+                          filteredUniversities.map((u) => (
+                            <button
+                              key={u.id}
+                              type="button"
+                              role="option"
+                              aria-selected={watchedUniversityId === u.id}
+                              onMouseDown={(e) => e.preventDefault()}
+                              onClick={() => {
+                                setValue('universitySelectionMode', 'listed', {
+                                  shouldValidate: true,
+                                });
+                                setValue('universityId', u.id, { shouldValidate: true });
+                                setValue('affiliatedUniversityName', u.name, {
+                                  shouldValidate: true,
+                                });
+                                setValue('affiliationRequestNote', '', { shouldValidate: false });
+                                setUniversitySearch(u.name);
+                                setUniversityDropdownOpen(false);
+                              }}
+                              className={`w-full px-3 py-2 text-left text-xs hover:bg-subtle transition-colors flex items-center justify-between gap-2 ${
+                                watchedUniversityId === u.id
+                                  ? 'bg-primary/10 text-primary font-semibold'
+                                  : 'text-content-primary'
+                              }`}
+                            >
+                              <span>
+                                {u.name} ({u.code})
+                              </span>
+                              {u.location && (
+                                <span className="text-[11px] text-content-secondary shrink-0">
+                                  {u.location}
+                                </span>
+                              )}
+                            </button>
+                          ))
+                        )}
+                        <button
+                          type="button"
+                          role="option"
+                          aria-selected={false}
+                          onMouseDown={(e) => e.preventDefault()}
+                          onClick={() => {
+                            const searched = universitySearch.trim();
+                            setValue('universitySelectionMode', 'not_listed', {
+                              shouldValidate: false,
+                            });
+                            setValue('universityId', null, { shouldValidate: false });
+                            setValue('affiliatedUniversityName', searched, {
+                              shouldValidate: Boolean(searched),
+                            });
+                            setUniversityDropdownOpen(false);
+                          }}
+                          className="w-full px-3 py-2.5 text-left text-xs font-medium text-primary hover:bg-primary/10 transition-colors"
+                        >
+                          Other University (Not Listed)
+                          {universitySearch.trim()
+                            ? ` — use "${universitySearch.trim()}"`
+                            : ''}
+                        </button>
+                      </div>
                     )}
-                  </>
+                  </div>
                 )}
               </div>
             ) : (
@@ -567,7 +617,7 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({
                   <span className="text-xs">
                     Your university is not currently available in the academic catalog. Provide its
                     correct affiliation details. Your college can continue the registration process,
-                    but central course adoption will require university affiliation reconciliation.
+                    and Super Admin can reconcile the affiliation during or after review.
                   </span>
                 </Alert>
                 <Input

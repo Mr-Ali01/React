@@ -63,10 +63,17 @@ async function fillRegistrationForm(overrides?: Partial<Record<string, string>>)
   fireEvent.change(screen.getByLabelText(/college code/i), {
     target: { value: values.code },
   });
-  const notListedBtn = screen.queryByRole('button', { name: /university not listed/i });
-  if (notListedBtn) {
-    fireEvent.click(notListedBtn);
-  }
+  const otherTrigger = await waitFor(() => {
+    const errBtn = screen.queryByRole('button', { name: /^other university$/i });
+    if (errBtn) return errBtn;
+    const combobox = screen.queryByRole('combobox', { name: /affiliated university/i });
+    if (combobox && !combobox.hasAttribute('disabled')) {
+      fireEvent.focus(combobox);
+      return screen.getByRole('option', { name: /other university/i });
+    }
+    throw new Error('Waiting for university selector');
+  });
+  fireEvent.click(otherTrigger);
   fireEvent.change(screen.getByLabelText(/affiliated university name/i), {
     target: { value: values.affiliatedUniversityName },
   });

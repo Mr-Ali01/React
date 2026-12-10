@@ -150,7 +150,10 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
       });
     } else {
       await createSubject.mutateAsync({
-        universityId: values.universityId,
+        universityId:
+          values.universityId != null && values.universityId !== ''
+            ? Number(values.universityId)
+            : null,
         officialCode: values.officialCode.trim().toUpperCase(),
         officialName: values.officialName.trim(),
         contextKey: values.contextKey.trim().toUpperCase(),
@@ -227,15 +230,11 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <Button
-              variant="outline"
-              onClick={() => handleOpenCreate('LAB')}
-              disabled={universities.length === 0}
-            >
+            <Button variant="outline" onClick={() => handleOpenCreate('LAB')}>
               <FlaskConical className="mr-1.5 h-4 w-4" />
               Add Lab
             </Button>
-            <Button onClick={() => handleOpenCreate('THEORY')} disabled={universities.length === 0}>
+            <Button onClick={() => handleOpenCreate('THEORY')}>
               <Plus className="mr-1.5 h-4 w-4" />
               Add Subject
             </Button>
@@ -419,7 +418,9 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
                           {s.contextKey}
                         </td>
                         <td className="px-4 py-3 text-xs text-content-primary">
-                          {universityMap.get(s.universityId) ?? `University #${s.universityId}`}
+                          {s.universityId != null
+                            ? (universityMap.get(s.universityId) ?? `University #${s.universityId}`)
+                            : 'Global'}
                         </td>
                         <td className="px-4 py-3 text-xs font-medium">
                           {UNIT_TYPE_LABELS[s.defaultUnitType]}

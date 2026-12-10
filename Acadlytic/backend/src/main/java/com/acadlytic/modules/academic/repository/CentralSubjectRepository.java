@@ -27,7 +27,25 @@ public interface CentralSubjectRepository extends JpaRepository<CentralSubject, 
 
     List<CentralSubject> findAllByIdInAndUniversityId(Collection<Long> ids, Long universityId);
 
+    Optional<CentralSubject> findByOfficialCodeAndContextKey(String officialCode, String contextKey);
+
+    boolean existsByOfficialCodeAndContextKey(String officialCode, String contextKey);
+
+    boolean existsByOfficialCodeAndContextKeyAndIdNot(String officialCode, String contextKey, Long id);
+
     boolean existsByUniversityIdAndOfficialCodeAndContextKey(Long universityId, String officialCode, String contextKey);
+
+    @Query("""
+        SELECT COUNT(s) > 0 FROM CentralSubject s
+        WHERE LOWER(TRIM(s.officialName)) = LOWER(TRIM(:name))
+          AND s.defaultUnitType = :unitType
+          AND s.contextKey = 'COMMON'
+          AND UPPER(s.officialCode) = UPPER(:code)
+    """)
+    boolean existsEquivalentGlobalSubject(
+            @Param("code") String code,
+            @Param("name") String name,
+            @Param("unitType") com.acadlytic.modules.academic.entity.AcademicUnitType unitType);
 
     @Query("""
         SELECT s FROM CentralSubject s

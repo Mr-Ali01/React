@@ -20,7 +20,10 @@ export type CentralCourseOfferingScope =
   | 'AUTONOMOUS'
   | 'ALL';
 
-export type CentralTemplateVerificationStatus = 'UNVERIFIED' | 'VERIFIED_OFFICIAL';
+export type CentralTemplateVerificationStatus =
+  | 'UNVERIFIED'
+  | 'PLATFORM_DEFAULT'
+  | 'VERIFIED_OFFICIAL';
 
 export type DeviationTargetField = 'CREDITS' | 'MAX_MARKS' | 'PASSING_MARKS';
 
@@ -78,7 +81,7 @@ export interface ReconcileCollegeUniversityResponse {
 
 export interface CentralCourseResponse {
   id: number;
-  universityId: number;
+  universityId: number | null;
   code: string;
   name: string;
   degreeType: CourseDegreeType;
@@ -90,6 +93,8 @@ export interface CentralCourseResponse {
   curriculumReady: boolean;
   adopted: boolean;
   version: number;
+  universityMapped?: boolean;
+  mappedUniversityName?: string | null;
 }
 
 export interface CentralCourseListParams {
@@ -103,7 +108,7 @@ export interface CentralCourseListParams {
 }
 
 export interface CreateCentralCourseRequest {
-  universityId: number;
+  universityId?: number | null;
   code: string;
   name: string;
   degreeType: CourseDegreeType;
@@ -123,7 +128,7 @@ export interface UpdateCentralCourseRequest {
 
 export interface CentralSubjectResponse {
   id: number;
-  universityId: number;
+  universityId: number | null;
   officialCode: string;
   officialName: string;
   contextKey: string;
@@ -141,7 +146,7 @@ export interface CentralSubjectListParams {
 }
 
 export interface CreateCentralSubjectRequest {
-  universityId: number;
+  universityId?: number | null;
   officialCode: string;
   officialName: string;
   contextKey: string;
@@ -156,7 +161,7 @@ export interface UpdateCentralSubjectRequest {
 
 export interface CentralCurriculumSummaryResponse {
   id: number;
-  universityId: number;
+  universityId: number | null;
   centralCourseId: number;
   versionNumber: number;
   versionLabel: string;
@@ -203,9 +208,21 @@ export interface CentralSemesterDetailResponse {
   subjects: CentralCurriculumSubjectResponse[];
 }
 
+export interface CentralCurriculumReadinessIssue {
+  code: string;
+  semesterNumber: number | null;
+  electiveGroupCode: string | null;
+  message: string;
+}
+
+export interface CentralCurriculumReadinessResponse {
+  ready: boolean;
+  issues: CentralCurriculumReadinessIssue[];
+}
+
 export interface CentralCurriculumDetailResponse {
   id: number;
-  universityId: number;
+  universityId: number | null;
   centralCourseId: number;
   versionNumber: number;
   versionLabel: string;
@@ -218,6 +235,8 @@ export interface CentralCurriculumDetailResponse {
   status: CurriculumStatus;
   version: number;
   semesters: CentralSemesterDetailResponse[];
+  clonedFromCentralCurriculumId?: number | null;
+  readiness?: CentralCurriculumReadinessResponse | null;
 }
 
 export interface CreateCentralCurriculumRequest {
@@ -227,6 +246,81 @@ export interface CreateCentralCurriculumRequest {
   durationSemesters: number;
   syllabusSourceTitle?: string | null;
   syllabusSourceUrl?: string | null;
+  universityId?: number | null;
+  platformDefault?: boolean | null;
+}
+
+export interface UpdateCentralCurriculumRequest {
+  versionLabel: string;
+  schemeLabel: string;
+  academicYearRef?: string | null;
+  durationSemesters: number;
+  syllabusSourceTitle?: string | null;
+  syllabusSourceUrl?: string | null;
+  universityId?: number | null;
+  expectedCurriculumVersion: number;
+}
+
+export interface CloneCentralCurriculumRequest {
+  versionLabel: string;
+  universityId?: number | null;
+  platformDefault?: boolean | null;
+}
+
+export interface UpdateCentralSemesterRequest {
+  name: string;
+  expectedCurriculumVersion: number;
+}
+
+export interface UpdateCentralElectiveGroupRequest {
+  code: string;
+  name: string;
+  minSelectCount: number;
+  maxSelectCount: number;
+  requiredCredits: number;
+  expectedCurriculumVersion: number;
+}
+
+export interface UpdateCentralCurriculumSubjectRequest {
+  officialAssignmentCode?: string | null;
+  unitType: AcademicUnitType;
+  requirementType: CurriculumRequirementType;
+  centralElectiveGroupId?: number | null;
+  isMandatoryOfficial: boolean;
+  credits: number;
+  maxMarks?: number | null;
+  passingMarks?: number | null;
+  displayOrder: number;
+  expectedCurriculumVersion: number;
+}
+
+export interface UniversityCentralCourseResponse {
+  id: number;
+  universityId: number;
+  centralCourseId: number;
+  courseCode: string | null;
+  courseName: string | null;
+  degreeType: CourseDegreeType | null;
+  courseFamily: string | null;
+  variantName: string | null;
+  durationSemesters: number | null;
+  sourceCourseCode: string | null;
+  status: AcademicRecordStatus;
+  defaultCentralCurriculumId: number | null;
+  version: number;
+}
+
+export interface AssociateUniversityCourseRequest {
+  centralCourseId: number;
+  sourceCourseCode?: string | null;
+  defaultCentralCurriculumId?: number | null;
+}
+
+export interface UpdateUniversityCourseAssociationRequest {
+  status: AcademicRecordStatus;
+  sourceCourseCode?: string | null;
+  defaultCentralCurriculumId?: number | null;
+  expectedVersion: number;
 }
 
 export interface CreateCentralSemesterRequest {
@@ -313,4 +407,62 @@ export interface SuperAdminDeviationSubjectResponse {
   officialPassingMarks: number | null;
   passingMarks: number | null;
   isMandatoryOfficial: boolean;
+}
+
+export type CentralSubjectRequestStatus = 'PENDING' | 'APPROVED' | 'MATCHED' | 'REJECTED';
+
+export interface CentralSubjectRequestResponse {
+  id: number;
+  originatingCollegeId: number;
+  originatingCollegeCode: string | null;
+  originatingCollegeName: string | null;
+  originatingSubjectId: number | null;
+  requestedByUserId: number | null;
+  requestedCode: string;
+  requestedName: string;
+  contextKey: string;
+  unitType: AcademicUnitType;
+  status: CentralSubjectRequestStatus;
+  requestCount: number;
+  lastRequestedByCollegeId: number | null;
+  lastRequestedAt: string;
+  resolvedCentralSubjectId: number | null;
+  resolvedCentralSubjectCode: string | null;
+  resolvedCentralSubjectName: string | null;
+  reviewedByUserId: number | null;
+  reviewedByEmail: string | null;
+  reviewedAt: string | null;
+  decisionNote: string | null;
+  rejectionReason: string | null;
+  version: number;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface CentralSubjectRequestListParams {
+  status?: CentralSubjectRequestStatus | '';
+  unitType?: AcademicUnitType | '';
+  search?: string;
+  page?: number;
+  size?: number;
+}
+
+export interface ApproveCentralSubjectRequest {
+  officialCode?: string | null;
+  officialName?: string | null;
+  contextKey?: string | null;
+  defaultUnitType?: AcademicUnitType | null;
+  decisionNote?: string | null;
+  expectedVersion: number;
+}
+
+export interface MatchCentralSubjectRequest {
+  centralSubjectId: number;
+  decisionNote?: string | null;
+  expectedVersion: number;
+}
+
+export interface RejectCentralSubjectRequest {
+  rejectionReason: string;
+  expectedVersion: number;
 }

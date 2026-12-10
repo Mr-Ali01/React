@@ -39,6 +39,7 @@ import { CentralCoursesCatalogPage } from '@/pages/admin/academic/CentralCourses
 import { CentralCourseDetailPage } from '@/pages/admin/academic/CentralCourseDetailPage';
 import { CentralCurriculumBuilderPage } from '@/pages/admin/academic/CentralCurriculumBuilderPage';
 import { CentralSubjectsCatalogPage } from '@/pages/admin/academic/CentralSubjectsCatalogPage';
+import { CentralSubjectRequestsPage } from '@/pages/admin/academic/CentralSubjectRequestsPage';
 import { AcademicDeviationsPage } from '@/pages/admin/academic/AcademicDeviationsPage';
 import { CollegeProfilePage } from '@/pages/college/CollegeProfilePage';
 import { CollegeAccountProfilePage } from '@/pages/college/CollegeAccountProfilePage';
@@ -209,6 +210,10 @@ export const router = createBrowserRouter([
                   {
                     path: 'central-catalog/subjects',
                     element: <CentralSubjectsCatalogPage />,
+                  },
+                  {
+                    path: 'central-catalog/subject-requests',
+                    element: <CentralSubjectRequestsPage />,
                   },
                   {
                     path: 'academic-deviations',

@@ -32,6 +32,8 @@ import {
   ReviewDocumentListCard,
   RevisionHistoryTimelineCard,
 } from '@/components/review';
+import { CollegeUniversityReconciliationCard } from '@/components/central-academic/CollegeUniversityReconciliationCard';
+import { useCollegeDetail } from '@/hooks/useCollegeManagement';
 import { useReviewDetail } from '@/hooks/useCollegeReview';
 import type { StructuredCorrectionDraftItem } from '@/components/review/StructuredCorrectionBuilder';
 import type { ReviewDecisionAction, ReviewDecisionResponse } from '@/types';
@@ -44,6 +46,7 @@ export const CollegeReviewDetailPage: React.FC = () => {
   const isValidId = !isNaN(id) && id > 0;
 
   const { data, isLoading, error, refetch } = useReviewDetail(isValidId ? id : 0);
+  const { data: superAdminCollegeDetail } = useCollegeDetail(isValidId ? id : 0);
 
   // Workspace Tab state
   const [activeTab, setActiveTab] = useState<'workspace' | 'details'>(
@@ -475,7 +478,12 @@ export const CollegeReviewDetailPage: React.FC = () => {
                 </dl>
               </div>
 
-              {/* 3. College Owner Information */}
+              {/* 3. University Affiliation Reconciliation */}
+              {superAdminCollegeDetail && (
+                <CollegeUniversityReconciliationCard college={superAdminCollegeDetail} />
+              )}
+
+              {/* 4. College Owner Information */}
               <div className="rounded-2xl border border-line bg-surface p-5 shadow-sm space-y-3">
                 <div className="flex items-center gap-2 pb-2.5 border-b border-line">
                   <User className="h-4 w-4 text-primary" />

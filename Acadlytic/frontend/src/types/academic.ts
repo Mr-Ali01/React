@@ -95,9 +95,11 @@ export interface CurriculumSubjectResponse {
   subjectId: number;
   electiveGroupId: number | null;
   assignmentCode: string | null;
+  assignmentName?: string | null;
   snapshotSubjectCode: string;
   snapshotSubjectName: string;
   effectiveCode: string;
+  effectiveName?: string;
   unitType: AcademicUnitType;
   requirementType: CurriculumRequirementType;
   credits: number;
@@ -264,6 +266,7 @@ export interface UpdateElectiveGroupRequest extends CreateElectiveGroupRequest {
 export interface CreateCurriculumSubjectRequest {
   subjectId: number;
   assignmentCode: string | null;
+  assignmentName?: string | null;
   unitType: AcademicUnitType;
   requirementType: CurriculumRequirementType;
   electiveGroupId: number | null;
@@ -274,8 +277,30 @@ export interface CreateCurriculumSubjectRequest {
   expectedCurriculumVersion: number;
 }
 
-export interface UpdateCurriculumSubjectRequest {
+export interface InlineCreateCurriculumSubjectRequest {
+  subjectCode: string;
+  subjectName: string;
+  defaultUnitType: AcademicUnitType;
   assignmentCode: string | null;
+  assignmentName?: string | null;
+  unitType: AcademicUnitType;
+  requirementType: CurriculumRequirementType;
+  electiveGroupId: number | null;
+  credits: number;
+  maxMarks: number | null;
+  passingMarks: number | null;
+  displayOrder: number;
+  expectedCurriculumVersion: number;
+}
+
+export interface InlineReplaceCurriculumSubjectRequest extends InlineCreateCurriculumSubjectRequest {
+  expectedVersion: number;
+}
+
+export interface UpdateCurriculumSubjectRequest {
+  replacementSubjectId?: number | null;
+  assignmentCode: string | null;
+  assignmentName?: string | null;
   unitType: AcademicUnitType;
   requirementType: CurriculumRequirementType;
   electiveGroupId: number | null;

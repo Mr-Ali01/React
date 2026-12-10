@@ -119,16 +119,24 @@ describe('Module 5.6C — Group C Registration & Onboarding Refinement', () => {
   it('C1: loads public universities, filters by search, and submits authoritative universityId', async () => {
     renderRegisterPage();
 
-    const select = await screen.findByLabelText(/Affiliated University/i);
-    await waitFor(() => expect(select.querySelectorAll('option').length).toBe(3));
+    const combobox = await screen.findByRole('combobox', { name: /Affiliated University/i });
+    await waitFor(() => expect(combobox).not.toBeDisabled());
+    fireEvent.focus(combobox);
+    expect(await screen.findByRole('option', { name: /Osmania University/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole('option', { name: /Jawaharlal Nehru Technological University Hyderabad/i })
+    ).toBeInTheDocument();
 
-    fireEvent.change(screen.getByLabelText(/Search University/i), {
-      target: { value: 'JNTUH' },
-    });
-    expect(select.querySelectorAll('option').length).toBe(2);
+    fireEvent.change(combobox, { target: { value: 'JNTUH' } });
+    expect(screen.queryByRole('option', { name: /Osmania University/i })).not.toBeInTheDocument();
+    expect(
+      screen.getByRole('option', { name: /Jawaharlal Nehru Technological University Hyderabad/i })
+    ).toBeInTheDocument();
 
     await fillSteps1To3AndSubmit(async () => {
-      fireEvent.change(select, { target: { value: '2' } });
+      fireEvent.click(
+        screen.getByRole('option', { name: /Jawaharlal Nehru Technological University Hyderabad/i })
+      );
     });
 
     await waitFor(() => {
@@ -156,8 +164,8 @@ describe('Module 5.6C — Group C Registration & Onboarding Refinement', () => {
     ]);
     fireEvent.click(screen.getByRole('button', { name: /Retry/i }));
 
-    const select = await screen.findByLabelText(/Affiliated University/i);
-    await waitFor(() => expect(select.querySelectorAll('option').length).toBe(2));
+    const combobox = await screen.findByRole('combobox', { name: /Affiliated University/i });
+    await waitFor(() => expect(combobox).not.toBeDisabled());
 
     // Inactive university rejection preserves form data and refreshes university options
     vi.mocked(collegeRegistrationService.registerCollege).mockRejectedValueOnce(
@@ -167,31 +175,34 @@ describe('Module 5.6C — Group C Registration & Onboarding Refinement', () => {
       })
     );
     await fillSteps1To3AndSubmit(async () => {
-      fireEvent.change(select, { target: { value: '1' } });
+      fireEvent.focus(combobox);
+      fireEvent.click(await screen.findByRole('option', { name: /Osmania University/i }));
     });
 
     expect(await screen.findByText(/Selected university is not active/i)).toBeInTheDocument();
     expect(collegeRegistrationService.listPublicUniversities).toHaveBeenCalledTimes(3);
   });
 
-  it('C2: supports University not listed fallback when catalog is empty and clears stale universityId/notes on mode switch', async () => {
+  it('C2: supports Other University fallback with searched-text prefill and clears stale universityId/notes on mode switch', async () => {
     vi.mocked(collegeRegistrationService.listPublicUniversities).mockResolvedValue([]);
 
     renderRegisterPage();
-    expect(
-      await screen.findByText(/The central university catalog is currently empty/i)
-    ).toBeInTheDocument();
+    const combobox = await screen.findByRole('combobox', { name: /Affiliated University/i });
+    await waitFor(() => expect(combobox).not.toBeDisabled());
+    fireEvent.focus(combobox);
+    fireEvent.change(combobox, { target: { value: 'Custom Regional University' } });
+    expect(await screen.findByText(/No matching universities found/i)).toBeInTheDocument();
 
-    // Switch to University not listed
-    fireEvent.click(screen.getByRole('button', { name: /University not listed/i }));
+    // Switch to Other University (Not Listed) and verify prefill
+    fireEvent.click(screen.getByRole('option', { name: /Other University \(Not Listed\)/i }));
     expect(
-      await screen.findByText(/central course adoption will require university affiliation reconciliation/i)
+      await screen.findByText(/Super Admin can reconcile the affiliation during or after review/i)
     ).toBeInTheDocument();
+    expect(screen.getByLabelText(/Affiliated University Name/i)).toHaveValue(
+      'Custom Regional University'
+    );
 
     await fillSteps1To3AndSubmit(async () => {
-      fireEvent.change(screen.getByLabelText(/Affiliated University Name/i), {
-        target: { value: 'Custom Regional University' },
-      });
       fireEvent.change(screen.getByLabelText(/Affiliation Request Note/i), {
         target: { value: 'State Act 2020' },
       });

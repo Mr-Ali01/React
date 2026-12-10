@@ -27,7 +27,6 @@ import { PublishCurriculumReviewModal } from '@/components/academic/PublishCurri
 import { SemesterFormModal } from '@/components/academic/SemesterFormModal';
 import {
   getAcademicErrorMessage,
-  useCollegeCurriculumDeviations,
   useCourseDetail,
   useCurriculumCoordinator,
   useCurriculumDetail,
@@ -57,22 +56,6 @@ export const CurriculumBuilderPage: React.FC = () => {
 
   const ops = useCurriculumCoordinator(curriculum?.id ?? null);
   const isAdoptedCurriculum = Boolean(curriculum?.sourceCentralCurriculumId);
-  const { data: activeDeviations } = useCollegeCurriculumDeviations(
-    curriculum?.id ?? null,
-    isAdoptedCurriculum
-  );
-
-  const deviationsBySubjectId = useMemo(() => {
-    const map = new Map<number, NonNullable<typeof activeDeviations>>();
-    for (const dev of activeDeviations ?? []) {
-      if (dev.curriculumSubjectId != null && dev.status === 'ACTIVE') {
-        const existing = map.get(dev.curriculumSubjectId) ?? [];
-        existing.push(dev);
-        map.set(dev.curriculumSubjectId, existing);
-      }
-    }
-    return map;
-  }, [activeDeviations]);
 
   const [selectedSemId, setSelectedSemId] = useState<number | null>(null);
   const [expandedGroups, setExpandedGroups] = useState<Record<number, boolean>>({});
@@ -82,6 +65,7 @@ export const CurriculumBuilderPage: React.FC = () => {
   const [editDraftOpen, setEditDraftOpen] = useState(false);
   const [cloneOpen, setCloneOpen] = useState(false);
   const [publishOpen, setPublishOpen] = useState(false);
+  const [reopenOpen, setReopenOpen] = useState(false);
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [deleteDraftOpen, setDeleteDraftOpen] = useState(false);
   const [refreshOpen, setRefreshOpen] = useState(false);
@@ -251,31 +235,14 @@ export const CurriculumBuilderPage: React.FC = () => {
           </Alert>
         )}
 
-        <Alert variant="info">
-          <span className="text-xs">
-            <strong>Official Value &amp; Deviation Protection:</strong>{' '}
-            {isAdoptedCurriculum
-              ? `Adopted from Central Template #${curriculum.sourceCentralCurriculumId}${curriculum.sourceSchemeLabel ? ` (${curriculum.sourceSchemeLabel})` : ''}. `
-              : ''}
-            For centrally adopted curricula, official subject identity, mandatory requirements,
-            duration, and official credits/marks are protected by the server. Only authorized{' '}
-            <strong>CREDITS</strong>, <strong>MAX_MARKS</strong>, or <strong>PASSING_MARKS</strong>{' '}
-            deviations (granted by Super Admin) may override official values; cloning an adopted
-            curriculum resets deviated values back to official values.
-          </span>
-        </Alert>
-
-        {isAdoptedCurriculum && activeDeviations && activeDeviations.length > 0 && (
-          <Alert variant="warning">
-            <div className="text-xs space-y-1">
-              <div className="font-semibold">
-                {activeDeviations.length} Active Scoped Deviation Authorization(s) Available
-              </div>
-              <p>
-                Edit the corresponding official subject assignment below and enter the exact
-                authorized value to consume a one-time authorization.
-              </p>
-            </div>
+        {isAdoptedCurriculum && (
+          <Alert variant="info">
+            <span className="text-xs">
+              Adopted from Central Template #{curriculum.sourceCentralCurriculumId}
+              {curriculum.sourceSchemeLabel ? ` (${curriculum.sourceSchemeLabel})` : ''}. You may
+              freely customize credits, marks, subject assignments, and elective groups in this
+              college draft without affecting the central catalog.
+            </span>
           </Alert>
         )}
 
@@ -353,16 +320,28 @@ export const CurriculumBuilderPage: React.FC = () => {
                 </>
               )}
               {isPublished && (
-                <Button
-                  type="button"
-                  size="sm"
-                  variant="secondary"
-                  disabled={mutating}
-                  onClick={() => setArchiveOpen(true)}
-                >
-                  <Archive className="h-3.5 w-3.5 mr-1.5" />
-                  Archive
-                </Button>
+                <>
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="secondary"
+                    disabled={mutating}
+                    onClick={() => setReopenOpen(true)}
+                  >
+                    <RefreshCw className="h-3.5 w-3.5 mr-1.5" />
+                    Reopen as Draft
+                  </Button>
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="secondary"
+                    disabled={mutating}
+                    onClick={() => setArchiveOpen(true)}
+                  >
+                    <Archive className="h-3.5 w-3.5 mr-1.5" />
+                    Archive
+                  </Button>
+                </>
               )}
             </div>
           </div>
@@ -572,50 +551,36 @@ export const CurriculumBuilderPage: React.FC = () => {
                         </thead>
                         <tbody className="divide-y divide-line">
                           {nonElectiveAssignments.map((item) => {
-                            const itemDeviations = deviationsBySubjectId.get(item.id) ?? [];
                             const isOfficial = item.sourceCentralCsId != null;
-                            const isMandatory = Boolean(item.isMandatoryOfficial);
                             return (
                               <tr key={item.id}>
                                 <td className="py-2.5 pr-3">
                                   <div className="font-medium text-content-primary">
-                                    {item.snapshotSubjectName}
+                                    {item.effectiveName || item.snapshotSubjectName}
                                   </div>
+                                  {item.assignmentName && item.assignmentName !== item.snapshotSubjectName && (
+                                    <div className="text-[11px] text-content-secondary">
+                                      Catalog: {item.snapshotSubjectName}
+                                    </div>
+                                  )}
                                   <div className="mt-1 flex flex-wrap items-center gap-1">
                                     {isOfficial ? (
-                                      <StatusBadge
-                                        label={
-                                          item.customizationOrigin === 'DEVIATION_AUTHORIZED'
-                                            ? 'Deviated Official'
-                                            : 'Official'
-                                        }
-                                        variant={
-                                          item.customizationOrigin === 'DEVIATION_AUTHORIZED'
-                                            ? 'warning'
-                                            : 'info'
-                                        }
-                                      />
+                                      item.officialSubjectCode &&
+                                      (item.snapshotSubjectCode !== item.officialSubjectCode ||
+                                        item.snapshotSubjectName !== item.officialSubjectName) ? (
+                                        <StatusBadge label="Replaced (Template Slot)" variant="warning" />
+                                      ) : (
+                                        <StatusBadge label="From Template" variant="info" />
+                                      )
                                     ) : isAdoptedCurriculum ? (
                                       <StatusBadge label="Local Custom" variant="neutral" />
                                     ) : null}
-                                    {isMandatory && (
-                                      <StatusBadge label="Mandatory Official" variant="warning" />
-                                    )}
                                   </div>
                                   {item.officialSubjectCode && (
                                     <div className="mt-0.5 text-[11px] text-content-secondary">
                                       Official: {item.officialSubjectCode} — {item.officialSubjectName}
                                     </div>
                                   )}
-                                  {itemDeviations.map((dev) => (
-                                    <div
-                                      key={dev.id}
-                                      className="mt-1 inline-block rounded bg-amber-500/10 px-1.5 py-0.5 text-[11px] font-medium text-amber-700 dark:text-amber-300"
-                                    >
-                                      Active Auth ({dev.targetField}): {dev.authorizedValue} · Ref:{' '}
-                                      {dev.provenanceRef}
-                                    </div>
-                                  ))}
                                 </td>
                                 <td className="py-2.5 pr-3 font-mono text-content-secondary">
                                   {item.effectiveCode}
@@ -666,12 +631,7 @@ export const CurriculumBuilderPage: React.FC = () => {
                                       type="button"
                                       size="sm"
                                       variant="danger"
-                                      disabled={mutating || isMandatory}
-                                      title={
-                                        isMandatory
-                                          ? 'Mandatory official assignments cannot be removed'
-                                          : undefined
-                                      }
+                                      disabled={mutating}
                                       onClick={() => setRemovingAssignment(item)}
                                     >
                                       Remove
@@ -766,13 +726,14 @@ export const CurriculumBuilderPage: React.FC = () => {
                               </thead>
                               <tbody className="divide-y divide-line">
                                 {groupSubjects.map((item) => {
-                                  const isMandatory = Boolean(item.isMandatoryOfficial);
                                   return (
                                     <tr key={item.id}>
                                       <td className="py-2 pr-3 font-medium text-content-primary">
-                                        <div>{item.snapshotSubjectName}</div>
-                                        {isMandatory && (
-                                          <StatusBadge label="Mandatory Official" variant="warning" />
+                                        <div>{item.effectiveName || item.snapshotSubjectName}</div>
+                                        {item.assignmentName && item.assignmentName !== item.snapshotSubjectName && (
+                                          <div className="text-[11px] font-normal text-content-secondary">
+                                            Catalog: {item.snapshotSubjectName}
+                                          </div>
                                         )}
                                       </td>
                                       <td className="py-2 pr-3 font-mono text-content-secondary">
@@ -808,7 +769,7 @@ export const CurriculumBuilderPage: React.FC = () => {
                                             type="button"
                                             size="sm"
                                             variant="danger"
-                                            disabled={mutating || isMandatory}
+                                            disabled={mutating}
                                             onClick={() => setRemovingAssignment(item)}
                                           >
                                             Remove
@@ -901,6 +862,25 @@ export const CurriculumBuilderPage: React.FC = () => {
         }}
         onRefreshAuthoritative={refetch}
         isPending={ops.refreshSnapshots.isPending || mutating}
+      />
+
+      <AcademicConfirmModal
+        isOpen={reopenOpen}
+        onClose={() => setReopenOpen(false)}
+        title="Reopen Curriculum as Draft"
+        description="Moves this unused published curriculum back to DRAFT so you can edit semesters, subjects, and credits."
+        confirmLabel="Reopen as Draft"
+        capturedVersion={curriculum.version}
+        latestVersion={curriculum.version}
+        onConfirm={async (capturedVersion) => {
+          await ops.reopenCurriculum.mutateAsync({
+            id: curriculum.id,
+            payload: { expectedCurriculumVersion: capturedVersion },
+          });
+          setBannerMsg('Curriculum reopened as draft.');
+        }}
+        onRefreshAuthoritative={refetch}
+        isPending={ops.reopenCurriculum.isPending || mutating}
       />
 
       <AcademicConfirmModal
@@ -1016,11 +996,67 @@ export const CurriculumBuilderPage: React.FC = () => {
                 id: curriculum.id,
                 semesterId: activeSemester.id,
                 payload: {
-                  ...values,
+                  subjectId: values.subjectId,
+                  assignmentCode: values.assignmentCode,
+                  assignmentName: values.assignmentName,
+                  unitType: values.unitType,
+                  requirementType: values.requirementType,
+                  electiveGroupId: values.electiveGroupId,
+                  credits: values.credits,
+                  maxMarks: values.maxMarks,
+                  passingMarks: values.passingMarks,
+                  displayOrder: values.displayOrder,
                   expectedCurriculumVersion: capturedCurrVer,
                 },
               });
               setBannerMsg('Assignment added to semester.');
+            }}
+            onSubmitInlineCreate={async (values, capturedCurrVer) => {
+              await ops.createAndAssignSubject.mutateAsync({
+                id: curriculum.id,
+                semesterId: activeSemester.id,
+                payload: {
+                  subjectCode: values.inlineSubjectCode,
+                  subjectName: values.inlineSubjectName,
+                  defaultUnitType: values.inlineDefaultUnitType,
+                  assignmentCode: values.assignmentCode,
+                  assignmentName: values.assignmentName,
+                  unitType: values.unitType,
+                  requirementType: values.requirementType,
+                  electiveGroupId: values.electiveGroupId,
+                  credits: values.credits,
+                  maxMarks: values.maxMarks,
+                  passingMarks: values.passingMarks,
+                  displayOrder: values.displayOrder,
+                  expectedCurriculumVersion: capturedCurrVer,
+                },
+              });
+              setBannerMsg('Local subject created and assigned to semester.');
+            }}
+            onSubmitInlineReplace={async (values, capturedCurrVer, capturedAssignVer) => {
+              if (!editingAssignment) return;
+              await ops.replaceAssignmentWithNewSubject.mutateAsync({
+                id: curriculum.id,
+                semesterId: activeSemester.id,
+                assignmentId: editingAssignment.id,
+                payload: {
+                  subjectCode: values.inlineSubjectCode,
+                  subjectName: values.inlineSubjectName,
+                  defaultUnitType: values.inlineDefaultUnitType,
+                  assignmentCode: values.assignmentCode,
+                  assignmentName: values.assignmentName,
+                  unitType: values.unitType,
+                  requirementType: values.requirementType,
+                  electiveGroupId: values.electiveGroupId,
+                  credits: values.credits,
+                  maxMarks: values.maxMarks,
+                  passingMarks: values.passingMarks,
+                  displayOrder: values.displayOrder,
+                  expectedCurriculumVersion: capturedCurrVer,
+                  expectedVersion: capturedAssignVer,
+                },
+              });
+              setBannerMsg('Local subject created and assignment updated.');
             }}
             onSubmitUpdate={async (values, capturedCurrVer, capturedAssignVer) => {
               if (!editingAssignment) return;
@@ -1029,7 +1065,12 @@ export const CurriculumBuilderPage: React.FC = () => {
                 semesterId: activeSemester.id,
                 assignmentId: editingAssignment.id,
                 payload: {
+                  replacementSubjectId:
+                    values.subjectId && values.subjectId !== editingAssignment.subjectId
+                      ? values.subjectId
+                      : null,
                   assignmentCode: values.assignmentCode,
+                  assignmentName: values.assignmentName,
                   unitType: values.unitType,
                   requirementType: values.requirementType,
                   electiveGroupId: values.electiveGroupId,

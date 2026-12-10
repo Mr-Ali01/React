@@ -128,7 +128,7 @@ export const SubjectCatalogFormModal: React.FC<SubjectCatalogFormModalProps> = (
             ? 'Add Lab to Catalog'
             : 'Add Subject to Catalog'
       }
-      description="Catalog items are reusable across courses and curricula. Updating catalog metadata does not silently alter published curricula."
+      description="Catalog items are reusable across courses and curricula. New local subjects or labs are immediately usable in your college, and if no global match exists, a catalog contribution request is automatically suggested for Super Admin review."
       size="md"
     >
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">

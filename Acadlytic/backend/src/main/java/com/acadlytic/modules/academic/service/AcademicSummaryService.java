@@ -36,12 +36,11 @@ public class AcademicSummaryService {
         Long collegeId = college.getId();
         boolean universityReconciled = college.getUniversityId() != null;
         boolean manualSubjectCreationAllowed =
-                courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(collegeId);
+                courseRepository.countByCollegeIdAndStatus(collegeId, AcademicRecordStatus.ACTIVE) > 0
+                        || courseRepository.existsByCollegeIdAndCentralCourseIdIsNotNull(collegeId);
         String blockedReason = manualSubjectCreationAllowed
                 ? null
-                : (!universityReconciled
-                        ? "COLLEGE_UNIVERSITY_NOT_RECONCILED"
-                        : "COLLEGE_COURSE_ADOPTION_REQUIRED");
+                : "COLLEGE_COURSE_ADOPTION_REQUIRED";
         return new AcademicSummaryResponse(
                 courseRepository.countByCollegeIdAndStatus(collegeId, AcademicRecordStatus.ACTIVE),
                 curriculumRepository.countByCollegeIdAndStatus(collegeId, CurriculumStatus.DRAFT),

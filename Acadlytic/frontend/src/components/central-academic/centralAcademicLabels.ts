@@ -53,6 +53,7 @@ export const CURRICULUM_STATUS_LABELS: Record<CurriculumStatus, string> = {
 
 export const VERIFICATION_STATUS_LABELS: Record<CentralTemplateVerificationStatus, string> = {
   UNVERIFIED: 'Unverified',
+  PLATFORM_DEFAULT: 'Platform Default',
   VERIFIED_OFFICIAL: 'Verified Official',
 };
 

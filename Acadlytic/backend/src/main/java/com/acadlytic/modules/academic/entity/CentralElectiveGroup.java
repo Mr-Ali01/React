@@ -21,7 +21,7 @@ public class CentralElectiveGroup {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "university_id", nullable = false)
+    @Column(name = "university_id")
     private Long universityId;
 
     @Column(name = "central_curriculum_id", nullable = false)

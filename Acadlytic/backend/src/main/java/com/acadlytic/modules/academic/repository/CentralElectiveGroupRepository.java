@@ -15,4 +15,8 @@ public interface CentralElectiveGroupRepository extends JpaRepository<CentralEle
     Optional<CentralElectiveGroup> findByIdAndCentralSemesterId(Long id, Long centralSemesterId);
 
     boolean existsByCentralSemesterIdAndCode(Long centralSemesterId, String code);
+
+    boolean existsByCentralSemesterIdAndCodeAndIdNot(Long centralSemesterId, String code, Long id);
+
+    void deleteAllByCentralCurriculumId(Long centralCurriculumId);
 }

@@ -7,6 +7,8 @@ import com.acadlytic.modules.academic.dto.CurriculumCreditSummary;
 import com.acadlytic.modules.academic.dto.CurriculumMutationResponse;
 import com.acadlytic.modules.academic.dto.CurriculumSubjectResponse;
 import com.acadlytic.modules.academic.dto.ElectiveGroupResponse;
+import com.acadlytic.modules.academic.dto.InlineCreateCurriculumSubjectRequest;
+import com.acadlytic.modules.academic.dto.InlineReplaceCurriculumSubjectRequest;
 import com.acadlytic.modules.academic.dto.UpdateCurriculumSubjectRequest;
 import com.acadlytic.modules.academic.dto.UpdateElectiveGroupRequest;
 import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
@@ -47,6 +49,7 @@ public class AcademicCurriculumConfigService {
     private final CurriculumSubjectRepository curriculumSubjectRepository;
     private final AcademicCurriculumService curriculumService;
     private final AcademicDeviationService deviationService;
+    private final CentralSubjectContributionService contributionService;
     private final AcademicMapper mapper;
 
     public AcademicCurriculumConfigService(
@@ -58,6 +61,7 @@ public class AcademicCurriculumConfigService {
             CurriculumSubjectRepository curriculumSubjectRepository,
             AcademicCurriculumService curriculumService,
             AcademicDeviationService deviationService,
+            CentralSubjectContributionService contributionService,
             AcademicMapper mapper) {
         this.tenantSupport = tenantSupport;
         this.curriculumRepository = curriculumRepository;
@@ -67,6 +71,7 @@ public class AcademicCurriculumConfigService {
         this.curriculumSubjectRepository = curriculumSubjectRepository;
         this.curriculumService = curriculumService;
         this.deviationService = deviationService;
+        this.contributionService = contributionService;
         this.mapper = mapper;
     }
 
@@ -254,6 +259,7 @@ public class AcademicCurriculumConfigService {
         }
 
         String assignmentCode = tenantSupport.normalizeNullableCode(request.assignmentCode());
+        String assignmentName = tenantSupport.normalizeNullableText(request.assignmentName());
         String candidateEffectiveCode = assignmentCode != null ? assignmentCode : catalogSubject.getCode();
         if (curriculumSubjectRepository.existsBySemesterIdAndEffectiveCodeAndCollegeId(
                 semester.getId(), candidateEffectiveCode, college.getId())) {
@@ -274,6 +280,7 @@ public class AcademicCurriculumConfigService {
         cs.setSubjectId(catalogSubject.getId());
         cs.setElectiveGroupId(validatedGroupId);
         cs.setAssignmentCode(assignmentCode);
+        cs.setAssignmentName(assignmentName);
         cs.setSnapshotSubjectCode(catalogSubject.getCode());
         cs.setSnapshotSubjectName(catalogSubject.getName());
         cs.setUnitType(request.unitType());
@@ -295,6 +302,96 @@ public class AcademicCurriculumConfigService {
         meta.put("action", "SUBJECT_ASSIGNED");
         meta.put("curriculumVersion", updatedCurriculum.getVersion());
         tenantSupport.recordAudit(AuditEventType.ACADEMIC_CURRICULUM_STRUCTURE_UPDATED, college.getId(), httpRequest, meta);
+
+        return new CurriculumMutationResponse<>(
+                updatedCurriculum.getId(),
+                updatedCurriculum.getVersion(),
+                mapper.toCurriculumSubjectResponse(savedCs),
+                summary);
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CurriculumMutationResponse<CurriculumSubjectResponse> createAndAssignSubject(
+            Long semesterId,
+            InlineCreateCurriculumSubjectRequest request,
+            HttpServletRequest httpRequest) {
+        College college = tenantSupport.requireLockedEligibleCollege();
+        Semester semester = semesterRepository.findByIdAndCollegeId(semesterId, college.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Semester not found.", HttpStatus.NOT_FOUND));
+
+        Curriculum curriculum = lockEditableDraftCurriculum(
+                semester.getCurriculumId(), college.getId(), request.expectedCurriculumVersion());
+
+        String subjectCode = tenantSupport.normalizeRequiredCode(request.subjectCode());
+        String subjectName = tenantSupport.normalizeRequiredText(request.subjectName());
+        if (subjectRepository.existsByCollegeIdAndCode(college.getId(), subjectCode)) {
+            throw new AppException(
+                    "SUBJECT_CODE_ALREADY_EXISTS",
+                    "A subject with code '" + subjectCode + "' already exists in your college.",
+                    HttpStatus.CONFLICT);
+        }
+
+        String assignmentCode = tenantSupport.normalizeNullableCode(request.assignmentCode());
+        String assignmentName = tenantSupport.normalizeNullableText(request.assignmentName());
+        String candidateEffectiveCode = assignmentCode != null ? assignmentCode : subjectCode;
+        if (curriculumSubjectRepository.existsBySemesterIdAndEffectiveCodeAndCollegeId(
+                semester.getId(), candidateEffectiveCode, college.getId())) {
+            throw new AppException(
+                    "EFFECTIVE_SUBJECT_CODE_CONFLICT",
+                    "Effective subject code '" + candidateEffectiveCode + "' already exists in this semester.",
+                    HttpStatus.CONFLICT);
+        }
+
+        validateCreditsAndMarks(request.requirementType(), request.credits(), request.maxMarks(), request.passingMarks());
+        Long validatedGroupId = validateAndResolveElectiveGroup(
+                request.requirementType(), request.electiveGroupId(), semester.getId(), college.getId());
+
+        Subject localSubject = new Subject();
+        localSubject.setCollegeId(college.getId());
+        localSubject.setCode(subjectCode);
+        localSubject.setName(subjectName);
+        localSubject.setDefaultUnitType(request.defaultUnitType());
+        localSubject.setStatus(AcademicRecordStatus.ACTIVE);
+        Subject savedSubject = subjectRepository.saveAndFlush(localSubject);
+
+        CurriculumSubject cs = new CurriculumSubject();
+        cs.setCollegeId(college.getId());
+        cs.setCurriculumId(curriculum.getId());
+        cs.setSemesterId(semester.getId());
+        cs.setSubjectId(savedSubject.getId());
+        cs.setElectiveGroupId(validatedGroupId);
+        cs.setAssignmentCode(assignmentCode);
+        cs.setAssignmentName(assignmentName);
+        cs.setSnapshotSubjectCode(savedSubject.getCode());
+        cs.setSnapshotSubjectName(savedSubject.getName());
+        cs.setUnitType(request.unitType());
+        cs.setRequirementType(request.requirementType());
+        cs.setCredits(request.credits());
+        cs.setMaxMarks(request.maxMarks());
+        cs.setPassingMarks(request.passingMarks());
+        cs.setDisplayOrder(request.displayOrder());
+
+        CurriculumSubject savedCs = curriculumSubjectRepository.saveAndFlush(cs);
+        Curriculum updatedCurriculum = tenantSupport.touchAndFlushCurriculum(curriculum);
+        CurriculumCreditSummary summary = curriculumService.buildCreditSummary(updatedCurriculum.getId(), college.getId());
+
+        contributionService.suggestGlobalSubjectIfAbsent(savedSubject, httpRequest);
+
+        Map<String, Object> subjectMeta = new LinkedHashMap<>();
+        subjectMeta.put("subjectId", savedSubject.getId());
+        subjectMeta.put("code", savedSubject.getCode());
+        subjectMeta.put("defaultUnitType", savedSubject.getDefaultUnitType().name());
+        subjectMeta.put("inlineCurriculumId", updatedCurriculum.getId());
+        tenantSupport.recordAudit(AuditEventType.ACADEMIC_SUBJECT_CREATED, college.getId(), httpRequest, subjectMeta);
+
+        Map<String, Object> assignMeta = new LinkedHashMap<>();
+        assignMeta.put("curriculumId", updatedCurriculum.getId());
+        assignMeta.put("assignmentId", savedCs.getId());
+        assignMeta.put("subjectId", savedSubject.getId());
+        assignMeta.put("effectiveCode", savedCs.getEffectiveCode());
+        assignMeta.put("action", "SUBJECT_INLINE_CREATED_AND_ASSIGNED");
+        assignMeta.put("curriculumVersion", updatedCurriculum.getVersion());
+        tenantSupport.recordAudit(AuditEventType.ACADEMIC_CURRICULUM_STRUCTURE_UPDATED, college.getId(), httpRequest, assignMeta);
 
         return new CurriculumMutationResponse<>(
                 updatedCurriculum.getId(),
@@ -326,7 +423,27 @@ public class AcademicCurriculumConfigService {
                 "STALE_ACADEMIC_VERSION",
                 "Subject assignment has been modified. Please refresh and retry.");
 
+        if (request.replacementSubjectId() != null && !request.replacementSubjectId().equals(cs.getSubjectId())) {
+            Subject replacement = subjectRepository.findByIdAndCollegeIdWithLock(request.replacementSubjectId(), college.getId())
+                    .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Replacement catalog subject not found.", HttpStatus.NOT_FOUND));
+            if (replacement.getStatus() != AcademicRecordStatus.ACTIVE) {
+                throw new AppException(
+                        "SUBJECT_INACTIVE",
+                        "Cannot replace with an inactive catalog subject.",
+                        HttpStatus.CONFLICT);
+            }
+            if (curriculumSubjectRepository.existsBySemesterIdAndSubjectIdAndCollegeIdAndIdNot(
+                    semester.getId(), replacement.getId(), college.getId(), cs.getId())) {
+                throw new AppException(
+                        "SUBJECT_ALREADY_ASSIGNED_TO_SEMESTER",
+                        "Subject '" + replacement.getCode() + "' is already assigned to this semester.",
+                        HttpStatus.CONFLICT);
+            }
+            applySubjectReplacement(cs, replacement);
+        }
+
         String assignmentCode = tenantSupport.normalizeNullableCode(request.assignmentCode());
+        String assignmentName = tenantSupport.normalizeNullableText(request.assignmentName());
         String candidateEffectiveCode = assignmentCode != null ? assignmentCode : cs.getSnapshotSubjectCode();
         if (curriculumSubjectRepository.existsBySemesterIdAndEffectiveCodeAndCollegeIdAndIdNot(
                 semester.getId(), candidateEffectiveCode, college.getId(), cs.getId())) {
@@ -340,87 +457,8 @@ public class AcademicCurriculumConfigService {
         Long validatedGroupId = validateAndResolveElectiveGroup(
                 request.requirementType(), request.electiveGroupId(), semester.getId(), college.getId());
 
-        if (cs.getSourceCentralCsId() != null) {
-            boolean deviated = false;
-            if (Boolean.TRUE.equals(cs.getIsMandatoryOfficial())
-                    && request.requirementType() != cs.getRequirementType()) {
-                throw new AppException(
-                        "MANDATORY_OFFICIAL_REQUIREMENT",
-                        "Requirement type of a mandatory official subject cannot be downgraded or changed.",
-                        HttpStatus.CONFLICT);
-            }
-            if (decimalChanged(cs.getOfficialCredits(), request.credits())) {
-                String reqStr = request.credits().setScale(2).toPlainString();
-                if (!decimalChanged(cs.getCredits(), request.credits())) {
-                    deviated = true;
-                } else {
-                    boolean authorized = deviationService.tryConsumeAuthorization(
-                            college.getId(),
-                            curriculum.getId(),
-                            cs.getId(),
-                            DeviationTargetField.CREDITS,
-                            reqStr,
-                            tenantSupport,
-                            httpRequest);
-                    if (!authorized) {
-                        throw new AppException(
-                                "OFFICIAL_VALUE_LOCKED",
-                                "Official credits are locked by the university curriculum. Super-admin deviation authorization is required.",
-                                HttpStatus.CONFLICT);
-                    }
-                    deviated = true;
-                }
-            }
-            if (decimalChanged(cs.getOfficialMaxMarks(), request.maxMarks())) {
-                String reqStr = request.maxMarks() != null ? request.maxMarks().setScale(2).toPlainString() : null;
-                if (!decimalChanged(cs.getMaxMarks(), request.maxMarks())) {
-                    deviated = true;
-                } else {
-                    boolean authorized = reqStr != null && deviationService.tryConsumeAuthorization(
-                            college.getId(),
-                            curriculum.getId(),
-                            cs.getId(),
-                            DeviationTargetField.MAX_MARKS,
-                            reqStr,
-                            tenantSupport,
-                            httpRequest);
-                    if (!authorized) {
-                        throw new AppException(
-                                "OFFICIAL_VALUE_LOCKED",
-                                "Official maximum marks are locked by the university curriculum. Super-admin deviation authorization is required.",
-                                HttpStatus.CONFLICT);
-                    }
-                    deviated = true;
-                }
-            }
-            if (decimalChanged(cs.getOfficialPassingMarks(), request.passingMarks())) {
-                String reqStr = request.passingMarks() != null ? request.passingMarks().setScale(2).toPlainString() : null;
-                if (!decimalChanged(cs.getPassingMarks(), request.passingMarks())) {
-                    deviated = true;
-                } else {
-                    boolean authorized = reqStr != null && deviationService.tryConsumeAuthorization(
-                            college.getId(),
-                            curriculum.getId(),
-                            cs.getId(),
-                            DeviationTargetField.PASSING_MARKS,
-                            reqStr,
-                            tenantSupport,
-                            httpRequest);
-                    if (!authorized) {
-                        throw new AppException(
-                                "OFFICIAL_VALUE_LOCKED",
-                                "Official passing marks are locked by the university curriculum. Super-admin deviation authorization is required.",
-                                HttpStatus.CONFLICT);
-                    }
-                    deviated = true;
-                }
-            }
-            cs.setCustomizationOrigin(deviated
-                    ? CustomizationOrigin.DEVIATION_AUTHORIZED
-                    : CustomizationOrigin.OFFICIAL_ADOPTED);
-        }
-
         cs.setAssignmentCode(assignmentCode);
+        cs.setAssignmentName(assignmentName);
         cs.setUnitType(request.unitType());
         cs.setRequirementType(request.requirementType());
         cs.setElectiveGroupId(validatedGroupId);
@@ -449,6 +487,111 @@ public class AcademicCurriculumConfigService {
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
+    public CurriculumMutationResponse<CurriculumSubjectResponse> replaceAssignmentWithNewSubject(
+            Long semesterId,
+            Long assignmentId,
+            InlineReplaceCurriculumSubjectRequest request,
+            HttpServletRequest httpRequest) {
+        College college = tenantSupport.requireLockedEligibleCollege();
+        Semester semester = semesterRepository.findByIdAndCollegeId(semesterId, college.getId())
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Semester not found.", HttpStatus.NOT_FOUND));
+
+        Curriculum curriculum = lockEditableDraftCurriculum(
+                semester.getCurriculumId(), college.getId(), request.expectedCurriculumVersion());
+
+        CurriculumSubject cs = curriculumSubjectRepository.findByIdAndCollegeId(assignmentId, college.getId())
+                .filter(existing -> existing.getSemesterId().equals(semester.getId()))
+                .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Curriculum subject assignment not found.", HttpStatus.NOT_FOUND));
+
+        tenantSupport.verifyExpectedVersion(
+                cs.getVersion(),
+                request.expectedVersion(),
+                "STALE_ACADEMIC_VERSION",
+                "Subject assignment has been modified. Please refresh and retry.");
+
+        String subjectCode = tenantSupport.normalizeRequiredCode(request.subjectCode());
+        String subjectName = tenantSupport.normalizeRequiredText(request.subjectName());
+        if (subjectRepository.existsByCollegeIdAndCode(college.getId(), subjectCode)) {
+            throw new AppException(
+                    "SUBJECT_CODE_ALREADY_EXISTS",
+                    "A subject with code '" + subjectCode + "' already exists in your college.",
+                    HttpStatus.CONFLICT);
+        }
+
+        Subject localSubject = new Subject();
+        localSubject.setCollegeId(college.getId());
+        localSubject.setCode(subjectCode);
+        localSubject.setName(subjectName);
+        localSubject.setDefaultUnitType(request.defaultUnitType());
+        localSubject.setStatus(AcademicRecordStatus.ACTIVE);
+        Subject savedSubject = subjectRepository.saveAndFlush(localSubject);
+
+        applySubjectReplacement(cs, savedSubject);
+
+        String assignmentCode = tenantSupport.normalizeNullableCode(request.assignmentCode());
+        String assignmentName = tenantSupport.normalizeNullableText(request.assignmentName());
+        String candidateEffectiveCode = assignmentCode != null ? assignmentCode : savedSubject.getCode();
+        if (curriculumSubjectRepository.existsBySemesterIdAndEffectiveCodeAndCollegeIdAndIdNot(
+                semester.getId(), candidateEffectiveCode, college.getId(), cs.getId())) {
+            throw new AppException(
+                    "EFFECTIVE_SUBJECT_CODE_CONFLICT",
+                    "Effective subject code '" + candidateEffectiveCode + "' already exists in this semester.",
+                    HttpStatus.CONFLICT);
+        }
+
+        validateCreditsAndMarks(request.requirementType(), request.credits(), request.maxMarks(), request.passingMarks());
+        Long validatedGroupId = validateAndResolveElectiveGroup(
+                request.requirementType(), request.electiveGroupId(), semester.getId(), college.getId());
+
+        cs.setAssignmentCode(assignmentCode);
+        cs.setAssignmentName(assignmentName);
+        cs.setUnitType(request.unitType());
+        cs.setRequirementType(request.requirementType());
+        cs.setElectiveGroupId(validatedGroupId);
+        cs.setCredits(request.credits());
+        cs.setMaxMarks(request.maxMarks());
+        cs.setPassingMarks(request.passingMarks());
+        cs.setDisplayOrder(request.displayOrder());
+
+        CurriculumSubject savedCs = curriculumSubjectRepository.saveAndFlush(cs);
+        Curriculum updatedCurriculum = tenantSupport.touchAndFlushCurriculum(curriculum);
+        CurriculumCreditSummary summary = curriculumService.buildCreditSummary(updatedCurriculum.getId(), college.getId());
+
+        contributionService.suggestGlobalSubjectIfAbsent(savedSubject, httpRequest);
+
+        Map<String, Object> subjectMeta = new LinkedHashMap<>();
+        subjectMeta.put("subjectId", savedSubject.getId());
+        subjectMeta.put("code", savedSubject.getCode());
+        subjectMeta.put("defaultUnitType", savedSubject.getDefaultUnitType().name());
+        subjectMeta.put("inlineReplaceAssignmentId", savedCs.getId());
+        tenantSupport.recordAudit(AuditEventType.ACADEMIC_SUBJECT_CREATED, college.getId(), httpRequest, subjectMeta);
+
+        Map<String, Object> assignMeta = new LinkedHashMap<>();
+        assignMeta.put("curriculumId", updatedCurriculum.getId());
+        assignMeta.put("assignmentId", savedCs.getId());
+        assignMeta.put("subjectId", savedSubject.getId());
+        assignMeta.put("effectiveCode", savedCs.getEffectiveCode());
+        assignMeta.put("action", "SUBJECT_ASSIGNMENT_REPLACED_INLINE");
+        assignMeta.put("curriculumVersion", updatedCurriculum.getVersion());
+        tenantSupport.recordAudit(AuditEventType.ACADEMIC_CURRICULUM_STRUCTURE_UPDATED, college.getId(), httpRequest, assignMeta);
+
+        return new CurriculumMutationResponse<>(
+                updatedCurriculum.getId(),
+                updatedCurriculum.getVersion(),
+                mapper.toCurriculumSubjectResponse(savedCs),
+                summary);
+    }
+
+    private static void applySubjectReplacement(CurriculumSubject cs, Subject replacement) {
+        cs.setSubjectId(replacement.getId());
+        cs.setSnapshotSubjectCode(replacement.getCode());
+        cs.setSnapshotSubjectName(replacement.getName());
+        if (cs.getSourceCentralCsId() != null && cs.getCustomizationOrigin() == CustomizationOrigin.OFFICIAL_ADOPTED) {
+            cs.setCustomizationOrigin(CustomizationOrigin.DEVIATION_AUTHORIZED);
+        }
+    }
+
+    @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
     public CurriculumMutationResponse<Void> removeAssignment(
             Long semesterId,
             Long assignmentId,
@@ -471,13 +614,6 @@ public class AcademicCurriculumConfigService {
                 expectedVersion,
                 "STALE_ACADEMIC_VERSION",
                 "Subject assignment has been modified. Please refresh and retry.");
-
-        if (Boolean.TRUE.equals(cs.getIsMandatoryOfficial())) {
-            throw new AppException(
-                    "MANDATORY_OFFICIAL_REQUIREMENT",
-                    "Mandatory official subject assignments cannot be removed from an adopted curriculum.",
-                    HttpStatus.CONFLICT);
-        }
 
         curriculumSubjectRepository.delete(cs);
         curriculumSubjectRepository.flush();

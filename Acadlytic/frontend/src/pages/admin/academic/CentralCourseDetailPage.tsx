@@ -4,6 +4,7 @@ import {
   Archive,
   ArrowLeft,
   ChevronRight,
+  Copy,
   Edit2,
   ExternalLink,
   Eye,
@@ -11,6 +12,8 @@ import {
   Plus,
   Send,
   ShieldCheck,
+  Sparkles,
+  Trash2,
 } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { EmptyState, StatusBadge } from '@/components/dashboard';
@@ -36,7 +39,9 @@ import {
 import {
   useCentralCourseById,
   useCentralCurricula,
+  useCloneCentralCurriculum,
   useCreateCentralCurriculum,
+  useDeleteDraftCentralCurriculum,
   useUniversities,
   useUpdateCentralCourse,
 } from '@/hooks/useCentralAcademic';
@@ -76,11 +81,13 @@ export const CentralCourseDetailPage: React.FC = () => {
 
   const updateCourse = useUpdateCentralCourse();
   const createCurriculum = useCreateCentralCurriculum(numericId);
+  const cloneCurriculum = useCloneCentralCurriculum(numericId);
+  const deleteDraftCurriculum = useDeleteDraftCentralCurriculum(numericId);
 
   const [isEditCourseOpen, setIsEditCourseOpen] = useState(false);
   const [isNewCurriculumOpen, setIsNewCurriculumOpen] = useState(false);
   const [lifecycleAction, setLifecycleAction] = useState<{
-    type: 'verify' | 'publish' | 'archive';
+    type: 'verify' | 'publish' | 'archive' | 'platformDefault' | 'deleteDraft';
     curriculum: CentralCurriculumSummaryResponse;
   } | null>(null);
   const [isLifecycleSubmitting, setIsLifecycleSubmitting] = useState(false);
@@ -168,10 +175,28 @@ export const CentralCourseDetailPage: React.FC = () => {
       schemeLabel: values.schemeLabel.trim(),
       academicYearRef: values.academicYearRef?.trim() || null,
       durationSemesters: values.durationSemesters,
+      universityId: values.universityId ? Number(values.universityId) : null,
+      platformDefault: Boolean(values.platformDefault),
       syllabusSourceTitle: values.syllabusSourceTitle?.trim() || null,
       syllabusSourceUrl: values.syllabusSourceUrl?.trim() || null,
     });
     navigate(`/admin/central-catalog/curricula/${created.id}`);
+  };
+
+  const handleCloneCurriculum = async (cur: CentralCurriculumSummaryResponse) => {
+    setFeedback(null);
+    try {
+      const cloned = await cloneCurriculum.mutateAsync({
+        curriculumId: cur.id,
+        payload: {
+          versionLabel: `${cur.versionLabel} Copy`,
+          universityId: cur.universityId,
+        },
+      });
+      navigate(`/admin/central-catalog/curricula/${cloned.id}`);
+    } catch (err) {
+      setFeedback({ type: 'error', message: getCentralAcademicErrorMessage(err) });
+    }
   };
 
   const handleConfirmLifecycle = async () => {
@@ -185,8 +210,15 @@ export const CentralCourseDetailPage: React.FC = () => {
         await centralAcademicService.verifyCentralCurriculum(curriculum.id, payload);
       } else if (type === 'publish') {
         await centralAcademicService.publishCentralCurriculum(curriculum.id, payload);
-      } else {
+      } else if (type === 'archive') {
         await centralAcademicService.archiveCentralCurriculum(curriculum.id, payload);
+      } else if (type === 'platformDefault') {
+        await centralAcademicService.markCentralCurriculumAsDefault(curriculum.id, payload);
+      } else if (type === 'deleteDraft') {
+        await deleteDraftCurriculum.mutateAsync({
+          id: curriculum.id,
+          expectedVersion: curriculum.version,
+        });
       }
       await queryClient.invalidateQueries({
         queryKey: queryKeys.centralAcademic.courseCurricula(course.id),
@@ -195,9 +227,16 @@ export const CentralCourseDetailPage: React.FC = () => {
         queryKey: queryKeys.centralAcademic.coursesRoot(),
       });
       setLifecycleAction(null);
+      const labelMap = {
+        verify: 'verified',
+        publish: 'published',
+        archive: 'archived',
+        platformDefault: 'marked as Platform Default',
+        deleteDraft: 'deleted',
+      } as const;
       setFeedback({
         type: 'success',
-        message: `Template "${curriculum.versionLabel}" ${type === 'verify' ? 'verified' : type === 'publish' ? 'published' : 'archived'} successfully.`,
+        message: `Template "${curriculum.versionLabel}" ${labelMap[type]} successfully.`,
       });
     } catch (err) {
       setLifecycleAction(null);
@@ -354,7 +393,7 @@ export const CentralCourseDetailPage: React.FC = () => {
               </h2>
               <p className="text-xs text-content-secondary">
                 All central curriculum templates (DRAFT, PUBLISHED, ARCHIVED). Templates must be
-                VERIFIED_OFFICIAL and PUBLISHED before college adoption.
+                Verified Official or Platform Default and Published before college adoption.
               </p>
             </div>
           </div>
@@ -404,7 +443,10 @@ export const CentralCourseDetailPage: React.FC = () => {
                       <td className="px-4 py-3">
                         <StatusBadge
                           variant={
-                            cur.verificationStatus === 'VERIFIED_OFFICIAL' ? 'success' : 'warning'
+                            cur.verificationStatus === 'VERIFIED_OFFICIAL' ||
+                            cur.verificationStatus === 'PLATFORM_DEFAULT'
+                              ? 'success'
+                              : 'warning'
                           }
                           label={VERIFICATION_STATUS_LABELS[cur.verificationStatus]}
                         />
@@ -455,19 +497,32 @@ export const CentralCourseDetailPage: React.FC = () => {
                           </Button>
                           {cur.status === 'DRAFT' &&
                             cur.verificationStatus === 'UNVERIFIED' && (
-                              <Button
-                                size="sm"
-                                variant="outline"
-                                onClick={() =>
-                                  setLifecycleAction({ type: 'verify', curriculum: cur })
-                                }
-                              >
-                                <ShieldCheck className="mr-1 h-3.5 w-3.5 text-emerald-600" />
-                                Verify
-                              </Button>
+                              <>
+                                <Button
+                                  size="sm"
+                                  variant="outline"
+                                  onClick={() =>
+                                    setLifecycleAction({ type: 'verify', curriculum: cur })
+                                  }
+                                >
+                                  <ShieldCheck className="mr-1 h-3.5 w-3.5 text-emerald-600" />
+                                  Verify
+                                </Button>
+                                <Button
+                                  size="sm"
+                                  variant="outline"
+                                  onClick={() =>
+                                    setLifecycleAction({ type: 'platformDefault', curriculum: cur })
+                                  }
+                                >
+                                  <Sparkles className="mr-1 h-3.5 w-3.5 text-primary" />
+                                  Platform Default
+                                </Button>
+                              </>
                             )}
                           {cur.status === 'DRAFT' &&
-                            cur.verificationStatus === 'VERIFIED_OFFICIAL' && (
+                            (cur.verificationStatus === 'VERIFIED_OFFICIAL' ||
+                              cur.verificationStatus === 'PLATFORM_DEFAULT') && (
                               <Button
                                 size="sm"
                                 onClick={() =>
@@ -478,6 +533,27 @@ export const CentralCourseDetailPage: React.FC = () => {
                                 Publish
                               </Button>
                             )}
+                          {cur.status === 'DRAFT' && (
+                            <Button
+                              size="sm"
+                              variant="outline"
+                              onClick={() =>
+                                setLifecycleAction({ type: 'deleteDraft', curriculum: cur })
+                              }
+                            >
+                              <Trash2 className="mr-1 h-3.5 w-3.5 text-red-500" />
+                              Delete
+                            </Button>
+                          )}
+                          <Button
+                            size="sm"
+                            variant="outline"
+                            onClick={() => void handleCloneCurriculum(cur)}
+                            disabled={cloneCurriculum.isPending}
+                          >
+                            <Copy className="mr-1 h-3.5 w-3.5" />
+                            Clone
+                          </Button>
                           {cur.status === 'PUBLISHED' && (
                             <Button
                               size="sm"
@@ -514,6 +590,8 @@ export const CentralCourseDetailPage: React.FC = () => {
         isOpen={isNewCurriculumOpen}
         onClose={() => setIsNewCurriculumOpen(false)}
         defaultDurationSemesters={course.durationSemesters}
+        universities={universities}
+        defaultUniversityId={course.universityId}
         onSubmit={handleCreateCurriculum}
         isSubmitting={createCurriculum.isPending}
       />
@@ -525,25 +603,41 @@ export const CentralCourseDetailPage: React.FC = () => {
         title={
           lifecycleAction?.type === 'verify'
             ? `Mark "${lifecycleAction.curriculum.versionLabel}" as Verified Official?`
-            : lifecycleAction?.type === 'publish'
-              ? `Publish "${lifecycleAction.curriculum.versionLabel}"?`
-              : `Archive "${lifecycleAction?.curriculum.versionLabel}"?`
+            : lifecycleAction?.type === 'platformDefault'
+              ? `Mark "${lifecycleAction.curriculum.versionLabel}" as Platform Default?`
+              : lifecycleAction?.type === 'publish'
+                ? `Publish "${lifecycleAction.curriculum.versionLabel}"?`
+                : lifecycleAction?.type === 'deleteDraft'
+                  ? `Delete draft "${lifecycleAction.curriculum.versionLabel}"?`
+                  : `Archive "${lifecycleAction?.curriculum.versionLabel}"?`
         }
         message={
           lifecycleAction?.type === 'verify'
             ? 'Verification confirms this draft aligns with official university syllabus specifications.'
-            : lifecycleAction?.type === 'publish'
-              ? 'Publishing makes this template immutable and eligible for affiliated college adoption if all semesters and elective feasibility rules are complete.'
-              : 'Archiving marks this published template as historical so it is no longer offered for new adoptions.'
+            : lifecycleAction?.type === 'platformDefault'
+              ? 'Marking as Platform Default makes this template eligible for global fallback adoption when published.'
+              : lifecycleAction?.type === 'publish'
+                ? 'Publishing makes this template immutable and eligible for college adoption if all semesters and elective feasibility rules are complete.'
+                : lifecycleAction?.type === 'deleteDraft'
+                  ? 'Deleting this draft permanently removes it and all of its semesters, elective groups, and subject assignments.'
+                  : 'Archiving marks this published template as historical so it is no longer offered for new adoptions.'
         }
         confirmLabel={
           lifecycleAction?.type === 'verify'
             ? 'Verify Official'
-            : lifecycleAction?.type === 'publish'
-              ? 'Publish Template'
-              : 'Archive Template'
+            : lifecycleAction?.type === 'platformDefault'
+              ? 'Mark Platform Default'
+              : lifecycleAction?.type === 'publish'
+                ? 'Publish Template'
+                : lifecycleAction?.type === 'deleteDraft'
+                  ? 'Delete Draft'
+                  : 'Archive Template'
         }
-        confirmVariant={lifecycleAction?.type === 'archive' ? 'danger' : 'primary'}
+        confirmVariant={
+          lifecycleAction?.type === 'archive' || lifecycleAction?.type === 'deleteDraft'
+            ? 'danger'
+            : 'primary'
+        }
         isLoading={isLifecycleSubmitting}
       />
     </PageContainer>
