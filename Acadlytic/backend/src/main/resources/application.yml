@@ -64,6 +64,10 @@ app:
       cutover-authorized: ${ACADLYTIC_V16_CUTOVER_AUTHORIZED:false}
       authorized-jdbc-url: ${ACADLYTIC_V16_AUTHORIZED_JDBC_URL:}
       authorized-schema: ${ACADLYTIC_V16_AUTHORIZED_SCHEMA:}
+    v17:
+      cutover-authorized: ${ACADLYTIC_V17_CUTOVER_AUTHORIZED:false}
+      authorized-jdbc-url: ${ACADLYTIC_V17_AUTHORIZED_JDBC_URL:}
+      authorized-schema: ${ACADLYTIC_V17_AUTHORIZED_SCHEMA:}
   scheduling:
     enabled: true
   cors:

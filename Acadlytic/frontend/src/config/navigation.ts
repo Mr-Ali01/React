@@ -286,6 +286,7 @@ export const COLLEGE_ADMIN_APPROVED_NAV_GROUPS: NavGroup[] = [
         icon: Layers,
         available: true,
         children: [
+          { id: 'ca-academic-years', label: 'Academic Years', to: '/college/academic/academic-years', available: true },
           { id: 'ca-courses', label: 'Courses', to: '/college/academic/courses', available: true },
           { id: 'ca-subjects', label: 'Subjects & Labs', to: '/college/academic/subjects', available: true },
           { id: 'ca-regulations', label: 'Regulations', to: '/college/academic/regulations', available: false },

@@ -45,6 +45,7 @@ import { CollegeProfilePage } from '@/pages/college/CollegeProfilePage';
 import { CollegeAccountProfilePage } from '@/pages/college/CollegeAccountProfilePage';
 import { CollegeAdministratorsPage } from '@/pages/college/CollegeAdministratorsPage';
 import { CoursesManagementPage } from '@/pages/academic/CoursesManagementPage';
+import { AcademicYearsPage } from '@/pages/academic/AcademicYearsPage';
 import { CourseDetailPage } from '@/pages/academic/CourseDetailPage';
 import { CurriculumBuilderPage } from '@/pages/academic/CurriculumBuilderPage';
 import { SubjectsCatalogPage } from '@/pages/academic/SubjectsCatalogPage';
@@ -313,6 +314,10 @@ export const router = createBrowserRouter([
                       {
                         path: 'profile',
                         element: <CollegeProfilePage />,
+                      },
+                      {
+                        path: 'academic/academic-years',
+                        element: <AcademicYearsPage />,
                       },
                       {
                         path: 'academic/courses',

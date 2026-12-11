@@ -1,5 +1,6 @@
 import type { CollegeListParams, ReviewQueueParams } from '@/types';
 import type { CourseListParams, SubjectListParams } from '@/types/academic';
+import type { AcademicYearListParams } from '@/types/academicYears';
 import type {
   CentralCourseListParams,
   CentralSubjectListParams,
@@ -102,6 +103,19 @@ export const queryKeys = {
       [...queryKeys.centralAcademic.all, 'deviationSubjects', collegeId, curriculumId] as const,
     deviations: (collegeId: number, curriculumId: number) =>
       [...queryKeys.centralAcademic.all, 'deviations', collegeId, curriculumId] as const,
+  },
+  academicYears: {
+    all: ['academicYears'] as const,
+    tenant: (collegeId: number | null | undefined) =>
+      [...queryKeys.academicYears.all, 'tenant', collegeId ?? 'anon'] as const,
+    summary: (collegeId: number | null | undefined) =>
+      [...queryKeys.academicYears.tenant(collegeId), 'summary'] as const,
+    listRoot: (collegeId: number | null | undefined) =>
+      [...queryKeys.academicYears.tenant(collegeId), 'list'] as const,
+    list: (collegeId: number | null | undefined, params?: AcademicYearListParams) =>
+      [...queryKeys.academicYears.listRoot(collegeId), params] as const,
+    detail: (collegeId: number | null | undefined, academicYearId: number) =>
+      [...queryKeys.academicYears.tenant(collegeId), 'detail', academicYearId] as const,
   },
 };
 
