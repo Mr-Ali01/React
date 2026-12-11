@@ -2084,7 +2084,18 @@ Phase 03 is formally **`APPROVED`** on `2026-11-29` (see `docs/04-phase/Acadlyti
   5. Comprehensive full-project regression verification remains deferred until MVP completion (Phase 13).
 - **Development Status & Next Planned Phase:**
   - **Phase 05 — Academic Structure:** `APPROVED & CLOSED` (`2026-12-10`).
-  - **Next Planned Phase:** **Phase 06 — Student Records & Enrollment** (`NOT_STARTED`).
+  - **Phase 06 — Student Records & Enrollment:** `IN_PROGRESS` (Module 6.1 `APPROVED & CLOSED` on `2026-12-11`; Module 6.2 authorized).
+
+### Phase 06 — Student Records & Enrollment (`IN_PROGRESS` — Started 2026-12-11)
+
+- **Approved Baseline:** Phase 06 Consolidated Implementation Plan v1.1, Business Decisions `BD-06-01`–`BD-06-18`, and Implementation Guardrails `IG-06-01`–`IG-06-18`.
+- **Module 6.1 — V17 Schema Foundation & Academic Years (`APPROVED & CLOSED` — 2026-12-11):**
+  - Delivered complete `14`-table `V17__student_records_and_enrollment_schema.sql` (`academic_years` through `student_import_rows`), fail-closed `V17StudentRecordsPreflightCallback`, College-scoped Academic Year backend API (`/api/v1/college/academic-years`), and `AcademicYearsPage.tsx` (View-only listing, Create modal, Details modal with Edit/Set Current/Close).
+  - **Focused Automated Verification:** `8/8 PASS` (`V17StudentRecordsMigrationTest` `1/1`, `AcademicYearIntegrationTest` `3/3`, `academic-years.test.tsx` `4/4`), `tsc -b` (`0` errors), and Vite production build `PASS`.
+  - **Manual Acceptance (Project-Owner-Reported):** `15/15 PASS`.
+  - **V17 Database & Runtime Baseline:** `localhost:3306/acadlytic` migrated to **Flyway V17** on MySQL `8.4.0` (`44` tables, `17` successful migrations, `0` failed); `application.yml` default `spring.flyway.target` updated to `${FLYWAY_TARGET:17}` with `app.flyway.v17.cutover-authorized` disabled (`false`) by default. Pre-V17 backup preserved at `C:\Users\91846\Documents\dumps\acadlytic_pre_v17.sql` (`193,115` bytes, SHA-256 `0760f5fce7ca0b3bc6726a4b2275a6e97c2d00afad43b0ae2a1ab83d3d543278`).
+  - **Deferred Findings:**
+    - **`DBR-06-01`:** Academic Year functional behavior and data handling/presentation concerns (exact details pending); deferred to **Module 6.7** consolidated correction.
 
 # 14. IMPORTANT PROJECT BOUNDARIES
 
