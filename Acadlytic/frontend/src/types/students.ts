@@ -208,7 +208,7 @@ export interface StudentRegistrationRequest {
 export interface StudentRegistrationResponse {
   student: StudentProfileResponse;
   enrollment: StudentEnrollmentSummaryResponse;
-  semesterEnrollment: StudentSemesterEnrollmentResponse | null;
+  semesterEnrollment?: StudentSemesterEnrollmentResponse | null;
 }
 
 export interface PreviewSubjectItem {

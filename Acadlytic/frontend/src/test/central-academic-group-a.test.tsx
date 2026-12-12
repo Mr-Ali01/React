@@ -413,7 +413,7 @@ describe('Module 5.6A — Group A Super Admin Central Academic UI', () => {
       ['/admin/central-catalog/curricula/31']
     );
     expect(await screen.findByText('7.00')).toBeInTheDocument();
-    expect(screen.getByText('Mandatory Official')).toBeInTheDocument();
+    expect(screen.getByText('Mandatory Core (Unverified Draft)')).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Save Draft/i })).not.toBeInTheDocument();
 
     // Verify PUBLISHED template renders read-only banner

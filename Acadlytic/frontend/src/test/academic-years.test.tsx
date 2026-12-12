@@ -1,5 +1,7 @@
+import Swal from 'sweetalert2';
+import { ApiError } from '@/services/api';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { render, screen, waitFor, fireEvent, cleanup } from '@testing-library/react';
+import { render, screen, waitFor, fireEvent, cleanup, act, within } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter } from 'react-router-dom';
 import { useAuthStore } from '@/stores/authStore';
@@ -129,27 +131,144 @@ describe('AcademicYearsPage (Module 6.1)', () => {
     });
 
     const dateInputs = document.querySelectorAll('input[type="date"]');
+    expect(dateInputs[1]).toBeDisabled();
     fireEvent.change(dateInputs[0], { target: { value: '2027-06-01' } });
+    expect(dateInputs[1]).toBeEnabled();
     fireEvent.change(dateInputs[1], { target: { value: '2027-05-01' } });
 
     const submitBtn = screen.getAllByRole('button', { name: /create academic year/i }).pop()!;
-    fireEvent.click(submitBtn);
+    expect(dateInputs[1]).toHaveAttribute('min', '2028-06-01');
+    fireEvent.submit(submitBtn.closest('form')!);
     await waitFor(() => {
       expect(screen.getByText(/End date must be on or after start date/i)).toBeInTheDocument();
     });
     expect(academicYearService.create).not.toHaveBeenCalled();
 
     fireEvent.change(dateInputs[1], { target: { value: '2028-05-31' } });
+    expect(screen.getByText(/at least one calendar year/i)).toBeInTheDocument();
+    fireEvent.submit(submitBtn.closest('form')!);
+    expect(academicYearService.create).not.toHaveBeenCalled();
+    fireEvent.change(dateInputs[1], { target: { value: '2028-06-01' } });
     fireEvent.click(submitBtn);
     await waitFor(() => {
       expect(academicYearService.create).toHaveBeenCalledWith({
         code: 'AY-2027-28',
         name: 'Academic Year 2027-28',
         startDate: '2027-06-01',
-        endDate: '2028-05-31',
+        endDate: '2028-06-01',
         setAsCurrent: false,
       });
     });
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({
+      icon: 'success', titleText: 'Academic year created successfully',
+    }));
+  });
+
+  it('closes Academic Year details after a name-only edit preserves legacy dates', async () => {
+    vi.mocked(academicYearService.getById).mockResolvedValue(ay2025);
+    vi.mocked(academicYearService.update).mockResolvedValue({ ...ay2025, name: 'Updated term' });
+    renderPage();
+    fireEvent.click((await screen.findAllByRole('button', { name: /^view$/i }))[0]);
+    const dialog = await screen.findByRole('dialog');
+    const name = await screen.findByDisplayValue(ay2025.name);
+    fireEvent.change(name, { target: { value: 'Updated term' } });
+    const end = within(dialog).getByLabelText(/End Date/i) as HTMLInputElement;
+    expect(end.validity.rangeUnderflow).toBe(false);
+    fireEvent.click(screen.getByRole('button', { name: /save changes/i }));
+    await waitFor(() => expect(dialog).not.toBeInTheDocument());
+    expect(academicYearService.update).toHaveBeenCalledWith(
+      expect.any(Number), expect.objectContaining({
+        name: 'Updated term', startDate: ay2025.startDate, endDate: ay2025.endDate,
+      })
+    );
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({
+      icon: 'success', titleText: 'Academic year updated successfully',
+    }));
+  });
+
+  it('uses the leap fallback and reevaluates the selected end when the start changes', async () => {
+    vi.mocked(academicYearService.create).mockResolvedValue(ay2025);
+    renderPage();
+    fireEvent.click(await screen.findByRole('button', { name: /create academic year/i }));
+    const dialog = within(screen.getByRole('dialog'));
+    const start = dialog.getByLabelText(/Start Date/i);
+    const end = dialog.getByLabelText(/End Date/i);
+    fireEvent.change(dialog.getByPlaceholderText(/AY-2026-27/i), { target: { value: 'LEAP-TEST' } });
+    fireEvent.change(dialog.getByPlaceholderText(/Academic Year 2026/i), { target: { value: 'Leap term' } });
+    fireEvent.change(start, { target: { value: '2028-02-29' } });
+    expect(end).toHaveAttribute('min', '2029-02-28');
+    fireEvent.change(end, { target: { value: '2029-02-27' } });
+    const submit = dialog.getByRole('button', { name: /create academic year/i });
+    fireEvent.submit(submit.closest('form')!);
+    expect(academicYearService.create).not.toHaveBeenCalled();
+    fireEvent.change(end, { target: { value: '2029-02-28' } });
+    fireEvent.change(start, { target: { value: '2028-03-01' } });
+    expect(end).toHaveValue('2029-02-28');
+    expect(dialog.getByText(/2029-03-01 or later/i)).toBeInTheDocument();
+    fireEvent.change(start, { target: { value: '2028-02-28' } });
+    expect(end).toHaveValue('2029-02-28');
+    expect(dialog.queryByText(/at least one calendar year/i)).not.toBeInTheDocument();
+    fireEvent.change(start, { target: { value: '2028-02-29' } });
+    fireEvent.click(submit);
+    await waitFor(() => expect(academicYearService.create).toHaveBeenCalledWith(expect.objectContaining({
+      startDate: '2028-02-29', endDate: '2029-02-28',
+    })));
+  });
+
+  it('activates the minimum on legacy date modification and permits restoring the saved dates', async () => {
+    vi.mocked(academicYearService.getById).mockResolvedValue(ay2025);
+    vi.mocked(academicYearService.update).mockResolvedValue(ay2025);
+    renderPage();
+    fireEvent.click((await screen.findAllByRole('button', { name: /^view$/i }))[0]);
+    const end = await screen.findByDisplayValue(ay2025.endDate);
+    const start = screen.getByLabelText(/Start Date/i);
+    const submit = screen.getByRole('button', { name: /save changes/i });
+    fireEvent.change(end, { target: { value: '2026-05-30' } });
+    expect(end).toHaveAttribute('min', '2026-06-01');
+    fireEvent.submit(submit.closest('form')!);
+    expect(academicYearService.update).not.toHaveBeenCalled();
+    fireEvent.change(start, { target: { value: '2025-06-02' } });
+    expect(screen.getByText(/2026-06-02 or later/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /restore saved dates/i }));
+    expect(start).toHaveValue(ay2025.startDate);
+    expect(end).toHaveValue(ay2025.endDate);
+    expect(end).not.toHaveAttribute('aria-invalid', 'true');
+    expect(screen.getByText(/the saved range can stay as-is/i)).toBeInTheDocument();
+    fireEvent.change(end, { target: { value: '2026-06-01' } });
+    fireEvent.click(submit);
+    await waitFor(() => expect(academicYearService.update).toHaveBeenCalledWith(
+      expect.any(Number), expect.objectContaining({ endDate: '2026-06-01' })
+    ));
+  });
+
+  it('retains values after API rejection and locks an accepted save until acknowledgement', async () => {
+    vi.mocked(academicYearService.getById).mockResolvedValue(ay2025);
+    vi.mocked(academicYearService.update)
+      .mockRejectedValueOnce(new ApiError('Code is already in use.', { status: 409 }))
+      .mockResolvedValueOnce(ay2025);
+    renderPage();
+    fireEvent.click((await screen.findAllByRole('button', { name: /^view$/i }))[0]);
+    const name = await screen.findByDisplayValue(ay2025.name);
+    fireEvent.change(name, { target: { value: 'Retained name' } });
+    fireEvent.click(screen.getByRole('button', { name: /save changes/i }));
+    expect(await screen.findByText('Code is already in use.')).toBeInTheDocument();
+    expect(name).toHaveValue('Retained name');
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({ icon: 'error' }));
+    let acknowledge = () => {};
+    vi.mocked(Swal.fire).mockImplementationOnce(() => new Promise((resolve) => {
+      acknowledge = () => resolve({ isConfirmed: true, isDenied: false, isDismissed: false });
+    }));
+    const submit = screen.getByRole('button', { name: /save changes/i });
+    const form = submit.closest('form')!;
+    fireEvent.click(submit);
+    await waitFor(() => expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({ icon: 'success' })));
+    expect(screen.getByRole('dialog')).toBeInTheDocument();
+    expect(submit).toBeDisabled();
+    fireEvent.submit(form);
+    await act(async () => acknowledge());
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+    expect(academicYearService.update).toHaveBeenCalledTimes(2);
   });
 
   it('opens details panel via View and supports Set as Current and Close confirmation', async () => {

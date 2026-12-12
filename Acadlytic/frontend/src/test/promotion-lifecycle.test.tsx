@@ -255,10 +255,10 @@ describe('Module 6.6 Semester Promotion & Student Lifecycle UI', () => {
       ],
       page: 0,
       size: 10,
-      totalElements: 1,
-      totalPages: 1,
+      totalElements: 11,
+      totalPages: 2,
       first: true,
-      last: true,
+      last: false,
     });
     vi.mocked(studentService.transitionLifecycle).mockResolvedValue({} as never);
     vi.mocked(studentService.transferSection).mockResolvedValue({} as never);
@@ -266,6 +266,14 @@ describe('Module 6.6 Semester Promotion & Student Lifecycle UI', () => {
     renderWithQuery(<StudentLifecyclePage />, '/college/students/lifecycle');
 
     expect(await screen.findByText('Aisha Rahman')).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Next' }));
+    await waitFor(() => expect(studentService.listLifecycleRecords).toHaveBeenCalledWith(
+      expect.objectContaining({ page: 1, size: 10 })
+    ));
+    await screen.findByText('Aisha Rahman');
+    fireEvent.click(screen.getByRole('button', { name: 'Previous' }));
+    await screen.findByText('Aisha Rahman');
 
     fireEvent.click(screen.getByRole('button', { name: /manage status/i }));
     fireEvent.change(screen.getByPlaceholderText(/medical leave/i), {
@@ -288,6 +296,8 @@ describe('Module 6.6 Semester Promotion & Student Lifecycle UI', () => {
     const secSelect = await screen.findByLabelText(/target section/i);
     await waitFor(() => expect(secSelect.querySelectorAll('option').length).toBeGreaterThan(1));
     fireEvent.change(secSelect, { target: { value: '702' } });
+    expect(screen.getByText(/destination section roll number will be assigned automatically/i)).toBeInTheDocument();
+    expect(screen.queryByRole('spinbutton', { name: /roll/i })).not.toBeInTheDocument();
     fireEvent.change(screen.getByPlaceholderText(/section capacity balancing/i), {
       target: { value: 'Section balancing' },
     });

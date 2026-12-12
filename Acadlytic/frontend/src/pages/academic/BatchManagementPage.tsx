@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
@@ -168,6 +169,8 @@ export const BatchManagementPage: React.FC = () => {
     setPage(0);
   };
 
+  const feedback = useFormFeedback(createOpen || Boolean(selectedBatchId));
+
   const handleCreateSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setCreateError(null);
@@ -180,8 +183,9 @@ export const BatchManagementPage: React.FC = () => {
       setCreateError('Intake capacity must be a positive integer.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      const created = await createMutation.mutateAsync({
+      const created = requireSavedResponse(await createMutation.mutateAsync({
         courseId: Number(newCourseId),
         curriculumId: Number(newCurriculumId),
         academicYearId: Number(newAcademicYearId),
@@ -189,11 +193,16 @@ export const BatchManagementPage: React.FC = () => {
         name: newName.trim(),
         intakeCapacity: intake,
         sectionRequired: newSectionRequired,
-      });
+      }));
+      await feedback.saved('Batch created successfully', created.code);
       setCreateOpen(false);
-      setBannerMsg(`Batch ${created.code} created and pinned to curriculum v${created.curriculumVersionNumber}.`);
     } catch (err) {
-      setCreateError(getBatchSectionMentorError(err, 'Failed to create batch.'));
+      const message = getBatchSectionMentorError(err, 'Failed to create batch.');
+      if (await feedback.failed(err, 'Unable to save batch', message)) {
+        setCreateError(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -206,8 +215,9 @@ export const BatchManagementPage: React.FC = () => {
       setDetailErrorMsg('Valid batch code, name, and intake capacity are required.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      const updated = await updateMutation.mutateAsync({
+      const updated = requireSavedResponse(await updateMutation.mutateAsync({
         batchId: batchDetail.id,
         payload: {
           code: editCode.trim(),
@@ -216,10 +226,16 @@ export const BatchManagementPage: React.FC = () => {
           sectionRequired: editSectionRequired,
           expectedVersion: batchDetail.version,
         },
-      });
-      setBannerMsg(`Batch ${updated.code} updated successfully.`);
+      }));
+      await feedback.saved('Batch updated successfully', updated.code);
+      setSelectedBatchId(null);
     } catch (err) {
-      setDetailErrorMsg(getBatchSectionMentorError(err, 'Failed to update batch.'));
+      const message = getBatchSectionMentorError(err, 'Failed to update batch.');
+      if (await feedback.failed(err, 'Unable to save batch', message)) {
+        setDetailErrorMsg(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -464,6 +480,7 @@ export const BatchManagementPage: React.FC = () => {
 
       {/* Create Batch Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={createOpen}
         onClose={() => setCreateOpen(false)}
         title="Create Batch"
@@ -546,7 +563,7 @@ export const BatchManagementPage: React.FC = () => {
             <Button type="button" variant="secondary" onClick={() => setCreateOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" disabled={createMutation.isPending}>
+            <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || createMutation.isPending}>
               {createMutation.isPending ? 'Creating...' : 'Create Batch'}
             </Button>
           </div>
@@ -555,6 +572,7 @@ export const BatchManagementPage: React.FC = () => {
 
       {/* Batch Details Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={selectedBatchId !== null}
         onClose={() => setSelectedBatchId(null)}
         title={batchDetail ? `Batch Details — ${batchDetail.code}` : 'Batch Details'}
@@ -697,7 +715,7 @@ export const BatchManagementPage: React.FC = () => {
                       </Button>
                     )}
                   </div>
-                  <Button type="submit" disabled={updateMutation.isPending}>
+                  <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || updateMutation.isPending}>
                     {updateMutation.isPending ? 'Saving...' : 'Save Changes'}
                   </Button>
                 </div>

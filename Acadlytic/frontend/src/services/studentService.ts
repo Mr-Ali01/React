@@ -1,3 +1,5 @@
+import type { AxiosResponse } from 'axios';
+import { z } from 'zod';
 import { apiClient } from './api';
 import type { ApiResponse, PageResponse } from '@/types';
 import type {
@@ -29,6 +31,100 @@ import type {
   TransitionLifecycleRequest,
   UpdateStudentProfileRequest,
 } from '@/types/students';
+
+// Validate the fields these consumers need while preserving the complete DTO from Axios.
+const id = z.number().int().positive();
+const count = z.number().int().nonnegative();
+const label = z.string();
+const enrollment = z.object({ id, studentId: id, version: count, lifecycleStatus: label });
+const subjectAllocation = z.object({ id, subjectCode: label, subjectName: label, credits: z.number() });
+const semesterEnrollment = z.object({
+  id,
+  enrollmentId: id,
+  semesterNumber: id,
+  version: count,
+  status: label,
+  electiveSelectionStatus: label,
+  subjectAllocations: z.array(subjectAllocation),
+});
+const semesterHistory = z.array(semesterEnrollment);
+const registration = z.object({
+  student: z.object({ id }),
+  enrollment,
+  semesterEnrollment: semesterEnrollment.nullish(),
+}).refine(({ student, enrollment }) => student.id === enrollment.studentId, {
+  path: ['enrollment', 'studentId'],
+  message: 'must match student.id',
+});
+const previewSubject = z.object({
+  curriculumSubjectId: id, effectiveCode: label, effectiveName: label, credits: z.number(),
+});
+const allocationPreview = z.object({
+  batchId: id,
+  curriculumId: id,
+  semesterNumber: id,
+  semesterName: label,
+  mandatorySubjects: z.array(previewSubject),
+  electiveGroups: z.array(z.object({
+    electiveGroupId: id, code: label, name: label, minSelectCount: count,
+    maxSelectCount: count, requiredCredits: z.number(), options: z.array(previewSubject),
+  })),
+});
+const importMetadata = z.object({
+  columns: z.array(z.object({ key: label, label, required: z.boolean() })),
+  courses: z.array(z.object({ id, code: label, name: label })),
+  batches: z.array(z.object({ id, code: label, courseCode: label, academicYearCode: label })),
+  sections: z.array(z.object({ id, code: label, batchCode: label })),
+});
+const importJob = z.object({
+  id, sourceFilename: label, status: label, version: count, totalRows: count,
+  validRows: count, invalidRows: count, duplicateRows: count, succeededRows: count,
+  failedRows: count, skippedRows: count, pendingRows: count,
+  rows: z.array(z.object({
+    id, importRowNumber: id, validationStatus: label, executionStatus: label,
+  })),
+});
+const importJobs = z.array(importJob);
+const individualPromotion = z.object({
+  enrollment, previousSemester: semesterEnrollment, newSemester: semesterEnrollment,
+});
+const promotionPreview = z.object({
+  courseId: id, batchId: id, fromSemesterNumber: id, toSemesterNumber: id.nullish(),
+  targetAcademicYearId: id, totalEvaluated: count, eligibleCount: count, ineligibleCount: count,
+  candidates: z.array(z.object({
+    enrollmentId: id, fullName: label, enrollmentVersion: count,
+    eligible: z.boolean(), lifecycleStatus: label,
+  })),
+});
+const promotionResult = z.object({
+  totalRequested: count, succeededCount: count, skippedCount: count, failedCount: count,
+  results: z.array(z.object({ enrollmentId: id, fullName: label, outcome: label })),
+});
+const lifecycleSummary = z.object({
+  admittedCount: count, activeCount: count, onHoldCount: count,
+  discontinuedCount: count, transferredCount: count, completedCount: count,
+});
+const lifecyclePage = z.object({
+  page: count, size: id, totalElements: count, totalPages: count, last: z.boolean(),
+  content: z.array(z.object({
+    enrollmentId: id, studentId: id, batchId: id, fullName: label, lifecycleStatus: label,
+    enrollmentVersion: count, allowedTransitions: z.array(label),
+  })),
+});
+
+export class StudentResponseContractError extends Error {
+  constructor(operation: string, issue: z.ZodIssue) {
+    const field = issue.path.join('.') || 'body';
+    super(`Unexpected response for ${operation} (${field}: ${issue.message}).`);
+    this.name = 'StudentResponseContractError';
+  }
+}
+
+function readStudentResponse<T>(response: AxiosResponse<T>, schema: z.ZodType<unknown>, operation: string): T {
+  const result = schema.safeParse(response.data);
+  if (!result.success) throw new StudentResponseContractError(operation, result.error.issues[0]);
+  return response.data;
+}
 
 export const studentService = {
   getSummary: async (): Promise<StudentDirectorySummaryResponse> => {
@@ -106,33 +202,41 @@ export const studentService = {
   getDocumentDownloadUrl: (studentId: number, documentId: number): string =>
     `/api/v1/college/students/${studentId}/documents/${documentId}/download`,
 
+  fetchDocument: async (studentId: number, documentId: number, signal: AbortSignal): Promise<Blob> => {
+    const response = await apiClient.get<Blob>(
+      `/college/students/${studentId}/documents/${documentId}/download`,
+      { responseType: 'blob', signal }
+    );
+    return response.data;
+  },
+
   submitRegistration: async (
     payload: StudentRegistrationRequest
   ): Promise<StudentRegistrationResponse> => {
-    const res = await apiClient.post<ApiResponse<StudentRegistrationResponse>>(
+    const res = await apiClient.post<StudentRegistrationResponse>(
       '/college/students/registrations',
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, registration, 'student registration');
   },
 
   previewSemesterAllocation: async (
     batchId: number,
     semesterNumber: number
   ): Promise<SemesterAllocationPreviewResponse> => {
-    const res = await apiClient.get<ApiResponse<SemesterAllocationPreviewResponse>>(
+    const res = await apiClient.get<SemesterAllocationPreviewResponse>(
       `/college/batches/${batchId}/semesters/${semesterNumber}/allocation-preview`
     );
-    return res.data.data;
+    return readStudentResponse(res, allocationPreview, 'semester allocation preview');
   },
 
   listEnrollmentSemesters: async (
     enrollmentId: number
   ): Promise<StudentSemesterEnrollmentResponse[]> => {
-    const res = await apiClient.get<ApiResponse<StudentSemesterEnrollmentResponse[]>>(
+    const res = await apiClient.get<StudentSemesterEnrollmentResponse[]>(
       `/college/enrollments/${enrollmentId}/semesters`
     );
-    return res.data.data;
+    return readStudentResponse(res, semesterHistory, 'enrollment semester history');
   },
 
   allocateSemesterElectives: async (
@@ -140,18 +244,18 @@ export const studentService = {
     semesterNumber: number,
     payload: AllocateSemesterSubjectsRequest
   ): Promise<StudentSemesterEnrollmentResponse> => {
-    const res = await apiClient.post<ApiResponse<StudentSemesterEnrollmentResponse>>(
+    const res = await apiClient.post<StudentSemesterEnrollmentResponse>(
       `/college/enrollments/${enrollmentId}/semesters/${semesterNumber}/subjects`,
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, semesterEnrollment, 'semester elective allocation');
   },
 
   getImportTemplateMetadata: async (): Promise<StudentImportTemplateMetadataResponse> => {
-    const res = await apiClient.get<ApiResponse<StudentImportTemplateMetadataResponse>>(
+    const res = await apiClient.get<StudentImportTemplateMetadataResponse>(
       '/college/students/imports/template-metadata'
     );
-    return res.data.data;
+    return readStudentResponse(res, importMetadata, 'import template metadata');
   },
 
   getImportTemplateDownloadUrl: (format: ImportFileFormat): string =>
@@ -166,48 +270,48 @@ export const studentService = {
     if (columnMapping && Object.keys(columnMapping).length > 0) {
       formData.append('columnMapping', JSON.stringify(columnMapping));
     }
-    const res = await apiClient.post<ApiResponse<StudentImportJobResponse>>(
+    const res = await apiClient.post<StudentImportJobResponse>(
       '/college/students/imports/preview',
       formData,
       { headers: { 'Content-Type': 'multipart/form-data' } }
     );
-    return res.data.data;
+    return readStudentResponse(res, importJob, 'import preview');
   },
 
   confirmBulkImport: async (
     jobId: number,
     payload: ConfirmStudentImportRequest
   ): Promise<StudentImportJobResponse> => {
-    const res = await apiClient.post<ApiResponse<StudentImportJobResponse>>(
+    const res = await apiClient.post<StudentImportJobResponse>(
       `/college/students/imports/${jobId}/confirm`,
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, importJob, 'import confirmation');
   },
 
   resumeBulkImport: async (
     jobId: number,
     payload: ConfirmStudentImportRequest
   ): Promise<StudentImportJobResponse> => {
-    const res = await apiClient.post<ApiResponse<StudentImportJobResponse>>(
+    const res = await apiClient.post<StudentImportJobResponse>(
       `/college/students/imports/${jobId}/resume`,
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, importJob, 'import resume');
   },
 
   listImportJobs: async (): Promise<StudentImportJobResponse[]> => {
-    const res = await apiClient.get<ApiResponse<StudentImportJobResponse[]>>(
+    const res = await apiClient.get<StudentImportJobResponse[]>(
       '/college/students/imports'
     );
-    return res.data.data;
+    return readStudentResponse(res, importJobs, 'recent import jobs');
   },
 
   getImportJob: async (jobId: number): Promise<StudentImportJobResponse> => {
-    const res = await apiClient.get<ApiResponse<StudentImportJobResponse>>(
+    const res = await apiClient.get<StudentImportJobResponse>(
       `/college/students/imports/${jobId}`
     );
-    return res.data.data;
+    return readStudentResponse(res, importJob, 'import job details');
   },
 
   getImportReportDownloadUrl: (jobId: number, format: ImportFileFormat): string =>
@@ -217,11 +321,11 @@ export const studentService = {
     enrollmentId: number,
     payload: PromoteSemesterRequest
   ): Promise<PromoteSemesterResponse> => {
-    const res = await apiClient.post<ApiResponse<PromoteSemesterResponse>>(
+    const res = await apiClient.post<PromoteSemesterResponse>(
       `/college/enrollments/${enrollmentId}/promote`,
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, individualPromotion, 'individual promotion');
   },
 
   previewBulkPromotion: async (params: {
@@ -238,28 +342,28 @@ export const studentService = {
       targetAcademicYearId: params.targetAcademicYearId,
     };
     if (params.sectionId) clean.sectionId = params.sectionId;
-    const res = await apiClient.get<ApiResponse<BulkPromotionPreviewResponse>>(
+    const res = await apiClient.get<BulkPromotionPreviewResponse>(
       '/college/promotions/preview',
       { params: clean }
     );
-    return res.data.data;
+    return readStudentResponse(res, promotionPreview, 'promotion preview');
   },
 
   executeBulkPromotion: async (
     payload: BulkPromotionExecuteRequest
   ): Promise<BulkPromotionExecuteResponse> => {
-    const res = await apiClient.post<ApiResponse<BulkPromotionExecuteResponse>>(
+    const res = await apiClient.post<BulkPromotionExecuteResponse>(
       '/college/promotions/execute',
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, promotionResult, 'promotion execution');
   },
 
   getLifecycleSummary: async (): Promise<LifecycleSummaryResponse> => {
-    const res = await apiClient.get<ApiResponse<LifecycleSummaryResponse>>(
+    const res = await apiClient.get<LifecycleSummaryResponse>(
       '/college/lifecycle/summary'
     );
-    return res.data.data;
+    return readStudentResponse(res, lifecycleSummary, 'lifecycle summary');
   },
 
   listLifecycleRecords: async (
@@ -274,32 +378,32 @@ export const studentService = {
     if (params?.batchId) clean.batchId = params.batchId;
     if (params?.sectionId) clean.sectionId = params.sectionId;
     if (params?.lifecycleStatus) clean.lifecycleStatus = params.lifecycleStatus;
-    const res = await apiClient.get<ApiResponse<PageResponse<LifecycleRecordItemResponse>>>(
+    const res = await apiClient.get<PageResponse<LifecycleRecordItemResponse>>(
       '/college/lifecycle/records',
       { params: clean }
     );
-    return res.data.data;
+    return readStudentResponse(res, lifecyclePage, 'lifecycle records');
   },
 
   transitionLifecycle: async (
     enrollmentId: number,
     payload: TransitionLifecycleRequest
   ): Promise<StudentEnrollmentSummaryResponse> => {
-    const res = await apiClient.post<ApiResponse<StudentEnrollmentSummaryResponse>>(
+    const res = await apiClient.post<StudentEnrollmentSummaryResponse>(
       `/college/enrollments/${enrollmentId}/lifecycle`,
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, enrollment, 'lifecycle transition');
   },
 
   transferSection: async (
     enrollmentId: number,
     payload: TransferSectionRequest
   ): Promise<StudentEnrollmentSummaryResponse> => {
-    const res = await apiClient.post<ApiResponse<StudentEnrollmentSummaryResponse>>(
+    const res = await apiClient.post<StudentEnrollmentSummaryResponse>(
       `/college/enrollments/${enrollmentId}/section-transfer`,
       payload
     );
-    return res.data.data;
+    return readStudentResponse(res, enrollment, 'section transfer');
   },
 };

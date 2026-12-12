@@ -65,7 +65,7 @@ export const PageContainer: React.FC<PageContainerProps> = ({
                   {crumb.label}
                 </Link>
               ) : (
-                <span className="text-content-primary font-semibold">
+                <span aria-current={idx === breadcrumbs.length - 1 ? 'page' : undefined} className="text-content-primary font-semibold">
                   {crumb.label}
                 </span>
               )}

@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { isApiError } from '@/services/api';
-import { studentService } from '@/services/studentService';
+import { studentService, StudentResponseContractError } from '@/services/studentService';
 import { queryKeys } from '@/services/queryKeys';
 import { useAuthStore } from '@/stores/authStore';
 import type {
@@ -124,7 +124,10 @@ export function useSemesterAllocationPreview(batchId: number | null, semesterNum
   return useQuery({
     queryKey: queryKeys.students.allocationPreview(collegeId, batchId ?? 0, semesterNumber ?? 1),
     queryFn: () => studentService.previewSemesterAllocation(batchId!, semesterNumber!),
-    enabled: Boolean(collegeId && batchId && semesterNumber && semesterNumber >= 1),
+    enabled: Boolean(
+      collegeId && batchId && Number.isInteger(batchId) && batchId > 0 &&
+      semesterNumber && Number.isInteger(semesterNumber) && semesterNumber > 0
+    ),
   });
 }
 
@@ -142,7 +145,9 @@ export function useSubmitStudentRegistration() {
   const collegeId = useAuthStore((s) => s.user?.collegeId ?? null);
   return useMutation({
     mutationFn: (payload: StudentRegistrationRequest) => studentService.submitRegistration(payload),
-    onSuccess: () => {
+    retry: false,
+    onSettled: (_result, error) => {
+      if (error && !(error instanceof StudentResponseContractError)) return;
       qc.invalidateQueries({ queryKey: queryKeys.students.tenant(collegeId) });
       qc.invalidateQueries({ queryKey: queryKeys.batchSectionMentor.tenant(collegeId) });
     },

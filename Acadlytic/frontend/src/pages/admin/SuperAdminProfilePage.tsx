@@ -1,8 +1,9 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
-import { AlertTriangle, CheckCircle2, RefreshCw, Save, User } from 'lucide-react';
+import { AlertTriangle, RefreshCw, Save, User } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import {
   useSuperAdminProfile,
@@ -43,7 +44,7 @@ function toFormValues(profile: SuperAdminProfileResponse): FormValues {
 export const SuperAdminProfilePage: React.FC = () => {
   const { data: profile, isLoading, isError, error, refetch } = useSuperAdminProfile();
   const updateMutation = useUpdateSuperAdminProfile();
-  const [successMessage, setSuccessMessage] = useState<string | null>(null);
+  const formSubmission = useFormFeedback();
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const {
@@ -63,21 +64,24 @@ export const SuperAdminProfilePage: React.FC = () => {
   }, [profile, reset]);
 
   const onSubmit = async (values: FormValues) => {
-    setSuccessMessage(null);
     setSubmitError(null);
     const trimmedPhone = (values.contactPhone ?? '').trim();
+    if (!formSubmission.begin()) return;
     try {
-      const updated = await updateMutation.mutateAsync({
+      const updated = requireSavedResponse(await updateMutation.mutateAsync({
         firstName: values.firstName.trim(),
         lastName: values.lastName.trim(),
         contactPhone: trimmedPhone === '' ? null : trimmedPhone,
-      });
+      }));
+      await formSubmission.saved('Profile updated successfully');
       reset(toFormValues(updated));
-      setSuccessMessage('Your profile has been updated.');
     } catch (err) {
+      if (!(await formSubmission.failed(err, 'Unable to update profile'))) return;
       setSubmitError(
         isApiError(err) ? err.message : 'Failed to update profile. Please try again.'
       );
+    } finally {
+      formSubmission.end();
     }
   };
 
@@ -135,11 +139,10 @@ export const SuperAdminProfilePage: React.FC = () => {
           </dl>
         </section>
 
-        {successMessage && (
-          <div role="status" className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 flex items-center gap-3 text-sm text-emerald-800">
-            <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0" />
-            <span>{successMessage}</span>
-          </div>
+        {formSubmission.reconciliationMessage && (
+          <p role="alert" className="rounded-lg bg-subtle p-3 text-sm">
+            {formSubmission.reconciliationMessage}
+          </p>
         )}
 
         {submitError && (
@@ -200,11 +203,11 @@ export const SuperAdminProfilePage: React.FC = () => {
           <div className="pt-4 border-t border-slate-100 flex justify-end">
             <button
               type="submit"
-              disabled={!isDirty || updateMutation.isPending}
+              disabled={!isDirty || updateMutation.isPending || formSubmission.busy || Boolean(formSubmission.reconciliationMessage)}
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium bg-sky-600 text-white hover:bg-sky-700 disabled:opacity-50"
             >
               <Save className="h-4 w-4" />
-              {updateMutation.isPending ? 'Saving...' : 'Save Changes'}
+              {updateMutation.isPending || formSubmission.busy ? 'Saving...' : 'Save Changes'}
             </button>
           </div>
         </form>

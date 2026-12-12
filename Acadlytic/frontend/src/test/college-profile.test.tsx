@@ -1,3 +1,4 @@
+import Swal from 'sweetalert2';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
@@ -188,9 +189,9 @@ describe('Module 4.6 — College Admin College Profile UI', () => {
     expect(sentPayload).not.toHaveProperty('accreditationDetails');
     expect(sentPayload).not.toHaveProperty('collegeId');
 
-    expect(
-      await screen.findByText(/College operational profile updated successfully/i)
-    ).toBeInTheDocument();
+    await waitFor(() => expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({
+      icon: 'success', titleText: 'College operational profile updated successfully',
+    })));
     expect(screen.getByText('Version 4')).toBeInTheDocument();
   });
 

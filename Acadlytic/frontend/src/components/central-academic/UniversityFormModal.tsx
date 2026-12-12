@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { z } from 'zod';
 import { useForm } from 'react-hook-form';
@@ -44,6 +45,7 @@ export const UniversityFormModal: React.FC<UniversityFormModalProps> = ({
   onSubmit,
   isSubmitting,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const isEdit = Boolean(initialUniversity);
   const [submitError, setSubmitError] = useState<string | null>(null);
 
@@ -88,16 +90,22 @@ export const UniversityFormModal: React.FC<UniversityFormModalProps> = ({
 
   const handleFormSubmit = async (values: UniversityFormValues) => {
     setSubmitError(null);
+    if (!feedback.begin()) return;
     try {
       await onSubmit(values);
+      await feedback.saved(isEdit ? 'University updated successfully' : 'University created successfully');
       onClose();
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to save university'))) return;
       setSubmitError(getCentralAcademicErrorMessage(err, 'Failed to save university.'));
+    } finally {
+      feedback.end();
     }
   };
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={onClose}
       title={isEdit ? `Edit University — ${initialUniversity?.code}` : 'Add University'}
@@ -157,7 +165,7 @@ export const UniversityFormModal: React.FC<UniversityFormModalProps> = ({
           <Button type="button" variant="outline" onClick={onClose} disabled={isSubmitting}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isSubmitting}>
+          <Button type="submit" isLoading={feedback.busy || isSubmitting} disabled={Boolean(feedback.reconciliationMessage)}>
             {isEdit ? 'Save Changes' : 'Create University'}
           </Button>
         </div>

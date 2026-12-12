@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -103,7 +104,7 @@ export const CollegeAccountProfilePage: React.FC = () => {
     refetch,
   } = useCollegeAccountProfile();
   const updateMutation = useUpdateCollegeAccountProfile();
-  const [successMessage, setSuccessMessage] = useState<string | null>(null);
+  const formSubmission = useFormFeedback();
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const {
@@ -124,23 +125,26 @@ export const CollegeAccountProfilePage: React.FC = () => {
 
   const onSubmit = async (values: FormValues) => {
     if (updateMutation.isPending) return;
-    setSuccessMessage(null);
     setSubmitError(null);
     const trimmedPhone = (values.contactPhone ?? '').trim();
+    if (!formSubmission.begin()) return;
     try {
-      const updated = await updateMutation.mutateAsync({
+      const updated = requireSavedResponse(await updateMutation.mutateAsync({
         firstName: values.firstName.trim(),
         lastName: values.lastName.trim(),
         contactPhone: trimmedPhone === '' ? null : trimmedPhone,
-      });
+      }));
+      await formSubmission.saved('Profile updated successfully');
       reset(toFormValues(updated));
-      setSuccessMessage('Your personal profile has been updated.');
     } catch (err) {
+      if (!(await formSubmission.failed(err, 'Unable to update profile'))) return;
       setSubmitError(
         isApiError(err)
           ? err.message
           : 'Failed to update profile. Please try again.'
       );
+    } finally {
+      formSubmission.end();
     }
   };
 
@@ -352,11 +356,11 @@ export const CollegeAccountProfilePage: React.FC = () => {
                 </div>
               </div>
 
-              {successMessage && (
-                <Alert variant="success" title="Profile Updated">
-                  {successMessage}
-                </Alert>
-              )}
+              {formSubmission.reconciliationMessage && (
+          <p role="alert" className="rounded-lg bg-subtle p-3 text-sm">
+            {formSubmission.reconciliationMessage}
+          </p>
+        )}
 
               {submitError && (
                 <Alert variant="error" title="Update Failed">
@@ -406,11 +410,11 @@ export const CollegeAccountProfilePage: React.FC = () => {
               <Button
                 type="submit"
                 variant="primary"
-                disabled={!isDirty || updateMutation.isPending}
-                isLoading={updateMutation.isPending}
+                disabled={!isDirty || updateMutation.isPending || formSubmission.busy || Boolean(formSubmission.reconciliationMessage)}
+                isLoading={updateMutation.isPending || formSubmission.busy}
               >
                 <Save className="h-4 w-4 mr-1.5" />
-                {updateMutation.isPending ? 'Saving...' : 'Save Changes'}
+                {updateMutation.isPending || formSubmission.busy ? 'Saving...' : 'Save Changes'}
               </Button>
             </div>
           </form>

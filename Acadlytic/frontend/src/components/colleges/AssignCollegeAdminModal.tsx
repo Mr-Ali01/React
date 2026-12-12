@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -28,6 +29,7 @@ export const AssignCollegeAdminModal: React.FC<AssignCollegeAdminModalProps> = (
   onSuccess,
   onReloadRequired,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const mutation = useAssignCollegeAdmin(college.id);
   const [serverError, setServerError] = useState<string | null>(null);
   const [isStaleConflict, setIsStaleConflict] = useState(false);
@@ -56,21 +58,23 @@ export const AssignCollegeAdminModal: React.FC<AssignCollegeAdminModalProps> = (
   }, [isOpen, reset]);
 
   const onSubmit = async (values: AssignCollegeAdminFormValues) => {
-    if (mutation.isPending) return;
+    if (mutation.isPending || !feedback.begin()) return;
     setServerError(null);
     setIsStaleConflict(false);
 
     try {
-      const response = await mutation.mutateAsync({
+      const response = requireSavedResponse(await mutation.mutateAsync({
         email: values.email,
         firstName: values.firstName,
         lastName: values.lastName,
         reason: values.reason,
         expectedVersion: college.version,
-      });
+      }));
+      await feedback.saved('Administrator invitation sent');
       onSuccess(response);
       onClose();
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to send administrator invitation'))) return;
       if (isApiError(err)) {
         if (err.errorCode === 'STALE_COLLEGE_VERSION') {
           setIsStaleConflict(true);
@@ -79,11 +83,13 @@ export const AssignCollegeAdminModal: React.FC<AssignCollegeAdminModalProps> = (
       } else {
         setServerError('Failed to assign college administrator.');
       }
+    } finally {
+      feedback.end();
     }
   };
 
   return (
-    <Modal isOpen={isOpen} onClose={onClose} title="Assign / Replace College Administrator">
+    <Modal formFeedback={feedback} isOpen={isOpen} onClose={onClose} title="Assign / Replace College Administrator">
       <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-4">
         {serverError && (
           <Alert variant={isStaleConflict ? 'warning' : 'error'}>
@@ -147,8 +153,8 @@ export const AssignCollegeAdminModal: React.FC<AssignCollegeAdminModalProps> = (
           <Button type="button" variant="outline" onClick={onClose}>
             Cancel
           </Button>
-          <Button type="submit" disabled={mutation.isPending}>
-            {mutation.isPending ? 'Assigning...' : 'Assign & Send Invitation'}
+          <Button type="submit" disabled={mutation.isPending || feedback.busy || Boolean(feedback.reconciliationMessage)}>
+            {mutation.isPending || feedback.busy ? 'Assigning...' : 'Assign & Send Invitation'}
           </Button>
         </div>
       </form>

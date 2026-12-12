@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
@@ -155,7 +156,7 @@ export const CentralCourseDetailPage: React.FC = () => {
 
   const handleEditCourse = async (values: CentralCourseFormValues) => {
     setFeedback(null);
-    await updateCourse.mutateAsync({
+    requireSavedResponse(await updateCourse.mutateAsync({
       id: course.id,
       payload: {
         name: values.name.trim(),
@@ -164,13 +165,12 @@ export const CentralCourseDetailPage: React.FC = () => {
         durationSemesters: values.durationSemesters,
         expectedVersion: course.version,
       },
-    });
-    setFeedback({ type: 'success', message: 'Central course updated successfully.' });
+    }));
   };
 
   const handleCreateCurriculum = async (values: CentralCurriculumFormValues) => {
     setFeedback(null);
-    const created = await createCurriculum.mutateAsync({
+    const created = requireSavedResponse(await createCurriculum.mutateAsync({
       versionLabel: values.versionLabel.trim(),
       schemeLabel: values.schemeLabel.trim(),
       academicYearRef: values.academicYearRef?.trim() || null,
@@ -179,8 +179,8 @@ export const CentralCourseDetailPage: React.FC = () => {
       platformDefault: Boolean(values.platformDefault),
       syllabusSourceTitle: values.syllabusSourceTitle?.trim() || null,
       syllabusSourceUrl: values.syllabusSourceUrl?.trim() || null,
-    });
-    navigate(`/admin/central-catalog/curricula/${created.id}`);
+    }));
+    return created;
   };
 
   const handleCloneCurriculum = async (cur: CentralCurriculumSummaryResponse) => {
@@ -623,6 +623,7 @@ export const CentralCourseDetailPage: React.FC = () => {
         universities={universities}
         defaultUniversityId={course.universityId}
         onSubmit={handleCreateCurriculum}
+        onSaved={(id) => navigate(`/admin/central-catalog/curricula/${id}`)}
         isSubmitting={createCurriculum.isPending}
       />
 

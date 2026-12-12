@@ -1,11 +1,15 @@
 package com.acadlytic.modules.students.controller;
 
+import com.acadlytic.common.exception.AppException;
 import com.acadlytic.modules.students.dto.ConfirmStudentImportRequest;
 import com.acadlytic.modules.students.dto.StudentImportJobResponse;
 import com.acadlytic.modules.students.dto.StudentImportTemplateMetadataResponse;
 import com.acadlytic.modules.students.entity.ImportFileFormat;
 import com.acadlytic.modules.students.service.StudentImportService;
-import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.core.JsonParser;
+import com.fasterxml.jackson.core.JsonProcessingException;
+import com.fasterxml.jackson.databind.DeserializationFeature;
+import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.validation.Valid;
@@ -25,14 +29,13 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.util.List;
+import java.util.LinkedHashMap;
 import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/college/students/imports")
 @PreAuthorize("hasAnyRole('COLLEGE_OWNER', 'COLLEGE_ADMIN')")
 public class CollegeStudentImportController {
-
-    private static final TypeReference<Map<String, String>> MAP_TYPE = new TypeReference<>() {};
 
     private final StudentImportService importService;
     private final ObjectMapper objectMapper;
@@ -121,13 +124,32 @@ public class CollegeStudentImportController {
     }
 
     private Map<String, String> parseMapping(String json) {
-        if (json == null || json.isBlank()) {
+        if (json == null) {
             return Map.of();
         }
+        JsonNode root;
         try {
-            return objectMapper.readValue(json, MAP_TYPE);
-        } catch (Exception ex) {
-            return Map.of();
+            root = objectMapper.reader()
+                    .with(JsonParser.Feature.STRICT_DUPLICATE_DETECTION)
+                    .with(DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
+                    .readTree(json);
+        } catch (JsonProcessingException ex) {
+            throw invalidMapping();
         }
+        if (root == null || !root.isObject()) throw invalidMapping();
+        Map<String, String> mapping = new LinkedHashMap<>();
+        var entries = root.fields();
+        while (entries.hasNext()) {
+            var entry = entries.next();
+            if (!entry.getValue().isTextual()) throw invalidMapping();
+            mapping.put(entry.getKey(), entry.getValue().textValue());
+        }
+        return mapping;
+    }
+
+    private AppException invalidMapping() {
+        return new AppException("IMPORT_COLUMN_MAPPING_INVALID",
+                "Invalid Column Mapping format. Provide a JSON object with unique application field keys and text source headers.",
+                HttpStatus.BAD_REQUEST);
     }
 }

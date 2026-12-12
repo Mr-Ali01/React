@@ -77,7 +77,10 @@ public class StudentLifecycleService {
     private final StudentProfileMapper profileMapper;
     private final SecurityContextService securityContextService;
 
+    private final SectionRollAllocator rollAllocator;
+
     public StudentLifecycleService(
+            SectionRollAllocator rollAllocator,
             AcademicTenantSupport tenantSupport,
             CourseRepository courseRepository,
             CurriculumRepository curriculumRepository,
@@ -91,6 +94,7 @@ public class StudentLifecycleService {
             StudentSubjectAllocationService subjectAllocationService,
             StudentProfileMapper profileMapper,
             SecurityContextService securityContextService) {
+        this.rollAllocator = rollAllocator;
         this.tenantSupport = tenantSupport;
         this.courseRepository = courseRepository;
         this.curriculumRepository = curriculumRepository;
@@ -388,66 +392,42 @@ public class StudentLifecycleService {
                     HttpStatus.CONFLICT);
         }
 
-        if (targetSection == null) {
-            if (batch.isSectionRequired()) {
-                throw new AppException("SECTION_REQUIRED",
-                        "A target section is required because this batch requires sections.",
-                        HttpStatus.BAD_REQUEST);
-            }
-            if (request.newSectionRollNumber() != null) {
-                throw new AppException("SECTION_REQUIRED_FOR_ROLL_NUMBER",
-                        "Section roll number cannot be set without an assigned section.",
-                        HttpStatus.BAD_REQUEST);
-            }
-        } else {
+        if (request.newSectionRollNumber() != null) {
+            throw new AppException("MANUAL_SECTION_ROLL_NOT_ALLOWED",
+                    "The destination Section Roll Number is assigned automatically.", HttpStatus.BAD_REQUEST);
+        }
+        if (Objects.equals(enrollment.getSectionId(), toSecId)) {
+            throw new AppException("SECTION_UNCHANGED",
+                    "Target section matches the current assignment.", HttpStatus.BAD_REQUEST);
+        }
+        if (targetSection == null && batch.isSectionRequired()) {
+            throw new AppException("SECTION_REQUIRED",
+                    "A target section is required because this batch requires sections.", HttpStatus.BAD_REQUEST);
+        }
+        if (targetSection != null) {
             if (!targetSection.getBatchId().equals(batch.getId())) {
                 throw new AppException("SECTION_BATCH_MISMATCH",
-                        "Target section does not belong to the enrollment's batch.",
-                        HttpStatus.BAD_REQUEST);
+                        "Target section does not belong to the enrollment's batch.", HttpStatus.BAD_REQUEST);
             }
             if (targetSection.getStatus() != BatchSectionStatus.ACTIVE) {
-                throw new AppException("SECTION_NOT_ACTIVE",
-                        "Target section is not active.", HttpStatus.CONFLICT);
+                throw new AppException("SECTION_NOT_ACTIVE", "Target section is not active.", HttpStatus.CONFLICT);
             }
-            boolean movingToDifferentSection = !Objects.equals(enrollment.getSectionId(), targetSection.getId());
-            if (movingToDifferentSection) {
-                long activeSecCount = sectionRepository.countActiveEnrollmentsBySectionId(collegeId, targetSection.getId());
-                if (activeSecCount >= targetSection.getCapacity()) {
-                    throw new AppException("SECTION_CAPACITY_EXCEEDED",
-                            "Target section capacity (" + targetSection.getCapacity() + ") has been reached.",
-                            HttpStatus.CONFLICT);
-                }
-            }
-            if (request.newSectionRollNumber() != null) {
-                int roll = request.newSectionRollNumber();
-                if (roll < 1 || roll > targetSection.getCapacity()) {
-                    throw new AppException("INVALID_SECTION_ROLL_NUMBER",
-                            "Section roll number must be between 1 and section capacity (" + targetSection.getCapacity() + ").",
-                            HttpStatus.BAD_REQUEST);
-                }
-                if (enrollmentRepository.existsBySectionIdAndSectionRollNumberAndIdNot(
-                        targetSection.getId(), roll, enrollment.getId())) {
-                    throw new AppException("SECTION_ROLL_NUMBER_TAKEN",
-                            "Roll number " + roll + " is already assigned in section " + targetSection.getCode() + ".",
-                            HttpStatus.CONFLICT);
-                }
+            if (sectionRepository.countActiveEnrollmentsBySectionId(collegeId, targetSection.getId())
+                    >= targetSection.getCapacity()) {
+                throw new AppException("SECTION_CAPACITY_EXCEEDED",
+                        "Target section capacity (" + targetSection.getCapacity() + ") has been reached.",
+                        HttpStatus.CONFLICT);
             }
         }
-
-        if (Objects.equals(enrollment.getSectionId(), toSecId)
-                && Objects.equals(enrollment.getSectionRollNumber(), request.newSectionRollNumber())) {
-            throw new AppException("SECTION_UNCHANGED",
-                    "Target section and roll number match the current assignment.",
-                    HttpStatus.BAD_REQUEST);
-        }
+        Integer destinationRoll = rollAllocator.allocate(targetSection, null, null);
 
         Long previousSectionId = enrollment.getSectionId();
         Integer previousRoll = enrollment.getSectionRollNumber();
         String reason = tenantSupport.normalizeRequiredText(request.reason());
 
         enrollment.setSectionId(targetSection != null ? targetSection.getId() : null);
-        enrollment.setSectionRollNumber(request.newSectionRollNumber());
-        StudentEnrollment saved = enrollmentRepository.saveAndFlush(enrollment);
+        enrollment.setSectionRollNumber(destinationRoll);
+        StudentEnrollment saved = rollAllocator.savePlacement(enrollment);
 
         final BatchSection finalTargetSection = targetSection;
         semesterEnrollmentRepository
@@ -458,7 +438,7 @@ public class StudentLifecycleService {
                         sse.setSectionId(finalTargetSection != null ? finalTargetSection.getId() : null);
                         sse.setSectionCodeSnapshot(finalTargetSection != null ? finalTargetSection.getCode() : null);
                         sse.setSectionNameSnapshot(finalTargetSection != null ? finalTargetSection.getName() : null);
-                        sse.setSectionRollNumber(request.newSectionRollNumber());
+                        sse.setSectionRollNumber(destinationRoll);
                         semesterEnrollmentRepository.saveAndFlush(sse);
                     }
                 });
@@ -472,7 +452,7 @@ public class StudentLifecycleService {
         event.setFromSectionId(previousSectionId);
         event.setToSectionId(targetSection != null ? targetSection.getId() : null);
         event.setFromRollNumber(previousRoll);
-        event.setToRollNumber(request.newSectionRollNumber());
+        event.setToRollNumber(destinationRoll);
         event.setFromValue(previousSectionId != null ? "SECTION_" + previousSectionId : "UNASSIGNED");
         event.setToValue(targetSection != null ? targetSection.getCode() : "UNASSIGNED");
         event.setReason(reason);
@@ -484,7 +464,7 @@ public class StudentLifecycleService {
         auditMeta.put("enrollmentId", saved.getId());
         auditMeta.put("fromSectionId", previousSectionId);
         auditMeta.put("toSectionId", targetSection != null ? targetSection.getId() : null);
-        auditMeta.put("toRollNumber", request.newSectionRollNumber());
+        auditMeta.put("toRollNumber", destinationRoll);
         tenantSupport.recordAudit(AuditEventType.STUDENT_SECTION_TRANSFERRED, collegeId, httpRequest, auditMeta);
 
         return profileMapper.toEnrollmentSummary(saved);

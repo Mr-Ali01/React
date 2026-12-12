@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
@@ -191,6 +192,10 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
     );
   }
 
+  const formSubmission = useFormFeedback(
+    isSemModalOpen || isGroupModalOpen || Boolean(assigningSubject) || Boolean(editingAssignment)
+  );
+
   if (isLoading) {
     return (
       <PageContainer maxWidth="7xl">
@@ -226,18 +231,21 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
   const handleAddSemesterSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setFeedback(null);
+    if (!formSubmission.begin()) return;
     try {
-      const updated = await addSemester.mutateAsync({
+      const updated = requireSavedResponse(await addSemester.mutateAsync({
         semesterNumber: Number(semNumber),
         name: semName.trim(),
         expectedCurriculumVersion: curriculum.version,
-      });
+      }));
+      await formSubmission.saved('Central semester created successfully');
       setIsSemModalOpen(false);
       const createdSem = updated.semesters.find((s) => s.semesterNumber === Number(semNumber));
       if (createdSem) setSelectedSemesterId(createdSem.id);
-      setFeedback({ type: 'success', message: `Added ${semName.trim()}.` });
     } catch (err) {
-      handleMutationError(err);
+      if (await formSubmission.failed(err, 'Unable to save central curriculum changes')) handleMutationError(err);
+    } finally {
+      formSubmission.end();
     }
   };
 
@@ -245,6 +253,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
     e.preventDefault();
     if (!activeSemester) return;
     setFeedback(null);
+    if (!formSubmission.begin()) return;
     try {
       const basePayload = {
         code: egCode.trim().toUpperCase(),
@@ -255,25 +264,26 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
         expectedCurriculumVersion: curriculum.version,
       };
       if (editingGroup) {
-        await updateElectiveGroup.mutateAsync({
+        requireSavedResponse(await updateElectiveGroup.mutateAsync({
           semesterId: activeSemester.id,
           groupId: editingGroup.id,
           payload: basePayload,
-        });
-        setFeedback({ type: 'success', message: 'Elective group updated.' });
+        }));
       } else {
-        await addElectiveGroup.mutateAsync({
+        requireSavedResponse(await addElectiveGroup.mutateAsync({
           semesterId: activeSemester.id,
           payload: basePayload,
-        });
-        setFeedback({ type: 'success', message: 'Elective group added.' });
+        }));
       }
+      await formSubmission.saved(editingGroup ? 'Central elective group updated successfully' : 'Central elective group created successfully');
       setIsGroupModalOpen(false);
       setEditingGroup(null);
       setEgCode('');
       setEgName('');
     } catch (err) {
-      handleMutationError(err);
+      if (await formSubmission.failed(err, 'Unable to save central curriculum changes')) handleMutationError(err);
+    } finally {
+      formSubmission.end();
     }
   };
 
@@ -339,9 +349,10 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
     e.preventDefault();
     if (!activeSemester || (!assigningSubject && !editingAssignment)) return;
     setFeedback(null);
+    if (!formSubmission.begin()) return;
     try {
       if (editingAssignment) {
-        await updateAssignment.mutateAsync({
+        requireSavedResponse(await updateAssignment.mutateAsync({
           semesterId: activeSemester.id,
           assignmentId: editingAssignment.id,
           payload: {
@@ -357,11 +368,11 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
             displayOrder: Number(assignDisplayOrder),
             expectedCurriculumVersion: curriculum.version,
           },
-        });
+        }));
+        await formSubmission.saved('Central subject assignment updated successfully');
         setEditingAssignment(null);
-        setFeedback({ type: 'success', message: 'Subject assignment updated.' });
       } else if (assigningSubject) {
-        await assignSubject.mutateAsync({
+        requireSavedResponse(await assignSubject.mutateAsync({
           semesterId: activeSemester.id,
           payload: {
             centralSubjectId: assigningSubject.id,
@@ -377,15 +388,14 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
             displayOrder: Number(assignDisplayOrder),
             expectedCurriculumVersion: curriculum.version,
           },
-        });
+        }));
+        await formSubmission.saved('Central subject assigned successfully');
         setAssigningSubject(null);
-        setFeedback({
-          type: 'success',
-          message: `Assigned ${assigningSubject.officialCode} to ${activeSemester.name}.`,
-        });
       }
     } catch (err) {
-      handleMutationError(err);
+      if (await formSubmission.failed(err, 'Unable to save central curriculum changes')) handleMutationError(err);
+    } finally {
+      formSubmission.end();
     }
   };
 
@@ -1005,6 +1015,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
       {/* Add Semester Modal */}
       <Modal
         isOpen={isSemModalOpen}
+        formFeedback={formSubmission}
         onClose={() => setIsSemModalOpen(false)}
         title="Add Central Semester"
         size="sm"
@@ -1029,7 +1040,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
             <Button type="button" variant="outline" onClick={() => setIsSemModalOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" isLoading={addSemester.isPending}>
+            <Button type="submit" isLoading={formSubmission.busy || addSemester.isPending} disabled={Boolean(formSubmission.reconciliationMessage)}>
               Add Semester
             </Button>
           </div>
@@ -1039,6 +1050,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
       {/* Add / Edit Elective Group Modal */}
       <Modal
         isOpen={isGroupModalOpen}
+        formFeedback={formSubmission}
         onClose={() => {
           setIsGroupModalOpen(false);
           setEditingGroup(null);
@@ -1094,7 +1106,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
             <Button type="button" variant="outline" onClick={() => setIsGroupModalOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" isLoading={addElectiveGroup.isPending || updateElectiveGroup.isPending}>
+            <Button type="submit" isLoading={formSubmission.busy || addElectiveGroup.isPending || updateElectiveGroup.isPending} disabled={Boolean(formSubmission.reconciliationMessage)}>
               {editingGroup ? 'Save Elective Group' : 'Add Elective Group'}
             </Button>
           </div>
@@ -1104,6 +1116,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
       {/* Assign / Edit Central Subject Modal */}
       <Modal
         isOpen={Boolean(assigningSubject) || Boolean(editingAssignment)}
+        formFeedback={formSubmission}
         onClose={() => {
           setAssigningSubject(null);
           setEditingAssignment(null);
@@ -1213,7 +1226,7 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
             </Button>
             <Button
               type="submit"
-              isLoading={assignSubject.isPending || updateAssignment.isPending}
+              isLoading={formSubmission.busy || assignSubject.isPending || updateAssignment.isPending} disabled={Boolean(formSubmission.reconciliationMessage)}
             >
               {editingAssignment ? 'Save Assignment' : 'Assign Subject'}
             </Button>

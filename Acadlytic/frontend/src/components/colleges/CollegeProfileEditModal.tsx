@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -23,6 +24,7 @@ export const CollegeProfileEditModal: React.FC<CollegeProfileEditModalProps> = (
   onClose,
   onReloadRequired,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const mutation = useUpdateCollegeProfile(college.id);
   const [serverError, setServerError] = useState<string | null>(null);
   const [isStaleConflict, setIsStaleConflict] = useState(false);
@@ -74,12 +76,12 @@ export const CollegeProfileEditModal: React.FC<CollegeProfileEditModalProps> = (
   }, [isOpen, college, reset]);
 
   const onSubmit = async (values: UpdateCollegeProfileFormValues) => {
-    if (mutation.isPending) return;
+    if (mutation.isPending || !feedback.begin()) return;
     setServerError(null);
     setIsStaleConflict(false);
 
     try {
-      await mutation.mutateAsync({
+      requireSavedResponse(await mutation.mutateAsync({
         name: values.name,
         code: college.code,
         addressLine1: values.addressLine1,
@@ -98,9 +100,11 @@ export const CollegeProfileEditModal: React.FC<CollegeProfileEditModalProps> = (
             : Number(values.establishedYear),
         accreditationDetails: values.accreditationDetails || null,
         version: college.version,
-      });
+      }));
+      await feedback.saved('College profile updated successfully');
       onClose();
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to update college profile'))) return;
       if (isApiError(err)) {
         if (err.errorCode === 'STALE_COLLEGE_VERSION') {
           setIsStaleConflict(true);
@@ -109,11 +113,13 @@ export const CollegeProfileEditModal: React.FC<CollegeProfileEditModalProps> = (
       } else {
         setServerError('Failed to update college profile.');
       }
+    } finally {
+      feedback.end();
     }
   };
 
   return (
-    <Modal isOpen={isOpen} onClose={onClose} title="Edit College Operational Profile">
+    <Modal formFeedback={feedback} isOpen={isOpen} onClose={onClose} title="Edit College Operational Profile">
       <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-4">
         {serverError && (
           <Alert variant={isStaleConflict ? 'warning' : 'error'}>
@@ -218,8 +224,8 @@ export const CollegeProfileEditModal: React.FC<CollegeProfileEditModalProps> = (
           <Button type="button" variant="outline" onClick={onClose}>
             Cancel
           </Button>
-          <Button type="submit" disabled={mutation.isPending}>
-            {mutation.isPending ? 'Saving...' : 'Save Changes'}
+          <Button type="submit" disabled={mutation.isPending || feedback.busy || Boolean(feedback.reconciliationMessage)}>
+            {mutation.isPending || feedback.busy ? 'Saving...' : 'Save Changes'}
           </Button>
         </div>
       </form>

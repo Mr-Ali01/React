@@ -65,7 +65,10 @@ public class StudentAdmissionAndEnrollmentService {
     private final StudentProfileService studentProfileService;
     private final SecurityContextService securityContextService;
 
+    private final SectionRollAllocator rollAllocator;
+
     public StudentAdmissionAndEnrollmentService(
+            SectionRollAllocator rollAllocator,
             AcademicTenantSupport tenantSupport,
             CourseRepository courseRepository,
             CourseBatchRepository batchRepository,
@@ -81,6 +84,7 @@ public class StudentAdmissionAndEnrollmentService {
             StudentProfileMapper profileMapper,
             StudentProfileService studentProfileService,
             SecurityContextService securityContextService) {
+        this.rollAllocator = rollAllocator;
         this.tenantSupport = tenantSupport;
         this.courseRepository = courseRepository;
         this.batchRepository = batchRepository;
@@ -102,6 +106,21 @@ public class StudentAdmissionAndEnrollmentService {
     public StudentRegistrationResponse submitRegistration(
             StudentRegistrationRequest request,
             HttpServletRequest httpRequest) {
+        if (request.sectionRollNumber() != null) {
+            throw new AppException("MANUAL_SECTION_ROLL_NOT_ALLOWED",
+                    "Section Roll Number is assigned automatically during registration.", HttpStatus.BAD_REQUEST);
+        }
+        return register(request, httpRequest);
+    }
+
+    // Server-only path from the durable import row executor.
+    @Transactional(propagation = org.springframework.transaction.annotation.Propagation.MANDATORY)
+    public StudentRegistrationResponse submitImportedRegistration(
+            StudentRegistrationRequest request, HttpServletRequest httpRequest) {
+        return register(request, httpRequest);
+    }
+
+    private StudentRegistrationResponse register(StudentRegistrationRequest request, HttpServletRequest httpRequest) {
         // Canonical top-down lock order (IG-06-14 / IG-06-23):
         // College -> Course -> Curriculum -> AcademicYear -> CourseBatch -> BatchSection -> Student -> StudentEnrollment
         College college = tenantSupport.requireLockedEligibleCollege();
@@ -217,10 +236,12 @@ public class StudentAdmissionAndEnrollmentService {
         applyStudentFields(student, request);
 
         String normalizedHallTicket;
+        Integer roll = null;
         if (isFinal) {
             normalizedHallTicket = hallTicketService.validateUniqueForFinalRegistration(
                     collegeId, request.hallTicketNumber(), existingDraft != null ? existingDraft.getId() : null);
-            validateCapacityAndRoll(collegeId, batch, section, request.sectionRollNumber(),
+            validateCapacity(collegeId, batch, section);
+            roll = rollAllocator.allocate(section, request.sectionRollNumber(),
                     existingDraft != null ? existingDraft.getId() : null);
             studentIdGeneratorService.ensureStudentCodeForFinalRegistration(student, course, academicYear);
             student.setStatus(StudentStatus.ACTIVE);
@@ -230,15 +251,7 @@ public class StudentAdmissionAndEnrollmentService {
                 hallTicketService.validateUniqueForFinalRegistration(
                         collegeId, normalizedHallTicket, existingDraft != null ? existingDraft.getId() : null);
             }
-            if (request.sectionRollNumber() != null) {
-                if (section == null) {
-                    throw new AppException("SECTION_REQUIRED_FOR_ROLL_NUMBER",
-                            "Section must be selected when specifying a section roll number.",
-                            HttpStatus.BAD_REQUEST);
-                }
-                validateRollUniqueness(section, request.sectionRollNumber(),
-                        existingDraft != null ? existingDraft.getId() : null);
-            }
+
         }
 
         Student savedStudent = studentRepository.saveAndFlush(student);
@@ -252,7 +265,7 @@ public class StudentAdmissionAndEnrollmentService {
         enrollment.setBatchId(batch.getId());
         enrollment.setSectionId(section != null ? section.getId() : null);
         enrollment.setHallTicketNumber(normalizedHallTicket);
-        enrollment.setSectionRollNumber(request.sectionRollNumber());
+        enrollment.setSectionRollNumber(roll);
         enrollment.setAdmissionDate(request.admissionDate());
         enrollment.setStartingSemesterNumber(startingSemesterNumber);
         enrollment.setCurrentSemesterNumber(startingSemesterNumber);
@@ -263,7 +276,7 @@ public class StudentAdmissionAndEnrollmentService {
             case REGISTER_AND_ENROLL -> StudentLifecycleStatus.ACTIVE;
         };
         enrollment.setLifecycleStatus(targetLifecycle);
-        StudentEnrollment savedEnrollment = enrollmentRepository.saveAndFlush(enrollment);
+        StudentEnrollment savedEnrollment = rollAllocator.savePlacement(enrollment);
 
         Long actorUserId = securityContextService.requireCurrentPrincipal().getUserId();
         recordRegistrationLifecycleEvents(
@@ -376,12 +389,7 @@ public class StudentAdmissionAndEnrollmentService {
         }
     }
 
-    private void validateCapacityAndRoll(
-            Long collegeId,
-            CourseBatch batch,
-            BatchSection section,
-            Integer sectionRollNumber,
-            Long excludeEnrollmentId) {
+    private void validateCapacity(Long collegeId, CourseBatch batch, BatchSection section) {
         long activeBatchCount = batchRepository.countActiveEnrollmentsByBatchId(collegeId, batch.getId());
         if (activeBatchCount >= batch.getIntakeCapacity()) {
             throw new AppException("BATCH_CAPACITY_EXCEEDED",
@@ -395,34 +403,6 @@ public class StudentAdmissionAndEnrollmentService {
                         "Section capacity (" + section.getCapacity() + ") has been reached.",
                         HttpStatus.CONFLICT);
             }
-        }
-        if (sectionRollNumber != null) {
-            if (section == null) {
-                throw new AppException("SECTION_REQUIRED_FOR_ROLL_NUMBER",
-                        "Section must be selected when specifying a section roll number.",
-                        HttpStatus.BAD_REQUEST);
-            }
-            validateRollUniqueness(section, sectionRollNumber, excludeEnrollmentId);
-        }
-    }
-
-    private void validateRollUniqueness(
-            BatchSection section,
-            Integer sectionRollNumber,
-            Long excludeEnrollmentId) {
-        if (sectionRollNumber < 1 || sectionRollNumber > section.getCapacity()) {
-            throw new AppException("INVALID_SECTION_ROLL_NUMBER",
-                    "Section roll number must be between 1 and section capacity (" + section.getCapacity() + ").",
-                    HttpStatus.BAD_REQUEST);
-        }
-        boolean exists = excludeEnrollmentId == null
-                ? enrollmentRepository.existsBySectionIdAndSectionRollNumber(section.getId(), sectionRollNumber)
-                : enrollmentRepository.existsBySectionIdAndSectionRollNumberAndIdNot(
-                        section.getId(), sectionRollNumber, excludeEnrollmentId);
-        if (exists) {
-            throw new AppException("SECTION_ROLL_NUMBER_TAKEN",
-                    "Roll number " + sectionRollNumber + " is already assigned in section " + section.getCode() + ".",
-                    HttpStatus.CONFLICT);
         }
     }
 

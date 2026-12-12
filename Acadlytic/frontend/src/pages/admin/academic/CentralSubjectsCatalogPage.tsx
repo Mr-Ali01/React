@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import {
@@ -133,20 +134,16 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
   const handleSubmitModal = async (values: CentralSubjectFormValues) => {
     setFeedback(null);
     if (editingSubject) {
-      await updateSubject.mutateAsync({
+      requireSavedResponse(await updateSubject.mutateAsync({
         id: editingSubject.id,
         payload: {
           officialName: values.officialName.trim(),
           defaultUnitType: values.defaultUnitType,
           expectedVersion: editingSubject.version,
         },
-      });
-      setFeedback({
-        type: 'success',
-        message: `Updated central subject "${values.officialCode.trim().toUpperCase()}".`,
-      });
+      }));
     } else {
-      await createSubject.mutateAsync({
+      requireSavedResponse(await createSubject.mutateAsync({
         universityId:
           values.universityId != null && values.universityId !== ''
             ? Number(values.universityId)
@@ -155,11 +152,7 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
         officialName: values.officialName.trim(),
         contextKey: values.contextKey.trim().toUpperCase(),
         defaultUnitType: values.defaultUnitType,
-      });
-      setFeedback({
-        type: 'success',
-        message: `Created central subject "${values.officialCode.trim().toUpperCase()}".`,
-      });
+      }));
     }
   };
 

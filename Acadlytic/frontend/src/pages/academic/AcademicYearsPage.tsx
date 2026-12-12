@@ -1,3 +1,5 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
+
 import React, { useEffect, useState } from 'react';
 import {
   Calendar,
@@ -31,6 +33,27 @@ import {
   useUpdateAcademicYear,
 } from '@/hooks/useAcademicYears';
 import type { AcademicYearStatus } from '@/types/academicYears';
+
+function minimumEndDate(startDate: string): string {
+  if (!startDate) return '';
+  const [year, month, day] = startDate.split('-');
+  const anniversaryYear = Number(year) + 1;
+  // A February 29 start always falls back to February 28 in the following year.
+  const anniversaryDay = month === '02' && day === '29' ? '28' : day;
+  return `${String(anniversaryYear).padStart(4, '0')}-${month}-${anniversaryDay}`;
+}
+
+function dateRangeError(startDate: string, endDate: string, minimum: string): string | undefined {
+  if (!startDate || !endDate) return undefined;
+  const end = Number(endDate.replace(/-/g, ''));
+  if (end < Number(startDate.replace(/-/g, ''))) {
+    return 'End date must be on or after start date.';
+  }
+  if (end < Number(minimum.replace(/-/g, ''))) {
+    return `End Date must be at least one calendar year after Start Date (${minimum} or later).`;
+  }
+  return undefined;
+}
 
 const STATUS_FILTER_OPTIONS = [
   { value: '', label: 'All Statuses' },
@@ -112,6 +135,18 @@ export const AcademicYearsPage: React.FC = () => {
     setCreateError(null);
   };
 
+  const feedback = useFormFeedback(createOpen || Boolean(selectedId));
+  const createMinimum = minimumEndDate(newStartDate);
+  const createDateError = dateRangeError(newStartDate, newEndDate, createMinimum);
+  const editDatesChanged = Boolean(detail &&
+    (editStartDate !== detail.startDate || editEndDate !== detail.endDate));
+  const savedDatesAreShort = Boolean(detail &&
+    dateRangeError(detail.startDate, detail.endDate, minimumEndDate(detail.startDate)));
+  const editMinimum = savedDatesAreShort && !editDatesChanged ? detail?.endDate : minimumEndDate(editStartDate);
+  const editDateError = editDatesChanged
+    ? dateRangeError(editStartDate, editEndDate, minimumEndDate(editStartDate))
+    : undefined;
+
   const handleCreateSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setCreateError(null);
@@ -119,23 +154,26 @@ export const AcademicYearsPage: React.FC = () => {
       setCreateError('Code, name, start date, and end date are required.');
       return;
     }
-    if (newEndDate < newStartDate) {
-      setCreateError('End date must be on or after start date.');
-      return;
-    }
+    if (createDateError) return;
+    if (!feedback.begin()) return;
     try {
-      const created = await createMutation.mutateAsync({
+      const created = requireSavedResponse(await createMutation.mutateAsync({
         code: newCode.trim(),
         name: newName.trim(),
         startDate: newStartDate,
         endDate: newEndDate,
         setAsCurrent: newSetAsCurrent,
-      });
+      }));
+      await feedback.saved('Academic year created successfully', created.code);
       setCreateOpen(false);
       resetCreateForm();
-      setBannerMsg(`Academic year ${created.code} created successfully.`);
     } catch (err) {
-      setCreateError(getAcademicYearErrorMessage(err, 'Failed to create academic year.'));
+      const message = getAcademicYearErrorMessage(err, 'Failed to create academic year.');
+      if (await feedback.failed(err, 'Unable to save academic year', message)) {
+        setCreateError(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -147,12 +185,10 @@ export const AcademicYearsPage: React.FC = () => {
       setDetailErrorMsg('Code, name, start date, and end date are required.');
       return;
     }
-    if (editEndDate < editStartDate) {
-      setDetailErrorMsg('End date must be on or after start date.');
-      return;
-    }
+    if (editDateError) return;
+    if (!feedback.begin()) return;
     try {
-      const updated = await updateMutation.mutateAsync({
+      const updated = requireSavedResponse(await updateMutation.mutateAsync({
         academicYearId: detail.id,
         payload: {
           code: editCode.trim(),
@@ -161,10 +197,16 @@ export const AcademicYearsPage: React.FC = () => {
           endDate: editEndDate,
           expectedVersion: detail.version,
         },
-      });
-      setBannerMsg(`Academic year ${updated.code} updated successfully.`);
+      }));
+      await feedback.saved('Academic year updated successfully', updated.code);
+      setSelectedId(null);
     } catch (err) {
-      setDetailErrorMsg(getAcademicYearErrorMessage(err, 'Failed to update academic year.'));
+      const message = getAcademicYearErrorMessage(err, 'Failed to update academic year.');
+      if (await feedback.failed(err, 'Unable to save academic year', message)) {
+        setDetailErrorMsg(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -414,6 +456,7 @@ export const AcademicYearsPage: React.FC = () => {
 
       {/* Create Academic Year Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={createOpen}
         onClose={() => setCreateOpen(false)}
         title="Create Academic Year"
@@ -447,8 +490,12 @@ export const AcademicYearsPage: React.FC = () => {
             <Input
               label="End Date"
               type="date"
+              min={createMinimum || undefined}
               value={newEndDate}
               onChange={(e) => setNewEndDate(e.target.value)}
+              disabled={!newStartDate}
+              error={createDateError}
+              helperText={createMinimum ? `Earliest End Date: ${createMinimum}` : 'Select a Start Date first.'}
               required
             />
           </div>
@@ -470,7 +517,7 @@ export const AcademicYearsPage: React.FC = () => {
             >
               Cancel
             </Button>
-            <Button type="submit" disabled={createMutation.isPending}>
+            <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || createMutation.isPending}>
               {createMutation.isPending ? 'Creating...' : 'Create Academic Year'}
             </Button>
           </div>
@@ -479,6 +526,7 @@ export const AcademicYearsPage: React.FC = () => {
 
       {/* Academic Year Details Panel Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={selectedId !== null}
         onClose={() => setSelectedId(null)}
         title={detail ? `Academic Year — ${detail.code}` : 'Academic Year Details'}
@@ -549,12 +597,30 @@ export const AcademicYearsPage: React.FC = () => {
                 <Input
                   label="End Date"
                   type="date"
+                  min={editMinimum || undefined}
                   value={editEndDate}
                   onChange={(e) => setEditEndDate(e.target.value)}
-                  disabled={detail.status === 'CLOSED'}
+                  disabled={detail.status === 'CLOSED' || !editStartDate}
+                  error={editDateError}
+                  helperText={savedDatesAreShort && !editDatesChanged
+                    ? 'The saved range can stay as-is. Changing either date requires at least one calendar year.'
+                    : editMinimum ? `Earliest End Date: ${editMinimum}` : undefined}
                   required
                 />
               </div>
+
+              {detail.status === 'ACTIVE' && savedDatesAreShort && editDatesChanged && (
+                <Button
+                  type="button"
+                  variant="secondary"
+                  onClick={() => {
+                    setEditStartDate(detail.startDate);
+                    setEditEndDate(detail.endDate);
+                  }}
+                >
+                  Restore saved dates
+                </Button>
+              )}
 
               {detail.status === 'ACTIVE' && (
                 <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-200 dark:border-slate-800">
@@ -608,7 +674,7 @@ export const AcademicYearsPage: React.FC = () => {
                     )}
                   </div>
 
-                  <Button type="submit" disabled={anyDetailMutating}>
+                  <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || anyDetailMutating}>
                     {updateMutation.isPending ? 'Saving...' : 'Save Changes'}
                   </Button>
                 </div>

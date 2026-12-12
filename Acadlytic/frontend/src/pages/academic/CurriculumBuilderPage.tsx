@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
@@ -805,11 +806,10 @@ export const CurriculumBuilderPage: React.FC = () => {
         mode="edit"
         initialData={curriculum}
         onSubmitUpdate={async (values, capturedVersion) => {
-          await ops.updateDraftCurriculum.mutateAsync({
+          requireSavedResponse(await ops.updateDraftCurriculum.mutateAsync({
             id: curriculum.id,
             payload: { ...values, expectedCurriculumVersion: capturedVersion },
-          });
-          setBannerMsg('Draft metadata updated.');
+          }));
         }}
         onRefreshAuthoritative={refetch}
         isPending={ops.updateDraftCurriculum.isPending || mutating}
@@ -931,16 +931,15 @@ export const CurriculumBuilderPage: React.FC = () => {
         suggestedNumber={nextSuggestedSemNumber}
         semester={currentEditingSem}
         onSubmitCreate={async (values, capturedCurrVer) => {
-          const res = await ops.createSemester.mutateAsync({
+          const res = requireSavedResponse(await ops.createSemester.mutateAsync({
             id: curriculum.id,
             payload: { ...values, expectedCurriculumVersion: capturedCurrVer },
-          });
+          }));
           setSelectedSemId(res.data.id);
-          setBannerMsg(`Semester ${values.semesterNumber} added.`);
         }}
         onSubmitUpdate={async (values, capturedCurrVer, capturedSemVer) => {
           if (!editingSem) return;
-          await ops.updateSemester.mutateAsync({
+          requireSavedResponse(await ops.updateSemester.mutateAsync({
             id: curriculum.id,
             semesterId: editingSem.id,
             payload: {
@@ -948,8 +947,7 @@ export const CurriculumBuilderPage: React.FC = () => {
               expectedCurriculumVersion: capturedCurrVer,
               expectedVersion: capturedSemVer,
             },
-          });
-          setBannerMsg(`Semester ${values.semesterNumber} updated.`);
+          }));
         }}
         onRefreshAuthoritative={refetch}
         isPending={ops.createSemester.isPending || ops.updateSemester.isPending || mutating}
@@ -992,7 +990,7 @@ export const CurriculumBuilderPage: React.FC = () => {
             initialUnitType={assignInitialUnit}
             assignment={currentEditingAssignment}
             onSubmitCreate={async (values, capturedCurrVer) => {
-              await ops.assignSubject.mutateAsync({
+              requireSavedResponse(await ops.assignSubject.mutateAsync({
                 id: curriculum.id,
                 semesterId: activeSemester.id,
                 payload: {
@@ -1008,11 +1006,10 @@ export const CurriculumBuilderPage: React.FC = () => {
                   displayOrder: values.displayOrder,
                   expectedCurriculumVersion: capturedCurrVer,
                 },
-              });
-              setBannerMsg('Assignment added to semester.');
+              }));
             }}
             onSubmitInlineCreate={async (values, capturedCurrVer) => {
-              await ops.createAndAssignSubject.mutateAsync({
+              requireSavedResponse(await ops.createAndAssignSubject.mutateAsync({
                 id: curriculum.id,
                 semesterId: activeSemester.id,
                 payload: {
@@ -1030,12 +1027,11 @@ export const CurriculumBuilderPage: React.FC = () => {
                   displayOrder: values.displayOrder,
                   expectedCurriculumVersion: capturedCurrVer,
                 },
-              });
-              setBannerMsg('Local subject created and assigned to semester.');
+              }));
             }}
             onSubmitInlineReplace={async (values, capturedCurrVer, capturedAssignVer) => {
               if (!editingAssignment) return;
-              await ops.replaceAssignmentWithNewSubject.mutateAsync({
+              requireSavedResponse(await ops.replaceAssignmentWithNewSubject.mutateAsync({
                 id: curriculum.id,
                 semesterId: activeSemester.id,
                 assignmentId: editingAssignment.id,
@@ -1055,12 +1051,11 @@ export const CurriculumBuilderPage: React.FC = () => {
                   expectedCurriculumVersion: capturedCurrVer,
                   expectedVersion: capturedAssignVer,
                 },
-              });
-              setBannerMsg('Local subject created and assignment updated.');
+              }));
             }}
             onSubmitUpdate={async (values, capturedCurrVer, capturedAssignVer) => {
               if (!editingAssignment) return;
-              await ops.updateAssignment.mutateAsync({
+              requireSavedResponse(await ops.updateAssignment.mutateAsync({
                 id: curriculum.id,
                 semesterId: activeSemester.id,
                 assignmentId: editingAssignment.id,
@@ -1081,8 +1076,7 @@ export const CurriculumBuilderPage: React.FC = () => {
                   expectedCurriculumVersion: capturedCurrVer,
                   expectedVersion: capturedAssignVer,
                 },
-              });
-              setBannerMsg('Assignment updated.');
+              }));
             }}
             onRefreshAuthoritative={refetch}
             isPending={ops.assignSubject.isPending || ops.updateAssignment.isPending || mutating}
@@ -1120,16 +1114,15 @@ export const CurriculumBuilderPage: React.FC = () => {
             curriculumVersion={curriculum.version}
             group={currentEditingGroup}
             onSubmitCreate={async (values, capturedCurrVer) => {
-              await ops.createElectiveGroup.mutateAsync({
+              requireSavedResponse(await ops.createElectiveGroup.mutateAsync({
                 id: curriculum.id,
                 semesterId: activeSemester.id,
                 payload: { ...values, expectedCurriculumVersion: capturedCurrVer },
-              });
-              setBannerMsg(`Elective group ${values.code} created.`);
+              }));
             }}
             onSubmitUpdate={async (values, capturedCurrVer, capturedGroupVer) => {
               if (!editingGroup) return;
-              await ops.updateElectiveGroup.mutateAsync({
+              requireSavedResponse(await ops.updateElectiveGroup.mutateAsync({
                 id: curriculum.id,
                 semesterId: activeSemester.id,
                 groupId: editingGroup.id,
@@ -1138,8 +1131,7 @@ export const CurriculumBuilderPage: React.FC = () => {
                   expectedCurriculumVersion: capturedCurrVer,
                   expectedVersion: capturedGroupVer,
                 },
-              });
-              setBannerMsg(`Elective group ${values.code} updated.`);
+              }));
             }}
             onRefreshAuthoritative={refetch}
             isPending={ops.createElectiveGroup.isPending || ops.updateElectiveGroup.isPending || mutating}

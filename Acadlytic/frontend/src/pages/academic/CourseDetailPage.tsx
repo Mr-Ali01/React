@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowLeft, Building2, Clock, Copy, Edit, Plus, Trash2 } from 'lucide-react';
@@ -405,11 +406,10 @@ export const CourseDetailPage: React.FC = () => {
         course={course}
         onSubmitCreate={async () => { }}
         onSubmitUpdate={async (values, capturedVersion) => {
-          await updateCourse.mutateAsync({
+          requireSavedResponse(await updateCourse.mutateAsync({
             courseId: course.id,
             payload: { ...values, expectedVersion: capturedVersion },
-          });
-          setBannerMsg(`Course ${course.code} updated.`);
+          }));
         }}
         onRefreshAuthoritative={refetch}
         isPending={updateCourse.isPending}
@@ -464,12 +464,13 @@ export const CourseDetailPage: React.FC = () => {
         onClose={() => setCreateCurrOpen(false)}
         mode="create"
         onSubmitCreate={async (values) => {
-          const created = await curriculumOps.createCurriculum.mutateAsync({
+          const created = requireSavedResponse(await curriculumOps.createCurriculum.mutateAsync({
             courseId: course.id,
             payload: values,
-          });
-          navigate(`/college/academic/courses/${course.id}/curricula/${created.id}`);
+          }));
+          return created;
         }}
+        onCreated={(id) => navigate(`/college/academic/courses/${course.id}/curricula/${id}`)}
         isPending={curriculumOps.createCurriculum.isPending}
       />
 
@@ -480,11 +481,10 @@ export const CourseDetailPage: React.FC = () => {
           mode="edit"
           initialData={currentEditingCurr}
           onSubmitUpdate={async (values, capturedVersion) => {
-            await curriculumOps.updateDraftCurriculum.mutateAsync({
+            requireSavedResponse(await curriculumOps.updateDraftCurriculum.mutateAsync({
               id: currentEditingCurr.id,
               payload: { ...values, expectedCurriculumVersion: capturedVersion },
-            });
-            setBannerMsg(`Draft curriculum "${values.versionLabel}" updated.`);
+            }));
           }}
           onRefreshAuthoritative={refetch}
           isPending={curriculumOps.updateDraftCurriculum.isPending}

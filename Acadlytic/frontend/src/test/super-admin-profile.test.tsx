@@ -1,3 +1,4 @@
+import Swal from 'sweetalert2';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
@@ -80,7 +81,10 @@ describe('SUPER_ADMIN My Profile UI', () => {
         contactPhone: '+91 9999900000',
       });
     });
-    expect(await screen.findByText(/Your profile has been updated/i)).toBeInTheDocument();
+    await waitFor(() => expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({
+      icon: 'success', titleText: 'Profile updated successfully',
+    })));
+    expect(screen.getByLabelText(/First Name/i)).toHaveValue('Updated');
   });
 
   it('preserves entered form data and shows error when update fails', async () => {
@@ -95,7 +99,8 @@ describe('SUPER_ADMIN My Profile UI', () => {
     fireEvent.change(screen.getByLabelText(/First Name/i), { target: { value: 'Preserved' } });
     fireEvent.click(screen.getByRole('button', { name: /Save Changes/i }));
 
-    expect(await screen.findByText('Server error')).toBeInTheDocument();
+    expect(await screen.findByText(/save could not be verified.*Server error/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Save Changes/i })).toBeDisabled();
     expect(screen.getByLabelText(/First Name/i)).toHaveValue('Preserved');
   });
 });

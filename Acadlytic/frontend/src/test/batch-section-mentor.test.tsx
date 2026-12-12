@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { render, screen, waitFor, fireEvent, cleanup } from '@testing-library/react';
+import { render, screen, waitFor, fireEvent, cleanup, within } from '@testing-library/react';
+import Swal from 'sweetalert2';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter } from 'react-router-dom';
 import { useAuthStore } from '@/stores/authStore';
@@ -220,6 +221,80 @@ describe('Module 6.2 Batch, Section & Mentor Management UI', () => {
     fireEvent.click(viewBtn);
     await waitFor(() => expect(screen.getByText(/Batch Details — BCA-2026/i)).toBeInTheDocument());
     expect(screen.getByText(/Pinned Curriculum: v1 \(v1.0\)/i)).toBeInTheDocument();
+  });
+
+  it('creates and edits a Batch, closing both forms after acknowledgement', async () => {
+    const course = {
+      id: sampleBatch.courseId, code: 'BCA', name: 'BCA', degreeType: 'UG' as const,
+      durationSemesters: 6, status: 'ACTIVE' as const, version: 1,
+      createdAt: sampleBatch.createdAt, updatedAt: sampleBatch.updatedAt,
+    };
+    const page = { page: 0, size: 100, totalElements: 1, totalPages: 1, last: true };
+    vi.mocked(academicService.listCourses).mockResolvedValue({ ...page, content: [course] });
+    vi.mocked(academicService.getCourseDetail).mockResolvedValue({
+      ...course, curricula: [{
+        id: sampleBatch.curriculumId, versionNumber: 1, versionLabel: 'v1.0', status: 'PUBLISHED',
+      }],
+    } as Awaited<ReturnType<typeof academicService.getCourseDetail>>);
+    vi.mocked(academicYearService.list).mockResolvedValue({ ...page, content: [{
+      id: sampleBatch.academicYearId, collegeId: 7, code: '2026', name: '2026 intake',
+      startDate: '2026-06-01', endDate: '2027-05-31', current: true, status: 'ACTIVE',
+      hasOperationalReferences: false, closedAt: null, version: 0,
+      createdAt: sampleBatch.createdAt, updatedAt: sampleBatch.updatedAt,
+    }] });
+    vi.mocked(batchSectionMentorService.createBatch).mockResolvedValue(sampleBatch);
+    vi.mocked(batchSectionMentorService.updateBatch).mockResolvedValue(sampleBatch);
+    renderWithClient(<BatchManagementPage />);
+
+    fireEvent.click(await screen.findByRole('button', { name: 'Create Batch' }));
+    const create = within(screen.getByRole('dialog'));
+    await create.findByRole('option', { name: /BCA/ });
+    fireEvent.change(create.getByLabelText(/^Course\b/i), { target: { value: String(course.id) } });
+    await create.findByRole('option', { name: /v1.*v1.0/ });
+    fireEvent.change(create.getByLabelText(/Published Curriculum/i), {
+      target: { value: String(sampleBatch.curriculumId) },
+    });
+    fireEvent.change(create.getByLabelText(/^Admission Academic Year\b/i), {
+      target: { value: String(sampleBatch.academicYearId) },
+    });
+    fireEvent.change(create.getByLabelText(/^Batch Code\b/i), { target: { value: 'BCA-NEXT' } });
+    fireEvent.change(create.getByLabelText(/^Batch Name\b/i), { target: { value: 'Next intake' } });
+    fireEvent.click(create.getByRole('button', { name: 'Create Batch' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+    expect(batchSectionMentorService.createBatch).toHaveBeenCalledOnce();
+
+    fireEvent.click(screen.getByRole('button', { name: /^view$/i }));
+    const edit = within(screen.getByRole('dialog'));
+    fireEvent.change(await edit.findByLabelText(/^Batch Name\b/i), { target: { value: 'Revised intake' } });
+    fireEvent.click(edit.getByRole('button', { name: /save changes/i }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({ titleText: 'Batch created successfully' }));
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({ titleText: 'Batch updated successfully' }));
+  });
+
+  it('creates and edits a Section independently of mentor management', async () => {
+    vi.mocked(batchSectionMentorService.createSection).mockResolvedValue(sampleSection);
+    vi.mocked(batchSectionMentorService.updateSection).mockResolvedValue(sampleSection);
+    renderWithClient(<SectionManagementPage />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Create Section' }));
+    const create = within(screen.getByRole('dialog'));
+    await create.findByRole('option', { name: /BCA-2026/ });
+    fireEvent.change(create.getByLabelText(/^Course Batch\b/i), { target: { value: String(sampleBatch.id) } });
+    fireEvent.change(create.getByLabelText(/^Section Code\b/i), { target: { value: 'C' } });
+    fireEvent.change(create.getByLabelText(/^Section Name\b/i), { target: { value: 'Section C' } });
+    fireEvent.change(create.getByLabelText(/^Section Capacity\b/i), { target: { value: '20' } });
+    fireEvent.click(create.getByRole('button', { name: 'Create Section' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+    expect(batchSectionMentorService.createSection).toHaveBeenCalledOnce();
+
+    fireEvent.click(screen.getByRole('button', { name: /^view$/i }));
+    const edit = within(screen.getByRole('dialog'));
+    fireEvent.change(await edit.findByLabelText(/^Section Name\b/i), { target: { value: 'Section A Revised' } });
+    fireEvent.click(edit.getByRole('button', { name: 'Save Section' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+    expect(batchSectionMentorService.updateSection).toHaveBeenCalledOnce();
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({ titleText: 'Section created successfully' }));
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({ titleText: 'Section updated successfully' }));
   });
 
   it('renders SectionManagementPage and supports mentor roll-range allocation in details modal', async () => {

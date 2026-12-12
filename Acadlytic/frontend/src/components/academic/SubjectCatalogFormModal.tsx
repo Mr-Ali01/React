@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -38,6 +39,7 @@ export const SubjectCatalogFormModal: React.FC<SubjectCatalogFormModalProps> = (
   onRefreshAuthoritative,
   isPending,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const isEdit = Boolean(subject);
   const [capturedVersion, setCapturedVersion] = useState(0);
   const [pendingReconcile, setPendingReconcile] = useState(false);
@@ -99,14 +101,17 @@ export const SubjectCatalogFormModal: React.FC<SubjectCatalogFormModalProps> = (
   const onSubmit = async (values: SubjectCatalogFormValues) => {
     setSubmitError(null);
     setIsStaleConflict(false);
+    if (!feedback.begin()) return;
     try {
       if (isEdit) {
         await onSubmitUpdate(values, capturedVersion);
       } else {
         await onSubmitCreate(values);
       }
+      await feedback.saved((isEdit ? 'Subject updated successfully' : 'Subject created successfully'));
       onClose();
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to save subject'))) return;
       if (isStaleVersionConflict(err)) {
         setIsStaleConflict(true);
         if (onRefreshAuthoritative) {
@@ -114,11 +119,14 @@ export const SubjectCatalogFormModal: React.FC<SubjectCatalogFormModalProps> = (
         }
       }
       setSubmitError(getAcademicErrorMessage(err, 'Unable to save catalog item.'));
+    } finally {
+      feedback.end();
     }
   };
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={isPending ? () => {} : onClose}
       title={
@@ -177,7 +185,7 @@ export const SubjectCatalogFormModal: React.FC<SubjectCatalogFormModalProps> = (
           <Button type="button" variant="secondary" onClick={onClose} disabled={isPending}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isPending} disabled={isStaleConflict}>
+          <Button type="submit" isLoading={feedback.busy || isPending} disabled={Boolean(feedback.reconciliationMessage) || isStaleConflict}>
             {isEdit ? 'Save Changes' : initialUnitType === 'LAB' ? 'Create Lab' : 'Create Subject'}
           </Button>
         </div>

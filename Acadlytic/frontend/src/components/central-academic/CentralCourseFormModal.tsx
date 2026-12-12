@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { z } from 'zod';
 import { useForm } from 'react-hook-form';
@@ -78,6 +79,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
   onSubmit,
   isSubmitting,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const isEdit = Boolean(initialCourse);
   const [submitError, setSubmitError] = useState<string | null>(null);
 
@@ -136,16 +138,22 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
 
   const handleFormSubmit = async (values: CentralCourseFormValues) => {
     setSubmitError(null);
+    if (!feedback.begin()) return;
     try {
       await onSubmit(values);
+      await feedback.saved(isEdit ? 'Central course updated successfully' : 'Central course created successfully');
       onClose();
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to save central course'))) return;
       setSubmitError(getCentralAcademicErrorMessage(err, 'Failed to save central course.'));
+    } finally {
+      feedback.end();
     }
   };
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={onClose}
       title={isEdit ? `Edit Central Course — ${initialCourse?.code}` : 'Add Central Course'}
@@ -232,7 +240,7 @@ export const CentralCourseFormModal: React.FC<CentralCourseFormModalProps> = ({
           <Button type="button" variant="outline" onClick={onClose} disabled={isSubmitting}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isSubmitting}>
+          <Button type="submit" isLoading={feedback.busy || isSubmitting} disabled={Boolean(feedback.reconciliationMessage)}>
             {isEdit ? 'Save Changes' : 'Create Central Course'}
           </Button>
         </div>

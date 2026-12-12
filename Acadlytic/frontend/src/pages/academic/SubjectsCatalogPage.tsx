@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight, BookOpen, FlaskConical, GraduationCap, Plus, RotateCcw, Search } from 'lucide-react';
@@ -387,16 +388,14 @@ export const SubjectsCatalogPage: React.FC = () => {
         subject={editingSubject}
         initialUnitType={formInitialUnit}
         onSubmitCreate={async (values) => {
-          const created = await createSubject.mutateAsync(values);
-          setBannerMsg(`Catalog item ${created.code} created.`);
+          requireSavedResponse(await createSubject.mutateAsync(values));
         }}
         onSubmitUpdate={async (values, capturedVersion) => {
           if (!editingSubject) return;
-          const updated = await updateSubject.mutateAsync({
+          requireSavedResponse(await updateSubject.mutateAsync({
             subjectId: editingSubject.id,
             payload: { ...values, expectedVersion: capturedVersion },
-          });
-          setBannerMsg(`Catalog item ${updated.code} updated.`);
+          }));
         }}
         onRefreshAuthoritative={refetch}
         isPending={createSubject.isPending || updateSubject.isPending}

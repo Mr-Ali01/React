@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import {
@@ -156,6 +157,8 @@ export const SectionManagementPage: React.FC = () => {
     setSearchParams({});
   };
 
+  const feedback = useFormFeedback(createOpen || Boolean(selectedSectionId));
+
   const handleCreateSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setCreateError(null);
@@ -164,15 +167,21 @@ export const SectionManagementPage: React.FC = () => {
       setCreateError('Batch, section code, name, and valid capacity (>= 1) are required.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      const created = await createMutation.mutateAsync({
+      const created = requireSavedResponse(await createMutation.mutateAsync({
         batchId: Number(newBatchId),
         payload: { code: newCode.trim(), name: newName.trim(), capacity: cap },
-      });
+      }));
+      await feedback.saved('Section created successfully', created.code);
       setCreateOpen(false);
-      setBannerMsg(`Section ${created.code} created under batch ${created.batchCode}.`);
     } catch (err) {
-      setCreateError(getBatchSectionMentorError(err, 'Failed to create section.'));
+      const message = getBatchSectionMentorError(err, 'Failed to create section.');
+      if (await feedback.failed(err, 'Unable to save section', message)) {
+        setCreateError(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -185,8 +194,9 @@ export const SectionManagementPage: React.FC = () => {
       setDetailErrorMsg('Valid code, name, and capacity (>= 1) are required.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      const updated = await updateMutation.mutateAsync({
+      const updated = requireSavedResponse(await updateMutation.mutateAsync({
         sectionId: sectionDetail.id,
         payload: {
           code: editCode.trim(),
@@ -195,10 +205,16 @@ export const SectionManagementPage: React.FC = () => {
           status: editStatus,
           expectedVersion: sectionDetail.version,
         },
-      });
-      setBannerMsg(`Section ${updated.code} updated successfully.`);
+      }));
+      await feedback.saved('Section updated successfully', updated.code);
+      setSelectedSectionId(null);
     } catch (err) {
-      setDetailErrorMsg(getBatchSectionMentorError(err, 'Failed to update section.'));
+      const message = getBatchSectionMentorError(err, 'Failed to update section.');
+      if (await feedback.failed(err, 'Unable to save section', message)) {
+        setDetailErrorMsg(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -470,6 +486,7 @@ export const SectionManagementPage: React.FC = () => {
 
       {/* Create Section Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={createOpen}
         onClose={() => setCreateOpen(false)}
         title="Create Section"
@@ -524,7 +541,7 @@ export const SectionManagementPage: React.FC = () => {
             <Button type="button" variant="secondary" onClick={() => setCreateOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" disabled={createMutation.isPending}>
+            <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || createMutation.isPending}>
               {createMutation.isPending ? 'Creating...' : 'Create Section'}
             </Button>
           </div>
@@ -533,6 +550,7 @@ export const SectionManagementPage: React.FC = () => {
 
       {/* Section Details & Mentor Allocation Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={selectedSectionId !== null}
         onClose={() => setSelectedSectionId(null)}
         title={sectionDetail ? `Section ${sectionDetail.code} — ${sectionDetail.batchCode}` : 'Section Details'}
@@ -622,7 +640,7 @@ export const SectionManagementPage: React.FC = () => {
                       </Button>
                     ))}
                 </div>
-                <Button type="submit" disabled={updateMutation.isPending}>
+                <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || updateMutation.isPending}>
                   {updateMutation.isPending ? 'Saving...' : 'Save Section'}
                 </Button>
               </div>
@@ -700,7 +718,7 @@ export const SectionManagementPage: React.FC = () => {
                     />
                   </div>
                   <div className="flex justify-end">
-                    <Button type="submit" size="sm" disabled={allocateMutation.isPending}>
+                    <Button type="submit" size="sm" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || allocateMutation.isPending}>
                       <UserPlus className="h-3.5 w-3.5 mr-1" />
                       {allocateMutation.isPending ? 'Allocating...' : 'Allocate Mentor'}
                     </Button>

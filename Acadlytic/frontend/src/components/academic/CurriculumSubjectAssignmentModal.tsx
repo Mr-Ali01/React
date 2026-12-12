@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useMemo, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -91,6 +92,7 @@ export const CurriculumSubjectAssignmentModal: React.FC<CurriculumSubjectAssignm
   onRefreshAuthoritative,
   isPending,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const isEdit = Boolean(assignment);
   const [catalogSearch, setCatalogSearch] = useState('');
   const [capturedCurriculumVersion, setCapturedCurriculumVersion] = useState(curriculumVersion);
@@ -262,6 +264,7 @@ export const CurriculumSubjectAssignmentModal: React.FC<CurriculumSubjectAssignm
   const onSubmit = async (values: CurriculumSubjectFormValues) => {
     setSubmitError(null);
     setIsStaleConflict(false);
+    if (!feedback.begin()) return;
     try {
       if (isEdit) {
         if (values.createInline && onSubmitInlineReplace) {
@@ -274,17 +277,21 @@ export const CurriculumSubjectAssignmentModal: React.FC<CurriculumSubjectAssignm
       } else {
         await onSubmitCreate(values, capturedCurriculumVersion);
       }
+      await feedback.saved((isEdit ? 'Subject assignment updated successfully' : 'Subject assignment created successfully'));
       onClose();
     } catch (err) {
       if (isCurriculumRefreshError(err)) {
         onClose();
         return;
       }
+      if (!(await feedback.failed(err, 'Unable to save subject assignment'))) return;
       if (isStaleVersionConflict(err)) {
         setIsStaleConflict(true);
         await onRefreshAuthoritative();
       }
       setSubmitError(getAcademicErrorMessage(err, 'Unable to save assignment.'));
+    } finally {
+      feedback.end();
     }
   };
 
@@ -292,6 +299,7 @@ export const CurriculumSubjectAssignmentModal: React.FC<CurriculumSubjectAssignm
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={isPending ? () => {} : onClose}
       title={
@@ -700,7 +708,7 @@ export const CurriculumSubjectAssignmentModal: React.FC<CurriculumSubjectAssignm
           <Button type="button" variant="secondary" onClick={onClose} disabled={isPending}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isPending} disabled={isStaleConflict}>
+          <Button type="submit" isLoading={feedback.busy || isPending} disabled={Boolean(feedback.reconciliationMessage) || isStaleConflict}>
             {isEdit ? 'Save Assignment' : 'Save Assignment'}
           </Button>
         </div>

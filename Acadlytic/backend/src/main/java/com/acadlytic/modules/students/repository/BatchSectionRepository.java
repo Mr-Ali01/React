@@ -46,9 +46,8 @@ public interface BatchSectionRepository extends JpaRepository<BatchSection, Long
         SELECT COALESCE(MAX(se.section_roll_number), 0) FROM student_enrollments se
         WHERE se.college_id = :collegeId
           AND se.section_id = :sectionId
-          AND se.lifecycle_status IN ('ADMITTED', 'ACTIVE', 'ON_HOLD')
         """, nativeQuery = true)
-    int findMaxActiveRollNumberBySectionId(@Param("collegeId") Long collegeId, @Param("sectionId") Long sectionId);
+    int findMaxOwnedRollNumberBySectionId(@Param("collegeId") Long collegeId, @Param("sectionId") Long sectionId);
 
     @Query(value = """
         SELECT CASE WHEN (

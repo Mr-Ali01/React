@@ -1,6 +1,7 @@
 package com.acadlytic.modules.students.service;
 
 import com.acadlytic.common.exception.AppException;
+import com.acadlytic.modules.colleges.entity.College;
 import com.acadlytic.modules.academic.entity.Course;
 import com.acadlytic.modules.academic.entity.Curriculum;
 import com.acadlytic.modules.academic.entity.CurriculumSubject;
@@ -192,6 +193,11 @@ public class StudentImportRowExecutor {
             HttpServletRequest httpRequest,
             Runnable afterAdmissionBeforeStatusHook) {
         Boolean processed = requiresNewTx.execute(txStatus -> {
+            // Preserve College-first serialization before acquiring the durable row fence.
+            College college = tenantSupport.requireLockedEligibleCollege();
+            if (!college.getId().equals(collegeId)) {
+                throw new AppException("IMPORT_ROW_NOT_FOUND", "Import row not found.", HttpStatus.NOT_FOUND);
+            }
             StudentImportRow row = rowRepository.findByIdAndJobIdAndCollegeIdWithLock(rowId, jobId, collegeId)
                     .orElseThrow(() -> new AppException("IMPORT_ROW_NOT_FOUND", "Import row not found.", HttpStatus.NOT_FOUND));
 
@@ -202,7 +208,7 @@ public class StudentImportRowExecutor {
 
             Map<String, String> fields = parsePayload(row.getRawPayloadJson());
             StudentRegistrationRequest regRequest = buildRegistrationRequest(collegeId, fields, mode);
-            StudentRegistrationResponse response = admissionService.submitRegistration(regRequest, httpRequest);
+            StudentRegistrationResponse response = admissionService.submitImportedRegistration(regRequest, httpRequest);
 
             if (afterAdmissionBeforeStatusHook != null) {
                 afterAdmissionBeforeStatusHook.run();
@@ -406,6 +412,15 @@ public class StudentImportRowExecutor {
         return ids;
     }
 
+    boolean hasExplicitRoll(StudentImportRow row) {
+        try {
+            return trimToNull(parsePayload(row.getRawPayloadJson()).get("sectionRollNumber")) != null;
+        } catch (AppException ex) {
+            // The guarded execution path reports malformed staged payloads per row.
+            return false;
+        }
+    }
+
     private Map<String, String> parsePayload(String json) {
         try {
             return objectMapper.readValue(json, MAP_TYPE);
@@ -418,12 +433,7 @@ public class StudentImportRowExecutor {
     private static LocalDate parseIsoDate(String raw, String field) {
         String s = trimToNull(raw);
         if (s == null) return null;
-        try {
-            return LocalDate.parse(s);
-        } catch (Exception ex) {
-            throw new AppException("INVALID_DATE_FORMAT",
-                    "Invalid date format for " + field + " (expected YYYY-MM-DD).", HttpStatus.BAD_REQUEST);
-        }
+        return StudentImportSpreadsheetHelper.parseImportDate(s, field);
     }
 
     private static StudentGender parseGender(String raw) {

@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -20,7 +21,8 @@ interface CurriculumFormModalProps {
     durationSemesters: number;
     version: number;
   } | null;
-  onSubmitCreate?: (values: CurriculumCreateFormValues) => Promise<unknown>;
+  onSubmitCreate?: (values: CurriculumCreateFormValues) => Promise<{ id: number }>;
+  onCreated?: (id: number) => void;
   onSubmitUpdate?: (values: CurriculumEditFormValues, capturedVersion: number) => Promise<unknown>;
   onRefreshAuthoritative?: () => Promise<unknown>;
   isPending: boolean;
@@ -32,10 +34,12 @@ export const CurriculumFormModal: React.FC<CurriculumFormModalProps> = ({
   mode,
   initialData,
   onSubmitCreate,
+  onCreated,
   onSubmitUpdate,
   onRefreshAuthoritative,
   isPending,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const isEdit = mode === 'edit' && Boolean(initialData);
   const [capturedVersion, setCapturedVersion] = useState<number>(0);
   const [pendingReconcile, setPendingReconcile] = useState(false);
@@ -96,14 +100,21 @@ export const CurriculumFormModal: React.FC<CurriculumFormModalProps> = ({
   const onSubmit = async (values: CurriculumEditFormValues) => {
     setSubmitError(null);
     setIsStaleConflict(false);
+    if (!feedback.begin()) return;
     try {
+      let createdId: number | undefined;
       if (isEdit && onSubmitUpdate) {
         await onSubmitUpdate(values, capturedVersion);
       } else if (!isEdit && onSubmitCreate) {
-        await onSubmitCreate({ versionLabel: values.versionLabel });
+        createdId = (await onSubmitCreate({ versionLabel: values.versionLabel })).id;
+      } else {
+        return;
       }
+      await feedback.saved((isEdit ? 'Curriculum updated successfully' : 'Curriculum created successfully'));
       onClose();
+      if (createdId !== undefined) onCreated?.(createdId);
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to save curriculum'))) return;
       if (isStaleVersionConflict(err)) {
         setIsStaleConflict(true);
         if (onRefreshAuthoritative) {
@@ -111,11 +122,14 @@ export const CurriculumFormModal: React.FC<CurriculumFormModalProps> = ({
         }
       }
       setSubmitError(getAcademicErrorMessage(err, 'Unable to save curriculum.'));
+    } finally {
+      feedback.end();
     }
   };
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={isPending ? () => {} : onClose}
       title={isEdit ? 'Edit Draft Curriculum' : 'Create Curriculum Version'}
@@ -177,7 +191,7 @@ export const CurriculumFormModal: React.FC<CurriculumFormModalProps> = ({
           <Button type="button" variant="secondary" onClick={onClose} disabled={isPending}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isPending} disabled={isStaleConflict}>
+          <Button type="submit" isLoading={feedback.busy || isPending} disabled={Boolean(feedback.reconciliationMessage) || isStaleConflict}>
             {isEdit ? 'Save Draft Metadata' : 'Create Draft'}
           </Button>
         </div>

@@ -1,7 +1,10 @@
 import '@testing-library/jest-dom/vitest';
 import { cleanup } from '@testing-library/react';
-import { afterEach } from 'vitest';
+import { afterEach, vi } from 'vitest';
 import { useAuthStore } from '@/stores/authStore';
+
+// Most UI tests acknowledge notifications immediately. Interaction tests can defer fire().
+vi.mock('sweetalert2', () => ({ default: { fire: vi.fn().mockResolvedValue({ isConfirmed: true }) } }));
 
 // Polyfill/stub window.URL createObjectURL and revokeObjectURL in JSDOM
 if (typeof window !== 'undefined') {

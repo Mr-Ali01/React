@@ -119,7 +119,7 @@ export const StudentDirectoryPage: React.FC = () => {
     <PageContainer
       title="Student Directory"
       subtitle="Search and inspect student profiles, Hall Ticket Numbers, and academic placements."
-      breadcrumbs={[{ label: 'Students' }, { label: 'Student Directory' }]}
+      breadcrumbs={[{ label: 'Students', href: '/college/students' }, { label: 'Student Directory' }]}
       actions={
         <div className="flex flex-wrap items-center gap-2">
           <Button

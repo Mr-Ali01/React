@@ -1,4 +1,4 @@
-import React, { useEffect, useCallback } from 'react';
+import React, { useEffect, useCallback, useId } from 'react';
 import { X } from 'lucide-react';
 import { clsx } from 'clsx';
 import { twMerge } from 'tailwind-merge';
@@ -12,6 +12,7 @@ export interface ModalProps {
   footer?: React.ReactNode;
   size?: 'sm' | 'md' | 'lg' | 'xl';
   className?: string;
+  formFeedback?: { busy: boolean; reconciliationMessage: string | null; isLocked: () => boolean };
 }
 
 export const Modal: React.FC<ModalProps> = ({
@@ -23,14 +24,31 @@ export const Modal: React.FC<ModalProps> = ({
   footer,
   size = 'md',
   className,
+  formFeedback,
 }) => {
+  const titleId = useId();
+  const descriptionId = useId();
+  const busy = formFeedback?.busy ?? false;
+  const restoresFormFocus = formFeedback !== undefined;
+  const close = useCallback(() => {
+    if (!busy) onClose();
+  }, [busy, onClose]);
+
+  useEffect(() => {
+    if (!isOpen || !restoresFormFocus) return;
+    const trigger = document.activeElement;
+    return () => {
+      if (trigger instanceof HTMLElement && trigger.isConnected) trigger.focus();
+    };
+  }, [isOpen, restoresFormFocus]);
+
   const handleKeyDown = useCallback(
     (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        onClose();
+      if (e.key === 'Escape' && !e.defaultPrevented) {
+        close();
       }
     },
-    [onClose]
+    [close]
   );
 
   useEffect(() => {
@@ -61,14 +79,15 @@ export const Modal: React.FC<ModalProps> = ({
       className="fixed inset-0 z-50 overflow-y-auto"
       role="dialog"
       aria-modal="true"
-      aria-labelledby={title ? 'modal-title' : undefined}
+      aria-labelledby={title ? titleId : undefined}
+      aria-describedby={description ? descriptionId : undefined}
     >
       <div className="flex min-h-screen items-center justify-center p-4 text-center sm:p-0">
         {/* Backdrop */}
         <div
           className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm transition-opacity"
           aria-hidden="true"
-          onClick={onClose}
+          onClick={close}
         />
 
         {/* Modal Card */}
@@ -87,19 +106,20 @@ export const Modal: React.FC<ModalProps> = ({
               <div>
                 {title && (
                   <h3
-                    id="modal-title"
+                    id={titleId}
                     className="text-lg font-semibold text-slate-900 tracking-tight"
                   >
                     {title}
                   </h3>
                 )}
                 {description && (
-                  <p className="mt-1 text-sm text-slate-500">{description}</p>
+                  <p id={descriptionId} className="mt-1 text-sm text-slate-500">{description}</p>
                 )}
               </div>
               <button
                 type="button"
-                onClick={onClose}
+                onClick={close}
+                disabled={busy}
                 aria-label="Close modal"
                 className="text-slate-400 hover:text-slate-600 rounded-lg p-1 transition-colors hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-sky-500"
               >
@@ -109,7 +129,27 @@ export const Modal: React.FC<ModalProps> = ({
           )}
 
           {/* Body */}
-          <div className="px-6 py-4">{children}</div>
+          <div className="px-6 py-4">
+            {formFeedback?.reconciliationMessage && (
+              <p role="alert" className="mb-4 rounded-lg bg-subtle p-3 text-sm text-content-primary">
+                {formFeedback.reconciliationMessage}
+              </p>
+            )}
+            {formFeedback ? (
+              <fieldset
+                disabled={busy}
+                className="min-w-0"
+                onSubmitCapture={(event) => {
+                  if (formFeedback.isLocked()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                  }
+                }}
+              >
+                {children}
+              </fieldset>
+            ) : children}
+          </div>
 
           {/* Footer */}
           {footer && (

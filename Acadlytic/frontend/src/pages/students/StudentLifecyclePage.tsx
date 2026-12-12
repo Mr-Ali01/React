@@ -60,13 +60,12 @@ export const StudentLifecyclePage: React.FC = () => {
 
   const [transferTarget, setTransferTarget] = useState<LifecycleRecordItemResponse | null>(null);
   const [targetSectionId, setTargetSectionId] = useState('');
-  const [newRollNumber, setNewRollNumber] = useState('');
   const [transferReason, setTransferReason] = useState('');
   const [transferError, setTransferError] = useState<string | null>(null);
 
   const [bannerSuccess, setBannerSuccess] = useState<string | null>(null);
 
-  const { data: summary } = useLifecycleSummary();
+  const { data: summary, error: summaryError } = useLifecycleSummary();
   const { data: coursesPage } = useCourses({ page: 0, size: 100 });
   const { data: batchesPage } = useCourseBatches({
     courseId: courseId ? Number(courseId) : '',
@@ -117,7 +116,6 @@ export const StudentLifecyclePage: React.FC = () => {
   const openTransferModal = (rec: LifecycleRecordItemResponse) => {
     setTransferTarget(rec);
     setTargetSectionId(rec.sectionId ? String(rec.sectionId) : '');
-    setNewRollNumber(rec.sectionRollNumber != null ? String(rec.sectionRollNumber) : '');
     setTransferReason('');
     setTransferError(null);
   };
@@ -154,7 +152,6 @@ export const StudentLifecyclePage: React.FC = () => {
         enrollmentId: transferTarget.enrollmentId,
         payload: {
           targetSectionId: targetSectionId ? Number(targetSectionId) : null,
-          newSectionRollNumber: newRollNumber ? Number(newRollNumber) : null,
           reason: transferReason.trim(),
           expectedEnrollmentVersion: transferTarget.enrollmentVersion,
         },
@@ -182,7 +179,7 @@ export const StudentLifecyclePage: React.FC = () => {
     <PageContainer
       title="Student Lifecycle Management"
       subtitle="Manage enrollment activation, hold/reactivation, discontinuation, transfer, completion, and section reassignments."
-      breadcrumbs={[{ label: 'Students' }, { label: 'Lifecycle Management' }]}
+      breadcrumbs={[{ label: 'Students', href: '/college/students' }, { label: 'Lifecycle Management' }]}
       actions={
         <Button type="button" variant="secondary" onClick={() => navigate('/college/students')}>
           <ArrowLeft className="h-4 w-4 mr-1.5" />
@@ -203,11 +200,16 @@ export const StudentLifecyclePage: React.FC = () => {
         )}
 
         {/* KPIs */}
+        {summaryError && (
+          <Alert variant="error">
+            {getStudentErrorMessage(summaryError, 'Unable to load lifecycle summary.')}
+          </Alert>
+        )}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <KpiCard
             label="Active Enrollments"
             value={summary ? String(summary.activeCount) : null}
-            helperText={`Admitted: ${summary?.admittedCount ?? 0}`}
+            helperText={summary ? `Admitted: ${summary.admittedCount}` : undefined}
             icon={UserCheck}
             tone="success"
           />
@@ -533,13 +535,11 @@ export const StudentLifecyclePage: React.FC = () => {
               })),
             ]}
           />
-          <Input
-            label="New Section Roll Number (Optional)"
-            type="number"
-            min={1}
-            value={newRollNumber}
-            onChange={(e) => setNewRollNumber(e.target.value)}
-          />
+          <p className="text-sm text-content-secondary">
+            {targetSectionId
+              ? 'The destination Section Roll Number will be assigned automatically.'
+              : 'Without a destination Section, the current Roll Number will be cleared.'}
+          </p>
           <Input
             label="Reason for Transfer *"
             placeholder="e.g. Section capacity balancing"

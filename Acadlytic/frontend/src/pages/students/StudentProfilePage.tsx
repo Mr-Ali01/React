@@ -1,10 +1,12 @@
-import React, { useEffect, useState } from 'react';
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
+import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
   BookOpen,
   Download,
   Edit3,
+  Eye,
   FileText,
   GraduationCap,
   History,
@@ -26,6 +28,7 @@ import {
   Select,
 } from '@/components/ui';
 import { studentService } from '@/services/studentService';
+import { canPreviewStudentDocument, StudentDocumentPreviewModal } from '@/components/students/StudentDocumentPreviewModal';
 import {
   getStudentErrorMessage,
   useAllocateSemesterElectives,
@@ -87,17 +90,25 @@ export const StudentProfilePage: React.FC = () => {
   const [docType, setDocType] = useState('ID_PROOF');
   const [docFile, setDocFile] = useState<File | null>(null);
   const [docError, setDocError] = useState<string | null>(null);
+  const [previewDocumentId, setPreviewDocumentId] = useState<number | null>(null);
+  const docInput = useRef<HTMLInputElement>(null);
+  const uploadFeedback = useFormFeedback();
+  const previewDocument = activeTab === 'documents'
+    ? profile?.documents.find((doc) => doc.id === previewDocumentId)
+    : undefined;
+
+  useEffect(() => setPreviewDocumentId(null), [parsedId, activeTab]);
 
   const updateMutation = useUpdateStudentProfile();
   const correctHtMutation = useCorrectHallTicket();
   const uploadDocMutation = useUploadStudentDocument();
   const deleteDocMutation = useDeleteStudentDocument();
   const allocateElectivesMutation = useAllocateSemesterElectives();
-  const { data: enrollmentSemesters, isLoading: semestersLoading } = useEnrollmentSemesters(
+  const { data: enrollmentSemesters, isLoading: semestersLoading, error: semestersError } = useEnrollmentSemesters(
     subjectsTarget?.id ?? null
   );
   const activeSemesterEnrollment = enrollmentSemesters?.[enrollmentSemesters.length - 1] ?? null;
-  const { data: electivePreview } = useSemesterAllocationPreview(
+  const { data: electivePreview, error: electivePreviewError } = useSemesterAllocationPreview(
     subjectsTarget?.batchId ?? null,
     activeSemesterEnrollment?.semesterNumber ?? null
   );
@@ -116,6 +127,8 @@ export const StudentProfilePage: React.FC = () => {
     }
   }, [profile]);
 
+  const feedback = useFormFeedback(editOpen || htTarget !== null);
+
   const handleUpdateSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!profile) return;
@@ -124,8 +137,9 @@ export const StudentProfilePage: React.FC = () => {
       setEditError('Full name is required.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      await updateMutation.mutateAsync({
+      requireSavedResponse(await updateMutation.mutateAsync({
         studentId: profile.id,
         payload: {
           fullName: fullName.trim(),
@@ -139,11 +153,14 @@ export const StudentProfilePage: React.FC = () => {
           universityRegistrationNumber: univRegNo.trim() || null,
           expectedVersion: profile.version,
         },
-      });
+      }));
+      await feedback.saved('Student profile updated successfully');
       setEditOpen(false);
-      setBannerMsg('Student profile updated successfully.');
     } catch (err) {
-      setEditError(getStudentErrorMessage(err, 'Failed to update student profile.'));
+      const message = getStudentErrorMessage(err, 'Failed to update student profile.');
+      if (await feedback.failed(err, 'Unable to update student profile', message)) setEditError(message);
+    } finally {
+      feedback.end();
     }
   };
 
@@ -155,19 +172,23 @@ export const StudentProfilePage: React.FC = () => {
       setHtError('New Hall Ticket Number and correction reason are required.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      const updated = await correctHtMutation.mutateAsync({
+      const updated = requireSavedResponse(await correctHtMutation.mutateAsync({
         enrollmentId: htTarget.id,
         payload: {
           hallTicketNumber: newHallTicket,
           reason: htReason.trim(),
           expectedVersion: htTarget.version,
         },
-      });
+      }));
+      await feedback.saved('Hall Ticket Number corrected', updated.hallTicketNumber ?? undefined);
       setHtTarget(null);
-      setBannerMsg(`Hall Ticket Number updated to ${updated.hallTicketNumber}.`);
     } catch (err) {
-      setHtError(getStudentErrorMessage(err, 'Failed to correct Hall Ticket Number.'));
+      const message = getStudentErrorMessage(err, 'Failed to correct Hall Ticket Number.');
+      if (await feedback.failed(err, 'Unable to correct Hall Ticket Number', message)) setHtError(message);
+    } finally {
+      feedback.end();
     }
   };
 
@@ -179,16 +200,21 @@ export const StudentProfilePage: React.FC = () => {
       setDocError('Document type and file are required.');
       return;
     }
+    if (!uploadFeedback.begin()) return;
     try {
-      await uploadDocMutation.mutateAsync({
+      requireSavedResponse(await uploadDocMutation.mutateAsync({
         studentId: profile.id,
         documentType: docType.trim(),
         file: docFile,
-      });
+      }));
       setDocFile(null);
-      setBannerMsg('Document uploaded successfully.');
+      if (docInput.current) docInput.current.value = '';
+      await uploadFeedback.saved('Document uploaded successfully');
     } catch (err) {
-      setDocError(getStudentErrorMessage(err, 'Failed to upload document.'));
+      const message = getStudentErrorMessage(err, 'Failed to upload document.');
+      if (await uploadFeedback.failed(err, 'Unable to upload document', message)) setDocError(message);
+    } finally {
+      uploadFeedback.end();
     }
   };
 
@@ -205,7 +231,7 @@ export const StudentProfilePage: React.FC = () => {
 
   if (isLoading) {
     return (
-      <PageContainer title="Student Profile" breadcrumbs={[{ label: 'Students' }, { label: 'Profile' }]}>
+      <PageContainer title="Student Profile" breadcrumbs={[{ label: 'Students', href: '/college/students' }, { label: 'Student Profile' }]}>
         <div className="py-12 flex justify-center">
           <LoadingSpinner text="Loading student profile..." />
         </div>
@@ -215,7 +241,7 @@ export const StudentProfilePage: React.FC = () => {
 
   if (isError || !profile) {
     return (
-      <PageContainer title="Student Profile" breadcrumbs={[{ label: 'Students' }, { label: 'Profile' }]}>
+      <PageContainer title="Student Profile" breadcrumbs={[{ label: 'Students', href: '/college/students' }, { label: 'Student Profile' }]}>
         <ErrorState
           title="Unable to load student profile"
           message={getStudentErrorMessage(error, 'Student profile not found.')}
@@ -232,8 +258,8 @@ export const StudentProfilePage: React.FC = () => {
       title="Student Profile"
       subtitle="Personal details, guardian information, academic placement, documents, and audit timeline."
       breadcrumbs={[
-        { label: 'Students' },
-        { label: profile.studentCode ?? profile.fullName },
+        { label: 'Students', href: '/college/students' },
+        { label: profile.studentCode ? `Student Profile (${profile.studentCode})` : 'Student Profile' },
       ]}
       actions={
         <div className="flex items-center gap-2">
@@ -496,6 +522,7 @@ export const StudentProfilePage: React.FC = () => {
             <Card title="Upload Student Document">
               <form onSubmit={handleUploadDoc} className="p-4 space-y-3">
                 {docError && <Alert variant="error">{docError}</Alert>}
+                {uploadFeedback.reconciliationMessage && <Alert variant="warning">{uploadFeedback.reconciliationMessage}</Alert>}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-3 items-end">
                   <Input
                     label="Document Type"
@@ -505,10 +532,12 @@ export const StudentProfilePage: React.FC = () => {
                     required
                   />
                   <div>
-                    <label className="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">
+                    <label htmlFor="student-document-file" className="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">
                       File (PDF, JPG, PNG — max 10 MB)
                     </label>
                     <input
+                      id="student-document-file"
+                      ref={docInput}
                       type="file"
                       accept=".pdf,.jpg,.jpeg,.png"
                       onChange={(e) => setDocFile(e.target.files?.[0] ?? null)}
@@ -516,7 +545,7 @@ export const StudentProfilePage: React.FC = () => {
                     />
                   </div>
                   <div className="flex justify-end">
-                    <Button type="submit" disabled={uploadDocMutation.isPending}>
+                    <Button type="submit" disabled={uploadFeedback.busy || !!uploadFeedback.reconciliationMessage}>
                       <Upload className="h-4 w-4 mr-1.5" />
                       {uploadDocMutation.isPending ? 'Uploading...' : 'Upload Document'}
                     </Button>
@@ -546,7 +575,14 @@ export const StudentProfilePage: React.FC = () => {
                           {doc.documentType} • {Math.round(doc.fileSizeBytes / 1024)} KB • {doc.mimeType}
                         </div>
                       </div>
-                      <div className="flex items-center gap-2">
+                       <div className="flex flex-wrap items-center gap-2">
+                         {canPreviewStudentDocument(doc.mimeType) && (
+                           <Button type="button" size="sm" onClick={() => setPreviewDocumentId(doc.id)}
+                             aria-label={`View Document: ${doc.originalFilename}`}>
+                             <Eye className="h-3.5 w-3.5 mr-1" />
+                             View Document
+                           </Button>
+                         )}
                         <a
                           href={studentService.getDocumentDownloadUrl(profile.id, doc.id)}
                           target="_blank"
@@ -572,6 +608,9 @@ export const StudentProfilePage: React.FC = () => {
                 </div>
               )}
             </Card>
+            {previewDocument && (
+              <StudentDocumentPreviewModal document={previewDocument} onClose={() => setPreviewDocumentId(null)} />
+            )}
           </div>
         )}
 
@@ -611,6 +650,7 @@ export const StudentProfilePage: React.FC = () => {
       <Modal
         isOpen={editOpen}
         onClose={() => setEditOpen(false)}
+        formFeedback={feedback}
         title="Edit Student Profile"
         description="Update personal, contact, guardian, and address information."
         size="lg"
@@ -674,7 +714,7 @@ export const StudentProfilePage: React.FC = () => {
             <Button type="button" variant="secondary" onClick={() => setEditOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" disabled={updateMutation.isPending}>
+            <Button type="submit" isLoading={updateMutation.isPending || feedback.busy} disabled={Boolean(feedback.reconciliationMessage)}>
               {updateMutation.isPending ? 'Saving...' : 'Save Changes'}
             </Button>
           </div>
@@ -685,6 +725,7 @@ export const StudentProfilePage: React.FC = () => {
       <Modal
         isOpen={htTarget !== null}
         onClose={() => setHtTarget(null)}
+        formFeedback={feedback}
         title="Correct Hall Ticket Number"
         description={
           htTarget
@@ -712,7 +753,7 @@ export const StudentProfilePage: React.FC = () => {
             <Button type="button" variant="secondary" onClick={() => setHtTarget(null)}>
               Cancel
             </Button>
-            <Button type="submit" disabled={correctHtMutation.isPending}>
+            <Button type="submit" isLoading={correctHtMutation.isPending || feedback.busy} disabled={Boolean(feedback.reconciliationMessage)}>
               {correctHtMutation.isPending ? 'Updating...' : 'Confirm Correction'}
             </Button>
           </div>
@@ -735,6 +776,10 @@ export const StudentProfilePage: React.FC = () => {
           <div className="py-8 flex justify-center">
             <LoadingSpinner />
           </div>
+        ) : semestersError ? (
+          <Alert variant="error">
+            {getStudentErrorMessage(semestersError, 'Unable to load semester subject allocations.')}
+          </Alert>
         ) : !enrollmentSemesters || enrollmentSemesters.length === 0 ? (
           <EmptyState
             title="No semester subject allocations yet"
@@ -743,6 +788,11 @@ export const StudentProfilePage: React.FC = () => {
         ) : (
           <div className="space-y-4">
             {electiveError && <Alert variant="error">{electiveError}</Alert>}
+            {activeSemesterEnrollment?.electiveSelectionStatus === 'PENDING_SELECTION' && electivePreviewError && (
+              <Alert variant="error">
+                {getStudentErrorMessage(electivePreviewError, 'Unable to load elective options.')}
+              </Alert>
+            )}
             {enrollmentSemesters.map((sem) => (
               <div key={sem.id} className="rounded-lg border border-slate-200 dark:border-slate-800 p-4 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">

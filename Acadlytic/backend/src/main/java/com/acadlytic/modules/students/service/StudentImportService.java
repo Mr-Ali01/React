@@ -50,11 +50,10 @@ import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.time.Instant;
-import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
@@ -84,7 +83,10 @@ public class StudentImportService {
     private final StudentEnrollmentRepository enrollmentRepository;
     private final ObjectMapper objectMapper;
 
+    private final SectionRollAllocator rollAllocator;
+
     public StudentImportService(
+            SectionRollAllocator rollAllocator,
             AcademicTenantSupport tenantSupport,
             SecurityContextService securityContextService,
             StudentImportSpreadsheetHelper spreadsheetHelper,
@@ -100,6 +102,7 @@ public class StudentImportService {
             BatchSectionRepository sectionRepository,
             StudentEnrollmentRepository enrollmentRepository,
             ObjectMapper objectMapper) {
+        this.rollAllocator = rollAllocator;
         this.tenantSupport = tenantSupport;
         this.securityContextService = securityContextService;
         this.spreadsheetHelper = spreadsheetHelper;
@@ -207,8 +210,15 @@ public class StudentImportService {
         job.setExpiresAt(Instant.now().plus(24, ChronoUnit.HOURS));
         job = jobRepository.saveAndFlush(job);
 
-        Set<String> seenHallTickets = new HashSet<>();
-        Set<String> seenSectionRolls = new HashSet<>();
+        // Hall Ticket duplicate precedence follows spreadsheet order even though rolls are staged explicit-first.
+        Map<String, Integer> firstHallTicketRow = new HashMap<>();
+        for (var row : parsed.rows()) {
+            String ticket = trimToNull(row.fields().get("hallTicketNumber"));
+            if (!row.ambiguousHallTicketCell() && ticket != null && ticket.length() <= 64) {
+                firstHallTicketRow.putIfAbsent(ticket.toLowerCase(Locale.ROOT), row.importRowNumber());
+            }
+        }
+        Map<Long, Set<Integer>> projectedRolls = new HashMap<>();
         Map<Long, Integer> projectedBatchAdditions = new HashMap<>();
         Map<Long, Integer> projectedSectionAdditions = new HashMap<>();
 
@@ -216,12 +226,15 @@ public class StudentImportService {
         int invalidCount = 0;
         List<StudentImportRow> savedRows = new ArrayList<>();
 
-        for (StudentImportSpreadsheetHelper.ParsedRow pRow : parsed.rows()) {
+        var rowsInAllocationOrder = parsed.rows().stream()
+                .sorted(Comparator.comparing(row -> trimToNull(row.fields().get("sectionRollNumber")) == null))
+                .toList();
+        for (var pRow : rowsInAllocationOrder) {
             ValidationResult vr = validatePreviewRow(
                     collegeId,
                     pRow,
-                    seenHallTickets,
-                    seenSectionRolls,
+                    firstHallTicketRow,
+                    projectedRolls,
                     projectedBatchAdditions,
                     projectedSectionAdditions);
 
@@ -257,6 +270,7 @@ public class StudentImportService {
         auditMeta.put("invalidRows", invalidCount);
         tenantSupport.recordAudit(AuditEventType.STUDENT_IMPORT_PREVIEWED, collegeId, httpRequest, auditMeta);
 
+        savedRows.sort(Comparator.comparingInt(StudentImportRow::getImportRowNumber));
         return toJobResponse(job, savedRows);
     }
 
@@ -334,7 +348,11 @@ public class StudentImportService {
                     .findByJobIdAndCollegeIdAndValidationStatusAndExecutionStatusOrderByImportRowNumberAsc(
                             jobId, collegeId, ImportRowValidationStatus.VALID, ImportRowExecutionStatus.PENDING);
 
-            for (StudentImportRow row : pendingRows) {
+            // Persist explicit rows first so earlier blank rows cannot consume their numbers.
+            var rowsInAllocationOrder = pendingRows.stream()
+                    .sorted(Comparator.comparing(row -> !rowExecutor.hasExplicitRoll(row)))
+                    .toList();
+            for (StudentImportRow row : rowsInAllocationOrder) {
                 try {
                     rowExecutor.executeSingleRow(collegeId, jobId, row.getId(), effectiveMode, httpRequest);
                 } catch (AppException ex) {
@@ -356,8 +374,8 @@ public class StudentImportService {
     private ValidationResult validatePreviewRow(
             Long collegeId,
             StudentImportSpreadsheetHelper.ParsedRow pRow,
-            Set<String> seenHallTickets,
-            Set<String> seenSectionRolls,
+            Map<String, Integer> firstHallTicketRow,
+            Map<Long, Set<Integer>> projectedRolls,
             Map<Long, Integer> projectedBatchAdditions,
             Map<Long, Integer> projectedSectionAdditions) {
         Map<String, String> f = pRow.fields();
@@ -375,7 +393,7 @@ public class StudentImportService {
         }
 
         String htKey = rawHt.toLowerCase(Locale.ROOT);
-        if (!seenHallTickets.add(htKey)) {
+        if (!Integer.valueOf(pRow.importRowNumber()).equals(firstHallTicketRow.get(htKey))) {
             return ValidationResult.invalid(rawHt, "DUPLICATE_HALL_TICKET_IN_FILE",
                     "Duplicate Hall Ticket Number '" + rawHt + "' within uploaded file.");
         }
@@ -414,11 +432,10 @@ public class StudentImportService {
         }
 
         try {
-            LocalDate.parse(f.get("dateOfBirth").trim());
-            LocalDate.parse(f.get("admissionDate").trim());
-        } catch (Exception ex) {
-            return ValidationResult.invalid(rawHt, "INVALID_DATE_FORMAT",
-                    "Date of Birth and Admission Date must use YYYY-MM-DD format.");
+            StudentImportSpreadsheetHelper.parseImportDate(f.get("dateOfBirth"), "Date of Birth");
+            StudentImportSpreadsheetHelper.parseImportDate(f.get("admissionDate"), "Admission Date");
+        } catch (AppException ex) {
+            return ValidationResult.invalid(rawHt, ex.getErrorCode(), ex.getMessage());
         }
 
         String courseCode = f.get("courseCode").trim();
@@ -531,26 +548,22 @@ public class StudentImportService {
         }
 
         String rollRaw = trimToNull(f.get("sectionRollNumber"));
-        if (rollRaw != null) {
-            if (section == null) {
-                return ValidationResult.invalid(rawHt, "SECTION_REQUIRED_FOR_ROLL_NUMBER",
-                        "Section must be specified when providing a section roll number.");
-            }
+        if (section == null && rollRaw != null) {
+            return ValidationResult.invalid(rawHt, "SECTION_REQUIRED_FOR_ROLL_NUMBER",
+                    "Section must be specified when providing a Section Roll Number.");
+        }
+        if (section != null) {
+            BatchSection target = section;
+            Set<Integer> occupied = projectedRolls.computeIfAbsent(section.getId(),
+                    ignored -> rollAllocator.occupiedRolls(target, null));
             try {
-                int roll = Integer.parseInt(rollRaw);
-                if (roll < 1 || roll > section.getCapacity()) {
-                    return ValidationResult.invalid(rawHt, "INVALID_SECTION_ROLL_NUMBER",
-                            "Roll number must be between 1 and " + section.getCapacity() + ".");
-                }
-                String rollKey = section.getId() + ":" + roll;
-                if (!seenSectionRolls.add(rollKey)
-                        || enrollmentRepository.existsBySectionIdAndSectionRollNumber(section.getId(), roll)) {
-                    return ValidationResult.invalid(rawHt, "SECTION_ROLL_NUMBER_TAKEN",
-                            "Roll number " + roll + " is already assigned in section '" + section.getCode() + "'.");
-                }
-            } catch (Exception ex) {
+                Integer explicit = rollRaw == null ? null : Integer.valueOf(rollRaw);
+                occupied.add(rollAllocator.allocateFromOccupied(section, explicit, occupied));
+            } catch (NumberFormatException ex) {
                 return ValidationResult.invalid(rawHt, "INVALID_SECTION_ROLL_NUMBER",
-                        "Section roll number must be a positive integer.");
+                        "Section Roll Number must be a positive integer.");
+            } catch (AppException ex) {
+                return ValidationResult.invalid(rawHt, ex.getErrorCode(), ex.getMessage());
             }
         }
 

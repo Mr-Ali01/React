@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -44,6 +45,7 @@ export const ElectiveGroupFormModal: React.FC<ElectiveGroupFormModalProps> = ({
   onRefreshAuthoritative,
   isPending,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const isEdit = Boolean(group);
   const [capturedCurriculumVersion, setCapturedCurriculumVersion] = useState(curriculumVersion);
   const [capturedGroupVersion, setCapturedGroupVersion] = useState(0);
@@ -130,23 +132,28 @@ export const ElectiveGroupFormModal: React.FC<ElectiveGroupFormModalProps> = ({
   const onSubmit = async (values: ElectiveGroupFormValues) => {
     setSubmitError(null);
     setIsStaleConflict(false);
+    if (!feedback.begin()) return;
     try {
       if (isEdit) {
         await onSubmitUpdate(values, capturedCurriculumVersion, capturedGroupVersion);
       } else {
         await onSubmitCreate(values, capturedCurriculumVersion);
       }
+      await feedback.saved((isEdit ? 'Elective group updated successfully' : 'Elective group created successfully'));
       onClose();
     } catch (err) {
       if (isCurriculumRefreshError(err)) {
         onClose();
         return;
       }
+      if (!(await feedback.failed(err, 'Unable to save elective group'))) return;
       if (isStaleVersionConflict(err)) {
         setIsStaleConflict(true);
         await onRefreshAuthoritative();
       }
       setSubmitError(getAcademicErrorMessage(err, 'Unable to save elective group.'));
+    } finally {
+      feedback.end();
     }
   };
 
@@ -157,6 +164,7 @@ export const ElectiveGroupFormModal: React.FC<ElectiveGroupFormModalProps> = ({
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={isPending ? () => {} : onClose}
       title={isEdit ? `Edit Elective Group — ${group?.code}` : `Add Elective Group — Semester ${semesterNumber}`}
@@ -249,7 +257,7 @@ export const ElectiveGroupFormModal: React.FC<ElectiveGroupFormModalProps> = ({
           <Button type="button" variant="secondary" onClick={onClose} disabled={isPending}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isPending} disabled={isStaleConflict}>
+          <Button type="submit" isLoading={feedback.busy || isPending} disabled={Boolean(feedback.reconciliationMessage) || isStaleConflict}>
             Save Elective Group
           </Button>
         </div>

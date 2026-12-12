@@ -1,12 +1,14 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { StudentResponseContractError } from '@/services/studentService';
+import { isApiError } from '@/services/api';
+import { notifyForm } from '@/lib/formNotifications';
 import { useNavigate, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, BookOpen, CheckCircle2, GraduationCap, Save, UserPlus } from 'lucide-react';
+import { ArrowLeft, GraduationCap, Save, UserPlus } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { StatusBadge } from '@/components/dashboard';
 import {
   Alert,
   Button,
-  Card,
   Input,
   LoadingSpinner,
   Select,
@@ -20,6 +22,10 @@ import {
   useSubmitStudentRegistration,
 } from '@/hooks/useStudents';
 import type { RegistrationMode, StudentGender } from '@/types/students';
+
+function isRegistrationMode(value: string): value is RegistrationMode {
+  return value === 'SAVE_DRAFT' || value === 'REGISTER' || value === 'REGISTER_AND_ENROLL';
+}
 
 const GENDER_OPTIONS: Array<{ value: '' | StudentGender; label: string }> = [
   { value: '', label: 'Select Gender' },
@@ -36,6 +42,9 @@ export const StudentRegistrationPage: React.FC = () => {
   const draftEnrollmentIdParam = searchParams.get('draftEnrollmentId');
   const existingStudentId = existingStudentIdParam ? Number(existingStudentIdParam) : null;
   const draftEnrollmentId = draftEnrollmentIdParam ? Number(draftEnrollmentIdParam) : null;
+  const registrationBreadcrumb = draftEnrollmentId
+    ? 'Complete Draft'
+    : existingStudentId ? 'New Course Enrollment' : 'Register Student';
 
   const { data: existingProfile, isLoading: profileLoading } = useStudentProfile(existingStudentId);
   const { data: coursesPage } = useCourses({ page: 0, size: 100 });
@@ -54,16 +63,18 @@ export const StudentRegistrationPage: React.FC = () => {
   const [batchId, setBatchId] = useState<string>('');
   const [sectionId, setSectionId] = useState<string>('');
   const [hallTicketNumber, setHallTicketNumber] = useState('');
-  const [sectionRollNumber, setSectionRollNumber] = useState('');
   const [admissionDate, setAdmissionDate] = useState(() => new Date().toISOString().slice(0, 10));
   const [startingSemesterNumber, setStartingSemesterNumber] = useState('1');
   const [selectedElectiveIds, setSelectedElectiveIds] = useState<number[]>([]);
   const [hydratedKey, setHydratedKey] = useState<string | null>(null);
   const [formError, setFormError] = useState<string | null>(null);
+  const [requiresReconciliation, setRequiresReconciliation] = useState(false);
+  const [awaitingFeedback, setAwaitingFeedback] = useState(false);
+  const submissionLocked = useRef(false);
 
   const parsedCourseId = courseId ? Number(courseId) : null;
   const parsedBatchId = batchId ? Number(batchId) : null;
-  const parsedSemester = Math.max(1, Number(startingSemesterNumber) || 1);
+  const parsedSemester = Number(startingSemesterNumber);
 
   const { data: batchesPage } = useCourseBatches({
     courseId: parsedCourseId ?? '',
@@ -77,12 +88,6 @@ export const StudentRegistrationPage: React.FC = () => {
     page: 0,
     size: 100,
   });
-  const {
-    data: allocationPreview,
-    isLoading: previewLoading,
-    isError: previewError,
-  } = useSemesterAllocationPreview(parsedBatchId, parsedSemester);
-
   const submitMutation = useSubmitStudentRegistration();
 
   const activeCourses = useMemo(
@@ -97,6 +102,20 @@ export const StudentRegistrationPage: React.FC = () => {
     () => (batchesPage?.content ?? []).find((b) => b.id === parsedBatchId) ?? null,
     [batchesPage, parsedBatchId]
   );
+  const validSemester =
+    Number.isInteger(parsedSemester) && parsedSemester >= 1 &&
+    selectedCourse !== null && parsedSemester <= selectedCourse.durationSemesters;
+  const previewQuery = useSemesterAllocationPreview(
+    selectedBatch?.id ?? null,
+    validSemester ? parsedSemester : null
+  );
+  const allocationPreview = previewQuery.data;
+  const previewMatchesScope =
+    allocationPreview !== undefined &&
+    selectedBatch !== null &&
+    allocationPreview.batchId === selectedBatch.id &&
+    allocationPreview.curriculumId === selectedBatch.curriculumId &&
+    allocationPreview.semesterNumber === parsedSemester;
 
   const draftEnrollment = useMemo(() => {
     if (!existingProfile || !draftEnrollmentId) return null;
@@ -107,6 +126,7 @@ export const StudentRegistrationPage: React.FC = () => {
     if (!existingProfile) return;
     const key = `${existingProfile.id}-${draftEnrollment?.id ?? 'new'}`;
     if (hydratedKey === key) return;
+    setSelectedElectiveIds([]);
     setFullName(existingProfile.fullName ?? '');
     setDateOfBirth(existingProfile.dateOfBirth ?? '');
     setGender(existingProfile.gender ?? '');
@@ -121,9 +141,6 @@ export const StudentRegistrationPage: React.FC = () => {
       setBatchId(String(draftEnrollment.batchId));
       setSectionId(draftEnrollment.sectionId ? String(draftEnrollment.sectionId) : '');
       setHallTicketNumber(draftEnrollment.hallTicketNumber ?? '');
-      setSectionRollNumber(
-        draftEnrollment.sectionRollNumber != null ? String(draftEnrollment.sectionRollNumber) : ''
-      );
       setAdmissionDate(draftEnrollment.admissionDate ?? new Date().toISOString().slice(0, 10));
       setStartingSemesterNumber(String(draftEnrollment.startingSemesterNumber || 1));
     }
@@ -139,15 +156,51 @@ export const StudentRegistrationPage: React.FC = () => {
   };
 
   const handleSubmit = async (mode: RegistrationMode) => {
+    if (submissionLocked.current || submitMutation.isPending) return;
     setFormError(null);
     if (!fullName.trim()) {
       setFormError('Full name is required.');
       return;
     }
-    if (!parsedCourseId || !parsedBatchId) {
+    if (!parsedCourseId || !selectedBatch) {
       setFormError('Please select a Course and Batch.');
       return;
     }
+    if ((existingStudentId && !existingProfile) ||
+        (draftEnrollmentId && draftEnrollment?.lifecycleStatus !== 'DRAFT')) {
+      setFormError('Open Student Directory to verify the profile and draft before submitting.');
+      return;
+    }
+    if (!validSemester) {
+      setFormError('Select a starting semester within the course duration.');
+      return;
+    }
+    if (mode !== 'SAVE_DRAFT') {
+      const required = [
+        ['Date of Birth', dateOfBirth], ['Gender', gender], ['Email', email.trim()],
+        ['Mobile Number', phone.trim()], ['Guardian Name', guardianName.trim()],
+        ['Guardian Mobile Number', guardianPhone.trim()], ['Residential Address', addressLine.trim()],
+        ['Admission Date', admissionDate], ['Hall Ticket Number', hallTicketNumber.trim()],
+        ...(selectedBatch.sectionRequired ? [['Section', sectionId]] : []),
+      ];
+      const missing = required.filter(([, value]) => !value).map(([label]) => label);
+      if (missing.length) {
+        setFormError(`Complete these fields for final registration: ${missing.join(', ')}.`);
+        return;
+      }
+    }
+    if (mode === 'REGISTER_AND_ENROLL' && selectedElectiveIds.length > 0 &&
+        (!previewMatchesScope || previewQuery.isError || !selectedElectiveIds.every((id) =>
+          allocationPreview.electiveGroups.some((group) =>
+            group.options.some((option) => option.curriculumSubjectId === id)
+          )
+        ))) {
+      setFormError('Review elective selections for the current Batch and Semester before submitting.');
+      return;
+    }
+    submissionLocked.current = true;
+    setAwaitingFeedback(true);
+    let responseReceived = false;
     try {
       const result = await submitMutation.mutateAsync({
         mode,
@@ -165,18 +218,43 @@ export const StudentRegistrationPage: React.FC = () => {
         addressLine: addressLine.trim() || null,
         universityRegistrationNumber: universityRegistrationNumber.trim() || null,
         courseId: parsedCourseId,
-        batchId: parsedBatchId,
+        batchId: selectedBatch.id,
         sectionId: sectionId ? Number(sectionId) : null,
         hallTicketNumber: hallTicketNumber.trim() || null,
-        sectionRollNumber: sectionRollNumber ? Number(sectionRollNumber) : null,
         admissionDate: admissionDate || null,
         startingSemesterNumber: parsedSemester,
         selectedElectiveCurriculumSubjectIds:
           mode === 'REGISTER_AND_ENROLL' ? selectedElectiveIds : undefined,
       });
-      navigate(`/college/students/${result.student.id}`);
+      responseReceived = true;
+      const registrationMessage = result.enrollment.lifecycleStatus === 'DRAFT'
+        ? 'Student draft saved successfully'
+        : draftEnrollment
+          ? 'Student registration completed successfully'
+          : existingProfile
+            ? 'Additional course enrollment created successfully'
+            : result.enrollment.lifecycleStatus === 'ACTIVE'
+              ? 'Student registered and enrolled successfully'
+              : 'Student registered successfully';
+      await notifyForm('success', registrationMessage);
+      navigate(`/college/students/${result.student.id}`, {
+        replace: true,
+      });
     } catch (err) {
-      setFormError(getStudentErrorMessage(err, 'Unable to submit student registration.'));
+      if (responseReceived || err instanceof StudentResponseContractError ||
+          (isApiError(err) && (!err.status || err.status >= 500))) {
+        setRequiresReconciliation(true);
+        const message = 'Open Student Directory and verify the saved profile and enrollment before submitting again.';
+        setFormError(message);
+        await notifyForm('warning', 'Check the registration outcome', message);
+        return;
+      }
+      const message = getStudentErrorMessage(err, 'Unable to submit student registration.');
+      setFormError(message);
+      await notifyForm('error', 'Unable to submit student registration', message);
+      submissionLocked.current = false;
+    } finally {
+      setAwaitingFeedback(false);
     }
   };
 
@@ -184,7 +262,7 @@ export const StudentRegistrationPage: React.FC = () => {
     return (
       <PageContainer
         title="New Student Admission"
-        breadcrumbs={[{ label: 'Students' }, { label: 'Register Student' }]}
+        breadcrumbs={[{ label: 'Students', href: '/college/students' }, { label: registrationBreadcrumb }]}
       >
         <div className="py-12 flex justify-center">
           <LoadingSpinner />
@@ -192,22 +270,6 @@ export const StudentRegistrationPage: React.FC = () => {
       </PageContainer>
     );
   }
-
-  const readinessItems = [
-    { label: 'Full name & personal details', ok: Boolean(fullName.trim() && dateOfBirth && gender) },
-    { label: 'Contact & address information', ok: Boolean(email.trim() && phone.trim() && addressLine.trim()) },
-    { label: 'Guardian details', ok: Boolean(guardianName.trim() && guardianPhone.trim()) },
-    {
-      label: 'Course, Batch & Placement',
-      ok: Boolean(
-        parsedCourseId &&
-          parsedBatchId &&
-          hallTicketNumber.trim() &&
-          admissionDate &&
-          (!selectedBatch?.sectionRequired || sectionId)
-      ),
-    },
-  ];
 
   return (
     <PageContainer
@@ -220,8 +282,8 @@ export const StudentRegistrationPage: React.FC = () => {
       }
       subtitle="Register a student, assign Course/Batch/Section placement, and complete initial semester enrollment."
       breadcrumbs={[
-        { label: 'Students' },
-        { label: draftEnrollment ? 'Complete Draft' : 'Register Student' },
+        { label: 'Students', href: '/college/students' },
+        { label: registrationBreadcrumb },
       ]}
       actions={
         <Button type="button" variant="secondary" onClick={() => navigate('/college/students')}>
@@ -230,13 +292,26 @@ export const StudentRegistrationPage: React.FC = () => {
         </Button>
       }
     >
-      <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
-        <div className="xl:col-span-2 space-y-6">
-          {formError && <Alert variant="error">{formError}</Alert>}
+      <form
+        aria-label="Student registration"
+        aria-describedby={formError ? 'registration-error' : undefined}
+        noValidate
+        onSubmit={(event) => {
+          event.preventDefault();
+          const submitter = (event.nativeEvent as SubmitEvent).submitter;
+          if (submitter instanceof HTMLButtonElement && isRegistrationMode(submitter.value)) {
+            void handleSubmit(submitter.value);
+          }
+        }}
+        onKeyDown={(event) => {
+          if (event.key === 'Enter' && event.target instanceof HTMLInputElement) event.preventDefault();
+        }}
+        className="divide-y divide-line rounded-xl border border-line bg-surface px-4 sm:px-6"
+      >
 
-          {/* 1. Personal Details */}
-          <Card title="1. Personal Details">
-            <div className="p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <section className="py-5">
+            <h2 className="text-base font-semibold text-content-primary">Personal Information</h2>
+            <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
               <Input
                 label="Full Name *"
                 value={fullName}
@@ -262,6 +337,12 @@ export const StudentRegistrationPage: React.FC = () => {
                 onChange={(e) => setUniversityRegistrationNumber(e.target.value)}
                 placeholder="Optional university reg. number"
               />
+            </div>
+          </section>
+
+          <section className="py-5">
+            <h2 className="text-base font-semibold text-content-primary">Contact &amp; Guardian Information</h2>
+            <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
               <Input
                 label="Email *"
                 type="email"
@@ -275,12 +356,7 @@ export const StudentRegistrationPage: React.FC = () => {
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+91 98765 43210"
               />
-            </div>
-          </Card>
 
-          {/* 2. Guardian & Address */}
-          <Card title="2. Guardian & Contact Information">
-            <div className="p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
               <Input
                 label="Guardian Name *"
                 value={guardianName}
@@ -302,11 +378,11 @@ export const StudentRegistrationPage: React.FC = () => {
                 />
               </div>
             </div>
-          </Card>
+          </section>
 
-          {/* 3. Academic Placement */}
-          <Card title="3. Course, Batch, Section & Intake Placement">
-            <div className="p-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <section className="py-5">
+            <h2 className="text-base font-semibold text-content-primary">Academic &amp; Admission Details</h2>
+            <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
               <Select
                 label="Course *"
                 value={courseId}
@@ -365,14 +441,14 @@ export const StudentRegistrationPage: React.FC = () => {
                 onChange={(e) => setHallTicketNumber(e.target.value)}
                 placeholder="e.g. HT2026BCA001"
               />
-              <Input
-                label="Section Roll Number"
-                type="number"
-                min={1}
-                value={sectionRollNumber}
-                onChange={(e) => setSectionRollNumber(e.target.value)}
-                placeholder="Optional roll number"
-              />
+              <div className="text-sm text-content-secondary">
+                <p className="font-medium text-content-primary">Section Roll Number</p>
+                <p>{!sectionId
+                  ? 'No Section assigned — Roll Number not applicable.'
+                  : draftEnrollment
+                    ? 'Roll Number will be assigned when registration is completed.'
+                    : 'Section Roll Number will be assigned automatically upon registration. Saving a draft reserves no roll.'}</p>
+              </div>
               <Input
                 label="Admission Date *"
                 type="date"
@@ -390,6 +466,11 @@ export const StudentRegistrationPage: React.FC = () => {
                   setSelectedElectiveIds([]);
                 }}
               />
+              {validSemester && parsedSemester > 1 && (
+                <p className="md:col-span-2 text-sm text-content-secondary">
+                  Senior Entry starts this enrollment in Semester {parsedSemester}. Earlier Semester records will not be created automatically.
+                </p>
+              )}
               {selectedBatch && (
                 <div className="flex items-end pb-1 text-xs text-slate-600 dark:text-slate-300">
                   <span>
@@ -402,15 +483,22 @@ export const StudentRegistrationPage: React.FC = () => {
                 </div>
               )}
             </div>
-          </Card>
+          </section>
 
-          {/* 4. Automatic Subject & Lab Allocation Preview */}
-          {parsedBatchId && (
-            <Card title="4. Automatic Subject & Lab Allocation Preview">
-              <div className="p-4 space-y-4">
-                {previewLoading ? (
+          <section className="py-5">
+            <h2 className="text-base font-semibold text-content-primary">Subject &amp; Lab Allocation Preview</h2>
+              <div className="mt-4 space-y-4">
+                {!selectedBatch ? (
+                  <p className="text-sm text-content-secondary">Select a Course and Batch to see subjects and electives.</p>
+                ) : !validSemester ? (
+                  <Alert variant="warning">Select a starting semester within the course duration.</Alert>
+                ) : previewQuery.isLoading ? (
                   <LoadingSpinner />
-                ) : previewError || !allocationPreview ? (
+                ) : previewQuery.isError ? (
+                  <Alert variant="error">
+                    {getStudentErrorMessage(previewQuery.error, 'Unable to load allocation preview.')}
+                  </Alert>
+                ) : !previewMatchesScope ? (
                   <Alert variant="warning">
                     No published curriculum semester preview found for Semester {parsedSemester}.
                   </Alert>
@@ -459,7 +547,7 @@ export const StudentRegistrationPage: React.FC = () => {
                     {allocationPreview.electiveGroups.length > 0 && (
                       <div className="space-y-3">
                         <div className="text-sm font-medium text-slate-800 dark:text-slate-200">
-                          Elective Selections (optional now — or leave unselected as Pending Selection)
+                          Elective selections can stay blank to leave allocation pending. If you choose electives, meet the selection and credit requirements for each group.
                         </div>
                         {allocationPreview.electiveGroups.map((group) => (
                           <div
@@ -502,94 +590,33 @@ export const StudentRegistrationPage: React.FC = () => {
                   </>
                 )}
               </div>
-            </Card>
-          )}
+            </section>
 
-          {/* Action Buttons */}
-          <div className="flex flex-wrap justify-end gap-3">
-            <Button
-              type="button"
-              variant="secondary"
-              disabled={submitMutation.isPending}
-              onClick={() => handleSubmit('SAVE_DRAFT')}
-            >
-              <Save className="h-4 w-4 mr-1.5" />
-              Save Draft
-            </Button>
-            <Button
-              type="button"
-              variant="secondary"
-              disabled={submitMutation.isPending}
-              onClick={() => handleSubmit('REGISTER')}
-            >
-              <UserPlus className="h-4 w-4 mr-1.5" />
-              Register Student
-            </Button>
-            <Button
-              type="button"
-              disabled={submitMutation.isPending}
-              onClick={() => handleSubmit('REGISTER_AND_ENROLL')}
-            >
-              <GraduationCap className="h-4 w-4 mr-1.5" />
-              Register &amp; Enroll
-            </Button>
-          </div>
-        </div>
-
-        {/* Right Summary Rail */}
-        <div className="space-y-6">
-          <Card title="Admission Summary">
-            <div className="p-4 space-y-3 text-sm">
-              <div className="flex justify-between gap-2">
-                <span className="text-slate-500">Student ID</span>
-                <strong className="font-mono">
-                  {existingProfile?.studentCode ?? 'Generated on Registration'}
-                </strong>
-              </div>
-              <div className="flex justify-between gap-2">
-                <span className="text-slate-500">Course</span>
-                <strong>{selectedCourse ? selectedCourse.code : '—'}</strong>
-              </div>
-              <div className="flex justify-between gap-2">
-                <span className="text-slate-500">Batch</span>
-                <strong>{selectedBatch ? selectedBatch.code : '—'}</strong>
-              </div>
-              <div className="flex justify-between gap-2">
-                <span className="text-slate-500">Starting Semester</span>
-                <strong>Semester {parsedSemester}</strong>
-              </div>
-              <div className="flex justify-between gap-2">
-                <span className="text-slate-500">Section Required</span>
-                <strong>{selectedBatch ? (selectedBatch.sectionRequired ? 'Yes' : 'No') : '—'}</strong>
-              </div>
+          <section className="py-5 space-y-3">
+            <h2 className="text-base font-semibold text-content-primary">Registration actions</h2>
+            <p className="text-sm text-content-secondary">
+              Register Student creates an admitted enrollment. Register &amp; Enroll also allocates the starting Semester.
+            </p>
+            <p className="text-sm text-content-secondary">
+              Upload documents from the Student Profile after saving a Draft or completing registration.
+            </p>
+            {formError && <div id="registration-error"><Alert variant="error">{formError}</Alert></div>}
+            <div className="flex flex-wrap justify-end gap-3">
+              <Button type="submit" value="SAVE_DRAFT" variant="secondary" disabled={awaitingFeedback || requiresReconciliation}>
+                <Save className="h-4 w-4 mr-1.5" />
+                Save Draft
+              </Button>
+              <Button type="submit" value="REGISTER" variant="secondary" disabled={awaitingFeedback || requiresReconciliation}>
+                <UserPlus className="h-4 w-4 mr-1.5" />
+                Register Student
+              </Button>
+              <Button type="submit" value="REGISTER_AND_ENROLL" disabled={awaitingFeedback || requiresReconciliation}>
+                <GraduationCap className="h-4 w-4 mr-1.5" />
+                Register &amp; Enroll
+              </Button>
             </div>
-          </Card>
-
-          <Card title="Enrollment Readiness">
-            <div className="p-4 space-y-2.5 text-sm">
-              {readinessItems.map((item) => (
-                <div key={item.label} className="flex items-center gap-2">
-                  <CheckCircle2
-                    className={`h-4 w-4 shrink-0 ${
-                      item.ok ? 'text-emerald-600' : 'text-slate-300 dark:text-slate-600'
-                    }`}
-                  />
-                  <span className={item.ok ? 'text-slate-800 dark:text-slate-200' : 'text-slate-500'}>
-                    {item.label}
-                  </span>
-                </div>
-              ))}
-              <div className="pt-2 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 flex items-start gap-2">
-                <BookOpen className="h-4 w-4 shrink-0 mt-0.5" />
-                <span>
-                  Use <strong>Register Student</strong> for ADMITTED status without semester subjects, or{' '}
-                  <strong>Register &amp; Enroll</strong> to allocate Semester {parsedSemester} subjects immediately.
-                </span>
-              </div>
-            </div>
-          </Card>
-        </div>
-      </div>
+          </section>
+      </form>
     </PageContainer>
   );
 };

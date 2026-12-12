@@ -29,6 +29,16 @@ import com.acadlytic.modules.colleges.repository.CollegeRepository;
 import com.acadlytic.modules.students.dto.ConfirmStudentImportRequest;
 import com.acadlytic.modules.students.dto.RegistrationMode;
 import com.acadlytic.modules.students.dto.StudentImportJobResponse;
+import com.acadlytic.modules.students.dto.StudentRegistrationRequest;
+import com.acadlytic.modules.students.dto.StudentRegistrationResponse;
+import com.acadlytic.modules.students.dto.TransferSectionRequest;
+import com.acadlytic.modules.students.dto.TransitionLifecycleRequest;
+import com.acadlytic.modules.students.dto.UpdateBatchSectionRequest;
+import com.acadlytic.modules.students.entity.StudentLifecycleStatus;
+import com.acadlytic.modules.students.service.BatchSectionService;
+import com.acadlytic.modules.students.entity.StudentGender;
+import com.acadlytic.modules.students.service.StudentAdmissionAndEnrollmentService;
+import com.acadlytic.modules.students.service.StudentLifecycleService;
 import com.acadlytic.modules.students.entity.AcademicYear;
 import com.acadlytic.modules.students.entity.AcademicYearStatus;
 import com.acadlytic.modules.students.entity.BatchSection;
@@ -76,6 +86,8 @@ import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.math.BigDecimal;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.util.List;
@@ -90,7 +102,9 @@ import java.util.concurrent.TimeUnit;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.multipart;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 class BulkStudentImportIntegrationTest extends AbstractMySqlIntegrationTest {
@@ -112,6 +126,9 @@ class BulkStudentImportIntegrationTest extends AbstractMySqlIntegrationTest {
     @Autowired private StudentImportJobRepository importJobRepository;
     @Autowired private StudentImportRowRepository importRowRepository;
     @Autowired private StudentImportService importService;
+    @Autowired private StudentAdmissionAndEnrollmentService admissionService;
+    @Autowired private StudentLifecycleService lifecycleService;
+    @Autowired private BatchSectionService sectionService;
     @Autowired private StudentImportRowExecutor importRowExecutor;
     @Autowired private PasswordEncoder passwordEncoder;
     @Autowired private MockMvc mockMvc;
@@ -502,6 +519,274 @@ class BulkStudentImportIntegrationTest extends AbstractMySqlIntegrationTest {
                 .isEqualTo(ImportRowExecutionStatus.SUCCEEDED);
     }
 
+    @Test
+    void explicitRowsTakePriorityOverAutomaticRowsWithoutReservingPreviewRolls() {
+        Fixture f = createFixture("ROLLMIX", 5);
+        authenticate(f.owner);
+        var preview = previewRolls(f, "AUTO,", "EXPLICIT,1");
+        assertThat(preview.validRows()).isEqualTo(2);
+        assertThat(preview.rows()).extracting(row -> row.hallTicketNumber()).containsExactly("AUTO", "EXPLICIT");
+        assertThat(occupied(f)).isEmpty();
+
+        var result = confirmRolls(preview);
+        assertThat(result.succeededRows()).isEqualTo(2);
+        assertThat(result.rows()).extracting(row -> enrollmentRepository.findById(row.createdEnrollmentId())
+                .orElseThrow().getSectionRollNumber()).containsExactly(2, 1);
+    }
+
+    @Test
+    void concurrentRegistrationImportAndTransferProtectTheLastRoll() throws Exception {
+        Fixture f = createFixture("ROLLRACE", 10);
+        f.section.setCapacity(5);
+        sectionRepository.saveAndFlush(f.section);
+        f.batch.setSectionRequired(false);
+        batchRepository.saveAndFlush(f.batch);
+        authenticate(f.owner);
+        assertThatThrownBy(() -> register(f, f.section.getId(), "MANUAL", 1))
+                .isInstanceOfSatisfying(AppException.class, ex ->
+                        assertThat(ex.getErrorCode()).isEqualTo("MANUAL_SECTION_ROLL_NOT_ALLOWED"));
+
+        var first = race(f, () -> register(f, f.section.getId(), "RACE-1", null),
+                () -> register(f, f.section.getId(), "RACE-2", null));
+        assertThat(first).noneMatch(AppException.class::isInstance);
+        assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2);
+
+        var staged = previewRolls(f, "IMPORT-RACE,");
+        assertThat(staged.validRows()).isOne();
+        var imported = race(f, () -> register(f, f.section.getId(), "RACE-3", null), () -> confirmRolls(staged));
+        assertThat(imported).noneMatch(AppException.class::isInstance);
+        assertThat(((StudentImportJobResponse) imported.getLast()).succeededRows()).isOne();
+        assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2, 3, 4);
+
+        var moving = register(f, null, "TRANSFER-RACE", null);
+        assertThat(moving.enrollment().sectionRollNumber()).isNull();
+        var last = race(f, () -> register(f, f.section.getId(), "RACE-LAST", null),
+                () -> lifecycleService.transferSection(moving.enrollment().id(),
+                        new TransferSectionRequest(f.section.getId(), null, "Test transfer", moving.enrollment().version()),
+                        new MockHttpServletRequest()));
+        assertThat(last).filteredOn(AppException.class::isInstance).singleElement()
+                .satisfies(failure -> assertThat(((AppException) failure).getErrorCode()).contains("CAPACITY"));
+        assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2, 3, 4, 5);
+        assertThat(studentRepository.countByCollegeId(f.college.getId()))
+                .isEqualTo(last.getFirst() instanceof AppException ? 5 : 6);
+        var placement = enrollmentRepository.findById(moving.enrollment().id()).orElseThrow();
+        if (last.getLast() instanceof AppException) {
+            assertThat(placement.getSectionId()).isNull();
+            assertThat(placement.getSectionRollNumber()).isNull();
+        } else {
+            var removed = lifecycleService.transferSection(placement.getId(),
+                    new TransferSectionRequest(null, null, "Return to unsectioned", placement.getVersion()),
+                    new MockHttpServletRequest());
+            assertThat(removed.sectionId()).isNull();
+            assertThat(removed.sectionRollNumber()).isNull();
+            var reused = register(f, f.section.getId(), "REUSE-LAST", null);
+            assertThat(reused.enrollment().sectionRollNumber()).isEqualTo(5);
+        }
+    }
+
+    @Test
+    void importRevalidatesAnExplicitRollTakenAfterPreview() {
+        Fixture f = createFixture("ROLLSTALE", 5);
+        authenticate(f.owner);
+        var preview = previewRolls(f, "STALE-EXPLICIT,1", "FOLLOWING-AUTOMATIC,");
+        assertThat(preview.validRows()).isEqualTo(2);
+        assertThat(register(f, f.section.getId(), "INTERVENING", null).enrollment().sectionRollNumber()).isEqualTo(1);
+
+        var result = confirmRolls(preview);
+        assertThat(result.failedRows()).isOne();
+        assertThat(result.succeededRows()).isOne();
+        assertThat(result.rows().getFirst().errorCode()).isEqualTo("SECTION_ROLL_NUMBER_TAKEN");
+        assertThat(studentRepository.countByCollegeId(f.college.getId())).isEqualTo(2);
+        assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2);
+    }
+
+    private List<Object> race(Fixture f, Callable<?> first, Callable<?> second) throws Exception {
+        var ready = new CountDownLatch(2);
+        var start = new CountDownLatch(1);
+        var pool = Executors.newFixedThreadPool(2);
+        try {
+            var one = pool.submit(() -> concurrentWrite(f, first, ready, start));
+            var two = pool.submit(() -> concurrentWrite(f, second, ready, start));
+            assertThat(ready.await(5, TimeUnit.SECONDS)).isTrue();
+            start.countDown();
+            return List.of(one.get(30, TimeUnit.SECONDS), two.get(30, TimeUnit.SECONDS));
+        } finally {
+            pool.shutdownNow();
+        }
+    }
+
+    private Object concurrentWrite(Fixture f, Callable<?> write, CountDownLatch ready,
+                                   CountDownLatch start) throws Exception {
+        authenticate(f.owner);
+        try {
+            ready.countDown();
+            assertThat(start.await(5, TimeUnit.SECONDS)).isTrue();
+            return write.call();
+        } catch (AppException failure) {
+            return failure;
+        } finally {
+            SecurityContextHolder.clearContext();
+        }
+    }
+
+    private List<Integer> occupied(Fixture f) {
+        return enrollmentRepository.findOccupiedSectionRolls(f.college.getId(), f.section.getId(), null);
+    }
+
+    private StudentRegistrationResponse register(
+            Fixture f, Long section, String ticket, Integer roll) {
+        return admissionService.submitRegistration(new StudentRegistrationRequest(
+                RegistrationMode.REGISTER_AND_ENROLL, null, null, null, null, "Test Student " + ticket,
+                LocalDate.of(2005, 1, 1), StudentGender.FEMALE, ticket + "@example.com", "9876500001",
+                "Guardian", "9876500011", "Test Address", null, f.course.getId(), f.batch.getId(),
+                section, ticket, roll, LocalDate.of(2026, 7, 1), 1, List.of()), new MockHttpServletRequest());
+    }
+
+    private StudentImportJobResponse previewRolls(Fixture f, String... ticketsAndRolls) {
+        var csv = new StringBuilder("Full Name *,Gender *,Date of Birth *,Mobile Number *,Email *,Hall Ticket Number *,Course Code *,"
+                + "Batch Code *,Section,Admission Date *,Guardian Name *,Guardian Mobile *,Address *,Section Roll No.\n");
+        for (String entry : ticketsAndRolls) {
+            String[] fields = entry.split(",", -1);
+            csv.append("Test ").append(fields[0]).append(",FEMALE,2006-05-10,9876500001,")
+                    .append(fields[0]).append("@example.com,").append(fields[0]).append(",")
+                    .append(f.course.getCode()).append(",").append(f.batch.getCode()).append(",")
+                    .append(f.section.getCode()).append(",2026-07-01,Guardian,9876500011,Test Address,")
+                    .append(fields[1]).append("\n");
+        }
+        return importService.previewImport(new MockMultipartFile("file", "rolls.csv", "text/csv",
+                csv.toString().getBytes(StandardCharsets.UTF_8)), Map.of(), new MockHttpServletRequest());
+    }
+
+    private StudentImportJobResponse confirmRolls(StudentImportJobResponse preview) {
+        return importService.confirmImport(preview.id(),
+                new ConfirmStudentImportRequest(RegistrationMode.REGISTER_AND_ENROLL, preview.version()),
+                new MockHttpServletRequest());
+    }
+
+    @Test
+    void previewApiRejectsInvalidMappingAndKeepsCanonicalAndMappedCsvCompatible() throws Exception {
+        Fixture f = createFixture("MAP06", 10);
+        Cookie session = login(f.owner.getEmail(), "StrongPassphrase!2026");
+        Cookie xsrf = mockMvc.perform(get("/api/v1/auth/csrf").cookie(session))
+                .andExpect(status().isNoContent()).andReturn().getResponse().getCookie("XSRF-TOKEN");
+        String endpoint = "/api/v1/college/students/imports/preview";
+        String canonical = "\uFEFF  FULL NAME *,Gender *,Date of Birth *,Mobile Number *,Email *,Hall Ticket Number *,"
+                + "Course Code *,Batch Code *,Section,Admission Date *,Guardian Name *,Guardian Mobile *,Address *,Unused,Un-used";
+        String custom = canonical.replace("FULL NAME *", "Candidate Name");
+        String row = "\nTest Student,FEMALE,2006-02-28,2025550100,bulk@example.com,00026M,"
+                + f.course.getCode() + "," + f.batch.getCode() + ",A,2026-12-12,Guardian,2025550101,Test Address,,";
+        for (String malformed : List.of("{", "[]", "null", "{}", "{\"fullName\":null}",
+                "{\"fullName\":3}", "{\"fullName\":\"a\",\"fullName\":\"b\"}", "{} {}")) {
+            boolean emptyMapping = "{}".equals(malformed);
+            mockMvc.perform(multipart(endpoint).file(mappingCsv(canonical + row))
+                            .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue()).param("columnMapping", malformed))
+                    .andExpect(emptyMapping ? status().isOk() : status().isBadRequest())
+                    .andExpect(emptyMapping ? jsonPath("$.validRows").value(1)
+                            : jsonPath("$.errorCode").value("IMPORT_COLUMN_MAPPING_INVALID"));
+        }
+        record MappingFailure(String headers, String mapping, String code) {}
+        for (var failure : List.of(
+                new MappingFailure(custom, null, "IMPORT_REQUIRED_HEADERS_MISSING"),
+                new MappingFailure(custom, "{\"candidate\":\"Candidate Name\"}", "IMPORT_MAPPING_FIELD_UNSUPPORTED"),
+                new MappingFailure(custom, "{\"fullName\":\"   \"}", "IMPORT_COLUMN_MAPPING_INVALID"),
+                new MappingFailure(custom, "{\"fullName\":\"Missing\"}", "IMPORT_MAPPING_SOURCE_NOT_FOUND"),
+                new MappingFailure(custom, "{\"fullName\":\"Candidate Name\",\"email\":\"Candidate-Name *\"}", "IMPORT_COLUMN_MAPPING_AMBIGUOUS"),
+                new MappingFailure(custom + ",candidate-name *", "{\"fullName\":\"Candidate Name\"}", "IMPORT_COLUMN_MAPPING_AMBIGUOUS"),
+                new MappingFailure(canonical + ",studentName", null, "IMPORT_COLUMN_MAPPING_AMBIGUOUS"),
+                new MappingFailure(canonical + ",Candidate Name", "{\"fullName\":\"Candidate Name\"}", "IMPORT_COLUMN_MAPPING_AMBIGUOUS"))) {
+            var request = multipart(endpoint).file(mappingCsv(failure.headers() + row))
+                    .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue());
+            if (failure.mapping() != null) request.param("columnMapping", failure.mapping());
+            mockMvc.perform(request).andExpect(status().isBadRequest()).andExpect(jsonPath("$.errorCode").value(failure.code()));
+        }
+        mockMvc.perform(multipart(endpoint).file(mappingCsv(canonical + row))
+                        .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue()))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.rows[0].hallTicketNumber").value("00026M"));
+        mockMvc.perform(multipart(endpoint).file(mappingCsv(custom + row))
+                        .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue())
+                        .param("columnMapping", "{\"fullName\":\"Candidate Name\"}"))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.validRows").value(1));
+        for (String invalidDate : List.of("12/12/2026", "12-12-2026", "2026-02-30")) {
+            mockMvc.perform(multipart(endpoint).file(mappingCsv(canonical + row.replace("2026-12-12", invalidDate)))
+                            .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue()))
+                    .andExpect(status().isOk()).andExpect(jsonPath("$.rows[0].errorCode").value("INVALID_DATE_FORMAT"))
+                    .andExpect(jsonPath("$.validRows").value(0));
+        }
+        assertThat(studentRepository.countByCollegeId(f.college.getId())).isZero();
+        assertThat(occupied(f)).isEmpty();
+    }
+
+    @Test
+    void manualFixturesPreserveExpectedResultsAndRespectCurrentSectionCapacity() throws Exception {
+        Fixture f = createFixture("MSC-CS", 60);
+        f.course.setDurationSemesters(4);
+        courseRepository.saveAndFlush(f.course);
+        var curriculum = curriculumRepository.findById(f.batch.getCurriculumId()).orElseThrow();
+        curriculum.setDurationSemesters(4);
+        curriculumRepository.saveAndFlush(curriculum);
+        f.batch.setCode("MSC26-M67");
+        f.batch.setSectionRequired(false);
+        batchRepository.saveAndFlush(f.batch);
+        f.section.setCapacity(30);
+        sectionRepository.saveAndFlush(f.section);
+        var sectionB = new BatchSection();
+        sectionB.setCollegeId(f.college.getId());
+        sectionB.setBatchId(f.batch.getId());
+        sectionB.setCode("B");
+        sectionB.setName("Section B");
+        sectionB.setCapacity(30);
+        sectionB.setStatus(BatchSectionStatus.ACTIVE);
+        sectionB = sectionRepository.saveAndFlush(sectionB);
+        var sem3 = new Semester();
+        sem3.setCollegeId(f.college.getId());
+        sem3.setCurriculumId(f.batch.getCurriculumId());
+        sem3.setSemesterNumber(3);
+        sem3.setName("Semester 3");
+        semesterRepository.saveAndFlush(sem3);
+        authenticate(f.owner);
+        register(f, f.section.getId(), "0026MSC001", null);
+
+        Path fixtures = Path.of("..", "docs", "06-phase", "manual-acceptance");
+        var csv = new MockMultipartFile("file", "M67-Mixed.csv", "text/csv", Files.readAllBytes(fixtures.resolve("M67-Mixed.csv")));
+        byte[] workbook = Files.readAllBytes(fixtures.resolve("M67-Mixed.xlsx"));
+        var xlsx = new MockMultipartFile("file", "M67-Mixed.xlsx", "application/octet-stream", workbook);
+        Map<String, String> nameMapping = Map.of("fullName", "Candidate Name");
+        assertThatThrownBy(() -> importService.previewImport(csv, Map.of(), new MockHttpServletRequest()))
+                .isInstanceOfSatisfying(AppException.class,
+                        ex -> assertThat(ex.getErrorCode()).isEqualTo("IMPORT_REQUIRED_HEADERS_MISSING"));
+        var xlsxResult = importService.previewImport(xlsx, Map.of(), new MockHttpServletRequest());
+        var csvResult = importService.previewImport(csv, nameMapping, new MockHttpServletRequest());
+        assertThat(xlsxResult.validRows()).isEqualTo(7);
+        assertThat(xlsxResult.invalidRows()).isEqualTo(8);
+        assertThat(xlsxResult.rows().getLast().errorCode()).isEqualTo("AMBIGUOUS_HALL_TICKET_CELL");
+        assertThat(csvResult.validRows()).isEqualTo(8);
+        assertThat(csvResult.invalidRows()).isEqualTo(7);
+        sectionB.setCapacity(20);
+        sectionRepository.saveAndFlush(sectionB);
+        var atCurrentCapacity = importService.previewImport(csv, nameMapping, new MockHttpServletRequest());
+        assertThat(atCurrentCapacity.validRows()).isEqualTo(7);
+        assertThat(atCurrentCapacity.rows().getLast().errorCode()).isEqualTo("INVALID_SECTION_ROLL_NUMBER");
+
+        try (Workbook wb = new XSSFWorkbook(new ByteArrayInputStream(workbook)); var out = new ByteArrayOutputStream()) {
+            var headers = wb.getSheetAt(0).getRow(0);
+            headers.createCell(headers.getLastCellNum()).setCellValue("studentName");
+            wb.write(out);
+            var duplicate = new MockMultipartFile("file", "duplicate.xlsx", "application/octet-stream", out.toByteArray());
+            assertThatThrownBy(() -> importService.previewImport(duplicate, Map.of(), new MockHttpServletRequest()))
+                    .isInstanceOfSatisfying(AppException.class,
+                            ex -> assertThat(ex.getErrorCode()).isEqualTo("IMPORT_COLUMN_MAPPING_AMBIGUOUS"));
+        }
+        var corrected = new MockMultipartFile("file", "M67-Corrected.csv", "text/csv",
+                Files.readAllBytes(fixtures.resolve("M67-Corrected.csv")));
+        assertThat(importService.previewImport(corrected, Map.of(), new MockHttpServletRequest()).validRows()).isOne();
+        assertThat(studentRepository.countByCollegeId(f.college.getId())).isOne();
+        assertThat(occupied(f)).containsExactly(1);
+    }
+
+    private MockMultipartFile mappingCsv(String content) {
+        return new MockMultipartFile("file", "mapping.csv", "text/csv", content.getBytes(StandardCharsets.UTF_8));
+    }
+
     private byte[] buildTestXlsx(String courseCode, String batchCode, String sectionCode) throws Exception {
         try (Workbook wb = new XSSFWorkbook(); ByteArrayOutputStream out = new ByteArrayOutputStream()) {
             Sheet sheet = wb.createSheet("Students");
@@ -517,6 +802,11 @@ class BulkStudentImportIntegrationTest extends AbstractMySqlIntegrationTest {
 
             writeTextRow(sheet.createRow(1), "Student One", "FEMALE", "2006-01-15", "9876543210", "s1@acad.local",
                     "0026IMP001", courseCode, batchCode, sectionCode, "2026-07-01", "Guard 1", "9876543211", "Addr 1");
+            var nativeDate = wb.createCellStyle();
+            nativeDate.setDataFormat(wb.createDataFormat().getFormat("yyyy-mm-dd"));
+            var admissionCell = sheet.getRow(1).getCell(9);
+            admissionCell.setCellValue(LocalDate.of(2026, 7, 1));
+            admissionCell.setCellStyle(nativeDate);
             writeTextRow(sheet.createRow(2), "Student Two", "MALE", "2006-02-20", "9876543212", "s2@acad.local",
                     "0026IMP002", courseCode, batchCode, sectionCode, "2026-07-01", "Guard 2", "9876543213", "Addr 2");
             writeTextRow(sheet.createRow(3), "Student Dup", "MALE", "2006-03-10", "9876543214", "s3@acad.local",

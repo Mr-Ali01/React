@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useRef, useState } from 'react';
 import { FileUp, Upload } from 'lucide-react';
 import { Modal } from '@/components/ui/Modal';
@@ -56,6 +57,7 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
   allowedCategories,
   expectedDraftVersion,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const { data: appData } = useMyApplication();
   const effectiveAllowed = React.useMemo(() => {
     const base = new Set<DocumentCategory>(
@@ -77,7 +79,7 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
     [effectiveAllowed]
   );
 
-  const { mutate: uploadDocument, isPending } = useUploadDocument();
+  const { mutateAsync: uploadDocument, isPending } = useUploadDocument();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [category, setCategory] = useState<DocumentCategory>(
@@ -151,45 +153,38 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
       return;
     }
 
-    const magicValid = await probeFileMagicBytes(selectedFile);
-    if (!magicValid) {
-      setValidationError(
-        'File binary header is invalid or corrupted. Please upload a genuine PDF, JPEG, or PNG document.'
-      );
-      return;
-    }
+    if (!feedback.begin()) return;
+    try {
+      const magicValid = await probeFileMagicBytes(selectedFile);
+      if (!magicValid) {
+        setValidationError(
+          'File binary header is invalid or corrupted. Please upload a genuine PDF, JPEG, or PNG document.'
+        );
+        return;
+      }
 
-    uploadDocument(
-      {
+      requireSavedResponse(await uploadDocument({
         documentCategory: category,
         file: selectedFile,
-        replacesDocumentId:
-          existingReplacingDoc?.id ?? replacesDocumentIdOverride ?? undefined,
-        expectedDraftVersion:
-          expectedDraftVersion ?? appData?.currentRevision?.draftVersion ?? 0,
-      },
-      {
-        onSuccess: () => {
-          setSelectedFile(null);
-          if (fileInputRef.current) fileInputRef.current.value = '';
-          onClose();
-        },
-        onError: (err: unknown) => {
-          if (isApiError(err)) {
-            setServerError(
-              err.message || 'Failed to upload document. Please try again.'
-            );
-          } else {
-            setServerError('An unexpected error occurred during upload.');
-          }
-        },
-      }
-    );
+        replacesDocumentId: existingReplacingDoc?.id ?? replacesDocumentIdOverride ?? undefined,
+        expectedDraftVersion: expectedDraftVersion ?? appData?.currentRevision?.draftVersion ?? 0,
+      }));
+      await feedback.saved(isReplacing ? 'Document replaced successfully' : 'Document uploaded successfully');
+      setSelectedFile(null);
+      if (fileInputRef.current) fileInputRef.current.value = '';
+      onClose();
+    } catch (err) {
+      const message = isApiError(err) ? err.message : 'An unexpected error occurred during upload.';
+      if (await feedback.failed(err, 'Unable to upload document', message)) setServerError(message);
+    } finally {
+      feedback.end();
+    }
   };
 
   return (
     <Modal
       isOpen={isOpen}
+      formFeedback={feedback}
       onClose={onClose}
       title={
         isReplacing
@@ -282,8 +277,8 @@ export const DocumentUploadModal: React.FC<DocumentUploadModalProps> = ({
           <Button
             type="submit"
             variant="primary"
-            isLoading={isPending}
-            disabled={!selectedFile}
+            isLoading={isPending || feedback.busy}
+            disabled={!selectedFile || Boolean(feedback.reconciliationMessage)}
           >
             <Upload className="h-3.5 w-3.5 mr-1.5" />
             {isReplacing ? 'Replace Document' : 'Upload Document'}

@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -27,8 +28,9 @@ export const EditProfileModal: React.FC<EditProfileModalProps> = ({
   expectedDraftVersion,
   correctionExplanations,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const { data: appData } = useMyApplication();
-  const { mutate: updateProfile, isPending } = useUpdateDraftProfile();
+  const { mutateAsync: updateProfile, isPending } = useUpdateDraftProfile();
   const [serverError, setServerError] = useState<string | null>(null);
 
   const {
@@ -52,43 +54,45 @@ export const EditProfileModal: React.FC<EditProfileModalProps> = ({
     },
   });
 
-  const onSubmit = (data: UpdateApplicationRequest) => {
+  const onSubmit = async (data: UpdateApplicationRequest) => {
+    if (!feedback.begin()) return;
     setServerError(null);
     const resolvedDraftVersion =
       expectedDraftVersion ?? appData?.currentRevision?.draftVersion ?? 0;
-    updateProfile(
-      {
+    try {
+      requireSavedResponse(await updateProfile({
         ...data,
         expectedDraftVersion: resolvedDraftVersion,
         ...(correctionExplanations ? { correctionExplanations } : {}),
-      },
-      {
-      onSuccess: () => {
-        onClose();
-      },
-      onError: (err: unknown) => {
-        if (isApiError(err)) {
-          if (err.errors && typeof err.errors === 'object') {
-            Object.entries(err.errors).forEach(([field, msg]) => {
-              setError(field as keyof UpdateApplicationRequest, {
-                type: 'server',
-                message: String(msg),
-              });
+      }));
+      await feedback.saved('Institutional profile updated successfully');
+      onClose();
+    } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to update institutional profile'))) return;
+      if (isApiError(err)) {
+        if (err.errors && typeof err.errors === 'object') {
+          Object.entries(err.errors).forEach(([field, msg]) => {
+            setError(field as keyof UpdateApplicationRequest, {
+              type: 'server',
+              message: String(msg),
             });
-          }
-          setServerError(
-            err.message || 'Failed to update institutional profile details.'
-          );
-        } else {
-          setServerError('An unexpected error occurred. Please try again.');
+          });
         }
-      },
-    });
+        setServerError(
+          err.message || 'Failed to update institutional profile details.'
+        );
+      } else {
+        setServerError('An unexpected error occurred. Please try again.');
+      }
+    } finally {
+      feedback.end();
+    }
   };
 
   return (
     <Modal
       isOpen={isOpen}
+      formFeedback={feedback}
       onClose={onClose}
       title="Edit Institutional Profile"
       description="Update profile information for the unsubmitted draft revision. College code is permanent and cannot be modified."
@@ -197,7 +201,8 @@ export const EditProfileModal: React.FC<EditProfileModalProps> = ({
           >
             Cancel
           </Button>
-          <Button type="submit" variant="primary" isLoading={isPending}>
+          <Button type="submit" variant="primary" isLoading={isPending || feedback.busy}
+            disabled={Boolean(feedback.reconciliationMessage)}>
             Save Changes
           </Button>
         </div>

@@ -1,3 +1,4 @@
+import Swal from 'sweetalert2';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, waitFor, fireEvent, cleanup } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
@@ -24,6 +25,7 @@ vi.mock('@/services/studentService', () => ({
     correctHallTicket: vi.fn(),
     uploadDocument: vi.fn(),
     deleteDocument: vi.fn(),
+    fetchDocument: vi.fn(),
     getDocumentDownloadUrl: vi.fn(() => '/api/v1/college/students/1/documents/1/download'),
   },
 }));
@@ -186,7 +188,10 @@ describe('Module 6.3 Student Directory & Profile UI', () => {
     await waitFor(() => expect(screen.getByText('024101')).toBeInTheDocument());
     expect(screen.getByText('BCA-2026-0001')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /view profile/i })).toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: /register student/i })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /register student/i })).toBeInTheDocument();
+    expect(screen.getAllByRole('row').slice(1).flatMap((row) =>
+      Array.from(row.querySelectorAll('button'), (button) => button.textContent?.trim())
+    )).toEqual(['View Profile']);
   });
 
   it('renders StudentProfilePage and supports audited Hall Ticket correction', async () => {
@@ -219,6 +224,59 @@ describe('Module 6.3 Student Directory & Profile UI', () => {
         expectedVersion: 2,
       });
     });
+  });
+
+  it('saves Student Profile edits and closes after confirmation', async () => {
+    vi.mocked(studentService.updateProfile).mockResolvedValue({ ...sampleProfile, fullName: 'Updated Student' });
+    renderWithClient(
+      <Routes>
+        <Route path="/college/students/:studentId" element={<StudentProfilePage />} />
+      </Routes>,
+      '/college/students/501'
+    );
+    fireEvent.click(await screen.findByRole('button', { name: /edit profile/i }));
+    fireEvent.change(screen.getByLabelText(/Full Name/i), { target: { value: 'Updated Student' } });
+    fireEvent.click(screen.getByRole('button', { name: /save changes/i }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+    expect(studentService.updateProfile).toHaveBeenCalledWith(501, expect.objectContaining({ fullName: 'Updated Student' }));
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({
+      icon: 'success', titleText: 'Student profile updated successfully',
+    }));
+  });
+
+  it('refreshes uploaded documents, offers authorized actions, and removes the document', async () => {
+    const doc = {
+      id: 7, studentId: 501, originalFilename: 'proof.png', mimeType: 'image/png',
+      documentType: 'ID_PROOF', fileSizeBytes: 500, sha256Checksum: 'test', createdAt: '2026-12-12',
+    };
+    vi.mocked(studentService.uploadDocument).mockImplementationOnce(async () => {
+      vi.mocked(studentService.getProfile).mockResolvedValue({ ...sampleProfile, documents: [doc] });
+      return doc;
+    });
+    vi.mocked(studentService.fetchDocument).mockImplementationOnce(() => new Promise(() => {}));
+    vi.mocked(studentService.deleteDocument).mockImplementationOnce(async () => {
+      vi.mocked(studentService.getProfile).mockResolvedValue(sampleProfile);
+    });
+    renderWithClient(
+      <Routes><Route path="/college/students/:studentId" element={<StudentProfilePage />} /></Routes>,
+      '/college/students/501'
+    );
+    fireEvent.click(await screen.findByRole('button', { name: /^documents/i }));
+    const file = new File(['synthetic'], 'proof.png', { type: 'image/png' });
+    fireEvent.change(screen.getByLabelText(/file \(pdf/i), { target: { files: [file] } });
+    fireEvent.click(screen.getByRole('button', { name: /upload document/i }));
+    fireEvent.click(await screen.findByRole('button', { name: /view document: proof.png/i }));
+    expect(screen.getByRole('dialog', { name: 'Document Preview' })).toBeInTheDocument();
+    expect(studentService.fetchDocument).toHaveBeenCalledWith(501, 7, expect.any(AbortSignal));
+    expect(screen.getAllByRole('link', { name: 'Download' })).toHaveLength(2);
+    fireEvent.keyDown(window, { key: 'Escape' });
+    fireEvent.click(screen.getByRole('button', { name: 'Remove' }));
+    await screen.findByText('No documents uploaded');
+    expect(studentService.uploadDocument).toHaveBeenCalledWith(501, 'ID_PROOF', file);
+    expect(studentService.deleteDocument).toHaveBeenCalledWith(501, 7);
+    expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({
+      icon: 'success', titleText: 'Document uploaded successfully',
+    }));
   });
 
   it('activates Student Directory in College navigation only', () => {

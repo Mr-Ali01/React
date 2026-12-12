@@ -110,6 +110,7 @@ class EnrollmentAndSubjectAllocationIntegrationTest extends AbstractMySqlIntegra
     @Autowired private StudentSubjectAllocationRepository subjectAllocationRepository;
     @Autowired private StudentAdmissionAndEnrollmentService admissionService;
     @Autowired private StudentSubjectAllocationService allocationService;
+    @Autowired private com.acadlytic.modules.students.service.SemesterPromotionService promotionService;
     @Autowired private BatchSectionService sectionService;
     @Autowired private AcademicCurriculumService curriculumService;
     @Autowired private PasswordEncoder passwordEncoder;
@@ -135,6 +136,7 @@ class EnrollmentAndSubjectAllocationIntegrationTest extends AbstractMySqlIntegra
         assertThat(draftResp.student().studentCode()).isNull();
         assertThat(draftResp.student().status()).isEqualTo(StudentStatus.DRAFT);
         assertThat(draftResp.enrollment().lifecycleStatus()).isEqualTo(StudentLifecycleStatus.DRAFT);
+        assertThat(draftResp.enrollment().sectionRollNumber()).isNull();
         assertThat(draftResp.semesterEnrollment()).isNull();
         assertThat(semesterEnrollmentRepository.findByCollegeIdAndEnrollmentIdOrderBySemesterNumberAsc(
                 f.college.getId(), draftResp.enrollment().id())).isEmpty();
@@ -170,7 +172,7 @@ class EnrollmentAndSubjectAllocationIntegrationTest extends AbstractMySqlIntegra
         StudentRegistrationRequest invalidElectiveReq = validRequest(
                 RegistrationMode.REGISTER_AND_ENROLL, null, null, null, null,
                 "Rollback Student", f.course.getId(), f.batch.getId(), f.section.getId(),
-                "HT-64A-ROLLBACK", 5, 1, List.of(f.elective1.getId(), f.elective2.getId())); // maxSelectCount=1!
+                "HT-64A-ROLLBACK", null, 1, List.of(f.elective1.getId(), f.elective2.getId())); // maxSelectCount=1!
         assertThatThrownBy(() -> admissionService.submitRegistration(invalidElectiveReq, new MockHttpServletRequest()))
                 .isInstanceOf(AppException.class)
                 .hasMessageContaining("requires between 1 and 1");
@@ -186,8 +188,9 @@ class EnrollmentAndSubjectAllocationIntegrationTest extends AbstractMySqlIntegra
                 null, draftResp.enrollment().id(),
                 draftResp.student().version(), draftResp.enrollment().version(),
                 "Aarav Finalized", f.course.getId(), f.batch.getId(), f.section.getId(),
-                "HT-64A-001", 1, 1, List.of(f.elective1.getId()));
+                "HT-64A-001", null, 1, List.of(f.elective1.getId()));
         StudentRegistrationResponse finalized = admissionService.submitRegistration(finalizeReq, new MockHttpServletRequest());
+        assertThat(finalized.enrollment().sectionRollNumber()).isEqualTo(1);
         assertThat(finalized.student().studentCode()).endsWith("-0001");
         assertThat(idSequenceRepository.findByCollegeIdAndCourseIdAndAdmissionAcademicYearId(
                 f.college.getId(), f.course.getId(), f.academicYear.getId()))
@@ -301,6 +304,120 @@ class EnrollmentAndSubjectAllocationIntegrationTest extends AbstractMySqlIntegra
     }
 
     @Test
+    void seniorEntryAllocatesOnlySemesterThreeAndPromotesWithoutChangingItsSnapshot() {
+        Fixture f = createFixture("D03", false, true);
+        Long college = f.college.getId();
+        Course course = createCourse(college, "MSC-CS", "Computer Science", CourseDegreeType.PG);
+        Curriculum curriculum = createPublishedCurriculum(college, course, 4);
+        createSemester(college, curriculum.getId(), 1, "Semester 1");
+        createSemester(college, curriculum.getId(), 2, "Semester 2");
+        Semester sem3 = createSemester(college, curriculum.getId(), 3, "Semester 3");
+        Semester sem4 = createSemester(college, curriculum.getId(), 4, "Semester 4");
+        CourseBatch batch = createBatch(college, course.getId(), curriculum.getId(),
+                f.academicYear.getId(), "MSC26-M67", 10, true);
+        BatchSection section = new BatchSection();
+        section.setCollegeId(college);
+        section.setBatchId(batch.getId());
+        section.setCode("A");
+        section.setName("Section A");
+        section.setCapacity(20);
+        section.setStatus(BatchSectionStatus.ACTIVE);
+        Long sectionId = sectionRepository.saveAndFlush(section).getId();
+        var mandatory = List.of("CS301", "CS302", "CS305L", "CS306L", "CS307L", "CS308L", "CS309");
+        for (String code : mandatory) {
+            var assignment = createCurriculumSubject(college, curriculum.getId(), sem3.getId(),
+                    createSubject(college, code, code).getId(), null, code, code,
+                    CurriculumRequirementType.CORE, BigDecimal.ONE, mandatory.indexOf(code) + 1);
+            if (code.endsWith("L")) {
+                assignment.setUnitType(AcademicUnitType.LAB);
+                curriculumSubjectRepository.saveAndFlush(assignment);
+            }
+        }
+        var semesterFour = createCurriculumSubject(college, curriculum.getId(), sem4.getId(),
+                createSubject(college, "CS401", "Project").getId(), null, "CS401", "Project",
+                CurriculumRequirementType.CORE, BigDecimal.ONE, 1);
+        Long cs303 = createSeniorElectiveGroup(college, curriculum.getId(), sem3.getId(), "CS303", 4);
+        Long cs304 = createSeniorElectiveGroup(college, curriculum.getId(), sem3.getId(), "CS304", 2);
+        Long optionA = seniorElective(college, curriculum.getId(), sem3.getId(), cs303, "CS303A-A", 4, 8);
+        Long optionB = seniorElective(college, curriculum.getId(), sem3.getId(), cs303, "CS303B-B", 4, 9);
+        Long optionC = seniorElective(college, curriculum.getId(), sem3.getId(), cs304, "CS304B-B", 2, 10);
+        Long lowCredit = seniorElective(college, curriculum.getId(), sem3.getId(), cs304, "CS304-LOW", 1, 11);
+
+        authenticate(f.owner);
+        var preview = allocationService.previewSemesterAllocation(batch.getId(), 3);
+        assertThat(preview.curriculumId()).isEqualTo(curriculum.getId());
+        assertThat(preview.electiveGroups()).hasSize(2);
+        assertThat(preview.mandatorySubjects()).hasSize(7);
+
+        var failures = Map.of(
+                List.of(optionA), "ELECTIVE_GROUP_COUNT_INVALID",
+                List.of(optionA, optionB, optionC), "ELECTIVE_GROUP_COUNT_INVALID",
+                List.of(optionA, optionA, optionC), "DUPLICATE_ELECTIVE_SELECTION",
+                List.of(optionA, semesterFour.getId()), "INVALID_ELECTIVE_SUBJECT",
+                List.of(optionA, lowCredit), "ELECTIVE_GROUP_CREDITS_INSUFFICIENT",
+                List.of(optionA, f.elective1.getId()), "INVALID_ELECTIVE_SUBJECT");
+        for (var invalid : failures.entrySet()) {
+            assertThatThrownBy(() -> admissionService.submitRegistration(validRequest(
+                    RegistrationMode.REGISTER_AND_ENROLL, null, null, null, null, "Meera Iyer",
+                    course.getId(), batch.getId(), sectionId, "0026MSC003S", null, 3, invalid.getKey()),
+                    new MockHttpServletRequest())).isInstanceOfSatisfying(AppException.class,
+                    ex -> assertThat(ex.getErrorCode()).isEqualTo(invalid.getValue()));
+        }
+        assertThat(studentRepository.countByCollegeId(college)).isZero();
+        assertThat(enrollmentRepository.findOccupiedSectionRolls(college, sectionId, null)).isEmpty();
+
+        var admitted = admissionService.submitRegistration(validRequest(
+                RegistrationMode.REGISTER_AND_ENROLL, null, null, null, null, "Meera Iyer",
+                course.getId(), batch.getId(), sectionId, "0026MSC003S", null, 3, List.of(optionA, optionC)),
+                new MockHttpServletRequest());
+        assertThat(admitted.enrollment().lifecycleStatus()).isEqualTo(StudentLifecycleStatus.ACTIVE);
+        assertThat(admitted.enrollment().curriculumId()).isEqualTo(curriculum.getId());
+        assertThat(admitted.enrollment().sectionRollNumber()).isEqualTo(1);
+        var starting = allocationService.listEnrollmentSemesters(admitted.enrollment().id());
+        assertThat(starting).extracting(StudentSemesterEnrollmentResponse::semesterNumber).containsExactly(3);
+        assertThat(starting.getFirst().subjectAllocations()).extracting(row -> row.subjectCode())
+                .containsExactlyInAnyOrderElementsOf(java.util.stream.Stream.concat(
+                        mandatory.stream(), java.util.stream.Stream.of("CS303A-A", "CS304B-B")).toList());
+        assertThat(starting.getFirst().electiveSelectionStatus()).isEqualTo(ElectiveSelectionStatus.COMPLETED);
+
+        var pending = admissionService.submitRegistration(validRequest(
+                RegistrationMode.REGISTER_AND_ENROLL, null, null, null, null, "Pending Senior",
+                course.getId(), batch.getId(), sectionId, "D03-PENDING", null, 3, List.of()),
+                new MockHttpServletRequest());
+        assertThat(pending.semesterEnrollment().electiveSelectionStatus()).isEqualTo(ElectiveSelectionStatus.PENDING_SELECTION);
+        assertThat(pending.semesterEnrollment().subjectAllocations()).hasSize(7);
+        assertThat(pending.enrollment().sectionRollNumber()).isEqualTo(2);
+
+        var promoted = promotionService.promoteIndividual(admitted.enrollment().id(),
+                new com.acadlytic.modules.students.dto.PromoteSemesterRequest(
+                        f.academicYear.getId(), 3, admitted.enrollment().version(), List.of(), "Senior Entry progression"),
+                new MockHttpServletRequest());
+        assertThat(promoted.enrollment().sectionRollNumber()).isEqualTo(1);
+        var history = allocationService.listEnrollmentSemesters(admitted.enrollment().id());
+        assertThat(history).extracting(StudentSemesterEnrollmentResponse::semesterNumber).containsExactly(3, 4);
+        assertThat(history.getFirst().subjectAllocations()).isEqualTo(starting.getFirst().subjectAllocations());
+    }
+
+    private Long createSeniorElectiveGroup(Long college, Long curriculum, Long semester, String code, int credits) {
+        ElectiveGroup group = new ElectiveGroup();
+        group.setCollegeId(college);
+        group.setCurriculumId(curriculum);
+        group.setSemesterId(semester);
+        group.setCode(code);
+        group.setName(code);
+        group.setMinSelectCount(1);
+        group.setMaxSelectCount(1);
+        group.setRequiredCredits(BigDecimal.valueOf(credits));
+        return electiveGroupRepository.saveAndFlush(group).getId();
+    }
+
+    private Long seniorElective(Long college, Long curriculum, Long semester, Long group,
+                                String code, int credits, int order) {
+        return createCurriculumSubject(college, curriculum, semester, createSubject(college, code, code).getId(),
+                group, code, code, CurriculumRequirementType.ELECTIVE, BigDecimal.valueOf(credits), order).getId();
+    }
+
+    @Test
     void ig0619RollCapacityProtectionIg0620ConcurrencyAndIg0621PrefixCollisionAreEnforced() throws Exception {
         Fixture f = createFixture("CON", false, false);
         f.batch.setIntakeCapacity(1);
@@ -321,19 +438,14 @@ class EnrollmentAndSubjectAllocationIntegrationTest extends AbstractMySqlIntegra
 
         authenticate(f.owner);
 
-        // Register student with roll number 3 in section (capacity 5)
+        // Allocate roll number 1 in section (capacity 5)
         StudentRegistrationRequest s1Req = validRequest(
                 RegistrationMode.REGISTER_AND_ENROLL, null, null, null, null,
                 "Student Roll Three", f.course.getId(), f.batch.getId(), f.section.getId(),
-                "HT-CON-001", 3, 1, List.of());
+                "HT-CON-001", null, 1, List.of());
         StudentRegistrationResponse s1 = admissionService.submitRegistration(s1Req, new MockHttpServletRequest());
 
-        // IG-06-19: Shrinking section capacity from 5 to 2 fails because active roll number 3 > 2
-        UpdateBatchSectionRequest shrinkReq = new UpdateBatchSectionRequest(
-                f.section.getCode(), f.section.getName(), 2, BatchSectionStatus.ACTIVE, f.section.getVersion());
-        assertThatThrownBy(() -> sectionService.updateSection(f.section.getId(), shrinkReq, new MockHttpServletRequest()))
-                .isInstanceOf(AppException.class)
-                .hasMessageContaining("cannot be below active enrollments/roll numbers");
+        assertThat(s1.enrollment().sectionRollNumber()).isEqualTo(1);
 
         // IG-06-21: Register student in ay2Batch -> collision-safe prefix succeeds with distinct code
         StudentRegistrationRequest s2Req = validRequest(

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   AlertTriangle,
@@ -33,110 +33,171 @@ import {
 } from '@/hooks/useStudents';
 import type { RegistrationMode, StudentImportJobResponse } from '@/types/students';
 
+const normalizedSourceHeader = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '');
+
 export const BulkStudentImportPage: React.FC = () => {
   const navigate = useNavigate();
-  const { data: metadata, isLoading: metadataLoading } = useImportTemplateMetadata();
-  const { data: historyJobs } = useImportJobs();
+  const { data: metadata, isLoading: metadataLoading, error: metadataError } = useImportTemplateMetadata();
+  const { data: historyJobs, isLoading: jobsLoading, error: jobsError } = useImportJobs();
   const previewMutation = usePreviewBulkImport();
   const confirmMutation = useConfirmBulkImport();
   const resumeMutation = useResumeBulkImport();
 
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
+  const fileInput = useRef<HTMLInputElement>(null);
+  const [dragOver, setDragOver] = useState(false);
   const [showCustomMapping, setShowCustomMapping] = useState(false);
   const [customMapping, setCustomMapping] = useState<Record<string, string>>({});
   const [admissionMode, setAdmissionMode] = useState<RegistrationMode>('REGISTER_AND_ENROLL');
-  const [activeJob, setActiveJob] = useState<StudentImportJobResponse | null>(null);
+  const [result, setResult] = useState<{
+    source: 'candidate' | 'history';
+    revision: number;
+    job: StudentImportJobResponse;
+  } | null>(null);
+  const activeJob = result?.job;
   const [showHistory, setShowHistory] = useState(false);
   const [bannerError, setBannerError] = useState<string | null>(null);
   const [bannerSuccess, setBannerSuccess] = useState<string | null>(null);
+  const [needsPreview, setNeedsPreview] = useState(false);
+  const [previewing, setPreviewing] = useState(false);
+  const requestRevision = useRef(0);
+  const pendingPreview = useRef<number | null>(null);
+  const executionLock = useRef(false);
+  const [executing, setExecuting] = useState(false);
+  const expired = activeJob?.status === 'EXPIRED' ||
+    (activeJob?.status === 'PREVIEWED' && Date.parse(activeJob.expiresAt) <= Date.now());
+  const canConfirm = activeJob?.status === 'PREVIEWED' && activeJob.validRows > 0 && !expired;
+
+  const invalidateCandidate = () => {
+    ++requestRevision.current;
+    if (result?.source === 'candidate' || pendingPreview.current !== null) setNeedsPreview(true);
+    pendingPreview.current = null;
+    setPreviewing(false);
+    setResult(null);
+    setBannerError(null);
+    setBannerSuccess(null);
+  };
+
+  const selectFiles = (files: FileList | null) => {
+    if (executionLock.current || !files?.length) return;
+    invalidateCandidate();
+    setSelectedFile(null);
+    if (files.length !== 1) {
+      setBannerError('Select one CSV or XLSX file at a time.');
+      return;
+    }
+    const file = files[0];
+    if (!/\.(csv|xlsx)$/i.test(file.name)) {
+      setBannerError('Unsupported file format. Choose a CSV or XLSX file.');
+    } else if (file.size === 0) {
+      setBannerError('The selected file is empty.');
+    } else if (file.size > 5 * 1024 * 1024) {
+      setBannerError('The selected file exceeds 5 MiB.');
+    } else {
+      setSelectedFile(file);
+    }
+  };
 
   const handlePreview = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (executionLock.current || pendingPreview.current !== null) return;
+    const revision = ++requestRevision.current;
+    setResult(null);
     setBannerError(null);
     setBannerSuccess(null);
     if (!selectedFile) {
-      setBannerError('Please select a .xlsx or .csv file to validate.');
+      setBannerError('Choose a CSV or XLSX file to validate.');
       return;
     }
+    const cleanedMapping: Record<string, string> = {};
+    const sourceHeaders = new Set<string>();
+    for (const [key, value] of Object.entries(customMapping)) {
+      if (!value.trim()) continue;
+      const field = metadata?.columns.find((col) => col.key === key);
+      const source = normalizedSourceHeader(value);
+      if (!field || !source) {
+        setBannerError(`Enter a recognizable uploaded column header for ${field?.label ?? key}.`);
+        return;
+      }
+      if (sourceHeaders.has(source)) {
+        setBannerError(`Uploaded column "${value.trim()}" is mapped to multiple application fields.`);
+        return;
+      }
+      cleanedMapping[key] = value.trim();
+      sourceHeaders.add(source);
+    }
+    pendingPreview.current = revision;
+    setPreviewing(true);
     try {
-      const cleanedMapping: Record<string, string> = {};
-      Object.entries(customMapping).forEach(([k, v]) => {
-        if (v.trim()) cleanedMapping[k] = v.trim();
-      });
-      const result = await previewMutation.mutateAsync({
-        file: selectedFile,
-        columnMapping: cleanedMapping,
-      });
-      setActiveJob(result);
+      const job = await previewMutation.mutateAsync({ file: selectedFile, columnMapping: cleanedMapping });
+      if (revision !== requestRevision.current) return;
+      setResult({ source: 'candidate', revision, job });
+      setNeedsPreview(false);
       setShowHistory(false);
-      setBannerSuccess(
-        `Preview ready: ${result.validRows} valid row(s), ${result.invalidRows} invalid row(s).`
-      );
+      setBannerSuccess(`Preview ready: ${job.validRows} valid row(s), ${job.invalidRows} invalid row(s).`);
     } catch (err) {
-      setBannerError(getStudentErrorMessage(err, 'Unable to parse and validate import file.'));
+      if (revision === requestRevision.current) {
+        setBannerError(getStudentErrorMessage(err, 'Unable to parse and validate import file.'));
+      }
+    } finally {
+      if (pendingPreview.current === revision) {
+        pendingPreview.current = null;
+        setPreviewing(false);
+      }
     }
   };
 
-  const handleConfirm = async () => {
-    if (!activeJob) return;
+  const handleExecution = async (resume: boolean) => {
+    if (!result || result.revision !== requestRevision.current || executionLock.current) return;
+    const { job } = result;
+    if (resume ? job.status !== 'EXECUTING' : !canConfirm || Date.parse(job.expiresAt) <= Date.now()) return;
+    executionLock.current = true;
+    setExecuting(true);
     setBannerError(null);
     setBannerSuccess(null);
     try {
-      const result = await confirmMutation.mutateAsync({
-        jobId: activeJob.id,
-        payload: {
-          mode: admissionMode,
-          expectedVersion: activeJob.version,
-        },
+      const mutation = resume ? resumeMutation : confirmMutation;
+      const updated = await mutation.mutateAsync({
+        jobId: job.id, payload: { mode: admissionMode, expectedVersion: job.version },
       });
-      setActiveJob(result);
-      setBannerSuccess(
-        `Import finished (${result.status}): ${result.succeededRows} student(s) imported, ${result.failedRows} failed.`
-      );
+      setResult({ ...result, job: updated });
+      setBannerSuccess(`${resume ? 'Resumed import' : 'Import finished'} (${updated.status}): ${updated.succeededRows} succeeded, ${updated.failedRows} failed.`);
     } catch (err) {
-      setBannerError(getStudentErrorMessage(err, 'Unable to execute bulk import.'));
-    }
-  };
-
-  const handleResume = async () => {
-    if (!activeJob) return;
-    setBannerError(null);
-    setBannerSuccess(null);
-    try {
-      const result = await resumeMutation.mutateAsync({
-        jobId: activeJob.id,
-        payload: {
-          mode: admissionMode,
-          expectedVersion: activeJob.version,
-        },
-      });
-      setActiveJob(result);
-      setBannerSuccess(
-        `Resumed import (${result.status}): ${result.succeededRows} succeeded, ${result.failedRows} failed.`
-      );
-    } catch (err) {
-      setBannerError(getStudentErrorMessage(err, 'Unable to resume interrupted import job.'));
+      const message = getStudentErrorMessage(err, 'Unable to verify the import outcome.');
+      setBannerError(`${message} Inspect Job #${job.id} in Import History before attempting another execution.`);
+      setShowHistory(true);
+      setResult(null);
+    } finally {
+      executionLock.current = false;
+      setExecuting(false);
     }
   };
 
   const handleInspectHistoryJob = async (jobId: number) => {
+    if (executionLock.current) return;
+    const revision = ++requestRevision.current;
+    pendingPreview.current = null;
+    setPreviewing(false);
+    setResult(null);
     setBannerError(null);
+    setBannerSuccess(null);
     try {
-      const full = await studentService.getImportJob(jobId);
-      setActiveJob(full);
+      const job = await studentService.getImportJob(jobId);
+      if (revision !== requestRevision.current) return;
+      setResult({ source: 'history', revision, job });
       setShowHistory(false);
     } catch (err) {
-      setBannerError(getStudentErrorMessage(err, 'Unable to load import job details.'));
+      if (revision === requestRevision.current) {
+        setBannerError(getStudentErrorMessage(err, 'Unable to load import job details.'));
+      }
     }
   };
-
-  const totalColumns = metadata?.columns.length ?? 17;
 
   return (
     <PageContainer
       title="Bulk Student Import"
       subtitle="Import students into Acadlytic through an Excel (.xlsx) or CSV (.csv) file using validated templates."
-      breadcrumbs={[{ label: 'Students' }, { label: 'Bulk Import' }]}
+      breadcrumbs={[{ label: 'Students', href: '/college/students' }, { label: 'Bulk Import' }]}
       actions={
         <div className="flex flex-wrap items-center gap-2">
           <Button type="button" variant="secondary" onClick={() => navigate('/college/students')}>
@@ -176,7 +237,7 @@ export const BulkStudentImportPage: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <KpiCard
             label="Template Columns"
-            value={String(totalColumns)}
+            value={metadata ? String(metadata.columns.length) : null}
             helperText="Required + optional fields"
             icon={FileSpreadsheet}
             tone="info"
@@ -210,8 +271,8 @@ export const BulkStudentImportPage: React.FC = () => {
             {[
               { step: '1. Download Template', desc: 'Get official XLSX (text-formatted Hall Tickets) or CSV.' },
               { step: '2. Fill Data', desc: 'Use active Course, Batch, Section codes and YYYY-MM-DD dates.' },
-              { step: '3. Upload File', desc: 'Upload .xlsx or .csv (max 5 MB / 2,000 rows).' },
-              { step: '4. Validate Preview', desc: 'Review valid, duplicate, and error rows with zero DB writes.' },
+              { step: '3. Select File', desc: 'Choose XLSX or CSV (max 5 MiB / 2,000 rows).' },
+              { step: '4. Validate Preview', desc: 'Review valid, duplicate, and error rows before creating Student records.' },
               { step: '5. Confirm Import', desc: 'Admit valid rows atomically via the shared admission engine.' },
             ].map((item) => (
               <div
@@ -229,7 +290,11 @@ export const BulkStudentImportPage: React.FC = () => {
         {showHistory && (
           <Card title="Recent Bulk Import Jobs">
             <div className="p-4">
-              {!historyJobs || historyJobs.length === 0 ? (
+              {jobsLoading ? (
+                <LoadingSpinner />
+              ) : jobsError ? (
+                <Alert variant="error">{getStudentErrorMessage(jobsError, 'Unable to load import jobs.')}</Alert>
+              ) : !historyJobs || historyJobs.length === 0 ? (
                 <EmptyState
                   title="No import jobs yet"
                   description="Upload a spreadsheet below to create your first validated import preview."
@@ -269,6 +334,7 @@ export const BulkStudentImportPage: React.FC = () => {
                               type="button"
                               size="sm"
                               variant="secondary"
+                              disabled={executing}
                               onClick={() => handleInspectHistoryJob(job.id)}
                             >
                               Inspect
@@ -288,17 +354,56 @@ export const BulkStudentImportPage: React.FC = () => {
         <Card title="Upload Spreadsheet & Validate">
           <form onSubmit={handlePreview} className="p-4 space-y-4">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
-              <div className="md:col-span-2">
-                <label className="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">
-                  Select Excel (.xlsx) or CSV (.csv) File *
-                </label>
+              <div
+                className={`md:col-span-2 space-y-3 rounded-lg border-2 border-dashed p-4 ${dragOver ? 'border-primary bg-primary/5' : 'border-line'}`}
+                role="group"
+                aria-label="Spreadsheet file selection"
+                onDragOver={(event) => {
+                  event.preventDefault();
+                  event.dataTransfer.dropEffect = executing ? 'none' : 'copy';
+                  if (!executing) setDragOver(true);
+                }}
+                onDragLeave={(event) => {
+                  if (!(event.relatedTarget instanceof Node) || !event.currentTarget.contains(event.relatedTarget)) {
+                    setDragOver(false);
+                  }
+                }}
+                onDrop={(event) => {
+                  event.preventDefault();
+                  setDragOver(false);
+                  selectFiles(event.dataTransfer.files);
+                }}
+              >
+                <p className="text-sm text-content-secondary">Drop one CSV or XLSX file here, up to 5 MiB and 2,000 data rows.</p>
+                {selectedFile && (
+                  <p className="break-all text-sm" aria-live="polite">
+                    <strong>{selectedFile.name}</strong> · {selectedFile.name.toLowerCase().endsWith('.xlsx') ? 'XLSX' : 'CSV'} · {selectedFile.size.toLocaleString()} bytes
+                  </p>
+                )}
                 <input
+                  ref={fileInput}
                   type="file"
                   accept=".xlsx,.csv"
                   aria-label="Import Spreadsheet File"
-                  onChange={(e) => setSelectedFile(e.target.files?.[0] ?? null)}
-                  className="block w-full text-sm text-slate-600 dark:text-slate-300"
+                  disabled={executing}
+                  className="hidden"
+                  onChange={(event) => {
+                    selectFiles(event.currentTarget.files);
+                    event.currentTarget.value = '';
+                  }}
                 />
+                <div className="flex flex-wrap gap-2">
+                  <Button type="button" variant="secondary" disabled={executing} onClick={() => fileInput.current?.click()}>
+                    {selectedFile ? 'Replace File' : 'Browse Files'}
+                  </Button>
+                  {selectedFile && (
+                    <Button type="button" variant="secondary" disabled={executing} onClick={() => {
+                      if (executionLock.current) return;
+                      invalidateCandidate();
+                      setSelectedFile(null);
+                    }}>Remove File</Button>
+                  )}
+                </div>
               </div>
               <div className="flex flex-wrap justify-end gap-2">
                 <Button
@@ -308,28 +413,37 @@ export const BulkStudentImportPage: React.FC = () => {
                 >
                   {showCustomMapping ? 'Hide Column Mapping' : 'Custom Column Mapping'}
                 </Button>
-                <Button type="submit" disabled={previewMutation.isPending}>
+                <Button type="submit" disabled={!selectedFile || previewing || executing}>
                   <Upload className="h-4 w-4 mr-1.5" />
-                  {previewMutation.isPending ? 'Validating...' : 'Validate & Preview'}
+                  {previewing ? 'Validating...' : 'Validate & Preview'}
                 </Button>
               </div>
             </div>
 
+            {needsPreview && <p role="status" className="text-sm text-content-secondary">The candidate changed. Validate &amp; Preview again before importing it.</p>}
             {showCustomMapping && metadata && (
               <div className="rounded-lg border border-slate-200 dark:border-slate-800 p-4 space-y-3">
                 <div className="text-xs text-slate-500">
-                  Optional: if your spreadsheet uses different column headers, enter your file&apos;s header name beside each canonical field.
+                  Enter the uploaded spreadsheet column beside its application field. Leave it blank to use the canonical header or key. Required columns are marked with an asterisk.
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                   {metadata.columns.map((col) => (
                     <Input
                       key={col.key}
                       label={col.label}
-                      placeholder={`Default: ${col.label}`}
+                      placeholder={`Canonical header: ${col.label}`}
+                      helperText={`Application key: ${col.key}${col.required ? ' · Required' : ' · Optional'}`}
+                      disabled={executing}
                       value={customMapping[col.key] ?? ''}
-                      onChange={(e) =>
-                        setCustomMapping((prev) => ({ ...prev, [col.key]: e.target.value }))
-                      }
+                      onChange={(e) => {
+                        if (executionLock.current) return;
+                        const value = e.target.value;
+                        if (normalizedSourceHeader(value) !== normalizedSourceHeader(customMapping[col.key] ?? '') ||
+                            Boolean(value.trim()) !== Boolean(customMapping[col.key]?.trim())) {
+                          invalidateCandidate();
+                        }
+                        setCustomMapping((prev) => ({ ...prev, [col.key]: value }));
+                      }}
                     />
                   ))}
                 </div>
@@ -341,14 +455,19 @@ export const BulkStudentImportPage: React.FC = () => {
         {/* Template Rules & College Reference */}
         {metadataLoading ? (
           <LoadingSpinner />
+        ) : metadataError ? (
+          <Alert variant="error">
+            {getStudentErrorMessage(metadataError, 'Unable to load import template metadata.')}
+          </Alert>
         ) : (
           metadata && (
             <Card title="Import Rules & College Reference Data">
               <div className="p-4 grid grid-cols-1 lg:grid-cols-2 gap-4 text-sm">
                 <ul className="space-y-1.5 text-slate-600 dark:text-slate-300 list-disc pl-5">
-                  <li>Dates must use <strong>YYYY-MM-DD</strong> format (e.g. 2006-07-15).</li>
+                  <li>Date of Birth and Admission Date text must use <strong>YYYY-MM-DD</strong> (for example, 2026-12-12). Native XLSX date cells are also accepted.</li>
                   <li>Gender accepts <strong>MALE</strong>, <strong>FEMALE</strong>, <strong>OTHER</strong>, or <strong>PREFER_NOT_TO_SAY</strong>.</li>
                   <li>XLSX Hall Ticket Number cells must be <strong>text-formatted</strong>; numeric/formula cells are rejected to protect leading zeros.</li>
+                  <li>Leave Section Roll No. blank for automatic allocation in the selected Section. Valid explicit rolls are processed first. Preview reserves no rolls; availability is checked at import.</li>
                   <li>Preview runs <strong>zero operational database writes</strong>; students are admitted only after explicit confirmation.</li>
                 </ul>
                 <div className="space-y-2 text-xs text-slate-600 dark:text-slate-300">
@@ -374,7 +493,7 @@ export const BulkStudentImportPage: React.FC = () => {
 
         {/* Active Job Preview & Execution Results */}
         {activeJob && (
-          <Card title={`Validation & Execution Preview — Job #${activeJob.id} (${activeJob.sourceFilename})`}>
+          <Card title={`${result?.source === 'history' ? 'Historical Import Job' : 'Current Candidate Preview'} — Job #${activeJob.id} (${activeJob.sourceFilename})`}>
             <div className="p-4 space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-3 text-sm">
@@ -474,12 +593,17 @@ export const BulkStudentImportPage: React.FC = () => {
                 </table>
               </div>
 
+              {expired && <Alert variant="warning">This preview has expired. Select the spreadsheet and run Validate &amp; Preview again.</Alert>}
+              {result?.source === 'history' && (
+                <p className="text-sm text-content-secondary">Actions here apply to historical Job #{activeJob.id} only.</p>
+              )}
               {/* Execution Controls */}
               <div className="flex flex-wrap items-end justify-between gap-4 pt-2 border-t border-slate-200 dark:border-slate-800">
                 <div className="w-full sm:w-72">
                   <Select
                     label="Admission Mode for Valid Rows"
                     value={admissionMode}
+                    disabled={executing}
                     onChange={(e) => setAdmissionMode(e.target.value as RegistrationMode)}
                     options={[
                       { value: 'REGISTER_AND_ENROLL', label: 'Register & Enroll (ACTIVE + Subjects)' },
@@ -488,11 +612,11 @@ export const BulkStudentImportPage: React.FC = () => {
                   />
                 </div>
                 <div className="flex flex-wrap gap-2">
-                  {activeJob.status === 'PREVIEWED' && activeJob.validRows > 0 && (
+                  {canConfirm && (
                     <Button
                       type="button"
-                      disabled={confirmMutation.isPending}
-                      onClick={handleConfirm}
+                      disabled={executing}
+                      onClick={() => handleExecution(false)}
                     >
                       <Play className="h-4 w-4 mr-1.5" />
                       {confirmMutation.isPending
@@ -504,8 +628,8 @@ export const BulkStudentImportPage: React.FC = () => {
                     <Button
                       type="button"
                       variant="secondary"
-                      disabled={resumeMutation.isPending}
-                      onClick={handleResume}
+                      disabled={executing}
+                      onClick={() => handleExecution(true)}
                     >
                       <RefreshCw className="h-4 w-4 mr-1.5" />
                       {resumeMutation.isPending ? 'Resuming...' : 'Resume Interrupted Import'}

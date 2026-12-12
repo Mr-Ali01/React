@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { Eye, Plus, RotateCcw } from 'lucide-react';
 import { PageContainer } from '@/components/layout/PageContainer';
@@ -39,7 +40,6 @@ export const MentorsDirectoryPage: React.FC = () => {
     size: pageSize,
   });
 
-  const [bannerMsg, setBannerMsg] = useState<string | null>(null);
   const [createOpen, setCreateOpen] = useState(false);
   const [selectedMentor, setSelectedMentor] = useState<MentorResponse | null>(null);
 
@@ -75,6 +75,8 @@ export const MentorsDirectoryPage: React.FC = () => {
     }
   }, [selectedMentor]);
 
+  const feedback = useFormFeedback(createOpen || Boolean(selectedMentor));
+
   const handleCreateSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setCreateError(null);
@@ -82,18 +84,24 @@ export const MentorsDirectoryPage: React.FC = () => {
       setCreateError('Staff code and full name are required.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      const created = await createMutation.mutateAsync({
+      const created = requireSavedResponse(await createMutation.mutateAsync({
         staffCode: staffCode.trim(),
         fullName: fullName.trim(),
         email: email.trim() || null,
         phone: phone.trim() || null,
         department: department.trim() || null,
-      });
+      }));
+      await feedback.saved('Mentor created successfully', created.fullName);
       setCreateOpen(false);
-      setBannerMsg(`Mentor ${created.fullName} (${created.staffCode}) added to directory.`);
     } catch (err) {
-      setCreateError(getBatchSectionMentorError(err, 'Failed to create mentor.'));
+      const message = getBatchSectionMentorError(err, 'Failed to create mentor.');
+      if (await feedback.failed(err, 'Unable to save mentor', message)) {
+        setCreateError(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -105,8 +113,9 @@ export const MentorsDirectoryPage: React.FC = () => {
       setEditError('Staff code and full name are required.');
       return;
     }
+    if (!feedback.begin()) return;
     try {
-      const updated = await updateMutation.mutateAsync({
+      const updated = requireSavedResponse(await updateMutation.mutateAsync({
         mentorId: selectedMentor.id,
         payload: {
           staffCode: editStaffCode.trim(),
@@ -117,11 +126,16 @@ export const MentorsDirectoryPage: React.FC = () => {
           status: editStatus,
           expectedVersion: selectedMentor.version,
         },
-      });
+      }));
+      await feedback.saved('Mentor updated successfully', updated.fullName);
       setSelectedMentor(null);
-      setBannerMsg(`Mentor ${updated.fullName} updated.`);
     } catch (err) {
-      setEditError(getBatchSectionMentorError(err, 'Failed to update mentor.'));
+      const message = getBatchSectionMentorError(err, 'Failed to update mentor.');
+      if (await feedback.failed(err, 'Unable to save mentor', message)) {
+        setEditError(message);
+      }
+    } finally {
+      feedback.end();
     }
   };
 
@@ -152,17 +166,6 @@ export const MentorsDirectoryPage: React.FC = () => {
       }
     >
       <div className="space-y-6">
-        {bannerMsg && (
-          <Alert variant="success">
-            <div className="flex items-center justify-between gap-2">
-              <span>{bannerMsg}</span>
-              <button type="button" onClick={() => setBannerMsg(null)} className="text-xs underline">
-                Dismiss
-              </button>
-            </div>
-          </Alert>
-        )}
-
         <Card>
           <div className="p-4 flex flex-col md:flex-row gap-3 items-stretch md:items-end justify-between border-b border-slate-200 dark:border-slate-800">
             <div className="flex-1 min-w-[220px]">
@@ -296,6 +299,7 @@ export const MentorsDirectoryPage: React.FC = () => {
 
       {/* Add Mentor Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={createOpen}
         onClose={() => setCreateOpen(false)}
         title="Add Mentor"
@@ -343,7 +347,7 @@ export const MentorsDirectoryPage: React.FC = () => {
             <Button type="button" variant="secondary" onClick={() => setCreateOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" disabled={createMutation.isPending}>
+            <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || createMutation.isPending}>
               {createMutation.isPending ? 'Saving...' : 'Add Mentor'}
             </Button>
           </div>
@@ -352,6 +356,7 @@ export const MentorsDirectoryPage: React.FC = () => {
 
       {/* Edit Mentor Modal */}
       <Modal
+        formFeedback={feedback}
         isOpen={selectedMentor !== null}
         onClose={() => setSelectedMentor(null)}
         title={selectedMentor ? `Mentor — ${selectedMentor.staffCode}` : 'Mentor Details'}
@@ -404,7 +409,7 @@ export const MentorsDirectoryPage: React.FC = () => {
             <Button type="button" variant="secondary" onClick={() => setSelectedMentor(null)}>
               Cancel
             </Button>
-            <Button type="submit" disabled={updateMutation.isPending}>
+            <Button type="submit" disabled={feedback.busy || Boolean(feedback.reconciliationMessage) || updateMutation.isPending}>
               {updateMutation.isPending ? 'Saving...' : 'Save Changes'}
             </Button>
           </div>

@@ -48,15 +48,15 @@ public class StudentImportSpreadsheetHelper {
     public static final List<BulkImportColumnDefinition> COLUMNS = List.of(
             new BulkImportColumnDefinition("fullName", "Full Name *", true, "Student full name", "Ayesha Rahman"),
             new BulkImportColumnDefinition("gender", "Gender *", true, "MALE, FEMALE, OTHER, or PREFER_NOT_TO_SAY", "FEMALE"),
-            new BulkImportColumnDefinition("dateOfBirth", "Date of Birth *", true, "Format YYYY-MM-DD", "2006-07-15"),
+            new BulkImportColumnDefinition("dateOfBirth", "Date of Birth *", true, "Use YYYY-MM-DD (e.g. 2006-07-15) or a native XLSX date cell", "2006-07-15"),
             new BulkImportColumnDefinition("phone", "Mobile Number *", true, "Student contact mobile", "9876543210"),
             new BulkImportColumnDefinition("email", "Email *", true, "Valid student email address", "ayesha.rahman@college.edu"),
             new BulkImportColumnDefinition("hallTicketNumber", "Hall Ticket Number *", true, "Text-formatted unique Hall Ticket Number (preserves leading zeros)", "0026BCA001"),
             new BulkImportColumnDefinition("courseCode", "Course Code *", true, "Active college course code", "BCA"),
             new BulkImportColumnDefinition("batchCode", "Batch Code *", true, "Active batch code for the course", "BCA-2026"),
             new BulkImportColumnDefinition("sectionCode", "Section", false, "Required if batch requires sections", "A"),
-            new BulkImportColumnDefinition("sectionRollNumber", "Section Roll No.", false, "Positive integer within section capacity", "1"),
-            new BulkImportColumnDefinition("admissionDate", "Admission Date *", true, "Format YYYY-MM-DD", "2026-07-01"),
+            new BulkImportColumnDefinition("sectionRollNumber", "Section Roll No.", false, "Blank assigns automatically when a section is selected. Explicit values must be within section capacity.", "1"),
+            new BulkImportColumnDefinition("admissionDate", "Admission Date *", true, "Use YYYY-MM-DD (e.g. 2026-07-01) or a native XLSX date cell", "2026-07-01"),
             new BulkImportColumnDefinition("startingSemesterNumber", "Starting Semester", false, "Positive integer (defaults to 1)", "1"),
             new BulkImportColumnDefinition("guardianName", "Guardian Name *", true, "Parent or guardian name", "Mohammed Rahman"),
             new BulkImportColumnDefinition("guardianPhone", "Guardian Mobile *", true, "Guardian contact mobile", "9876543211"),
@@ -431,15 +431,33 @@ public class StudentImportSpreadsheetHelper {
             List<String> headers,
             Map<String, String> customNormalizedHeaderToKey) {
         Map<Integer, String> indexToKey = new LinkedHashMap<>();
+        Map<String, Integer> firstColumnByKey = new LinkedHashMap<>();
+        var seenExplicitHeaders = new java.util.HashSet<String>();
         for (int i = 0; i < headers.size(); i++) {
             String norm = normalizeHeader(headers.get(i));
             if (norm.isEmpty()) continue;
             String mappedKey = customNormalizedHeaderToKey.get(norm);
-            if (mappedKey == null) {
+            if (mappedKey != null) {
+                if (!seenExplicitHeaders.add(norm)) {
+                    throw ambiguousMapping("Uploaded column '" + headers.get(i) + "' matches multiple source columns. Rename the duplicate headers.");
+                }
+            } else {
                 mappedKey = NORMALIZED_HEADER_TO_KEY.get(norm);
             }
             if (mappedKey != null) {
-                indexToKey.putIfAbsent(i, mappedKey);
+                Integer previous = firstColumnByKey.putIfAbsent(mappedKey, i);
+                if (previous != null) {
+                    throw ambiguousMapping("Uploaded columns '" + headers.get(previous) + "' and '" + headers.get(i)
+                            + "' both resolve to application field '" + mappedKey + "'. Use one source column per field.");
+                }
+                indexToKey.put(i, mappedKey);
+            }
+        }
+        for (var mapping : customNormalizedHeaderToKey.entrySet()) {
+            if (!seenExplicitHeaders.contains(mapping.getKey())) {
+                throw new AppException("IMPORT_MAPPING_SOURCE_NOT_FOUND",
+                        "Uploaded column not found for application field '" + mapping.getValue()
+                                + "'. Enter the exact spreadsheet header.", HttpStatus.BAD_REQUEST);
             }
         }
         List<String> missingHeaders = new ArrayList<>();
@@ -458,15 +476,48 @@ public class StudentImportSpreadsheetHelper {
 
     private Map<String, String> customColumnMapNormalized(Map<String, String> customMapping) {
         Map<String, String> map = new LinkedHashMap<>();
+        var targets = new java.util.HashSet<String>();
         if (customMapping == null) {
             return map;
         }
         for (Map.Entry<String, String> entry : customMapping.entrySet()) {
-            if (entry.getKey() != null && entry.getValue() != null && !entry.getValue().isBlank()) {
-                map.put(normalizeHeader(entry.getValue()), entry.getKey().trim());
+            String key = entry.getKey() == null ? "" : entry.getKey().trim();
+            if (COLUMNS.stream().noneMatch(column -> column.key().equals(key))) {
+                throw new AppException("IMPORT_MAPPING_FIELD_UNSUPPORTED",
+                        "Unsupported application field '" + key + "' in Column Mapping. Use a template field key.", HttpStatus.BAD_REQUEST);
+            }
+            String source = normalizeHeader(entry.getValue());
+            if (source.isEmpty()) {
+                throw new AppException("IMPORT_COLUMN_MAPPING_INVALID",
+                        "Enter an uploaded column header for application field '" + key + "'.", HttpStatus.BAD_REQUEST);
+            }
+            if (!targets.add(key)) {
+                throw ambiguousMapping("Application field '" + key + "' is mapped more than once.");
+            }
+            if (map.putIfAbsent(source, key) != null) {
+                throw ambiguousMapping("Source column '" + entry.getValue()
+                        + "' is mapped to multiple application fields.");
             }
         }
         return map;
+    }
+
+    private AppException ambiguousMapping(String message) {
+        return new AppException("IMPORT_COLUMN_MAPPING_AMBIGUOUS", message, HttpStatus.BAD_REQUEST);
+    }
+
+    static LocalDate parseImportDate(String value, String label) {
+        String date = value.trim();
+        if (date.matches("[0-9]{4}-[0-9]{2}-[0-9]{2}")) {
+            try {
+                return LocalDate.parse(date);
+            } catch (java.time.format.DateTimeParseException ignored) {
+                // Report the same actionable error for invalid calendar dates.
+            }
+        }
+        throw new AppException("INVALID_DATE_FORMAT",
+                label + " must be a valid calendar date in YYYY-MM-DD format (for example, 2026-12-12).",
+                HttpStatus.BAD_REQUEST);
     }
 
     private String extractCellValue(Cell cell, String key) {

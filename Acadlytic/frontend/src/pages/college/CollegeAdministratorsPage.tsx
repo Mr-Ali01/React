@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useState } from 'react';
 import {
   AlertTriangle,
@@ -37,6 +38,8 @@ export const CollegeAdministratorsPage: React.FC = () => {
     type: 'success' | 'error' | 'warning';
     message: string;
   } | null>(null);
+
+  const formSubmission = useFormFeedback(isInviteOpen);
 
   if (isLoading) {
     return (
@@ -81,22 +84,26 @@ export const CollegeAdministratorsPage: React.FC = () => {
 
   const handleInviteSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (inviteMutation.isPending) return;
+    if (inviteMutation.isPending || !formSubmission.begin()) return;
     setFeedback(null);
     try {
-      await inviteMutation.mutateAsync({
+      requireSavedResponse(await inviteMutation.mutateAsync({
         firstName: firstName.trim(),
         lastName: lastName.trim(),
         email: email.trim(),
         expectedCollegeVersion: data.collegeVersion,
-      });
+      }));
+      await formSubmission.saved('Administrator invitation sent successfully');
       setIsInviteOpen(false);
       setFirstName('');
       setLastName('');
       setEmail('');
-      setFeedback({ type: 'success', message: 'Administrator invitation sent successfully.' });
     } catch (err) {
-      handleApiError(err, 'Failed to send administrator invitation.');
+      if (await formSubmission.failed(err, 'Unable to send administrator invitation')) {
+        handleApiError(err, 'Failed to send administrator invitation.');
+      }
+    } finally {
+      formSubmission.end();
     }
   };
 
@@ -254,6 +261,7 @@ export const CollegeAdministratorsPage: React.FC = () => {
       {/* Invite Modal */}
       <Modal
         isOpen={isInviteOpen}
+        formFeedback={formSubmission}
         onClose={() => setIsInviteOpen(false)}
         title="Invite Delegated Administrator"
       >
@@ -284,7 +292,7 @@ export const CollegeAdministratorsPage: React.FC = () => {
             <Button type="button" variant="outline" onClick={() => setIsInviteOpen(false)}>
               Cancel
             </Button>
-            <Button type="submit" disabled={inviteMutation.isPending}>
+            <Button type="submit" disabled={inviteMutation.isPending || formSubmission.busy || Boolean(formSubmission.reconciliationMessage)}>
               {inviteMutation.isPending ? 'Sending...' : 'Send Invitation'}
             </Button>
           </div>

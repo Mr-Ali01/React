@@ -29,7 +29,13 @@ public interface StudentEnrollmentRepository extends JpaRepository<StudentEnroll
 
     boolean existsBySectionIdAndSectionRollNumber(Long sectionId, Integer sectionRollNumber);
 
-    boolean existsBySectionIdAndSectionRollNumberAndIdNot(Long sectionId, Integer sectionRollNumber, Long id);
+    @Query("""
+            select e.sectionRollNumber from StudentEnrollment e
+            where e.collegeId = :collegeId and e.sectionId = :sectionId
+              and e.sectionRollNumber is not null and (:excludeId is null or e.id <> :excludeId)
+            """)
+    List<Integer> findOccupiedSectionRolls(@Param("collegeId") Long collegeId,
+            @Param("sectionId") Long sectionId, @Param("excludeId") Long excludeId);
 
     boolean existsByCollegeIdAndStudentIdAndBatchIdAndLifecycleStatusNot(
             Long collegeId, Long studentId, Long batchId, StudentLifecycleStatus excludedStatus);

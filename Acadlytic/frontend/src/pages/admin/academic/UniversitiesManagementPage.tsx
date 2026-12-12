@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
@@ -112,7 +113,7 @@ export const UniversitiesManagementPage: React.FC = () => {
   const handleSubmitModal = async (values: UniversityFormValues) => {
     setFeedback(null);
     if (editingUniversity) {
-      await updateUniversity.mutateAsync({
+      requireSavedResponse(await updateUniversity.mutateAsync({
         id: editingUniversity.id,
         payload: {
           name: values.name.trim(),
@@ -121,17 +122,15 @@ export const UniversitiesManagementPage: React.FC = () => {
           universityType: values.universityType,
           expectedVersion: editingUniversity.version,
         },
-      });
-      setFeedback({ type: 'success', message: `Updated university "${values.name.trim()}".` });
+      }));
     } else {
-      await createUniversity.mutateAsync({
+      requireSavedResponse(await createUniversity.mutateAsync({
         code: values.code.trim().toUpperCase(),
         name: values.name.trim(),
         shortName: values.shortName?.trim() || null,
         location: values.location?.trim() || null,
         universityType: values.universityType,
-      });
-      setFeedback({ type: 'success', message: `Created university "${values.name.trim()}".` });
+      }));
     }
   };
 

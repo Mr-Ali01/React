@@ -29,6 +29,8 @@ export interface NavChildItem {
   label: string;
   to: string;
   available: boolean;
+  end?: boolean;
+  isActivePath?: (pathname: string) => boolean;
 }
 
 export interface NavItem {
@@ -309,11 +311,17 @@ export const COLLEGE_ADMIN_APPROVED_NAV_GROUPS: NavGroup[] = [
         icon: Users,
         available: true,
         children: [
-          { id: 'ca-student-directory', label: 'Student Directory', to: '/college/students', available: true },
-          { id: 'ca-register-student', label: 'Register Student', to: '/college/students/register', available: true },
-          { id: 'ca-bulk-import', label: 'Bulk Import', to: '/college/students/import', available: true },
-          { id: 'ca-semester-promotion', label: 'Semester Promotion', to: '/college/students/promotion', available: true },
-          { id: 'ca-lifecycle-management', label: 'Lifecycle Management', to: '/college/students/lifecycle', available: true },
+          {
+            id: 'ca-student-directory',
+            label: 'Student Directory',
+            to: '/college/students',
+            available: true,
+            isActivePath: (pathname) => /^\/college\/students(?:\/\d+)?\/?$/i.test(pathname),
+          },
+          { id: 'ca-register-student', label: 'Register Student', to: '/college/students/register', end: true, available: true },
+          { id: 'ca-bulk-import', label: 'Bulk Import', to: '/college/students/import', end: true, available: true },
+          { id: 'ca-semester-promotion', label: 'Semester Promotion', to: '/college/students/promotion', end: true, available: true },
+          { id: 'ca-lifecycle-management', label: 'Lifecycle Management', to: '/college/students/lifecycle', end: true, available: true },
           { id: 'ca-enrollments', label: 'Enrollments', to: '/college/students/enrollments', available: false },
         ],
       },

@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -32,6 +33,7 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
   onRefreshAuthoritative,
   isPending,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const isEdit = Boolean(course);
   const codeLocked = Boolean(course && course.curricula.length > 0);
   const [capturedVersion, setCapturedVersion] = useState<number>(0);
@@ -107,14 +109,17 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
   const onSubmit = async (values: CourseFormValues) => {
     setSubmitError(null);
     setIsStaleConflict(false);
+    if (!feedback.begin()) return;
     try {
       if (isEdit) {
         await onSubmitUpdate(values, capturedVersion);
       } else {
         await onSubmitCreate(values);
       }
+      await feedback.saved((isEdit ? 'Course updated successfully' : 'Course created successfully'));
       onClose();
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to save course'))) return;
       if (isStaleVersionConflict(err)) {
         setIsStaleConflict(true);
         if (onRefreshAuthoritative) {
@@ -122,11 +127,14 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
         }
       }
       setSubmitError(getAcademicErrorMessage(err, 'Unable to save course.'));
+    } finally {
+      feedback.end();
     }
   };
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={isPending ? () => {} : onClose}
       title={isEdit ? `Edit Course — ${course?.code}` : 'Add Course'}
@@ -210,7 +218,7 @@ export const CourseFormModal: React.FC<CourseFormModalProps> = ({
           <Button type="button" variant="secondary" onClick={onClose} disabled={isPending}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isPending} disabled={isStaleConflict}>
+          <Button type="submit" isLoading={feedback.busy || isPending} disabled={Boolean(feedback.reconciliationMessage) || isStaleConflict}>
             {isEdit ? 'Save Changes' : 'Create Course'}
           </Button>
         </div>

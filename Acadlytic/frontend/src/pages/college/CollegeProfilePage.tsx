@@ -1,3 +1,4 @@
+import { requireSavedResponse, useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -5,7 +6,6 @@ import { z } from 'zod';
 import {
   AlertTriangle,
   Building2,
-  CheckCircle2,
   Lock,
   RefreshCw,
   Save,
@@ -129,7 +129,7 @@ export const CollegeProfilePage: React.FC = () => {
   } = useOwnCollegeProfile();
   const updateMutation = useUpdateOwnCollegeProfile();
 
-  const [successMessage, setSuccessMessage] = useState<string | null>(null);
+  const formSubmission = useFormFeedback();
   const [conflictError, setConflictError] = useState<string | null>(null);
   const [submitError, setSubmitError] = useState<string | null>(null);
 
@@ -162,7 +162,6 @@ export const CollegeProfilePage: React.FC = () => {
 
   const onSubmit = async (values: ProfileFormValues) => {
     if (!profile) return;
-    setSuccessMessage(null);
     setConflictError(null);
     setSubmitError(null);
 
@@ -183,11 +182,13 @@ export const CollegeProfilePage: React.FC = () => {
       version: profile.version,
     };
 
+    if (!formSubmission.begin()) return;
     try {
-      const updated = await updateMutation.mutateAsync(payload);
+      const updated = requireSavedResponse(await updateMutation.mutateAsync(payload));
+      await formSubmission.saved('College operational profile updated successfully');
       reset(toFormValues(updated));
-      setSuccessMessage('College operational profile updated successfully.');
     } catch (err) {
+      if (!(await formSubmission.failed(err, 'Unable to update profile'))) return;
       if (
         isApiError(err) &&
         (err.status === 409 || err.errorCode === 'STALE_COLLEGE_VERSION')
@@ -203,13 +204,14 @@ export const CollegeProfilePage: React.FC = () => {
           ? err.message
           : 'Failed to update college profile. Please try again.'
       );
+    } finally {
+      formSubmission.end();
     }
   };
 
   const handleReloadLatest = async () => {
     setConflictError(null);
     setSubmitError(null);
-    setSuccessMessage(null);
     const result = await refetch();
     if (result.data) {
       reset(toFormValues(result.data));
@@ -221,7 +223,6 @@ export const CollegeProfilePage: React.FC = () => {
       reset(toFormValues(profile));
       setConflictError(null);
       setSubmitError(null);
-      setSuccessMessage(null);
     }
   };
 
@@ -361,14 +362,10 @@ export const CollegeProfilePage: React.FC = () => {
         </section>
 
         {/* Feedback Banners */}
-        {successMessage && (
-          <div
-            role="status"
-            className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 flex items-center gap-3 text-sm text-emerald-800"
-          >
-            <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0" />
-            <span>{successMessage}</span>
-          </div>
+        {formSubmission.reconciliationMessage && (
+          <p role="alert" className="rounded-lg bg-subtle p-3 text-sm">
+            {formSubmission.reconciliationMessage}
+          </p>
         )}
 
         {conflictError && (
@@ -639,7 +636,7 @@ export const CollegeProfilePage: React.FC = () => {
             <button
               type="button"
               onClick={handleCancel}
-              disabled={!isDirty || updateMutation.isPending}
+              disabled={!isDirty || updateMutation.isPending || formSubmission.busy || Boolean(formSubmission.reconciliationMessage)}
               className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-medium border border-slate-300 text-slate-700 bg-white hover:bg-slate-50 disabled:opacity-50"
             >
               <RotateCcw className="h-4 w-4" />
@@ -647,11 +644,11 @@ export const CollegeProfilePage: React.FC = () => {
             </button>
             <button
               type="submit"
-              disabled={!isDirty || updateMutation.isPending}
+              disabled={!isDirty || updateMutation.isPending || formSubmission.busy || Boolean(formSubmission.reconciliationMessage)}
               className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-medium bg-sky-600 text-white hover:bg-sky-700 disabled:opacity-50"
             >
               <Save className="h-4 w-4" />
-              {updateMutation.isPending ? 'Saving...' : 'Save Changes'}
+              {updateMutation.isPending || formSubmission.busy ? 'Saving...' : 'Save Changes'}
             </button>
           </div>
         </form>

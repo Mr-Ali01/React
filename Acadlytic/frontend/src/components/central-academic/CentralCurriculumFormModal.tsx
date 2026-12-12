@@ -1,3 +1,4 @@
+import { useFormFeedback } from '@/hooks/useFormFeedback';
 import React, { useEffect, useState } from 'react';
 import { z } from 'zod';
 import { useForm } from 'react-hook-form';
@@ -32,7 +33,8 @@ interface CentralCurriculumFormModalProps {
   defaultDurationSemesters: number;
   universities?: Array<{ id: number; code: string; name: string }>;
   defaultUniversityId?: number | null;
-  onSubmit: (values: CentralCurriculumFormValues) => Promise<void>;
+  onSubmit: (values: CentralCurriculumFormValues) => Promise<{ id: number }>;
+  onSaved?: (id: number) => void;
   isSubmitting: boolean;
 }
 
@@ -43,8 +45,10 @@ export const CentralCurriculumFormModal: React.FC<CentralCurriculumFormModalProp
   universities = [],
   defaultUniversityId = null,
   onSubmit,
+  onSaved,
   isSubmitting,
 }) => {
+  const feedback = useFormFeedback(isOpen);
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const {
@@ -94,18 +98,25 @@ export const CentralCurriculumFormModal: React.FC<CentralCurriculumFormModalProp
 
   const handleFormSubmit = async (values: CentralCurriculumFormValues) => {
     setSubmitError(null);
+    if (!feedback.begin()) return;
     try {
-      await onSubmit(values);
+      const { id } = await onSubmit(values);
+      await feedback.saved('Central curriculum created successfully');
       onClose();
+      onSaved?.(id);
     } catch (err) {
+      if (!(await feedback.failed(err, 'Unable to save central curriculum'))) return;
       setSubmitError(
         getCentralAcademicErrorMessage(err, 'Failed to create central curriculum template.')
       );
+    } finally {
+      feedback.end();
     }
   };
 
   return (
     <Modal
+      formFeedback={feedback}
       isOpen={isOpen}
       onClose={onClose}
       title="New Central Curriculum Version"
@@ -203,7 +214,7 @@ export const CentralCurriculumFormModal: React.FC<CentralCurriculumFormModalProp
           <Button type="button" variant="outline" onClick={onClose} disabled={isSubmitting}>
             Cancel
           </Button>
-          <Button type="submit" isLoading={isSubmitting}>
+          <Button type="submit" isLoading={feedback.busy || isSubmitting} disabled={Boolean(feedback.reconciliationMessage)}>
             Create Draft Template
           </Button>
         </div>

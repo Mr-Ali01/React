@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
@@ -108,7 +109,7 @@ export const UniversityDetailPage: React.FC = () => {
 
   const handleEditSubmit = async (values: UniversityFormValues) => {
     setFeedback(null);
-    await updateUniversity.mutateAsync({
+    requireSavedResponse(await updateUniversity.mutateAsync({
       id: university.id,
       payload: {
         name: values.name.trim(),
@@ -117,8 +118,7 @@ export const UniversityDetailPage: React.FC = () => {
         universityType: values.universityType,
         expectedVersion: university.version,
       },
-    });
-    setFeedback({ type: 'success', message: 'University details updated successfully.' });
+    }));
   };
 
   const handleConfirmStatusChange = async () => {

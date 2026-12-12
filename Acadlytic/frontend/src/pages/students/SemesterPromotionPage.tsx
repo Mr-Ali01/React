@@ -147,7 +147,7 @@ export const SemesterPromotionPage: React.FC = () => {
     <PageContainer
       title="Semester Promotion"
       subtitle="Evaluate eligible students against their pinned curriculum and promote them to the next semester."
-      breadcrumbs={[{ label: 'Students' }, { label: 'Semester Promotion' }]}
+      breadcrumbs={[{ label: 'Students', href: '/college/students' }, { label: 'Semester Promotion' }]}
       actions={
         <Button type="button" variant="secondary" onClick={() => navigate('/college/students')}>
           <ArrowLeft className="h-4 w-4 mr-1.5" />
@@ -169,6 +169,7 @@ export const SemesterPromotionPage: React.FC = () => {
                 setBatchId('');
                 setSectionId('');
                 setSelectedEnrollmentIds([]);
+                setSelectedElectiveIds([]);
                 setExecResult(null);
               }}
               options={[
@@ -186,6 +187,7 @@ export const SemesterPromotionPage: React.FC = () => {
                 setBatchId(e.target.value);
                 setSectionId('');
                 setSelectedEnrollmentIds([]);
+                setSelectedElectiveIds([]);
                 setExecResult(null);
               }}
               options={[

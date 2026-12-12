@@ -122,9 +122,9 @@ class PromotionAndLifecycleIntegrationTest extends AbstractMySqlIntegrationTest 
         authenticate(f.owner);
 
         // Register & enroll two ACTIVE students and one ON_HOLD student in Sem 1
-        StudentRegistrationResponse s1 = admitStudent(f, RegistrationMode.REGISTER_AND_ENROLL, "Aarav One", "HT-PRO-001", f.secA.getId(), 1);
-        StudentRegistrationResponse s2 = admitStudent(f, RegistrationMode.REGISTER_AND_ENROLL, "Diya Two", "HT-PRO-002", f.secA.getId(), 2);
-        StudentRegistrationResponse s3 = admitStudent(f, RegistrationMode.REGISTER_AND_ENROLL, "Karan Hold", "HT-PRO-003", f.secA.getId(), 3);
+        StudentRegistrationResponse s1 = admitStudent(f, RegistrationMode.REGISTER_AND_ENROLL, "Aarav One", "HT-PRO-001", f.secA.getId());
+        StudentRegistrationResponse s2 = admitStudent(f, RegistrationMode.REGISTER_AND_ENROLL, "Diya Two", "HT-PRO-002", f.secA.getId());
+        StudentRegistrationResponse s3 = admitStudent(f, RegistrationMode.REGISTER_AND_ENROLL, "Karan Hold", "HT-PRO-003", f.secA.getId());
 
         lifecycleService.transitionLifecycle(
                 s3.enrollment().id(),
@@ -184,6 +184,7 @@ class PromotionAndLifecycleIntegrationTest extends AbstractMySqlIntegrationTest 
         assertThat(s1Sems.get(1).status()).isEqualTo(SemesterEnrollmentStatus.ACTIVE);
         assertThat(s1Sems.get(1).electiveSelectionStatus()).isEqualTo(ElectiveSelectionStatus.PENDING_SELECTION);
         assertThat(s1Sems.get(1).academicYearId()).isEqualTo(f.ayNext.getId());
+        assertThat(s1Sems).extracting(StudentSemesterEnrollmentResponse::sectionRollNumber).containsExactly(1, 1);
 
         // 3. Cannot promote beyond final curriculum semester (Sem 2 -> 3)
         var s1UpdatedEnr = enrollmentRepository.findByIdAndCollegeId(s1.enrollment().id(), f.college.getId()).orElseThrow();
@@ -215,6 +216,16 @@ class PromotionAndLifecycleIntegrationTest extends AbstractMySqlIntegrationTest 
         assertThat(bulkResp.succeededCount()).isEqualTo(1);
         assertThat(bulkResp.skippedCount()).isEqualTo(1);
         assertThat(bulkResp.failedCount()).isEqualTo(1);
+
+        var moved = lifecycleService.transferSection(s1.enrollment().id(),
+                new TransferSectionRequest(f.secB.getId(), null, "Move after promotion", s1UpdatedEnr.getVersion()),
+                new MockHttpServletRequest());
+        assertThat(allocationService.listEnrollmentSemesters(s1.enrollment().id()))
+                .extracting(StudentSemesterEnrollmentResponse::sectionCodeSnapshot).containsExactly("A", "B");
+        assertThatThrownBy(() -> lifecycleService.transferSection(moved.id(),
+                new TransferSectionRequest(f.secB.getId(), null, "Same section", moved.version()),
+                new MockHttpServletRequest())).isInstanceOfSatisfying(AppException.class,
+                ex -> assertThat(ex.getErrorCode()).isEqualTo("SECTION_UNCHANGED"));
     }
 
     @Test
@@ -225,7 +236,7 @@ class PromotionAndLifecycleIntegrationTest extends AbstractMySqlIntegrationTest 
         authenticate(f.owner);
 
         // 1. Register as ADMITTED (REGISTER) -> reserves capacity, no semester allocation yet
-        StudentRegistrationResponse adm = admitStudent(f, RegistrationMode.REGISTER, "Admitted Student", "HT-LIF-001", f.secA.getId(), 1);
+        StudentRegistrationResponse adm = admitStudent(f, RegistrationMode.REGISTER, "Admitted Student", "HT-LIF-001", f.secA.getId());
         assertThat(adm.enrollment().lifecycleStatus()).isEqualTo(StudentLifecycleStatus.ADMITTED);
         assertThat(allocationService.listEnrollmentSemesters(adm.enrollment().id())).isEmpty();
 
@@ -245,13 +256,13 @@ class PromotionAndLifecycleIntegrationTest extends AbstractMySqlIntegrationTest 
                 .isInstanceOf(AppException.class)
                 .hasMessageContaining("not permitted");
 
-        // 4. Section transfer Sec A (roll 1) -> Sec B (roll 2) updates enrollment & active semester snapshot
+        // 4. Section transfer Sec A (roll 1) -> Sec B (roll 1) updates enrollment & active semester snapshot
         StudentEnrollmentSummaryResponse transferred = lifecycleService.transferSection(
                 adm.enrollment().id(),
-                new TransferSectionRequest(f.secB.getId(), 2, "Section balancing", activated.version()),
+                new TransferSectionRequest(f.secB.getId(), null, "Section balancing", activated.version()),
                 new MockHttpServletRequest());
         assertThat(transferred.sectionId()).isEqualTo(f.secB.getId());
-        assertThat(transferred.sectionRollNumber()).isEqualTo(2);
+        assertThat(transferred.sectionRollNumber()).isEqualTo(1);
         assertThat(allocationService.listEnrollmentSemesters(adm.enrollment().id()).getFirst().sectionCodeSnapshot())
                 .isEqualTo("B");
         assertThat(lifecycleEventRepository.findByCollegeIdAndStudentIdOrderByCreatedAtDescIdDesc(
@@ -302,8 +313,7 @@ class PromotionAndLifecycleIntegrationTest extends AbstractMySqlIntegrationTest 
             RegistrationMode mode,
             String name,
             String ht,
-            Long sectionId,
-            int roll) {
+            Long sectionId) {
         return admissionService.submitRegistration(new StudentRegistrationRequest(
                 mode, null, null, null, null,
                 name, LocalDate.of(2005, 5, 10), StudentGender.FEMALE,
@@ -311,7 +321,7 @@ class PromotionAndLifecycleIntegrationTest extends AbstractMySqlIntegrationTest 
                 "+91 9876543210", "Guardian", "+91 9876543211",
                 "Hyderabad", null,
                 f.course.getId(), f.batch.getId(), sectionId,
-                ht, roll, LocalDate.of(2026, 7, 1), 1, List.of()), new MockHttpServletRequest());
+                ht, null, LocalDate.of(2026, 7, 1), 1, List.of()), new MockHttpServletRequest());
     }
 
     private Fixture createFixture(String tag) {

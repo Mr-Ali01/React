@@ -107,7 +107,7 @@ class StudentIdentityAndProfileIntegrationTest extends AbstractMySqlIntegrationT
         authenticate(owner);
 
         var ayDto = academicYearService.createAcademicYear(
-                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 5, 31), true),
+                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 6, 1), true),
                 new MockHttpServletRequest());
         AcademicYear ay = academicYearRepository.findById(ayDto.id()).orElseThrow();
         Course course1 = seedCourse(college.getId(), "BCA", "BCA Regular", CourseDegreeType.UG, 6);
@@ -145,7 +145,7 @@ class StudentIdentityAndProfileIntegrationTest extends AbstractMySqlIntegrationT
 
         // Colliding sanitized prefix on course2 gets deterministic disambiguated prefix
         String altId = tx.execute(status -> idGeneratorService.generateNextStudentCode(college.getId(), course2, ay));
-        assertThat(altId).isEqualTo("BCA-2026-C" + course2.getId() + "-0001");
+        assertThat(altId).isEqualTo("BCA-2026-C" + course2.getId() + "Y" + ay.getId() + "-0001");
 
         // Draft student keeps null studentCode and does not consume sequence
         Student draft = new Student();
@@ -170,7 +170,7 @@ class StudentIdentityAndProfileIntegrationTest extends AbstractMySqlIntegrationT
     }
 
     @Test
-    void hallTicketNormalizationUniquenessAuditedCorrectionProfileUpdateAndDocuments() {
+    void hallTicketNormalizationUniquenessAuditedCorrectionProfileUpdateAndDocuments() throws Exception {
         College collegeA = seedApprovedCollege("M63-HTA");
         College collegeB = seedApprovedCollege("M63-HTB");
         User ownerA = seedUser(collegeA.getId(), Role.COLLEGE_OWNER, "m63-hta@acad.test");
@@ -181,7 +181,7 @@ class StudentIdentityAndProfileIntegrationTest extends AbstractMySqlIntegrationT
         assertThat(hallTicketService.normalizeHallTicket("   ")).isNull();
 
         var ayDto = academicYearService.createAcademicYear(
-                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 5, 31), true), req);
+                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 6, 1), true), req);
         Course course = seedCourse(collegeA.getId(), "BCA", "BCA", CourseDegreeType.UG, 6);
         Curriculum curr = seedPublishedCurriculum(collegeA.getId(), course);
         CourseBatch batch = seedBatch(collegeA.getId(), course.getId(), curr.getId(), ayDto.id(), "BCA-2026");
@@ -231,7 +231,35 @@ class StudentIdentityAndProfileIntegrationTest extends AbstractMySqlIntegrationT
         StudentDocumentResponse doc = documentService.uploadDocument(s1.getId(), "ID_PROOF", pdf, req);
         assertThat(documentService.listDocuments(s1.getId())).hasSize(1);
         assertThat(documentService.downloadDocument(s1.getId(), doc.id()).resource().exists()).isTrue();
+        var ownerB = seedUser(collegeB.getId(), Role.COLLEGE_OWNER, "m63-htb@acad.test");
+        var path = "/api/v1/college/students/{studentId}/documents/{documentId}/download";
+        Cookie cookieA = loginAs(ownerA.getEmail(), "StrongPassphrase!2026");
+        Cookie cookieB = loginAs(ownerB.getEmail(), "StrongPassphrase!2026");
+        var download = mockMvc.perform(get(path, s1.getId(), doc.id()).cookie(cookieA))
+                .andExpect(status().isOk()).andReturn().getResponse();
+        assertThat(download.getContentType()).isEqualTo("application/pdf");
+        assertThat(download.getContentAsByteArray()).isEqualTo(pdfBytes);
+        assertThat(download.getHeader("Content-Disposition")).startsWith("attachment;");
+        assertThat(download.getHeader("X-Content-Type-Options")).isEqualTo("nosniff");
+        mockMvc.perform(get(path, s1.getId(), doc.id()).cookie(cookieB)).andExpect(status().isNotFound());
+        mockMvc.perform(get(path, s2.getId(), doc.id()).cookie(cookieA)).andExpect(status().isNotFound());
+
+        authenticate(ownerA);
+        byte[] pngBytes = java.util.Base64.getDecoder().decode(
+                "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jOkwAAAAASUVORK5CYII=");
+        var image = documentService.uploadDocument(s1.getId(), "ID_PROOF",
+                new MockMultipartFile("file", "identity.png", "image/png", pngBytes), req);
+        assertThatThrownBy(() -> documentService.uploadDocument(s1.getId(), "ID_PROOF",
+                new MockMultipartFile("file", "bad.png", "image/png", "<html>".getBytes()), req))
+                .isInstanceOf(AppException.class);
         documentService.deleteDocument(s1.getId(), doc.id(), req);
+        var pngDownload = mockMvc.perform(get(path, s1.getId(), image.id()).cookie(cookieA))
+                .andExpect(status().isOk()).andReturn().getResponse();
+        assertThat(pngDownload.getContentType()).isEqualTo("image/png");
+        assertThat(pngDownload.getContentAsByteArray()).isEqualTo(pngBytes);
+        mockMvc.perform(get(path, s1.getId(), doc.id()).cookie(cookieA)).andExpect(status().isNotFound());
+        authenticate(ownerA);
+        documentService.deleteDocument(s1.getId(), image.id(), req);
         assertThat(documentService.listDocuments(s1.getId())).isEmpty();
 
         assertThat(auditEventRepository.findByCollegeId(collegeA.getId()))
@@ -271,6 +299,7 @@ class StudentIdentityAndProfileIntegrationTest extends AbstractMySqlIntegrationT
     }
 
     private Cookie loginAs(String email, String password) throws Exception {
+        SecurityContextHolder.clearContext();
         Cookie xsrf = mockMvc.perform(get("/api/v1/auth/csrf"))
                 .andExpect(status().isNoContent())
                 .andReturn()

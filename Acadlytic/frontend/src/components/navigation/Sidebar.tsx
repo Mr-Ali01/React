@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
+import { Link, matchPath, NavLink, useLocation } from 'react-router-dom';
 import { ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
 import { clsx } from 'clsx';
 import { useAuthStore } from '@/stores/authStore';
@@ -25,26 +25,30 @@ export const Sidebar: React.FC = () => {
 
   const navGroups = getNavigationGroupsForUser(user);
 
-  const toggleGroup = (id: string) => {
-    setExpandedGroups((prev) => ({ ...prev, [id]: !prev[id] }));
+  const toggleGroup = (id: string, isExpanded: boolean) => {
+    setExpandedGroups((prev) => ({ ...prev, [id]: !isExpanded }));
   };
 
   const renderItem = (item: NavItem) => {
     const Icon = item.icon;
     const hasChildren = Boolean(item.children && item.children.length > 0);
-    const isExpanded = Boolean(expandedGroups[item.id]);
+    const studentsActive = item.id === 'ca-students' &&
+      Boolean(matchPath({ path: '/college/students', end: false }, location.pathname));
+    const isExpanded = expandedGroups[item.id] ?? studentsActive;
 
     if (hasChildren) {
       return (
         <div key={item.id} className="space-y-1">
           <button
             type="button"
-            onClick={() => toggleGroup(item.id)}
+            onClick={() => toggleGroup(item.id, isExpanded)}
             title={sidebarCollapsed ? item.label : undefined}
             aria-expanded={isExpanded}
             className={clsx(
               'flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary',
-              item.available
+              studentsActive
+                ? 'bg-nav-active text-nav-active-text'
+                : item.available
                 ? 'text-content-secondary hover:bg-subtle hover:text-content-primary'
                 : 'cursor-not-allowed text-content-secondary/60'
             )}
@@ -65,20 +69,21 @@ export const Sidebar: React.FC = () => {
 
           {!sidebarCollapsed && isExpanded && (
             <div className="ml-6 space-y-1 border-l border-line pl-3">
-              {item.children!.map((child) =>
-                child.available ? (
-                  <NavLink
+              {item.children!.map((child) => {
+                const active = child.isActivePath?.(location.pathname) ??
+                  Boolean(matchPath({ path: child.to, end: child.end ?? false }, location.pathname));
+                return child.available ? (
+                  <Link
                     key={child.id}
                     to={child.to}
+                    aria-current={active ? 'page' : undefined}
                     onClick={() => setSidebarOpen(false)}
-                    className={({ isActive }) =>
-                      clsx(
+                    className={clsx(
                         'flex items-center justify-between rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors',
-                        isActive
+                        active
                           ? 'bg-nav-active text-nav-active-text font-semibold'
                           : 'text-content-secondary hover:bg-subtle hover:text-content-primary'
-                      )
-                    }
+                    )}
                   >
                     <span>{child.label}</span>
                     {child.id === 'sa-central-subject-requests' && pendingSubjectRequests > 0 && (
@@ -86,7 +91,7 @@ export const Sidebar: React.FC = () => {
                         {pendingSubjectRequests}
                       </span>
                     )}
-                  </NavLink>
+                  </Link>
                 ) : (
                   <span
                     key={child.id}
@@ -98,8 +103,8 @@ export const Sidebar: React.FC = () => {
                       Soon
                     </span>
                   </span>
-                )
-              )}
+                );
+              })}
             </div>
           )}
         </div>

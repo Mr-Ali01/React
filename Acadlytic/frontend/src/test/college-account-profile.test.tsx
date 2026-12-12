@@ -1,3 +1,4 @@
+import Swal from 'sweetalert2';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
@@ -105,9 +106,9 @@ describe('UI-03 — College Admin Personal My Profile UI', () => {
       });
     });
 
-    expect(
-      await screen.findByText(/Your personal profile has been updated/i)
-    ).toBeInTheDocument();
+    await waitFor(() => expect(Swal.fire).toHaveBeenCalledWith(expect.objectContaining({
+      icon: 'success', titleText: 'Profile updated successfully',
+    })));
     expect(useAuthStore.getState().user?.firstName).toBe('Updated');
   });
 
@@ -127,7 +128,8 @@ describe('UI-03 — College Admin Personal My Profile UI', () => {
     });
     fireEvent.click(screen.getByRole('button', { name: /Save Changes/i }));
 
-    expect(await screen.findByText('Update failed')).toBeInTheDocument();
+    expect(await screen.findByText(/save could not be verified.*Update failed/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Save Changes/i })).toBeDisabled();
     expect(screen.getByLabelText(/First Name/i)).toHaveValue('Preserved');
   });
 });

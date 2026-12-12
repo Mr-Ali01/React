@@ -126,6 +126,7 @@ public class AcademicYearService {
         String code = tenantSupport.normalizeRequiredCode(request.code());
         String name = tenantSupport.normalizeRequiredText(request.name());
         validateDates(request.startDate(), request.endDate());
+        validateMinimumDuration(request.startDate(), request.endDate());
 
         if (academicYearRepository.existsByCollegeIdAndCodeIgnoreCase(college.getId(), code)) {
             throw new AppException(
@@ -187,6 +188,9 @@ public class AcademicYearService {
         String code = tenantSupport.normalizeRequiredCode(request.code());
         String name = tenantSupport.normalizeRequiredText(request.name());
         validateDates(request.startDate(), request.endDate());
+        if (!ay.getStartDate().equals(request.startDate()) || !ay.getEndDate().equals(request.endDate())) {
+            validateMinimumDuration(request.startDate(), request.endDate());
+        }
 
         boolean hasRefs = academicYearRepository.hasOperationalReferences(college.getId(), ay.getId());
         if (hasRefs && !ay.getCode().equalsIgnoreCase(code)) {
@@ -323,6 +327,15 @@ public class AcademicYearService {
             throw new AppException(
                     "INVALID_ACADEMIC_YEAR_DATES",
                     "End date must be on or after the start date.",
+                    HttpStatus.BAD_REQUEST);
+        }
+    }
+
+    private void validateMinimumDuration(LocalDate startDate, LocalDate endDate) {
+        if (endDate.isBefore(startDate.plusYears(1))) {
+            throw new AppException(
+                    "INVALID_ACADEMIC_YEAR_DATES",
+                    "End Date must be at least one calendar year after Start Date.",
                     HttpStatus.BAD_REQUEST);
         }
     }

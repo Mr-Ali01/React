@@ -219,12 +219,12 @@ public class BatchSectionService {
 
         long activeEnrollments = sectionRepository.countActiveEnrollmentsBySectionId(collegeId, section.getId());
         int maxMentorRollEnd = allocationRepository.findMaxActiveRollEnd(collegeId, section.getId());
-        int maxStudentRoll = sectionRepository.findMaxActiveRollNumberBySectionId(collegeId, section.getId());
+        int maxStudentRoll = sectionRepository.findMaxOwnedRollNumberBySectionId(collegeId, section.getId());
         int minAllowedCapacity = (int) Math.max(activeEnrollments, Math.max(maxMentorRollEnd, maxStudentRoll));
         if (request.capacity() < minAllowedCapacity) {
             throw new AppException(
                     "SECTION_CAPACITY_CONFLICT",
-                    "Section capacity (" + request.capacity() + ") cannot be below active enrollments/roll numbers/mentor roll range (" + minAllowedCapacity + ").",
+                    "Section capacity (" + request.capacity() + ") cannot be below active enrollments, owned roll numbers, or mentor roll range (" + minAllowedCapacity + ").",
                     HttpStatus.CONFLICT);
         }
 

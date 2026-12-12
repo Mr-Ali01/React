@@ -104,7 +104,7 @@ class BatchSectionMentorIntegrationTest extends AbstractMySqlIntegrationTest {
         MockHttpServletRequest req = new MockHttpServletRequest();
 
         AcademicYearResponse ay = academicYearService.createAcademicYear(
-                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 5, 31), true),
+                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 6, 1), true),
                 req);
 
         Course course = seedCourse(college.getId(), "BCA", "Bachelor of Computer Applications", CourseDegreeType.UG, 1);
@@ -210,7 +210,7 @@ class BatchSectionMentorIntegrationTest extends AbstractMySqlIntegrationTest {
         MockHttpServletRequest req = new MockHttpServletRequest();
 
         AcademicYearResponse ay = academicYearService.createAcademicYear(
-                new CreateAcademicYearRequest("AY-R26", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 5, 31), true), req);
+                new CreateAcademicYearRequest("AY-R26", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 6, 1), true), req);
         Course course = seedCourse(college.getId(), "MCA", "Master of Computer Applications", CourseDegreeType.PG, 1);
         CurriculumDetailResponse curr = curriculumService.createCurriculum(
                 course.getId(), new CreateCurriculumRequest("v1.0"), req);
@@ -289,7 +289,7 @@ class BatchSectionMentorIntegrationTest extends AbstractMySqlIntegrationTest {
         authenticate(ownerA);
         MockHttpServletRequest req = new MockHttpServletRequest();
         AcademicYearResponse ayA = academicYearService.createAcademicYear(
-                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 5, 31), true), req);
+                new CreateAcademicYearRequest("AY-2026", "2026-27", LocalDate.of(2026, 6, 1), LocalDate.of(2027, 6, 1), true), req);
         Course courseA = seedCourse(collegeA.getId(), "BSC", "B.Sc", CourseDegreeType.UG, 1);
         CurriculumDetailResponse currA = curriculumService.createCurriculum(
                 courseA.getId(), new CreateCurriculumRequest("v1.0"), req);

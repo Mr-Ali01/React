@@ -1,3 +1,4 @@
+import { requireSavedResponse } from '@/hooks/useFormFeedback';
 import React, { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import {
@@ -138,7 +139,7 @@ export const CentralCoursesCatalogPage: React.FC = () => {
   const handleSubmitModal = async (values: CentralCourseFormValues) => {
     setFeedback(null);
     if (editingCourse) {
-      await updateCourse.mutateAsync({
+      requireSavedResponse(await updateCourse.mutateAsync({
         id: editingCourse.id,
         payload: {
           name: values.name.trim(),
@@ -147,10 +148,9 @@ export const CentralCoursesCatalogPage: React.FC = () => {
           durationSemesters: values.durationSemesters,
           expectedVersion: editingCourse.version,
         },
-      });
-      setFeedback({ type: 'success', message: `Updated central course "${values.name.trim()}".` });
+      }));
     } else {
-      await createCourse.mutateAsync({
+      requireSavedResponse(await createCourse.mutateAsync({
         universityId:
           values.universityId != null && values.universityId !== ''
             ? Number(values.universityId)
@@ -162,8 +162,7 @@ export const CentralCoursesCatalogPage: React.FC = () => {
         variantName: values.variantName?.trim() || null,
         offeringScope: values.offeringScope,
         durationSemesters: values.durationSemesters,
-      });
-      setFeedback({ type: 'success', message: `Created central course "${values.name.trim()}".` });
+      }));
     }
   };
 

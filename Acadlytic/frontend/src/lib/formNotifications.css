@@ -1,0 +1,8 @@
+.swal2-container.acadlytic-form-notification {
+  z-index: 1500;
+}
+
+.acadlytic-form-notification .swal2-popup {
+  max-width: calc(100vw - 2rem);
+  overflow-wrap: anywhere;
+}

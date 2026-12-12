@@ -180,8 +180,8 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
       title={step === 'select' ? 'Add Course from University Catalog' : 'Curriculum Preview & Adoption'}
       description={
         step === 'select'
-          ? 'Search and adopt an official course offered by your affiliated university.'
-          : 'Review the official template details and confirm course adoption for your college.'
+          ? 'Search and adopt a central catalog course or university-associated offering.'
+          : 'Review the central curriculum template details and confirm course adoption for your college.'
       }
       size="xl"
     >
@@ -218,10 +218,23 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
                 </span>
               </div>
               <span className="text-[11px] text-content-secondary">
-                Scoped to verified central offerings
+                Includes published official &amp; reference templates
               </span>
             </div>
           )}
+
+          {!isLoading &&
+            !isError &&
+            entries.length > 0 &&
+            entries.every((e) => !e.course.universityMapped) &&
+            collegeProfile?.affiliatedUniversityName && (
+              <Alert variant="warning">
+                Structured university affiliation reconciliation is pending for{' '}
+                <strong>{collegeProfile.affiliatedUniversityName}</strong>. University-associated
+                templates will remain unavailable until a Platform Admin reconciles your college&apos;s
+                university affiliation.
+              </Alert>
+            )}
 
           {isUnreconciledError ? (
             <div className="rounded-xl border border-warning/30 bg-subtle/40 p-6 space-y-3">
