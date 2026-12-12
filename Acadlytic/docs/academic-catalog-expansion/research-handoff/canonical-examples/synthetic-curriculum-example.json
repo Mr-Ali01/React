@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "courseCode": "CS101",
+  "versionNumber": 1,
+  "versionLabel": "2026-R1",
+  "schemeLabel": "CBCS",
+  "academicYearRef": "2026-27",
+  "durationSemesters": 2,
+  "syllabusSourceTitle": "Synthetic syllabus",
+  "syllabusSourceUrl": "https://example.invalid/syllabus.pdf",
+  "sourceRefs": [
+    "SRC-1"
+  ],
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "name": "Semester 1",
+      "electiveGroups": [],
+      "assignments": [
+        {
+          "officialSubjectCode": "SUB1",
+          "contextKey": "CS",
+          "officialAssignmentCode": "SUB1",
+          "officialSubjectName": "Algorithms",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 4.0,
+          "maxMarks": 100.0,
+          "passingMarks": 40.0,
+          "electiveGroupCode": null,
+          "displayOrder": 1
+        }
+      ]
+    },
+    {
+      "semesterNumber": 2,
+      "name": "Semester 2",
+      "electiveGroups": [
+        {
+          "code": "EG1",
+          "name": "Elective",
+          "minSelectCount": 1,
+          "maxSelectCount": 1,
+          "requiredCredits": 3.0
+        }
+      ],
+      "assignments": [
+        {
+          "officialSubjectCode": "SUB2",
+          "contextKey": "CS",
+          "officialAssignmentCode": "SUB2",
+          "officialSubjectName": "Databases",
+          "unitType": "THEORY",
+          "requirementType": "ELECTIVE",
+          "isMandatoryOfficial": false,
+          "credits": 3.0,
+          "maxMarks": 100.0,
+          "passingMarks": null,
+          "electiveGroupCode": "EG1",
+          "displayOrder": 1
+        },
+        {
+          "officialSubjectCode": "SUB3",
+          "contextKey": "CS",
+          "officialAssignmentCode": "SUB3",
+          "officialSubjectName": "AI",
+          "unitType": "THEORY",
+          "requirementType": "ELECTIVE",
+          "isMandatoryOfficial": false,
+          "credits": 3.0,
+          "maxMarks": 100.0,
+          "passingMarks": null,
+          "electiveGroupCode": "EG1",
+          "displayOrder": 2
+        }
+      ]
+    }
+  ]
+}

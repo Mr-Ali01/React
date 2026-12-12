@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "SUB1",
+      "officialName": "Algorithms",
+      "contextKey": "CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-1"
+      ]
+    },
+    {
+      "officialCode": "SUB2",
+      "officialName": "Databases",
+      "contextKey": "CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-1"
+      ]
+    },
+    {
+      "officialCode": "SUB3",
+      "officialName": "AI",
+      "contextKey": "CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "SRC-1"
+      ]
+    }
+  ]
+}

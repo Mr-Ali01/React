@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "CS101T",
+      "officialName": "Advanced Java Programming",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS102T",
+      "officialName": "Operating Systems",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS103T",
+      "officialName": "Discrete Mathematics",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS104T",
+      "officialName": "Software Engineering",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS105L",
+      "officialName": "Advanced Java Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS106L",
+      "officialName": "Operating Systems Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS107L",
+      "officialName": "Software Engineering Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS108L",
+      "officialName": "Python Programming Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS201T",
+      "officialName": "Design & Analysis of Algorithms",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS202T",
+      "officialName": "DevOps Methodologies",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS203T",
+      "officialName": "Data Science with Python",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS204T",
+      "officialName": "Statistics for Machine Learning",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS205L",
+      "officialName": "Design & Analysis of Algorithms Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS206L",
+      "officialName": "DevOps Methodologies Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS207L",
+      "officialName": "Data Science with Python Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS208L",
+      "officialName": "R Programming Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS301",
+      "officialName": "Machine Learning & Model Deployment",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS302",
+      "officialName": "Full Stack Web Development (MERN Stack)",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS303A",
+      "officialName": "Cryptography and Network Security",
+      "contextKey": "MSC-CS-CS303A-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS303B",
+      "officialName": "Quantum Computing",
+      "contextKey": "MSC-CS-CS303B-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS304A",
+      "officialName": "Swayam Course",
+      "contextKey": "MSC-CS-CS304A-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS304B",
+      "officialName": "Blockchain and Smart Contracts",
+      "contextKey": "MSC-CS-CS304B-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS304C",
+      "officialName": "Cloud Computing",
+      "contextKey": "MSC-CS-CS304C-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS305L",
+      "officialName": "Machine Learning & Model Deployment Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS306L",
+      "officialName": "Full Stack Development Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS307L",
+      "officialName": "Indian Knowledge system in computing",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS308L",
+      "officialName": "VAC: Git and Open – Source Development",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS309",
+      "officialName": "Extended Curricular Activities",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS401",
+      "officialName": "Artificial Intelligence & Deep Learning",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS402",
+      "officialName": "Distributed Systems",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS403A",
+      "officialName": "Natural Language Processing (NLP)",
+      "contextKey": "MSC-CS-CS403A-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS403B",
+      "officialName": "Ethical Hacking",
+      "contextKey": "MSC-CS-CS403B-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS403C",
+      "officialName": "Data Engineering Using ML Ops",
+      "contextKey": "MSC-CS-CS403C-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS404",
+      "officialName": "SBT: Entrepreneurship, IPR & Startup Readiness",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS405L",
+      "officialName": "Artificial Intelligence & Deep Learning Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS406L",
+      "officialName": "Distributed Systems Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS407P",
+      "officialName": "Major Project / Internship (Industry or Research)",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS408",
+      "officialName": "Research Methodologies",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    }
+  ]
+}

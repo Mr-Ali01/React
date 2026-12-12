@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "sources": [
+    {
+      "sourceId": "OU-PROFILE",
+      "publishingAuthority": "Osmania University",
+      "title": "Osmania University — University Profile",
+      "url": "https://www.osmania.ac.in/universityprofile.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UGC-AISHE",
+      "publishingAuthority": "University Grants Commission",
+      "title": "UGC list of universities (AISHE)",
+      "url": "https://www.ugc.gov.in/pdfnews/5597699_List-of-UniversitiesAISHE.pdf#page=19",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "TG-CHANCELLOR",
+      "publishingAuthority": "Government of Telangana",
+      "title": "Universities for which the Governor is Chancellor",
+      "url": "https://governor.telangana.gov.in/aschancellor.do",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "BCA-R25-I-II",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "BCA I&II Sem syllabi 2025-26.pdf.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "BCA-R25-III-IV",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "Signed BCA III & IV Sem Syllabus 2026_27.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-32",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "syllabus BCA V & VI-Sem 2024_25.pdf",
+      "url": "https://www.osmania.ac.in/Syllabua2024-2025/UG2024%202025/syllabus%20BCA%20V%20%26%20VI-Sem%202024_25.PDF",
+      "academicYear": "2024-25",
+      "dateAccessed": "2026-12-12"
+    }
+  ]
+}

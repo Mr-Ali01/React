@@ -1,0 +1,635 @@
+﻿courseCode,semester,sourceCode,canonicalSubjectCode,assignmentCode,contextKey,localCode,technicalAssignmentCode,sourceUnitType,mappedUnitType,sourceId,page,notes
+OU-BBA-BA,1,MJR101,MJR101,MJR101,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,1,MJR102,MJR102,MJR102,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,1,MNR103,MNR103,MNR103,BBA-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,3,Practical component: Excel
+OU-BBA-BA,1,AEC-I,AEC-I,AEC-I,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,1,SLS-I,SLS-I,SLS-I-A,BBA-BA-SLS-I-A,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,1,SLS-I,SLS-I,SLS-I-B,BBA-BA-SLS-I-B,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,1,SLS-I,SLS-I,SLS-I-C,BBA-BA-SLS-I-C,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,2,MJR201,MJR201,MJR201,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,2,MJR202,MJR202,MJR202,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,2,MNR203,MNR203,MNR203,BBA-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,3,Practical component: Python
+OU-BBA-BA,2,AEC-II,AEC-II,AEC-II,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,2,SLS-II,SLS-II,SLS-II-A,BBA-BA-SLS-II-A,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,2,SLS-II,SLS-II,SLS-II-B,BBA-BA-SLS-II-B,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,2,SLS-II,SLS-II,SLS-II-C,BBA-BA-SLS-II-C,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,3,MJR301,MJR301,MJR301,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,3,MJR302,MJR302,MJR302,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,3,MNR303,MNR303,MNR303,BBA-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,3,Practical component: Data Analysis and Visualization
+OU-BBA-BA,3,AEC-III,AEC-III,AEC-III,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,3,SLS-III,SLS-III,SLS-III-A,BBA-BA-SLS-III-A,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,3,SLS-III,SLS-III,SLS-III-B,BBA-BA-SLS-III-B,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,3,SLS-III,SLS-III,SLS-III-C,BBA-BA-SLS-III-C,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,4,MJR401,MJR401,MJR401,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,4,MJR402,MJR402,MJR402,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,4,MNR403,MNR403,MNR403,BBA-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,3,Practical component: Power BI
+OU-BBA-BA,4,AEC-IV,AEC-IV,AEC-IV,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,4,SLS-IV,SLS-IV,SLS-IV-A,BBA-BA-SLS-IV-A,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,4,SLS-IV,SLS-IV,SLS-IV-B,BBA-BA-SLS-IV-B,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,4,SLS-IV,SLS-IV,SLS-IV-C,BBA-BA-SLS-IV-C,False,True,THEORY,THEORY,UPLOAD-11,3,
+OU-BBA-BA,5,MJR501,MJR501,MJR501-A,BBA-BA-MJR501-A,False,True,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,4,Same analytics stream across V/VI
+OU-BBA-BA,5,MJR501,MJR501,MJR501-B,BBA-BA-MJR501-B,False,True,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,4,Same analytics stream across V/VI
+OU-BBA-BA,5,MJR501,MJR501,MJR501-C,BBA-BA-MJR501-C,False,True,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,4,Same analytics stream across V/VI
+OU-BBA-BA,5,MJR502,MJR502,MJR502,BBA-BA,False,False,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,MDC1,MDC1,MDC1-A,BBA-BA-MDC1-A,False,True,THEORY,THEORY,UPLOAD-11,4,MDC from other stream/department; listed options require college selection
+OU-BBA-BA,5,MDC1,MDC1,MDC1-B,BBA-BA-MDC1-B,False,True,THEORY,THEORY,UPLOAD-11,4,MDC from other stream/department; listed options require college selection
+OU-BBA-BA,5,MDC1,MDC1,MDC1-C,BBA-BA-MDC1-C,False,True,THEORY,THEORY,UPLOAD-11,4,MDC from other stream/department; listed options require college selection
+OU-BBA-BA,5,SEC-1,SEC-1,SEC-1-A,BBA-BA-SEC-1-A,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-1,SEC-1,SEC-1-B,BBA-BA-SEC-1-B,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-1,SEC-1,SEC-1-C,BBA-BA-SEC-1-C,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-1,SEC-1,SEC-1-D,BBA-BA-SEC-1-D,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-2,SEC-2,SEC-2-A,BBA-BA-SEC-2-A,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-2,SEC-2,SEC-2-B,BBA-BA-SEC-2-B,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-2,SEC-2,SEC-2-C,BBA-BA-SEC-2-C,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,VAC1,VAC1-A,BBA-BA-VAC1-A,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,VAC1,VAC1-B,BBA-BA-VAC1-B,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,VAC1,VAC1-C,BBA-BA-VAC1-C,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,VAC1,VAC1-D,BBA-BA-VAC1-D,False,True,THEORY,THEORY,UPLOAD-11,4,
+OU-BBA-BA,6,MJR601,MJR601,MJR601-A,BBA-BA-MJR601-A,False,True,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,5,Same analytics stream across V/VI; Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,MJR601,MJR601,MJR601-B,BBA-BA-MJR601-B,False,True,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,5,Same analytics stream across V/VI; Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,MJR601,MJR601,MJR601-C,BBA-BA-MJR601-C,False,True,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,5,Same analytics stream across V/VI; Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,MJR602,MJR602,MJR602,BBA-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,SEC-3,SEC-3-A,BBA-BA-SEC-3-A,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,SEC-3,SEC-3-B,BBA-BA-SEC-3-B,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,SEC-3,SEC-3-C,BBA-BA-SEC-3-C,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,SEC-3,SEC-3-D,BBA-BA-SEC-3-D,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-4,SEC-4,SEC-4-A,BBA-BA-SEC-4-A,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-4,SEC-4,SEC-4-B,BBA-BA-SEC-4-B,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-4,SEC-4,SEC-4-C,BBA-BA-SEC-4-C,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,VAC2,VAC2-A,BBA-BA-VAC2-A,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,VAC2,VAC2-B,BBA-BA-VAC2-B,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,VAC2,VAC2-C,BBA-BA-VAC2-C,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,VAC2,VAC2-D,BBA-BA-VAC2-D,False,True,THEORY,THEORY,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,,REF-S6-16,REF-S6-16,BBA-BA,True,True,PROJECT,PROJECT,UPLOAD-11,5,Combined 4 credits and 50+50 marks; no paper code in table; Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-REG,1,MJR101,MJR101,MJR101,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,1,MJR102,MJR102,MJR102,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,1,MJR103,MJR103,MJR103,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,1,AEC-I,AEC-I,AEC-I,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,1,SLS-I,SLS-I,SLS-I-A,BBA-REG-SLS-I-A,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,1,SLS-I,SLS-I,SLS-I-B,BBA-REG-SLS-I-B,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,1,SLS-I,SLS-I,SLS-I-C,BBA-REG-SLS-I-C,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,2,MJR201,MJR201,MJR201,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,2,MJR202,MJR202,MJR202,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,2,MJR203,MJR203,MJR203,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,2,AEC-II,AEC-II,AEC-II,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,2,SLS-II,SLS-II,SLS-II-A,BBA-REG-SLS-II-A,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,2,SLS-II,SLS-II,SLS-II-B,BBA-REG-SLS-II-B,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,2,SLS-II,SLS-II,SLS-II-C,BBA-REG-SLS-II-C,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,3,MJR301,MJR301,MJR301,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,3,MJR302,MJR302,MJR302,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,3,MJR303,MJR303,MJR303,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,3,AEC-III,AEC-III,AEC-III,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,3,SLS-III,SLS-III,SLS-III-A,BBA-REG-SLS-III-A,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,3,SLS-III,SLS-III,SLS-III-B,BBA-REG-SLS-III-B,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,3,SLS-III,SLS-III,SLS-III-C,BBA-REG-SLS-III-C,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,4,MJR401,MJR401,MJR401,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,4,MJR402,MJR402,MJR402,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,4,MJR403,MJR403,MJR403,BBA-REG,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-10,3,"Includes Power BI Lab Practical; 50U+30P+20I, no separate code"
+OU-BBA-REG,4,AEC-IV,AEC-IV,AEC-IV,BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,4,SLS-IV,SLS-IV,SLS-IV-A,BBA-REG-SLS-IV-A,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,4,SLS-IV,SLS-IV,SLS-IV-B,BBA-REG-SLS-IV-B,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,4,SLS-IV,SLS-IV,SLS-IV-C,BBA-REG-SLS-IV-C,False,True,THEORY,THEORY,UPLOAD-10,3,
+OU-BBA-REG,5,MJR501(M),MJR501(M),MJR501(M),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(M),MJR502(M),MJR502(M),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(F),MJR501(F),MJR501(F),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(F),MJR502(F),MJR502(F),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(HR),MJR501(HR),MJR501(HR),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(HR),MJR502(HR),MJR502(HR),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(BA),MJR501(BA),MJR501(BA),BBA-REG,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(BA),MJR502(BA),MJR502(BA),BBA-REG,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(CS),MJR501(CS),MJR501(CS),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(CS),MJR502(CS),MJR502(CS),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MDC501,MDC501,MDC501-A,BBA-REG-MDC501-A,False,True,THEORY,THEORY,UPLOAD-10,4,MDC from other stream/department; listed options require college selection
+OU-BBA-REG,5,MDC501,MDC501,MDC501-B,BBA-REG-MDC501-B,False,True,THEORY,THEORY,UPLOAD-10,4,MDC from other stream/department; listed options require college selection
+OU-BBA-REG,5,MDC501,MDC501,MDC501-C,BBA-REG-MDC501-C,False,True,THEORY,THEORY,UPLOAD-10,4,MDC from other stream/department; listed options require college selection
+OU-BBA-REG,5,SEC-1,SEC-1,SEC-1-A,BBA-REG-SEC-1-A,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-1,SEC-1,SEC-1-B,BBA-REG-SEC-1-B,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-1,SEC-1,SEC-1-C,BBA-REG-SEC-1-C,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-1,SEC-1,SEC-1-D,BBA-REG-SEC-1-D,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-2,SEC-2,SEC-2-A,BBA-REG-SEC-2-A,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-2,SEC-2,SEC-2-B,BBA-REG-SEC-2-B,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-2,SEC-2,SEC-2-C,BBA-REG-SEC-2-C,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,VAC1,VAC1-A,BBA-REG-VAC1-A,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,VAC1,VAC1-B,BBA-REG-VAC1-B,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,VAC1,VAC1-C,BBA-REG-VAC1-C,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,VAC1,VAC1-D,BBA-REG-VAC1-D,False,True,THEORY,THEORY,UPLOAD-10,4,
+OU-BBA-REG,6,MJR601(M),MJR601(M),MJR601(M),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(M),MJR602(M),MJR602(M),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(F),MJR601(F),MJR601(F),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(F),MJR602(F),MJR602(F),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(HR),MJR601(HR),MJR601(HR),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(HR),MJR602(HR),MJR602(HR),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(BA),MJR601(BA),MJR601(BA),BBA-REG,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(BA),MJR602(BA),MJR602(BA),BBA-REG,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(CS),MJR601(CS),MJR601(CS),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(CS),MJR602(CS),MJR602(CS),BBA-REG,False,False,THEORY,THEORY,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,SEC-3,SEC-3,SEC-3-A,BBA-REG-SEC-3-A,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-3,SEC-3,SEC-3-B,BBA-REG-SEC-3-B,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-3,SEC-3,SEC-3-C,BBA-REG-SEC-3-C,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-3,SEC-3,SEC-3-D,BBA-REG-SEC-3-D,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-4,SEC-4,SEC-4-A,BBA-REG-SEC-4-A,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-4,SEC-4,SEC-4-B,BBA-REG-SEC-4-B,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-4,SEC-4,SEC-4-C,BBA-REG-SEC-4-C,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,VAC2,VAC2-A,BBA-REG-VAC2-A,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,VAC2,VAC2-B,BBA-REG-VAC2-B,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,VAC2,VAC2-C,BBA-REG-VAC2-C,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,VAC2,VAC2-D,BBA-REG-VAC2-D,False,True,THEORY,THEORY,UPLOAD-10,5,
+OU-BBA-REG,6,,REF-S6-22,REF-S6-22,BBA-REG,True,True,PROJECT,PROJECT,UPLOAD-10,5,Combined 4 credits and 50+50 marks; no paper code in table
+OU-BBA-RET,1,MJR101,MJR101,MJR101,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,1,MJR102,MJR102,MJR102,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,1,MNR103,MNR103,MNR103,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,1,DSC104,DSC104,DSC104,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,1,AEC-I,AEC-I,AEC-I,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,2,MJR201,MJR201,MJR201,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,2,MJR202,MJR202,MJR202,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,2,MNR203,MNR203,MNR203,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,2,DSC204,DSC204,DSC204,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,2,AEC-II,AEC-II,AEC-II,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,3,MJR301,MJR301,MJR301,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,3,MJR302,MJR302,MJR302,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,3,MNR303,MNR303,MNR303,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,3,DSC304,DSC304,DSC304,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,3,AEC-III,AEC-III,AEC-III,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,4,MJR401,MJR401,MJR401,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,4,MJR402,MJR402,MJR402,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,4,MNR403,MNR403,MNR403,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,4,DSC404,DSC404,DSC404,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,4,AEC-IV,AEC-IV,AEC-IV,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,5,SEC-I,SEC-I,SEC-I,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,5,VAC-I,VAC-I,VAC-I,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,5,,REF-S5-03,REF-S5-03,BBA-RET,True,True,INTERNSHIP,PRACTICAL,UPLOAD-04,3,No paper code or marks in table; proposed local reference identifier only; BD-ACE-01: mapped from INTERNSHIP to PRACTICAL
+OU-BBA-RET,6,SEC-II,SEC-II,SEC-II,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,6,VAC,VAC,VAC,BBA-RET,False,False,THEORY,THEORY,UPLOAD-04,3,
+OU-BBA-RET,6,,REF-S6-03,REF-S6-03,BBA-RET,True,True,INTERNSHIP,PRACTICAL,UPLOAD-04,3,No paper code or marks in table; proposed local reference identifier only; BD-ACE-01: mapped from INTERNSHIP to PRACTICAL
+OU-BCA-REG,1,CC101,CC101,CC101,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,1,CC102,CC102,CC102,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC101,SEC101,SEC101,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC102,SEC102,SEC102,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,1,AEC101,AEC101,AEC101,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,1,CC102P,CC102P,CC102P,BCA-REG,False,False,LAB,LAB,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC101P,SEC101P,SEC101P,BCA-REG,False,False,LAB,LAB,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC102P,SEC102P,SEC102P,BCA-REG,False,False,LAB,LAB,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC103,CC103,CC103,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC104,CC104,CC104,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC105,CC105,CC105,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,2,SEC103,SEC103,SEC103,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,2,VAC101,VAC101,VAC101,BCA-REG,False,False,THEORY,THEORY,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC104P,CC104P,CC104P,BCA-REG,False,False,LAB,LAB,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC105P,CC105P,CC105P,BCA-REG,False,False,LAB,LAB,BCA-R25-I-II,5,
+OU-BCA-REG,2,SEC103P,SEC103P,SEC103P,BCA-REG,False,False,LAB,LAB,BCA-R25-I-II,5,
+OU-BCA-REG,3,PCC301,PCC301,PCC301,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PCC302,PCC302,PCC302,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PCC303,PCC303,PCC303,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PCC304,PCC304,PCC304,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,4,
+OU-BCA-REG,3,HSC305,HSC305,HSC305,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,4,
+OU-BCA-REG,3,LCC301,LCC301,LCC301,BCA-REG,False,False,LAB,LAB,BCA-R25-III-IV,4,
+OU-BCA-REG,3,LCC302,LCC302,LCC302,BCA-REG,False,False,LAB,LAB,BCA-R25-III-IV,4,
+OU-BCA-REG,3,LCC304,LCC304,LCC304,BCA-REG,False,False,LAB,LAB,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PEC306,PEC306,PEC306-306,BCA-REG-PEC306-306,False,True,THEORY,THEORY,BCA-R25-III-IV,4,Pair with LEC306; verify linked selection rule
+OU-BCA-REG,3,LEC306,LEC306,LEC306-306,BCA-REG-LEC306-306,False,True,LAB,LAB,BCA-R25-III-IV,4,Pair with PEC306; verify linked selection rule
+OU-BCA-REG,3,PEC307,PEC307,PEC307-307,BCA-REG-PEC307-307,False,True,THEORY,THEORY,BCA-R25-III-IV,4,Pair with LEC307; verify linked selection rule
+OU-BCA-REG,3,LEC307,LEC307,LEC307-307,BCA-REG-LEC307-307,False,True,LAB,LAB,BCA-R25-III-IV,4,Pair with PEC307; verify linked selection rule
+OU-BCA-REG,3,PEC308,PEC308,PEC308-308,BCA-REG-PEC308-308,False,True,THEORY,THEORY,BCA-R25-III-IV,4,Pair with LEC308; verify linked selection rule
+OU-BCA-REG,3,LEC308,LEC308,LEC308-308,BCA-REG-LEC308-308,False,True,LAB,LAB,BCA-R25-III-IV,4,Pair with PEC308; verify linked selection rule
+OU-BCA-REG,4,PCC401,PCC401,PCC401,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC402,PCC402,PCC402,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC403,PCC403,PCC403,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC404,PCC404,PCC404,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC405,PCC405,PCC405,BCA-REG,False,False,THEORY,THEORY,BCA-R25-III-IV,5,
+OU-BCA-REG,4,LCC402,LCC402,LCC402,BCA-REG,False,False,LAB,LAB,BCA-R25-III-IV,5,
+OU-BCA-REG,4,LCC404,LCC404,LCC404,BCA-REG,False,False,LAB,LAB,BCA-R25-III-IV,5,
+OU-BCA-REG,4,LCC405,LCC405,LCC405,BCA-REG,False,False,LAB,LAB,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PEC406,PEC406,PEC406-406,BCA-REG-PEC406-406,False,True,THEORY,THEORY,BCA-R25-III-IV,5,Pair with LEC406; verify linked selection rule
+OU-BCA-REG,4,LEC406,LEC406,LEC406-406,BCA-REG-LEC406-406,False,True,LAB,LAB,BCA-R25-III-IV,5,Pair with PEC406; verify linked selection rule
+OU-BCA-REG,4,PEC407,PEC407,PEC407-407,BCA-REG-PEC407-407,False,True,THEORY,THEORY,BCA-R25-III-IV,5,Pair with LEC407; verify linked selection rule
+OU-BCA-REG,4,LEC407,LEC407,LEC407-407,BCA-REG-LEC407-407,False,True,LAB,LAB,BCA-R25-III-IV,5,Pair with PEC407; verify linked selection rule
+OU-BCA-REG,5,BCA501,BCA501,BCA501,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,2,
+OU-BCA-REG,5,BCA502,BCA502,BCA502,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,2,
+OU-BCA-REG,5,BCA503,BCA503,BCA503,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,2,
+OU-BCA-REG,5,BCA504,BCA504,BCA504,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,2,
+OU-BCA-REG,5,BCA510,BCA510,BCA510,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,2,
+OU-BCA-REG,5,BCA511,BCA511,BCA511,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,2,
+OU-BCA-REG,5,BCA512,BCA512,BCA512,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,2,
+OU-BCA-REG,5,BCA550,BCA550,BCA550,BCA-REG,False,False,LAB,LAB,UPLOAD-32,2,Scheme table used; detail page 12 repeats BCA551 for DOT NET Lab
+OU-BCA-REG,5,BCA551,BCA551,BCA551,BCA-REG,False,False,LAB,LAB,UPLOAD-32,2,Scheme table used; detail page 12 repeats BCA551 for DOT NET Lab
+OU-BCA-REG,5,BCA552,BCA552,BCA552,BCA-REG,False,False,LAB,LAB,UPLOAD-32,2,Scheme table used; detail page 12 repeats BCA551 for DOT NET Lab
+OU-BCA-REG,6,BCA601,BCA601,BCA601,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,13,
+OU-BCA-REG,6,BCA602,BCA602,BCA602,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,13,
+OU-BCA-REG,6,BCA603,BCA603,BCA603,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,13,
+OU-BCA-REG,6,BCA604,BCA604,BCA604,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,13,
+OU-BCA-REG,6,BCA605,BCA605,BCA605,BCA-REG,False,False,THEORY,THEORY,UPLOAD-32,13,
+OU-BCA-REG,6,BCA651,BCA651,BCA651,BCA-REG,False,False,LAB,LAB,UPLOAD-32,13,
+OU-BCA-REG,6,BCA652,BCA652,BCA652,BCA-REG,False,False,PROJECT,PROJECT,UPLOAD-32,13,Proposed scheme table
+OU-BCOM-BA,1,AEC1,AEC1,AEC1,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,1,SLS1,SLS1,SLS1,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,1,MJR101,MJR101,MJR101,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,1,MJR102,MJR102,MJR102,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,1,MJR103,MJR103,MJR103,BCOM-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,2,AEC2,AEC2,AEC2,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,2,SLS2,SLS2,SLS2,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,2,MJR201,MJR201,MJR201,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,2,MJR202,MJR202,MJR202,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,2,MJR203,MJR203,MJR203,BCOM-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,3,AEC3,AEC3,AEC3,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,3,SLS3,SLS3,SLS3,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,3,MJR301,MJR301,MJR301,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,3,MJR302,MJR302,MJR302,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,3,MJR303,MJR303,MJR303,BCOM-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,4,AEC4,AEC4,AEC4,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,4,SLS4,SLS4,SLS4,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,4,MJR401,MJR401,MJR401,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,4,MJR402,MJR402,MJR402,BCOM-BA,False,False,THEORY,THEORY,UPLOAD-03,2,
+OU-BCOM-BA,4,MJR403,MJR403,MJR403,BCOM-BA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,5,MJR501,MJR501,MJR501-A,BCOM-BA-MJR501-A,False,True,THEORY,THEORY,UPLOAD-03,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR501,MJR501,MJR501-B,BCOM-BA-MJR501-B,False,True,THEORY,THEORY,UPLOAD-03,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR501,MJR501,MJR501-C,BCOM-BA-MJR501-C,False,True,THEORY,THEORY,UPLOAD-03,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR502,MJR502,MJR502-A,BCOM-BA-MJR502-A,False,True,REVIEW_COMBINED,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR502,MJR502,MJR502-B,BCOM-BA-MJR502-B,False,True,REVIEW_COMBINED,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR502,MJR502,MJR502-C,BCOM-BA-MJR502-C,False,True,REVIEW_COMBINED,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MDC503,MDC503,MDC503-A,BCOM-BA-MDC503-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MDC503,MDC503,MDC503-B,BCOM-BA-MDC503-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC1,SEC1,SEC1-A,BCOM-BA-SEC1-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC1,SEC1,SEC1-B,BCOM-BA-SEC1-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC1,SEC1,SEC1-C,BCOM-BA-SEC1-C,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC2,SEC2,SEC2-A,BCOM-BA-SEC2-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC2,SEC2,SEC2-B,BCOM-BA-SEC2-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC2,SEC2,SEC2-C,BCOM-BA-SEC2-C,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,VAC1,VAC1,VAC1-A,BCOM-BA-VAC1-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,5,VAC1,VAC1,VAC1-B,BCOM-BA-VAC1-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,6,MJR601,MJR601,MJR601-A,BCOM-BA-MJR601-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR601,MJR601,MJR601-B,BCOM-BA-MJR601-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR601,MJR601,MJR601-C,BCOM-BA-MJR601-C,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR602,MJR602,MJR602-A,BCOM-BA-MJR602-A,False,True,REVIEW_COMBINED,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR602,MJR602,MJR602-B,BCOM-BA-MJR602-B,False,True,REVIEW_COMBINED,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR602,MJR602,MJR602-C,BCOM-BA-MJR602-C,False,True,REVIEW_COMBINED,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC3,SEC3,SEC3-A,BCOM-BA-SEC3-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC3,SEC3,SEC3-B,BCOM-BA-SEC3-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC4,SEC4,SEC4-A,BCOM-BA-SEC4-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC4,SEC4,SEC4-B,BCOM-BA-SEC4-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,VAC2,VAC2,VAC2-A,BCOM-BA-VAC2-A,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,6,VAC2,VAC2,VAC2-B,BCOM-BA-VAC2-B,False,True,THEORY,THEORY,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,6,RMP603,RMP603,RMP603,BCOM-BA,False,False,COMBINED_RESEARCH_PROJECT,PROJECT,UPLOAD-03,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-BCOM-CA,1,AEC1,AEC1,AEC1,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,1,SLS1,SLS1,SLS1,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,1,MJR101,MJR101,MJR101,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,1,MJR102,MJR102,MJR102,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,1,MJR103,MJR103,MJR103,BCOM-CA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,2,AEC2,AEC2,AEC2,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,2,SLS2,SLS2,SLS2,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,2,MJR201,MJR201,MJR201,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,2,MJR202,MJR202,MJR202,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,2,MJR203,MJR203,MJR203,BCOM-CA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,3,AEC3,AEC3,AEC3,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,3,SLS3,SLS3,SLS3,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,3,MJR301,MJR301,MJR301,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,3,MJR302,MJR302,MJR302,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,3,MJR303,MJR303,MJR303,BCOM-CA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,4,AEC4,AEC4,AEC4,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,4,SLS4,SLS4,SLS4,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,4,MJR401,MJR401,MJR401,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,4,MJR402,MJR402,MJR402,BCOM-CA,False,False,THEORY,THEORY,BCOM-CA-2026,2,
+OU-BCOM-CA,4,MJR403,MJR403,MJR403,BCOM-CA,False,False,COMBINED_THEORY_PRACTICAL,THEORY,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,5,MJR501,MJR501,MJR501-A,BCOM-CA-MJR501-A,False,True,THEORY,THEORY,BCOM-CA-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR501,MJR501,MJR501-B,BCOM-CA-MJR501-B,False,True,THEORY,THEORY,BCOM-CA-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR501,MJR501,MJR501-C,BCOM-CA-MJR501-C,False,True,THEORY,THEORY,BCOM-CA-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR502,MJR502,MJR502-A,BCOM-CA-MJR502-A,False,True,REVIEW_COMBINED,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR502,MJR502,MJR502-B,BCOM-CA-MJR502-B,False,True,REVIEW_COMBINED,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR502,MJR502,MJR502-C,BCOM-CA-MJR502-C,False,True,REVIEW_COMBINED,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC1,SEC1,SEC1-A,BCOM-CA-SEC1-A,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC1,SEC1,SEC1-B,BCOM-CA-SEC1-B,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC1,SEC1,SEC1-C,BCOM-CA-SEC1-C,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC2,SEC2,SEC2-A,BCOM-CA-SEC2-A,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC2,SEC2,SEC2-B,BCOM-CA-SEC2-B,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC2,SEC2,SEC2-C,BCOM-CA-SEC2-C,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,VAC1,VAC1,VAC1-A,BCOM-CA-VAC1-A,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,5,VAC1,VAC1,VAC1-B,BCOM-CA-VAC1-B,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,6,MJR601,MJR601,MJR601-A,BCOM-CA-MJR601-A,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR601,MJR601,MJR601-B,BCOM-CA-MJR601-B,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR601,MJR601,MJR601-C,BCOM-CA-MJR601-C,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR602,MJR602,MJR602-A,BCOM-CA-MJR602-A,False,True,REVIEW_COMBINED,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR602,MJR602,MJR602-B,BCOM-CA-MJR602-B,False,True,REVIEW_COMBINED,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR602,MJR602,MJR602-C,BCOM-CA-MJR602-C,False,True,REVIEW_COMBINED,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC3,SEC3,SEC3-A,BCOM-CA-SEC3-A,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC3,SEC3,SEC3-B,BCOM-CA-SEC3-B,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC4,SEC4,SEC4-A,BCOM-CA-SEC4-A,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC4,SEC4,SEC4-B,BCOM-CA-SEC4-B,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,VAC2,VAC2,VAC2-A,BCOM-CA-VAC2-A,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,6,VAC2,VAC2,VAC2-B,BCOM-CA-VAC2-B,False,True,THEORY,THEORY,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,6,RMP603,RMP603,RMP603,BCOM-CA,False,False,COMBINED_RESEARCH_PROJECT,PROJECT,BCOM-CA-2026,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-BCOM-GEN,1,AEC1,AEC1,AEC1,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,1,SLS1,SLS1,SLS1,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,1,MJR101,MJR101,MJR101,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,1,MJR102,MJR102,MJR102,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,1,MJR103,MJR103,MJR103,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,AEC2,AEC2,AEC2,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,SLS2,SLS2,SLS2,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,2,MJR201,MJR201,MJR201,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,MJR202,MJR202,MJR202,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,MJR203,MJR203,MJR203,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,AEC3,AEC3,AEC3,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,SLS3,SLS3,SLS3,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,3,MJR301,MJR301,MJR301,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,MJR302,MJR302,MJR302,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,MJR303,MJR303,MJR303,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,AEC4,AEC4,AEC4,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,SLS4,SLS4,SLS4,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,4,MJR401,MJR401,MJR401,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,MJR402,MJR402,MJR402,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,MJR403,MJR403,MJR403,BCOM-GEN,False,False,THEORY,THEORY,BCOM-GEN-2026,2,
+OU-BCOM-GEN,5,MJR501,MJR501,MJR501-A,BCOM-GEN-MJR501-A,False,True,THEORY,THEORY,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR501,MJR501,MJR501-B,BCOM-GEN-MJR501-B,False,True,THEORY,THEORY,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR501,MJR501,MJR501-C,BCOM-GEN-MJR501-C,False,True,THEORY,THEORY,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR502,MJR502,MJR502-A,BCOM-GEN-MJR502-A,False,True,THEORY,THEORY,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR502,MJR502,MJR502-B,BCOM-GEN-MJR502-B,False,True,THEORY,THEORY,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR502,MJR502,MJR502-C,BCOM-GEN-MJR502-C,False,True,THEORY,THEORY,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC1,SEC1,SEC1-A,BCOM-GEN-SEC1-A,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC1,SEC1,SEC1-B,BCOM-GEN-SEC1-B,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC1,SEC1,SEC1-C,BCOM-GEN-SEC1-C,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC2,SEC2,SEC2-A,BCOM-GEN-SEC2-A,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC2,SEC2,SEC2-B,BCOM-GEN-SEC2-B,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC2,SEC2,SEC2-C,BCOM-GEN-SEC2-C,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,VAC1,VAC1,VAC1-A,BCOM-GEN-VAC1-A,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,5,VAC1,VAC1,VAC1-B,BCOM-GEN-VAC1-B,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,6,MJR601,MJR601,MJR601-A,BCOM-GEN-MJR601-A,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR601,MJR601,MJR601-B,BCOM-GEN-MJR601-B,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR601,MJR601,MJR601-C,BCOM-GEN-MJR601-C,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR602,MJR602,MJR602-A,BCOM-GEN-MJR602-A,False,True,REVIEW_COMBINED,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR602,MJR602,MJR602-B,BCOM-GEN-MJR602-B,False,True,REVIEW_COMBINED,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR602,MJR602,MJR602-C,BCOM-GEN-MJR602-C,False,True,REVIEW_COMBINED,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC3,SEC3,SEC3-A,BCOM-GEN-SEC3-A,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC3,SEC3,SEC3-B,BCOM-GEN-SEC3-B,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC4,SEC4,SEC4-A,BCOM-GEN-SEC4-A,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC4,SEC4,SEC4-B,BCOM-GEN-SEC4-B,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,VAC2,VAC2,VAC2-A,BCOM-GEN-VAC2-A,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,6,VAC2,VAC2,VAC2-B,BCOM-GEN-VAC2-B,False,True,THEORY,THEORY,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,6,RMP603,RMP603,RMP603,BCOM-GEN,False,False,COMBINED_RESEARCH_PROJECT,PROJECT,BCOM-GEN-2026,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-BCOM-HONS,1,AEC1,AEC1,AEC1,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,1,MJR101,MJR101,MJR101,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,1,MJR102,MJR102,MJR102,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,1,MJR103,MJR103,MJR103,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,1,MJR104,MJR104,MJR104,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,2,AEC2,AEC2,AEC2,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR201,MJR201,MJR201,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR202,MJR202,MJR202,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR203,MJR203,MJR203,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR204,MJR204,MJR204,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,3,AEC3,AEC3,AEC3,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR301,MJR301,MJR301,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR302,MJR302,MJR302,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR303,MJR303,MJR303,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR304,MJR304,MJR304,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,4,AEC4,AEC4,AEC4,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR401,MJR401,MJR401,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR402,MJR402,MJR402,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR403,MJR403,MJR403,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR404,MJR404,MJR404,BCOM-HONS,False,False,THEORY,THEORY,UPLOAD-02,2,
+OU-BCOM-HONS,5,MJR501,MJR501,MJR501-A,BCOM-HONS-MJR501-A,False,True,THEORY,THEORY,UPLOAD-02,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR501,MJR501,MJR501-B,BCOM-HONS-MJR501-B,False,True,THEORY,THEORY,UPLOAD-02,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR501,MJR501,MJR501-C,BCOM-HONS-MJR501-C,False,True,THEORY,THEORY,UPLOAD-02,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR502,MJR502,MJR502-A,BCOM-HONS-MJR502-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR502,MJR502,MJR502-B,BCOM-HONS-MJR502-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR502,MJR502,MJR502-C,BCOM-HONS-MJR502-C,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC1,SEC1,SEC1-A,BCOM-HONS-SEC1-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC1,SEC1,SEC1-B,BCOM-HONS-SEC1-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC1,SEC1,SEC1-C,BCOM-HONS-SEC1-C,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC2,SEC2,SEC2-A,BCOM-HONS-SEC2-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC2,SEC2,SEC2-B,BCOM-HONS-SEC2-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC2,SEC2,SEC2-C,BCOM-HONS-SEC2-C,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,VAC1,VAC1,VAC1-A,BCOM-HONS-VAC1-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,5,VAC1,VAC1,VAC1-B,BCOM-HONS-VAC1-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,6,MJR601,MJR601,MJR601-A,BCOM-HONS-MJR601-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR601,MJR601,MJR601-B,BCOM-HONS-MJR601-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR601,MJR601,MJR601-C,BCOM-HONS-MJR601-C,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR602,MJR602,MJR602-A,BCOM-HONS-MJR602-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR602,MJR602,MJR602-B,BCOM-HONS-MJR602-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR602,MJR602,MJR602-C,BCOM-HONS-MJR602-C,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC3,SEC3,SEC3-A,BCOM-HONS-SEC3-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC3,SEC3,SEC3-B,BCOM-HONS-SEC3-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC4,SEC4,SEC4-A,BCOM-HONS-SEC4-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC4,SEC4,SEC4-B,BCOM-HONS-SEC4-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,VAC2,VAC2,VAC2-A,BCOM-HONS-VAC2-A,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,6,VAC2,VAC2,VAC2-B,BCOM-HONS-VAC2-B,False,True,THEORY,THEORY,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,6,RMP603,RMP603,RMP603,BCOM-HONS,False,False,COMBINED_RESEARCH_PROJECT,PROJECT,UPLOAD-02,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-MA-ENG,1,ENG101,ENG101,ENG101,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,1,ENG102,ENG102,ENG102,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,1,ENG103,ENG103,ENG103,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,1,ENG104,ENG104,ENG104,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,1,ENG105,ENG105,ENG105,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,1,,REF-S1-06,REF-S1-06,MA-ENG,True,True,THEORY,THEORY,UPLOAD-26,1,"Mandatory non-credit, no code in table"
+OU-MA-ENG,2,ENG201,ENG201,ENG201,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,2,ENG202,ENG202,ENG202,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,2,ENG203,ENG203,ENG203,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,2,ENG204,ENG204,ENG204,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,2,ENG205,ENG205,ENG205,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,2,,REF-S2-06,REF-S2-06,MA-ENG,True,True,THEORY,THEORY,UPLOAD-26,1,No code in scheme; marks from p2
+OU-MA-ENG,3,ENG301,ENG301,ENG301,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG302,ENG302,ENG302,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG303,ENG303,ENG303,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,ENG304,ENG304-A,MA-ENG-ENG304-A,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,ENG304,ENG304-B,MA-ENG-ENG304-B,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,ENG304,ENG304-C,MA-ENG-ENG304-C,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,ENG304,ENG304-D,MA-ENG-ENG304-D,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,ENG305,ENG305-A,MA-ENG-ENG305-A,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,ENG305,ENG305-B,MA-ENG-ENG305-B,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,ENG305,ENG305-C,MA-ENG-ENG305-C,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,ENG305,ENG305-D,MA-ENG-ENG305-D,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,3,,REF-S3-12,REF-S3-12,MA-ENG,True,True,SEMINAR,SEMINAR,UPLOAD-26,1,No code in scheme; marks p2
+OU-MA-ENG,4,ENG401,ENG401,ENG401,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,4,ENG402,ENG402,ENG402,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,4,ENG403,ENG403,ENG403,MA-ENG,False,False,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,ENG404,ENG404-A,MA-ENG-ENG404-A,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,ENG404,ENG404-B,MA-ENG-ENG404-B,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,ENG404,ENG404-C,MA-ENG-ENG404-C,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,ENG404,ENG404-D,MA-ENG-ENG404-D,False,True,THEORY,THEORY,UPLOAD-26,1,
+OU-MA-ENG,4,ENG405,ENG405,ENG405,MA-ENG,False,False,PROJECT,PROJECT,UPLOAD-26,1,
+OU-MA-ENG,4,,REF-S4-09,REF-S4-09,MA-ENG,True,True,THEORY,THEORY,UPLOAD-26,1,No code in scheme; marks p2
+OU-MA-HIS,1,HIST-101,HIST-101,HIST-101,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-102,HIST-102,HIST-102,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-103,HIST-103,HIST-103,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-104,HIST-104,HIST-104,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-105,HIST-105,HIST-105,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-201,HIST-201,HIST-201,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-202,HIST-202,HIST-202,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-203,HIST-203,HIST-203,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-204,HIST-204,HIST-204,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-205,HIST-205,HIST-205,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,2,
+OU-MA-HIS,2,,REF-S2-06,REF-S2-06,MA-HIS,True,True,THEORY,THEORY,UPLOAD-17,2,No paper code in scheme
+OU-MA-HIS,3,HIST-301,HIST-301,HIST-301,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-302,HIST-302,HIST-302,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-303,HIST-303,HIST-303,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-304,HIST-304,HIST-304-A,MA-HIS-HIST-304-A,False,True,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-304,HIST-304,HIST-304-B,MA-HIS-HIST-304-B,False,True,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-305,HIST-305,HIST-305-A,MA-HIS-HIST-305-A,False,True,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-305,HIST-305,HIST-305-B,MA-HIS-HIST-305-B,False,True,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,3,,REF-S3-08,REF-S3-08,MA-HIS,True,True,SEMINAR,SEMINAR,UPLOAD-17,3,No paper code in scheme
+OU-MA-HIS,4,HIST-401,HIST-401,HIST-401,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-402,HIST-402,HIST-402,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-403,HIST-403,HIST-403,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-404,HIST-404,HIST-404,MA-HIS,False,False,THEORY,THEORY,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-405,HIST-405,HIST-405,MA-HIS,False,False,PROJECT,PROJECT,UPLOAD-17,3,
+OU-MA-HIS,4,,REF-S4-06,REF-S4-06,MA-HIS,True,True,THEORY,THEORY,UPLOAD-17,3,No code in scheme
+OU-MBA-DAY,1,MB101,MB101,MB101,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,13,
+OU-MBA-DAY,1,MB102,MB102,MB102,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,13,
+OU-MBA-DAY,1,MB103,MB103,MB103,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,13,
+OU-MBA-DAY,1,MB104,MB104,MB104,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,13,
+OU-MBA-DAY,1,MB105,MB105,MB105,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,13,
+OU-MBA-DAY,1,MB106,MB106,MB106,MBA-DAY,False,False,COMBINED_THEORY_PRACTICAL,THEORY,UPLOAD-28,13,
+OU-MBA-DAY,1,MB107,MB107,MB107,MBA-DAY,False,False,LAB,LAB,UPLOAD-28,13,
+OU-MBA-DAY,2,MB201,MB201,MB201,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,14,
+OU-MBA-DAY,2,MB202,MB202,MB202,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,14,
+OU-MBA-DAY,2,MB203,MB203,MB203,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,14,
+OU-MBA-DAY,2,MB204,MB204,MB204,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,14,
+OU-MBA-DAY,2,MB205,MB205,MB205,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,14,
+OU-MBA-DAY,2,MB206,MB206,MB206,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,14,
+OU-MBA-DAY,2,MB207,MB207,MB207,MBA-DAY,False,False,SEMINAR,SEMINAR,UPLOAD-28,14,50 marks converted to grade; not included in printed 600 marks
+OU-MBA-DAY,3,MB301,MB301,MB301,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,
+OU-MBA-DAY,3,MB302,MB302,MB302,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,
+OU-MBA-DAY,3,MB303,MB303,MB303,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,
+OU-MBA-DAY,3,MB304-F-I,MB304-F-I,MB304-F-I,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-F-II,MB304-F-II,MB304-F-II,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-M-I,MB304-M-I,MB304-M-I,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-M-II,MB304-M-II,MB304-M-II,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-HR-I,MB304-HR-I,MB304-HR-I,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-HR-II,MB304-HR-II,MB304-HR-II,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB-304-E-I,MB-304-E-I,MB-304-E-I,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-E-II,MB304-E-II,MB304-E-II,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-S-I,MB304-S-I,MB304-S-I,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-S-II,MB304-S-II,MB304-S-II,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB305,MB305,MB305,MBA-DAY,False,False,PRACTICAL,PRACTICAL,UPLOAD-28,44,
+OU-MBA-DAY,3,MB306,MB306,MB306,MBA-DAY,False,False,PROJECT,PROJECT,UPLOAD-28,44,
+OU-MBA-DAY,4,MB401,MB401,MB401,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,
+OU-MBA-DAY,4,MB402,MB402,MB402,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,
+OU-MBA-DAY,4,MB403,MB403,MB403,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,
+OU-MBA-DAY,4,MB404-F-III,MB404-F-III,MB404-F-III,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-F-IV,MB404-F-IV,MB404-F-IV,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-M-III,MB404-M-III,MB404-M-III,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB-404-M-IV,MB-404-M-IV,MB-404-M-IV,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-HR-III,MB404-HR-III,MB404-HR-III,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-HR-IV,MB404-HR-IV,MB404-HR-IV,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-E-III,MB404-E-III,MB404-E-III,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-E-IV,MB404-E-IV,MB404-E-IV,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-S-III,MB404-S-III,MB404-S-III,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-S-IV,MB404-S-IV,MB404-S-IV,MBA-DAY,False,False,THEORY,THEORY,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB405,MB405,MB405,MBA-DAY,False,False,PROJECT,PROJECT,UPLOAD-28,77,
+OU-MBA-DAY,4,MB406,MB406,MB406,MBA-DAY,False,False,VIVA,PRACTICAL,UPLOAD-28,77,BD-ACE-01: mapped from VIVA to PRACTICAL
+OU-MCA-REG,1,PCC101,PCC101,PCC101,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,1,PCC102,PCC102,PCC102,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,1,PCC103,PCC103,PCC103,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,1,PCC104,PCC104,PCC104,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,1,PCC105,PCC105,PCC105,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,1,MGC106,MGC106,MGC106,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,1,LCC102,LCC102,LCC102,MCA-REG,False,False,LAB,LAB,UPLOAD-31,8,
+OU-MCA-REG,1,LCC103,LCC103,LCC103,MCA-REG,False,False,LAB,LAB,UPLOAD-31,8,
+OU-MCA-REG,1,HSC110,HSC110,HSC110,MCA-REG,False,False,LAB,LAB,UPLOAD-31,8,
+OU-MCA-REG,2,PCC201,PCC201,PCC201,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,2,PCC202,PCC202,PCC202,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,2,PCC203,PCC203,PCC203,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,2,PCC204,PCC204,PCC204,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,2,PCC205,PCC205,PCC205,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,2,PCC206,PCC206,PCC206,MCA-REG,False,False,THEORY,THEORY,UPLOAD-31,8,
+OU-MCA-REG,2,LCC202,LCC202,LCC202,MCA-REG,False,False,LAB,LAB,UPLOAD-31,8,
+OU-MCA-REG,2,LCC203,LCC203,LCC203,MCA-REG,False,False,LAB,LAB,UPLOAD-31,8,
+OU-MCA-REG,2,LCC204,LCC204,LCC204,MCA-REG,False,False,LAB,LAB,UPLOAD-31,8,
+OU-MCA-REG,3,PCC301,PCC301,PCC301,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PCC302,PCC302,PCC302,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PCC303,PCC303,PCC303,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PCC304,PCC304,PCC304,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC311,PEC311,PEC311,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC312,PEC312,PEC312,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC313,PEC313,PEC313,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC314,PEC314,PEC314,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC315,PEC315,PEC315,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC321,PEC321,PEC321,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC322,PEC322,PEC322,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC323,PEC323,PEC323,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC324,PEC324,PEC324,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,PEC325,PEC325,PEC325,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,5,
+OU-MCA-REG,3,LCC351,LCC351,LCC351,MCA-REG,False,False,LAB,LAB,UPLOAD-29,5,
+OU-MCA-REG,3,LCC352,LCC352,LCC352,MCA-REG,False,False,LAB,LAB,UPLOAD-29,5,
+OU-MCA-REG,3,LCC353,LCC353,LCC353,MCA-REG,False,False,LAB,LAB,UPLOAD-29,5,
+OU-MCA-REG,3,SIP321,SIP321,SIP321,MCA-REG,False,False,INTERNSHIP,PRACTICAL,UPLOAD-29,5,"R26 SIP310 is noted after sem II, credits awarded in III; R24 SIP321 used as the reference, not double counted; BD-ACE-01: mapped from INTERNSHIP to PRACTICAL"
+OU-MCA-REG,4,PEC411,PEC411,PEC411,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC412,PEC412,PEC412,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC413,PEC413,PEC413,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC414,PEC414,PEC414,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC415,PEC415,PEC415,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC421,PEC421,PEC421,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC422,PEC422,PEC422,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC423,PEC423,PEC423,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC424,PEC424,PEC424,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PEC425,PEC425,PEC425,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,OE431,OE431,OE431,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,OE432,OE432,OE432,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,OE433,OE433,OE433,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,OE434,OE434,OE434,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,OE435,OE435,OE435,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,OE436,OE436,OE436,MCA-REG,False,False,THEORY,THEORY,UPLOAD-29,6,
+OU-MCA-REG,4,PROJ401,PROJ401,PROJ401,MCA-REG,False,False,PROJECT,PROJECT,UPLOAD-29,6,
+OU-MSC-CS,1,CS101T,CS101T,CS101T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS102T,CS102T,CS102T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS103T,CS103T,CS103T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS104T,CS104T,CS104T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS105L,CS105L,CS105L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,1,CS106L,CS106L,CS106L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,1,CS107L,CS107L,CS107L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,1,CS108L,CS108L,CS108L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS201T,CS201T,CS201T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS202T,CS202T,CS202T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS203T,CS203T,CS203T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS204T,CS204T,CS204T,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS205L,CS205L,CS205L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS206L,CS206L,CS206L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS207L,CS207L,CS207L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS208L,CS208L,CS208L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,3,CS301,CS301,CS301,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS302,CS302,CS302,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS303A,CS303A,CS303A-A,MSC-CS-CS303A-A,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS303B,CS303B,CS303B-B,MSC-CS-CS303B-B,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS304A,CS304A,CS304A-A,MSC-CS-CS304A-A,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS304B,CS304B,CS304B-B,MSC-CS-CS304B-B,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS304C,CS304C,CS304C-C,MSC-CS-CS304C-C,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS305L,CS305L,CS305L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS306L,CS306L,CS306L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS307L,CS307L,CS307L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS308L,CS308L,CS308L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS309,CS309,CS309,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-III-IV,1,Detailed syllabus p28 confirms theory and external 50; not non-credit
+OU-MSC-CS,4,CS401,CS401,CS401,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,4,CS402,CS402,CS402,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,4,CS403A,CS403A,CS403A-A,MSC-CS-CS403A-A,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,4,CS403B,CS403B,CS403B-B,MSC-CS-CS403B-B,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,4,CS403C,CS403C,CS403C-C,MSC-CS-CS403C-C,False,True,THEORY,THEORY,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,4,CS404,CS404,CS404,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,4,CS405L,CS405L,CS405L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-III-IV,1,Examination scheme p1 shows total 50; component split blank
+OU-MSC-CS,4,CS406L,CS406L,CS406L,MSC-CS,False,False,LAB,LAB,MSC-CS-2025-III-IV,1,Examination scheme p1 shows total 50; component split blank
+OU-MSC-CS,4,CS407P,CS407P,CS407P,MSC-CS,False,False,PROJECT,PROJECT,MSC-CS-2025-III-IV,1,Combined project/internship option; PROJECT proposed for canonical mapping
+OU-MSC-CS,4,CS408,CS408,CS408,MSC-CS,False,False,THEORY,THEORY,MSC-CS-2025-III-IV,1,"Scheme p1 assigns IV; detailed p46 header says III (conflict), 15 internal + 35 external on p46; confirm before certification"
+OU-MSC-DS,1,MDS-101,MDS-101,MDS-101,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-102,MDS-102,MDS-102,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-103,MDS-103,MDS-103,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-104,MDS-104,MDS-104-A,MSC-DS-MDS-104-A,False,True,THEORY,THEORY,UPLOAD-20,1,Theory/lab paired options
+OU-MSC-DS,1,MDS-104,MDS-104,MDS-104-B,MSC-DS-MDS-104-B,False,True,THEORY,THEORY,UPLOAD-20,1,Theory/lab paired options
+OU-MSC-DS,1,MDS-105,MDS-105,MDS-105,MSC-DS,False,False,LAB,LAB,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-106,MDS-106,MDS-106-A,MSC-DS-MDS-106-A,False,True,LAB,LAB,UPLOAD-20,1,Pair with MDS-104
+OU-MSC-DS,1,MDS-106,MDS-106,MDS-106-B,MSC-DS-MDS-106-B,False,True,LAB,LAB,UPLOAD-20,1,Pair with MDS-104
+OU-MSC-DS,2,MDS-201,MDS-201,MDS-201,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-202,MDS-202,MDS-202,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-203,MDS-203,MDS-203,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-204,MDS-204,MDS-204,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-205,MDS-205,MDS-205,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-206,MDS-206,MDS-206,MSC-DS,False,False,LAB,LAB,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-207,MDS-207,MDS-207,MSC-DS,False,False,LAB,LAB,UPLOAD-20,1,
+OU-MSC-DS,3,MDS-301,MDS-301,MDS-301,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,2,
+OU-MSC-DS,3,MDS-302,MDS-302,MDS-302,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,2,
+OU-MSC-DS,3,MDS-303,MDS-303,MDS-303-A,MSC-DS-MDS-303-A,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-303,MDS-303,MDS-303-B,MSC-DS-MDS-303-B,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-303,MDS-303,MDS-303-C,MSC-DS-MDS-303-C,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-303,MDS-303,MDS-303-D,MSC-DS-MDS-303-D,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,MDS-304,MDS-304-A,MSC-DS-MDS-304-A,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,MDS-304,MDS-304-B,MSC-DS-MDS-304-B,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,MDS-304,MDS-304-C,MSC-DS-MDS-304-C,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,MDS-304,MDS-304-D,MSC-DS-MDS-304-D,False,True,THEORY,THEORY,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-305,MDS-305,MDS-305,MSC-DS,False,False,LAB,LAB,UPLOAD-20,2,Marks absent in summary
+OU-MSC-DS,3,MDS-306,MDS-306,MDS-306,MSC-DS,False,False,PROJECT,PROJECT,UPLOAD-20,2,
+OU-MSC-DS,3,MDS-307,MDS-307,MDS-307,MSC-DS,False,False,SEMINAR,SEMINAR,UPLOAD-20,2,
+OU-MSC-DS,4,MDS-401,MDS-401,MDS-401,MSC-DS,False,False,THEORY,THEORY,UPLOAD-20,2,
+OU-MSC-DS,4,MDS-402,MDS-402,MDS-402,MSC-DS,False,False,PROJECT,PROJECT,UPLOAD-20,2,"Row-level credits total 14, printed total 24 inconsistent; row-level defaults retained"

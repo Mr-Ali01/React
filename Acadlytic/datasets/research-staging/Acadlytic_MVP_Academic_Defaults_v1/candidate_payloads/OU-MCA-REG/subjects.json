@@ -1,0 +1,536 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "PCC101",
+      "officialName": "Mathematical Foundations of Computer Science",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC102",
+      "officialName": "Data Structures using C",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC103",
+      "officialName": "Object Oriented Programming Using Python",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC104",
+      "officialName": "Operating Systems",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC105",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "MGC106",
+      "officialName": "Managerial Economics and Accountancy",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC102",
+      "officialName": "Data Structures using C Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC103",
+      "officialName": "Python Programming Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "HSC110",
+      "officialName": "Soft Skills Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC201",
+      "officialName": "Applied Mathematics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC202",
+      "officialName": "Database Systems",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC203",
+      "officialName": "Design and Analysis of Algorithms",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC204",
+      "officialName": "Machine Learning",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC205",
+      "officialName": "Fundamentals of Data Engineering",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC206",
+      "officialName": "Computer Networks",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC202",
+      "officialName": "Database Systems Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC203",
+      "officialName": "Design and Analysis of Algorithms Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC204",
+      "officialName": "Machine Learning Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC301",
+      "officialName": "Software Engineering",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PCC302",
+      "officialName": "Computer Networks",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PCC303",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PCC304",
+      "officialName": "Full Stack Development",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC311",
+      "officialName": "Digital Forensics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC312",
+      "officialName": "Distributed Systems",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC313",
+      "officialName": "Internet of Things",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC314",
+      "officialName": "Image Processing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC315",
+      "officialName": "Dev Ops Methodology",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC321",
+      "officialName": "Network Security",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC322",
+      "officialName": "Optimization Techniques",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC323",
+      "officialName": "Deep Learning",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC324",
+      "officialName": "Information Retrieval System",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC325",
+      "officialName": "Data Visualization",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "LCC351",
+      "officialName": "Computer Networks Laboratory",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "LCC352",
+      "officialName": "Software Engineering Laboratory",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "LCC353",
+      "officialName": "Full Stack Development Laboratory",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "SIP321",
+      "officialName": "Summer Internship",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "INTERNSHIP",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC411",
+      "officialName": "IoT Security",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC412",
+      "officialName": "Generative AI",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC413",
+      "officialName": "Cloud Computing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC414",
+      "officialName": "Natural Language Processing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC415",
+      "officialName": "Block Chain Technologies",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC421",
+      "officialName": "Software Quality and Testing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC422",
+      "officialName": "Big Data Analytics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC423",
+      "officialName": "Database Security",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC424",
+      "officialName": "UI/UX",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC425",
+      "officialName": "Augmented Reality and Virtual Reality",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE431",
+      "officialName": "Professional Ethics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE432",
+      "officialName": "Constitution of India",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE433",
+      "officialName": "Disaster Management",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE434",
+      "officialName": "Organization Behaviour",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE435",
+      "officialName": "Intellectual Property and Cyber Law",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE436",
+      "officialName": "Environmental Science",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PROJ401",
+      "officialName": "Project Work",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    }
+  ]
+}

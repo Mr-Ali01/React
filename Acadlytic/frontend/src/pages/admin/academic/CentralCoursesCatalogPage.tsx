@@ -459,9 +459,18 @@ export const CentralCoursesCatalogPage: React.FC = () => {
                           {OFFERING_SCOPE_LABELS[c.offeringScope]}
                         </td>
                         <td className="px-4 py-3 text-xs font-medium text-content-primary">
-                          {c.universityId != null
-                            ? (universityMap.get(c.universityId) ?? `University #${c.universityId}`)
-                            : 'Global'}
+                          {c.universityId != null ? (
+                            universityMap.get(c.universityId) ?? `University #${c.universityId}`
+                          ) : (
+                            <div>
+                              <span>Global</span>
+                              {c.universityMapped && c.mappedUniversityName && (
+                                <div className="text-[11px] font-normal text-content-secondary">
+                                  Associated: {c.mappedUniversityName}
+                                </div>
+                              )}
+                            </div>
+                          )}
                         </td>
                         <td className="px-4 py-3">
                           <StatusBadge

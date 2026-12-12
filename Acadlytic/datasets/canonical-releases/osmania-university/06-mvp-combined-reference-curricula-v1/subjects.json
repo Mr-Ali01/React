@@ -1,0 +1,7406 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "AEC-I",
+      "officialName": "English - I",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "AEC-I",
+      "officialName": "English - I",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-I",
+      "officialName": "English-I",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC-II",
+      "officialName": "English - II",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "AEC-II",
+      "officialName": "English - II",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-II",
+      "officialName": "English-II",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC-III",
+      "officialName": "English - III",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "AEC-III",
+      "officialName": "English - III",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-III",
+      "officialName": "English-III",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC-IV",
+      "officialName": "English - IV",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "AEC-IV",
+      "officialName": "English - IV",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-IV",
+      "officialName": "English-IV",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC1",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "AEC1",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC1",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC1",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "AEC101",
+      "officialName": "Effective Communication",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "AEC2",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "AEC2",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC2",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC2",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "AEC3",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "AEC3",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC3",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC3",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "AEC4",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "AEC4",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC4",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC4",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "BCA501",
+      "officialName": "Programming using ASP.NET",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA502",
+      "officialName": "Unix Programming",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA503",
+      "officialName": "Object Oriented Systems Development",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA504",
+      "officialName": "Software Quality Testing",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA510",
+      "officialName": "Mobile Application Development",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA511",
+      "officialName": "Internet Protocols",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA512",
+      "officialName": "Data Mining",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA550",
+      "officialName": "OOSD Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA551",
+      "officialName": "Unix Programming Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA552",
+      "officialName": "DOT NET Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA601",
+      "officialName": "Information Security",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA602",
+      "officialName": "Advanced JAVA Programming",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA603",
+      "officialName": "Big Data Analytics",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA604",
+      "officialName": "IoT and Its Applications",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA605",
+      "officialName": "Machine Learning",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA651",
+      "officialName": "Advanced Java Programming Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA652",
+      "officialName": "Project Work",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BS-101-P",
+      "officialName": "Basic Statistical Analysis Lab using Excel & R",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-101-T",
+      "officialName": "Descriptive Statistics and Probability",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-202-P",
+      "officialName": "Probability Distributions Lab using Excel & R",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-202-T",
+      "officialName": "Probability Distributions",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-303-P",
+      "officialName": "Statistical Inference Lab using Excel & R",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-303-SE",
+      "officialName": "Subject specified SEC-2",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-303-T",
+      "officialName": "Statistical Inference",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-404-P",
+      "officialName": "Analysis of Correlation, Regression and Basic Experimental Designs Lab",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-404-SE",
+      "officialName": "Subject specified SEC-4",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-404-T",
+      "officialName": "Analysis of Correlation, Regression and Basic Experimental Designs",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-505-GE",
+      "officialName": "Statistical Analysis",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-505-P",
+      "officialName": "Sampling Theory & Operation Research Lab",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-505-T",
+      "officialName": "Sampling Theory & Operation Research",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-606-O",
+      "officialName": "Data Analysis Project",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-606-P",
+      "officialName": "Industrial Statistics Practical",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-606-T",
+      "officialName": "Industrial Statistics",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "CC101",
+      "officialName": "Mathematical Foundations of Computer Science",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC102",
+      "officialName": "Computer Architecture",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC102P",
+      "officialName": "Computer Architecture Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC103",
+      "officialName": "Probability and Statistics",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC104",
+      "officialName": "Data Structures",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC104P",
+      "officialName": "Data Structures Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC105",
+      "officialName": "Operating Systems",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC105P",
+      "officialName": "Operating Systems Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CH101T",
+      "officialName": "Inorganic Chemistry",
+      "contextKey": "MSC-CHEM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH102T",
+      "officialName": "Organic Chemistry",
+      "contextKey": "MSC-CHEM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH103T",
+      "officialName": "Physical Chemistry",
+      "contextKey": "MSC-CHEM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH151P",
+      "officialName": "IC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH152P",
+      "officialName": "OC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH153P",
+      "officialName": "PC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH154P",
+      "officialName": "GC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CS101T",
+      "officialName": "Advanced Java Programming",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS102T",
+      "officialName": "Operating Systems",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS103T",
+      "officialName": "Discrete Mathematics",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS104T",
+      "officialName": "Software Engineering",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS105L",
+      "officialName": "Advanced Java Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS106L",
+      "officialName": "Operating Systems Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS107L",
+      "officialName": "Software Engineering Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS108L",
+      "officialName": "Python Programming Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS201T",
+      "officialName": "Design & Analysis of Algorithms",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS202T",
+      "officialName": "DevOps Methodologies",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS203T",
+      "officialName": "Data Science with Python",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS204T",
+      "officialName": "Statistics for Machine Learning",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS205L",
+      "officialName": "Design & Analysis of Algorithms Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS206L",
+      "officialName": "DevOps Methodologies Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS207L",
+      "officialName": "Data Science with Python Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS208L",
+      "officialName": "R Programming Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-I-II"
+      ]
+    },
+    {
+      "officialCode": "CS301",
+      "officialName": "Machine Learning & Model Deployment",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS302",
+      "officialName": "Full Stack Web Development (MERN Stack)",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS303A",
+      "officialName": "Cryptography and Network Security",
+      "contextKey": "MSC-CS-CS303A-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS303B",
+      "officialName": "Quantum Computing",
+      "contextKey": "MSC-CS-CS303B-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS304A",
+      "officialName": "Swayam Course",
+      "contextKey": "MSC-CS-CS304A-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS304B",
+      "officialName": "Blockchain and Smart Contracts",
+      "contextKey": "MSC-CS-CS304B-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS304C",
+      "officialName": "Cloud Computing",
+      "contextKey": "MSC-CS-CS304C-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS305L",
+      "officialName": "Machine Learning & Model Deployment Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS306L",
+      "officialName": "Full Stack Development Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS307L",
+      "officialName": "Indian Knowledge system in computing",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS308L",
+      "officialName": "VAC: Git and Open – Source Development",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS309",
+      "officialName": "Extended Curricular Activities",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS401",
+      "officialName": "Artificial Intelligence & Deep Learning",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS402",
+      "officialName": "Distributed Systems",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS403A",
+      "officialName": "Natural Language Processing (NLP)",
+      "contextKey": "MSC-CS-CS403A-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS403B",
+      "officialName": "Ethical Hacking",
+      "contextKey": "MSC-CS-CS403B-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS403C",
+      "officialName": "Data Engineering Using ML Ops",
+      "contextKey": "MSC-CS-CS403C-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS404",
+      "officialName": "SBT: Entrepreneurship, IPR & Startup Readiness",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS405L",
+      "officialName": "Artificial Intelligence & Deep Learning Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS406L",
+      "officialName": "Distributed Systems Lab",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS407P",
+      "officialName": "Major Project / Internship (Industry or Research)",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "CS408",
+      "officialName": "Research Methodologies",
+      "contextKey": "MSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "MSC-CS-2025-III-IV"
+      ]
+    },
+    {
+      "officialCode": "DSC-1",
+      "officialName": "Programming in C",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-1LAB",
+      "officialName": "Programming in C Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-2",
+      "officialName": "Data Structures using C",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-2LAB",
+      "officialName": "Data Structures using C Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-3",
+      "officialName": "Database Management Systems",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-3LAB",
+      "officialName": "Database Management Systems Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-4",
+      "officialName": "Programming in JAVA",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-4LAB",
+      "officialName": "Programming in JAVA Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-5",
+      "officialName": "Python Programming",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-5LAB",
+      "officialName": "Python Programming Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-I",
+      "officialName": "Animal Diversity – Invertebrates & Vertebrates",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-I",
+      "officialName": "Animal Diversity – Invertebrates & Vertebrates Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-II",
+      "officialName": "Comparative Anatomy of Vertebrates and Developmental Biology",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-II",
+      "officialName": "Comparative Anatomy of Vertebrates and Developmental Biology Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-III",
+      "officialName": "Animal Physiology and Animal Behaviour",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-III",
+      "officialName": "Animal Physiology and Animal Behaviour Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-IV",
+      "officialName": "Cell and Molecular Biology & Genetics",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-IV",
+      "officialName": "Cell and Molecular Biology & Genetics Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-V",
+      "officialName": "Immunology and Animal Biotechnology",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-V",
+      "officialName": "Immunology and Animal Biotechnology Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC1",
+      "officialName": "Differential Equations",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC103",
+      "officialName": "Basics of Public Administration",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC104",
+      "officialName": "Financial Accounting",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC2",
+      "officialName": "Real Analysis",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC203",
+      "officialName": "Development Dynamics and Emerging Trends",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC204",
+      "officialName": "Business Statistics",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC3",
+      "officialName": "Differential & Vector Calculus",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC303",
+      "officialName": "Union Administration",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC304",
+      "officialName": "Operations Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC4",
+      "officialName": "Algebra",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC403",
+      "officialName": "State Administration",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC404",
+      "officialName": "Human Resource Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC5",
+      "officialName": "Linear Algebra",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSE",
+      "officialName": "Numerical Analysis",
+      "contextKey": "BSC-MATH-DSE-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSE",
+      "officialName": "Integral Transforms",
+      "contextKey": "BSC-MATH-DSE-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSE",
+      "officialName": "Analytical Solid Geometry",
+      "contextKey": "BSC-MATH-DSE-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSE-1",
+      "officialName": "Web Technologies",
+      "contextKey": "BSC-CS-DSE-1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-1",
+      "officialName": "Computer Networks",
+      "contextKey": "BSC-CS-DSE-1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-1",
+      "officialName": "Data Science with Python",
+      "contextKey": "BSC-CS-DSE-1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-1LAB",
+      "officialName": "DSE-1 Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Physiological Chemistry and Endocrinology",
+      "contextKey": "BSC-ZOO-DSE-I-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Laboratory Animals Maintenance and Applications",
+      "contextKey": "BSC-ZOO-DSE-I-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Fisheries and Limnology",
+      "contextKey": "BSC-ZOO-DSE-I-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Ecology, Zoogeography and Evolution",
+      "contextKey": "BSC-ZOO-DSE-I-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE503",
+      "officialName": "Human Resource Management",
+      "contextKey": "BA-PUBADM-DSE503-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSE503",
+      "officialName": "Rural Governance",
+      "contextKey": "BA-PUBADM-DSE503-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "E101T",
+      "officialName": "Mathematical Physics and Circuit Analysis",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E102T",
+      "officialName": "EM Theory and Transmission Lines",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E103T",
+      "officialName": "Digital System Design",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E104T",
+      "officialName": "C-Programming, Data Structures and Computational Language (Matlab)",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E201T",
+      "officialName": "Microwave Systems and Antennas",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E202T",
+      "officialName": "Feedback Control Systems",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E203T",
+      "officialName": "Microprocessors and Interfacing",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E204T",
+      "officialName": "Digital Signal Processing and Processors",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "ENG101",
+      "officialName": "The English Language: History, Structure and Description-I",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG102",
+      "officialName": "English Poetry",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG103",
+      "officialName": "English Drama",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG104",
+      "officialName": "American Literature-I",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG105",
+      "officialName": "Modern Indian Literatures in Translation",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG201",
+      "officialName": "The English Language: History, Structure and Description-II",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG202",
+      "officialName": "English Prose",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG203",
+      "officialName": "English Fiction",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG204",
+      "officialName": "American Literature-II",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG205",
+      "officialName": "Women’s Writing & Gender Studies",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG301",
+      "officialName": "English Language Teaching: History, Approaches and Methods",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG302",
+      "officialName": "Indian Writing in English-I",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG303",
+      "officialName": "Literary Criticism and Theory",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "Academic and Professional Writing",
+      "contextKey": "MA-ENG-ENG304-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "Ancient Indian Literatures in Translation",
+      "contextKey": "MA-ENG-ENG304-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "SWAYAM Courses",
+      "contextKey": "MA-ENG-ENG304-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "Modern European Literatures in Translation",
+      "contextKey": "MA-ENG-ENG304-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "Cultural Studies",
+      "contextKey": "MA-ENG-ENG305-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "Literature and Environment",
+      "contextKey": "MA-ENG-ENG305-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "South Asian Literatures",
+      "contextKey": "MA-ENG-ENG305-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "Introduction to Discourse Analysis",
+      "contextKey": "MA-ENG-ENG305-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG401",
+      "officialName": "Major Developments in Language Acquisition & Language Learning",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG402",
+      "officialName": "Indian Writing in English-II",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG403",
+      "officialName": "Postcolonial Literatures",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "Literature and Film",
+      "contextKey": "MA-ENG-ENG404-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "Literature and Marginalization",
+      "contextKey": "MA-ENG-ENG404-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "English Language Teaching: Curriculum Development, Teaching and Evaluation",
+      "contextKey": "MA-ENG-ENG404-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "Australian Literature",
+      "contextKey": "MA-ENG-ENG404-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG405",
+      "officialName": "Project Work",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "HIST-101",
+      "officialName": "Historiography and Historical Method",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-102",
+      "officialName": "Ancient Civilizations",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-103",
+      "officialName": "Political History of India: From earliest times to 1206 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-104",
+      "officialName": "History and Culture of Telangana: From earliest times to 1724 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-105",
+      "officialName": "World History: 1453-1871 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-201",
+      "officialName": "Political History of India: 1206-1858 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-202",
+      "officialName": "National Movement in India: 1858-1947 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-203",
+      "officialName": "History of Contemporary India: 1948-2014 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-204",
+      "officialName": "History and Culture of Telangana: 1724-2014 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-205",
+      "officialName": "History of Modern World: 1871-1964 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-301",
+      "officialName": "Social, Economic and Cultural History of India: From earliest times to 1526 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-302",
+      "officialName": "History of Dalit Movements in India: 19th & 20th Centuries CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-303",
+      "officialName": "Indian Knowledge Systems",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-304",
+      "officialName": "Archives & Museums",
+      "contextKey": "MA-HIS-HIST-304-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-304",
+      "officialName": "Skill Based Training (SBT) – Field Trip",
+      "contextKey": "MA-HIS-HIST-304-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-305",
+      "officialName": "Tourism and Culture in India",
+      "contextKey": "MA-HIS-HIST-305-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-305",
+      "officialName": "SWAYAM Course",
+      "contextKey": "MA-HIS-HIST-305-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-401",
+      "officialName": "Social, Economic and Cultural History of India: From 1526 to 1947 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-402",
+      "officialName": "Tribal and Peasant Movements in India: 19th & 20th Centuries CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-403",
+      "officialName": "Constitutional History of India: 1773-1950 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-404",
+      "officialName": "Environmental History of India",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-405",
+      "officialName": "Project / Internship",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HSC110",
+      "officialName": "Soft Skills Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "HSC305",
+      "officialName": "Environmental Science",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC102",
+      "officialName": "Data Structures using C Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC103",
+      "officialName": "Python Programming Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC202",
+      "officialName": "Database Systems Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC203",
+      "officialName": "Design and Analysis of Algorithms Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC204",
+      "officialName": "Machine Learning Lab",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "LCC301",
+      "officialName": "Database Systems Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC302",
+      "officialName": "Software Engineering Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC304",
+      "officialName": "Python Programming Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC351",
+      "officialName": "Computer Networks Laboratory",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "LCC352",
+      "officialName": "Software Engineering Laboratory",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "LCC353",
+      "officialName": "Full Stack Development Laboratory",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "LCC402",
+      "officialName": "Computer Networks Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC404",
+      "officialName": "Artificial Intelligence Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC405",
+      "officialName": "Introduction to Machine Learning Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC306",
+      "officialName": "Basics of Data Analytics using Spreadsheet Lab",
+      "contextKey": "BCA-REG-LEC306-306",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC307",
+      "officialName": "Feature Engineering Lab",
+      "contextKey": "BCA-REG-LEC307-307",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC308",
+      "officialName": "Web Programming Lab",
+      "contextKey": "BCA-REG-LEC308-308",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC406",
+      "officialName": "Data Visualization Lab",
+      "contextKey": "BCA-REG-LEC406-406",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC407",
+      "officialName": "Advanced Web Programming Lab",
+      "contextKey": "BCA-REG-LEC407-407",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "MB-304-E-I",
+      "officialName": "Project Management & Business Plan",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB-404-M-IV",
+      "officialName": "Services and Digital Marketing",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB101",
+      "officialName": "Management & Organizational Behaviour",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB101",
+      "officialName": "General Microbiology & Microbial Physiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB102",
+      "officialName": "Accounting for Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB102",
+      "officialName": "Virology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB103",
+      "officialName": "Marketing Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB103",
+      "officialName": "Molecular Biology and Microbial Genetics",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB104",
+      "officialName": "Statistics for Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB104",
+      "officialName": "Microbial Biochemistry",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB105",
+      "officialName": "Economics for Managers",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB106",
+      "officialName": "IT Applications for Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB107",
+      "officialName": "Computer Practical",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB151",
+      "officialName": "General Microbiology & Microbial Physiology Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB152",
+      "officialName": "Virology Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB153",
+      "officialName": "Molecular Biology and Microbial Genetics Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB154",
+      "officialName": "Microbial Biochemistry Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB201",
+      "officialName": "Human Resources Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB201",
+      "officialName": "Artificial Intelligence and Computational Microbiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB202",
+      "officialName": "Financial Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB202",
+      "officialName": "Immunology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB203",
+      "officialName": "Operations Research",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB203",
+      "officialName": "Industrial Microbiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB204",
+      "officialName": "Entrepreneurship Development",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB204",
+      "officialName": "Pharmaceutical Microbiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB205",
+      "officialName": "Business Research Methods",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB206",
+      "officialName": "Business Law and Ethics",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB207",
+      "officialName": "Seminar Presentation",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB301",
+      "officialName": "Operations Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB302",
+      "officialName": "E-Global Business",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB303",
+      "officialName": "Total Quality Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-E-II",
+      "officialName": "Innovation & Design Thinking",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-F-I",
+      "officialName": "Investment Analysis & Portfolio Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-F-II",
+      "officialName": "Financial System & Services",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-HR-I",
+      "officialName": "Compensation Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-HR-II",
+      "officialName": "Industrial Relations and Labour Laws",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-M-I",
+      "officialName": "Product and Brand Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-M-II",
+      "officialName": "Advertisement and Retail Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-S-I",
+      "officialName": "Data Base Management Systems",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-S-II",
+      "officialName": "Business Analytics",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB305",
+      "officialName": "Case Study",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB306",
+      "officialName": "Research Design",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB401",
+      "officialName": "Business Policy and Strategy",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB402",
+      "officialName": "Logistics and Supply Chain Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB403",
+      "officialName": "Business Intelligence",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-E-III",
+      "officialName": "Technology for Entrepreneurs",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-E-IV",
+      "officialName": "Social Entrepreneurship",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-F-III",
+      "officialName": "Financial Risk Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-F-IV",
+      "officialName": "International Finance",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-HR-III",
+      "officialName": "Leadership and Change Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-HR-IV",
+      "officialName": "Performance Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-M-III",
+      "officialName": "Buyer Behaviour",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-S-III",
+      "officialName": "Data Visualization",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-S-IV",
+      "officialName": "Data Mining for Business",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB405",
+      "officialName": "Dissertation",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB406",
+      "officialName": "Viva Voce",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MDC",
+      "officialName": "Emerging Trends in Computer Science",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "MDC",
+      "officialName": "Mathematics of Finance & Insurance",
+      "contextKey": "BSC-MATH-MDC-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "MDC",
+      "officialName": "Basic Mathematics",
+      "contextKey": "BSC-MATH-MDC-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "MDC1",
+      "officialName": "Banking and Digital Services",
+      "contextKey": "BBA-BA-MDC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MDC1",
+      "officialName": "Digital Marketing",
+      "contextKey": "BBA-BA-MDC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MDC1",
+      "officialName": "Fundamental of Advertising",
+      "contextKey": "BBA-BA-MDC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MDC501",
+      "officialName": "Banking and Digital Services",
+      "contextKey": "BBA-REG-MDC501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MDC501",
+      "officialName": "Digital Marketing",
+      "contextKey": "BBA-REG-MDC501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MDC501",
+      "officialName": "Fundamental of Advertising",
+      "contextKey": "BBA-REG-MDC501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MDC503",
+      "officialName": "Introduction to Accounting",
+      "contextKey": "BCOM-BA-MDC503-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MDC503",
+      "officialName": "Principles of Management",
+      "contextKey": "BCOM-BA-MDC503-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MDS-101",
+      "officialName": "Mathematical Foundations for Data Science",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-102",
+      "officialName": "Design and Analysis of Algorithms",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-103",
+      "officialName": "Software Engineering",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-104",
+      "officialName": "Principles of Data Science",
+      "contextKey": "MSC-DS-MDS-104-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-104",
+      "officialName": "Java Programming",
+      "contextKey": "MSC-DS-MDS-104-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-105",
+      "officialName": "Design and Analysis of Algorithms Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-106",
+      "officialName": "Principles of Data Science Lab",
+      "contextKey": "MSC-DS-MDS-106-A",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-106",
+      "officialName": "Java Programming Lab",
+      "contextKey": "MSC-DS-MDS-106-B",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-201",
+      "officialName": "Statistical Inference",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-202",
+      "officialName": "Data Visualization Techniques",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-203",
+      "officialName": "Cloud Computing",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-204",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-205",
+      "officialName": "Advanced Machine Learning Techniques",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-206",
+      "officialName": "Statistical Inference & Data Visualisation Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-207",
+      "officialName": "Advanced Machine Learning Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-301",
+      "officialName": "Deep Learning Techniques",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-302",
+      "officialName": "Machine Learning Operations",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Data Mining",
+      "contextKey": "MSC-DS-MDS-303-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Text Data Analytics",
+      "contextKey": "MSC-DS-MDS-303-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Enterprise Architecture",
+      "contextKey": "MSC-DS-MDS-303-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Business Intelligence",
+      "contextKey": "MSC-DS-MDS-303-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Data Stream Mining",
+      "contextKey": "MSC-DS-MDS-304-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Sentimental Analysis",
+      "contextKey": "MSC-DS-MDS-304-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Scalable Architecture",
+      "contextKey": "MSC-DS-MDS-304-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Computer Vision",
+      "contextKey": "MSC-DS-MDS-304-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-305",
+      "officialName": "Deep Learning Techniques Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-306",
+      "officialName": "Capstone Project-I",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-307",
+      "officialName": "Seminar",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-401",
+      "officialName": "Research Methodology",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-402",
+      "officialName": "Capstone Project-II",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MGC106",
+      "officialName": "Managerial Economics and Accountancy",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Principles & Practices of Management",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Principles & Practices of Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Principles & Practices of Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Financial Accounting-I",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Financial Accounting-I",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Financial Accounting-I",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Financial Accounting-I",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Mathematics for Business Analytics",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Basics of Business Economics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Introduction to Retail Operations",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Organization and Management",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Organization and Management",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Organization and Management",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Organization and Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Fundamentals of Marketing",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Data-driven Decision Making",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Fundamentals of Information Technology",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Business Economics",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Business Economics",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR104",
+      "officialName": "Financial Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Organizational Behaviour in Retail Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting-II",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting-II",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting-II",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting-II",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Statistics",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Statistics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Retail Business Environment",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Laws",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Laws",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Laws",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Laws",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Organizational Behaviour",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Data Analytics Essentials",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Programming with C & C++",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Banking and Financial Services",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Banking and Financial Services",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR204",
+      "officialName": "Investment Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Fundamentals of Human Resource Management",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Fundamentals of Human Resource Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Omni Channel Retailing",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Advanced Accounting",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Advanced Accounting",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Advanced Accounting",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Advanced Accounting",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Operations Management",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Operations Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Retail Sales Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Business Statistics-I",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Business Statistics-I",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Business Statistics-I",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Business Statistics-I",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Business Law and Ethics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Data Analytics Modeling",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Relational Database Management System",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Auditing",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Auditing",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR304",
+      "officialName": "Marketing Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Fundamentals of Financial Management",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Fundamentals of Financial Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Customer Relationship & Service Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Corporate Accounting",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Income Tax",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Corporate Accounting",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Corporate Accounting",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Operations Research",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Operations Research",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Retail Team Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Business Statistics-II",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Business Statistics-II",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Business Statistics-II",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Business Statistics-II",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Business Intelligence",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Forecasting & Predictive Analytics",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Web Technologies",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Income Tax",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Income Tax",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR404",
+      "officialName": "Human Resource Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Financial Analytics - 1",
+      "contextKey": "BBA-BA-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Marketing Analytics - 1",
+      "contextKey": "BBA-BA-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "HR Analytics - 1",
+      "contextKey": "BBA-BA-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Cost Accounting",
+      "contextKey": "BCOM-BA-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Business Economics",
+      "contextKey": "BCOM-BA-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "International Financial Reporting-I",
+      "contextKey": "BCOM-BA-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Cost Accounting",
+      "contextKey": "BCOM-CA-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Business Economics",
+      "contextKey": "BCOM-CA-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Management Information Systems",
+      "contextKey": "BCOM-CA-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Cost Accounting",
+      "contextKey": "BCOM-GEN-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Financial Planning & Performance",
+      "contextKey": "BCOM-GEN-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "International Financial Reporting-I",
+      "contextKey": "BCOM-GEN-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Cost Accounting",
+      "contextKey": "BCOM-HONS-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Financial Planning & Performance",
+      "contextKey": "BCOM-HONS-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "International Financial Reporting-I",
+      "contextKey": "BCOM-HONS-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR501(BA)",
+      "officialName": "Introduction to Business Analytics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(CS)",
+      "officialName": "Management Information Systems",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(F)",
+      "officialName": "Security Analysis and Portfolio Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(HR)",
+      "officialName": "Organizational Development",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(M)",
+      "officialName": "Product Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Research Methods",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Ethics & Corporate Governance",
+      "contextKey": "BCOM-BA-MJR502-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Advanced Data Visualization",
+      "contextKey": "BCOM-BA-MJR502-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Financial Management",
+      "contextKey": "BCOM-BA-MJR502-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Ethics & Corporate Governance",
+      "contextKey": "BCOM-CA-MJR502-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Auditing",
+      "contextKey": "BCOM-CA-MJR502-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Mobile Applications",
+      "contextKey": "BCOM-CA-MJR502-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Ethics & Corporate Governance",
+      "contextKey": "BCOM-GEN-MJR502-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Advanced Corporate Accounting",
+      "contextKey": "BCOM-GEN-MJR502-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Financial Management",
+      "contextKey": "BCOM-GEN-MJR502-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Foreign Trade",
+      "contextKey": "BCOM-HONS-MJR502-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Ethics & Corporate Governance",
+      "contextKey": "BCOM-HONS-MJR502-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Investment Instruments",
+      "contextKey": "BCOM-HONS-MJR502-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR502(BA)",
+      "officialName": "Data Analytics for Business Decisions",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(CS)",
+      "officialName": "Enterprise Systems",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(F)",
+      "officialName": "Financial Markets and Services",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(HR)",
+      "officialName": "Performance Appraisal Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(M)",
+      "officialName": "Brand Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Financial Analytics - 2",
+      "contextKey": "BBA-BA-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Marketing Analytics - 2",
+      "contextKey": "BBA-BA-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "HR Analytics - 2",
+      "contextKey": "BBA-BA-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Management Accounting",
+      "contextKey": "BCOM-BA-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Auditing",
+      "contextKey": "BCOM-BA-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "International Financial Reporting-II",
+      "contextKey": "BCOM-BA-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Management Accounting",
+      "contextKey": "BCOM-CA-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Ecommerce",
+      "contextKey": "BCOM-CA-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Multimedia Systems",
+      "contextKey": "BCOM-CA-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Management Accounting",
+      "contextKey": "BCOM-GEN-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Financial Control",
+      "contextKey": "BCOM-GEN-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "International Financial Reporting-II",
+      "contextKey": "BCOM-GEN-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Management Accounting",
+      "contextKey": "BCOM-HONS-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Financial Control",
+      "contextKey": "BCOM-HONS-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "International Financial Reporting-II",
+      "contextKey": "BCOM-HONS-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR601(BA)",
+      "officialName": "Predictive Modeling",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(CS)",
+      "officialName": "E-commerce Platforms",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(F)",
+      "officialName": "International Finance",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(HR)",
+      "officialName": "Talent Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(M)",
+      "officialName": "Retail Marketing",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Business Intelligence and Data Visualization",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Advanced Corporate Accounting",
+      "contextKey": "BCOM-BA-MJR602-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Business Applications of Emerging Technologies",
+      "contextKey": "BCOM-BA-MJR602-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Investment Management",
+      "contextKey": "BCOM-BA-MJR602-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Theory and Practice of GST",
+      "contextKey": "BCOM-CA-MJR602-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "International Auditing",
+      "contextKey": "BCOM-CA-MJR602-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Data Analytics",
+      "contextKey": "BCOM-CA-MJR602-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Theory and Practice of GST",
+      "contextKey": "BCOM-GEN-MJR602-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "International Auditing",
+      "contextKey": "BCOM-GEN-MJR602-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Financial Decision Making",
+      "contextKey": "BCOM-GEN-MJR602-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Theory and Practice of GST",
+      "contextKey": "BCOM-HONS-MJR602-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Project & Relationship Management",
+      "contextKey": "BCOM-HONS-MJR602-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Accounting Standards",
+      "contextKey": "BCOM-HONS-MJR602-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR602(BA)",
+      "officialName": "AI for Business Modeling",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(CS)",
+      "officialName": "Enterprise IT Governance",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(F)",
+      "officialName": "Financial Risk Analysis",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(HR)",
+      "officialName": "Compensation Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(M)",
+      "officialName": "Services Marketing",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MNR103",
+      "officialName": "Excel for Business Analytics",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MNR103",
+      "officialName": "In Store Cashiering and Merchandising Operations-I",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MNR203",
+      "officialName": "Python Fundamentals for Business Analytics",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MNR203",
+      "officialName": "In Store Cashiering & Merchandising Operations-II",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MNR303",
+      "officialName": "Descriptive Business Analytics",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MNR303",
+      "officialName": "Managerial Economics",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MNR403",
+      "officialName": "Predictive Business Analytics",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "MNR403",
+      "officialName": "Sales and Distribution of FMCG & FMCD",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "OE431",
+      "officialName": "Professional Ethics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE432",
+      "officialName": "Constitution of India",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE433",
+      "officialName": "Disaster Management",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE434",
+      "officialName": "Organization Behaviour",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE435",
+      "officialName": "Intellectual Property and Cyber Law",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "OE436",
+      "officialName": "Environmental Science",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "P-101",
+      "officialName": "Circuit Analysis Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-102",
+      "officialName": "Communication Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-103",
+      "officialName": "Digital Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-104",
+      "officialName": "Computer Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-201",
+      "officialName": "Microwave Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-202",
+      "officialName": "Control System Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-203",
+      "officialName": "Microprocessor Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-204",
+      "officialName": "DSP-Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "PCC101",
+      "officialName": "Mathematical Foundations of Computer Science",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC102",
+      "officialName": "Data Structures using C",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC103",
+      "officialName": "Object Oriented Programming Using Python",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC104",
+      "officialName": "Operating Systems",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC105",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC201",
+      "officialName": "Applied Mathematics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC202",
+      "officialName": "Database Systems",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC203",
+      "officialName": "Design and Analysis of Algorithms",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC204",
+      "officialName": "Machine Learning",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC205",
+      "officialName": "Fundamentals of Data Engineering",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC206",
+      "officialName": "Computer Networks",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-31"
+      ]
+    },
+    {
+      "officialCode": "PCC301",
+      "officialName": "Database Systems",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC301",
+      "officialName": "Software Engineering",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PCC302",
+      "officialName": "Software Engineering",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC302",
+      "officialName": "Computer Networks",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PCC303",
+      "officialName": "Applied Mathematics",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC303",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PCC304",
+      "officialName": "Python Programming",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC304",
+      "officialName": "Full Stack Development",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PCC401",
+      "officialName": "Cloud Computing",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC402",
+      "officialName": "Computer Networks",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC403",
+      "officialName": "Design and Analysis of Algorithm",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC404",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC405",
+      "officialName": "Introduction to Machine Learning",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC306",
+      "officialName": "Basics of Data Analytics using Spreadsheet",
+      "contextKey": "BCA-REG-PEC306-306",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC307",
+      "officialName": "Feature Engineering",
+      "contextKey": "BCA-REG-PEC307-307",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC308",
+      "officialName": "Web Programming",
+      "contextKey": "BCA-REG-PEC308-308",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC311",
+      "officialName": "Digital Forensics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC312",
+      "officialName": "Distributed Systems",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC313",
+      "officialName": "Internet of Things",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC314",
+      "officialName": "Image Processing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC315",
+      "officialName": "Dev Ops Methodology",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC321",
+      "officialName": "Network Security",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC322",
+      "officialName": "Optimization Techniques",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC323",
+      "officialName": "Deep Learning",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC324",
+      "officialName": "Information Retrieval System",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC325",
+      "officialName": "Data Visualization",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC406",
+      "officialName": "Data Visualization",
+      "contextKey": "BCA-REG-PEC406-406",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC407",
+      "officialName": "Advanced Web Programming",
+      "contextKey": "BCA-REG-PEC407-407",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC411",
+      "officialName": "IoT Security",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC412",
+      "officialName": "Generative AI",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC413",
+      "officialName": "Cloud Computing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC414",
+      "officialName": "Natural Language Processing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC415",
+      "officialName": "Block Chain Technologies",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC421",
+      "officialName": "Software Quality and Testing",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC422",
+      "officialName": "Big Data Analytics",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC423",
+      "officialName": "Database Security",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC424",
+      "officialName": "UI/UX",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PEC425",
+      "officialName": "Augmented Reality and Virtual Reality",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "PROJ401",
+      "officialName": "Project Work",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "REF-S1-06",
+      "officialName": "Value Education",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S2-06",
+      "officialName": "Extended Curricular Activities",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S2-06",
+      "officialName": "ECA",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "REF-S3-08",
+      "officialName": "Seminar",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "REF-S3-12",
+      "officialName": "Seminar",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S4-06",
+      "officialName": "Research Methodology",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "REF-S4-09",
+      "officialName": "Research Methodology",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S5-03",
+      "officialName": "Apprenticeship",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "REF-S6-03",
+      "officialName": "Apprenticeship",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "REF-S6-16",
+      "officialName": "Internship / Project Report and Viva-Voce",
+      "contextKey": "BBA-BA",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "REF-S6-22",
+      "officialName": "Final Year Project / Dissertation and Viva-Voce",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "RMP603",
+      "officialName": "Research Methodology and Project Report Writing",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "RMP603",
+      "officialName": "Research Methodology and Project Report Writing",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "RMP603",
+      "officialName": "Research Methodology and Project Report Writing",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "RMP603",
+      "officialName": "Research Methodology and Project Report Writing",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Basics of Python Programming",
+      "contextKey": "BBA-BA-SEC-1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Excel for Business Decision Making",
+      "contextKey": "BBA-BA-SEC-1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BBA-BA-SEC-1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Business Communication Skills",
+      "contextKey": "BBA-BA-SEC-1-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Basics of Python Programming",
+      "contextKey": "BBA-REG-SEC-1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Excel for Business Decision Making",
+      "contextKey": "BBA-REG-SEC-1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BBA-REG-SEC-1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Business Communication Skills",
+      "contextKey": "BBA-REG-SEC-1-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Digital Documentation and Analysis",
+      "contextKey": "BSC-CS-SEC-1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "POWER BI",
+      "contextKey": "BSC-CS-SEC-1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Introduction to Insurance",
+      "contextKey": "BBA-BA-SEC-2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Fundamentals of AI",
+      "contextKey": "BBA-BA-SEC-2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Ability Skills – Competitive Mathematics",
+      "contextKey": "BBA-BA-SEC-2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Introduction to Insurance",
+      "contextKey": "BBA-REG-SEC-2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Fundamentals of AI",
+      "contextKey": "BBA-REG-SEC-2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Ability Skills – Competitive Mathematics",
+      "contextKey": "BBA-REG-SEC-2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "BSC-CS-SEC-2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Software Engineering",
+      "contextKey": "BSC-CS-SEC-2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Basics of Python Programming",
+      "contextKey": "BBA-BA-SEC-3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Excel for Business Decision Making",
+      "contextKey": "BBA-BA-SEC-3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BBA-BA-SEC-3-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Business Communication Skills",
+      "contextKey": "BBA-BA-SEC-3-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Basics of Python Programming",
+      "contextKey": "BBA-REG-SEC-3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Excel for Business Decision Making",
+      "contextKey": "BBA-REG-SEC-3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BBA-REG-SEC-3-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Business Communication Skills",
+      "contextKey": "BBA-REG-SEC-3-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Cyber Security",
+      "contextKey": "BSC-CS-SEC-3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Block Chain Technology",
+      "contextKey": "BSC-CS-SEC-3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "LibreOffice Lab",
+      "contextKey": "BSC-CS-SEC-3-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Spreadsheet Modeling",
+      "contextKey": "BBA-BA-SEC-4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Data Story Telling",
+      "contextKey": "BBA-BA-SEC-4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Introduction to Insurance",
+      "contextKey": "BBA-BA-SEC-4-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Spreadsheet Modeling",
+      "contextKey": "BBA-REG-SEC-4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Data Story Telling",
+      "contextKey": "BBA-REG-SEC-4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Introduction to Insurance",
+      "contextKey": "BBA-REG-SEC-4-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-I",
+      "officialName": "Business Communication",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "SEC-II",
+      "officialName": "Fundamentals of AI Tools",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "SEC-IV",
+      "officialName": "Number Theory",
+      "contextKey": "BSC-MATH-SEC-IV-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "SEC-IV",
+      "officialName": "Verbal Reasoning",
+      "contextKey": "BSC-MATH-SEC-IV-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "SEC-IV",
+      "officialName": "Quantitative Aptitude",
+      "contextKey": "BSC-MATH-SEC-IV-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-BA-SEC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-BA-SEC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-BA-SEC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-CA-SEC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-CA-SEC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-CA-SEC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-GEN-SEC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-GEN-SEC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-GEN-SEC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-HONS-SEC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-HONS-SEC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-HONS-SEC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC101",
+      "officialName": "Programming in C",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC101P",
+      "officialName": "Programming in C Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC102",
+      "officialName": "Web Technologies",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC102P",
+      "officialName": "Web Technologies Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC103",
+      "officialName": "Object Oriented Programming using Java",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC103P",
+      "officialName": "Object Oriented Programming using Java Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-BA-SEC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-BA-SEC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-BA-SEC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-CA-SEC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-CA-SEC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-CA-SEC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-GEN-SEC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-GEN-SEC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-GEN-SEC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-HONS-SEC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-HONS-SEC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-HONS-SEC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Fundamentals of AI Tools",
+      "contextKey": "BCOM-BA-SEC3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Ability Skills (Competitive Mathematics)",
+      "contextKey": "BCOM-BA-SEC3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Fundamentals of AI Tools",
+      "contextKey": "BCOM-CA-SEC3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Ability Skills (Competitive Mathematics)",
+      "contextKey": "BCOM-CA-SEC3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Fundamentals of AI Tools",
+      "contextKey": "BCOM-GEN-SEC3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Ability Skills (Competitive Mathematics)",
+      "contextKey": "BCOM-GEN-SEC3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-HONS-SEC3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "E-filing of Tax Returns and Digital Tax Compliance",
+      "contextKey": "BCOM-HONS-SEC3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-BA-SEC4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "E-filing of Tax Returns and Digital Tax Compliance",
+      "contextKey": "BCOM-BA-SEC4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-CA-SEC4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "E-filing of Tax Returns and Digital Tax Compliance",
+      "contextKey": "BCOM-CA-SEC4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-GEN-SEC4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "E-filing of Tax Returns and Digital Tax Compliance",
+      "contextKey": "BCOM-GEN-SEC4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-HONS-SEC4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "E-filing of Tax Returns",
+      "contextKey": "BCOM-HONS-SEC4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SIP321",
+      "officialName": "Summer Internship",
+      "contextKey": "MCA-REG",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-29"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Telugu",
+      "contextKey": "BBA-BA-SLS-I-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Hindi",
+      "contextKey": "BBA-BA-SLS-I-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Urdu",
+      "contextKey": "BBA-BA-SLS-I-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-I-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-I-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-I-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Telugu",
+      "contextKey": "BBA-BA-SLS-II-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Hindi",
+      "contextKey": "BBA-BA-SLS-II-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Urdu",
+      "contextKey": "BBA-BA-SLS-II-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-II-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-II-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-II-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Telugu",
+      "contextKey": "BBA-BA-SLS-III-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Hindi",
+      "contextKey": "BBA-BA-SLS-III-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Urdu",
+      "contextKey": "BBA-BA-SLS-III-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-III-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-III-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-III-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Telugu",
+      "contextKey": "BBA-BA-SLS-IV-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Hindi",
+      "contextKey": "BBA-BA-SLS-IV-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Urdu",
+      "contextKey": "BBA-BA-SLS-IV-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-IV-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-IV-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-IV-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS1",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS1",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS1",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS2",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS2",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS2",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS3",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS3",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS3",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS4",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS4",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-CA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS4",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "VAC-I",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Indian Knowledge System for Business Management",
+      "contextKey": "BBA-BA-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "ESG (Environmental, Social & Governance)",
+      "contextKey": "BBA-BA-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-BA-VAC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-BA-VAC1-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Indian Knowledge System for Business Management",
+      "contextKey": "BBA-REG-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "ESG (Environmental, Social & Governance)",
+      "contextKey": "BBA-REG-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-REG-VAC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-REG-VAC1-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-BA-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-BA-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-CA-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-CA-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-GEN-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-GEN-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-HONS-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-HONS-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "VAC101",
+      "officialName": "Indian Constitution",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Indian Knowledge System for Business Management",
+      "contextKey": "BBA-BA-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "ESG (Environmental, Social & Governance)",
+      "contextKey": "BBA-BA-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-BA-VAC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-BA-VAC2-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-11"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Indian Knowledge System for Business Management",
+      "contextKey": "BBA-REG-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "ESG (Environmental, Social & Governance)",
+      "contextKey": "BBA-REG-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-REG-VAC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-REG-VAC2-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-BA-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-BA-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-CA-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-CA-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-CA-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-GEN-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-GEN-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-HONS-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-HONS-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    }
+  ]
+}

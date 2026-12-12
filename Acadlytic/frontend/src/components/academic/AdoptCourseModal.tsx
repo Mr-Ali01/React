@@ -329,7 +329,7 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
                               {formatDuration(course.durationSemesters)}
                             </span>
                             <span>
-                              {publishedTemplates.length} verified{' '}
+                              {publishedTemplates.length} eligible{' '}
                               {publishedTemplates.length === 1 ? 'template' : 'templates'}
                             </span>
                           </div>
@@ -396,10 +396,10 @@ export const AdoptCourseModal: React.FC<AdoptCourseModalProps> = ({
             <StatusBadge
               label={
                 selectedTemplate.verificationStatus === 'PLATFORM_DEFAULT'
-                  ? 'Platform Default Template'
+                  ? 'Platform Default (Reference Template)'
                   : 'Verified Official Template'
               }
-              variant="success"
+              variant={selectedTemplate.verificationStatus === 'PLATFORM_DEFAULT' ? 'info' : 'success'}
             />
           </div>
 

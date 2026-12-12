@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "sources": [
+    {
+      "sourceId": "BCA-R25-I-II",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "BCA I&II Sem syllabi 2025-26.pdf.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "BCA-R25-III-IV",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "Signed BCA III & IV Sem Syllabus 2026_27.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "BCOM-CA-2026",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "2.B.Com. (CA)I, II, III, IV, V &VI Sem-26-27 (1) (1).pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "BCOM-GEN-2026",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "1.B.Com.(Gen) I, II, III, IV, V & VI Sem-26-27 (2) (2) (1).pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "MSC-CS-2025-I-II",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "M.Sc-Computer Science-Syllabus-wiith effect from the academic year 2025-26 (1).pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "MSC-CS-2025-III-IV",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "M.Sc Comp Sci. 3, 4 syllabus -Final PDF.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "OU-PROFILE",
+      "publishingAuthority": "Osmania University",
+      "title": "Osmania University — University Profile",
+      "url": "https://www.osmania.ac.in/universityprofile.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "TG-CHANCELLOR",
+      "publishingAuthority": "Government of Telangana",
+      "title": "Universities for which the Governor is Chancellor",
+      "url": "https://governor.telangana.gov.in/aschancellor.do",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UGC-AISHE",
+      "publishingAuthority": "University Grants Commission",
+      "title": "UGC list of universities (AISHE)",
+      "url": "https://www.ugc.gov.in/pdfnews/5597699_List-of-UniversitiesAISHE.pdf#page=19",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UPLOAD-01",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "1. B. Sc. Statistics (Regular)  wef 2024-25.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-02",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "3.B.Com (Hons) I, II, III, IV, V & VI Sem-26-27 (1) (1).pdf",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/3.B.Com%20%28Hons%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26%20VI%20Sem-26-27%20%281%29%20%281%29.pdf",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-03",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "7.B.Com (BA) I,II,III, IV, V & VI Sem-26-27 (1) (1) (1) (1).pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-04",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "AEDP BBA Retail Operations 2026-27 (I-VI sem).pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-07",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "B.Sc. Computer Science Syllabus (Semesters I to VI) for candidates admitted from the academic year 2025-26 onwards.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-08",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "BA I - VI Semster Pub-Adm-Revised  Syllabus 2025-2026.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-10",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "BBA - Regular 2026-27  syllabus  (I -IV Sem).pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-11",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "BBA -Business Analytics -2026-27 (I-IV Sem).pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-12",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "BSc Zoology UG Syllabus 2025-26.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-13",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "BSc. Maths 2025-26.pdf.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-ug.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-17",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "M.A. History (Regular) Revised Syllabus with effect from Academic Year 2025-2027.pdf.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-18",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "M.Sc Chemsitry I&II Sem Syllabi 2025-26.pdf.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-20",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "M.Sc Data Science23,24 syllabus.pdf.pdf",
+      "url": "https://www.osmania.ac.in/oldsite/Syllabua2023-2024/M.Sc%20Data%20Science23%2C24%20syllabus.pdf",
+      "academicYear": "2023-24",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-21",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "M.Sc Microbiology I&II sem syllabus 2025-26.pdf.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-26",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "MA English 1-4 Semesters syllabi 2025-26.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-28",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "MBA day I-IV Sem syllabi 2025-26.pdf",
+      "url": "https://www.osmania.ac.in/syllabus2025-26/pg/MBA%20day%20I-IV%20Sem%20syllabi%202025-26.pdf",
+      "academicYear": "2025-26 / 2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-29",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "MCA III&IV Sem Syllabi 2025-26.pdf.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-30",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "PG Electronics I & II Sem Syllabus 2025-2026.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2025-26",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-31",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "Signed Sylllabus MCA I & II 2026_27.pdf",
+      "url": "https://www.osmania.ac.in/syllabus-Pg.php",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    },
+    {
+      "sourceId": "UPLOAD-32",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "syllabus BCA V & VI-Sem 2024_25.pdf",
+      "url": "https://www.osmania.ac.in/Syllabua2024-2025/UG2024%202025/syllabus%20BCA%20V%20%26%20VI-Sem%202024_25.PDF",
+      "academicYear": "2024-25",
+      "dateAccessed": "2026-12-12"
+    }
+  ]
+}

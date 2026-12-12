@@ -6,6 +6,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class SignedDirectoryExecutionPolicyTest {
     @TempDir Path temp;
     @Test void signedAuthorityPlanBackupAndReplayChecks() throws Exception {
-        assertEquals(26, SignedDirectoryPolicyChecks.verify(temp));
+        assertEquals(30, SignedDirectoryPolicyChecks.verify(temp));
     }
 }

@@ -1,0 +1,306 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "MDS-101",
+      "officialName": "Mathematical Foundations for Data Science",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-102",
+      "officialName": "Design and Analysis of Algorithms",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-103",
+      "officialName": "Software Engineering",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-104",
+      "officialName": "Principles of Data Science",
+      "contextKey": "MSC-DS-MDS-104-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-104",
+      "officialName": "Java Programming",
+      "contextKey": "MSC-DS-MDS-104-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-105",
+      "officialName": "Design and Analysis of Algorithms Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-106",
+      "officialName": "Principles of Data Science Lab",
+      "contextKey": "MSC-DS-MDS-106-A",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-106",
+      "officialName": "Java Programming Lab",
+      "contextKey": "MSC-DS-MDS-106-B",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-201",
+      "officialName": "Statistical Inference",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-202",
+      "officialName": "Data Visualization Techniques",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-203",
+      "officialName": "Cloud Computing",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-204",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-205",
+      "officialName": "Advanced Machine Learning Techniques",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-206",
+      "officialName": "Statistical Inference & Data Visualisation Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-207",
+      "officialName": "Advanced Machine Learning Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-301",
+      "officialName": "Deep Learning Techniques",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-302",
+      "officialName": "Machine Learning Operations",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Data Mining",
+      "contextKey": "MSC-DS-MDS-303-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Text Data Analytics",
+      "contextKey": "MSC-DS-MDS-303-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Enterprise Architecture",
+      "contextKey": "MSC-DS-MDS-303-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-303",
+      "officialName": "Business Intelligence",
+      "contextKey": "MSC-DS-MDS-303-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Data Stream Mining",
+      "contextKey": "MSC-DS-MDS-304-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Sentimental Analysis",
+      "contextKey": "MSC-DS-MDS-304-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Scalable Architecture",
+      "contextKey": "MSC-DS-MDS-304-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-304",
+      "officialName": "Computer Vision",
+      "contextKey": "MSC-DS-MDS-304-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-305",
+      "officialName": "Deep Learning Techniques Lab",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-306",
+      "officialName": "Capstone Project-I",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-307",
+      "officialName": "Seminar",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-401",
+      "officialName": "Research Methodology",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    },
+    {
+      "officialCode": "MDS-402",
+      "officialName": "Capstone Project-II",
+      "contextKey": "MSC-DS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-20"
+      ]
+    }
+  ]
+}

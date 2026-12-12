@@ -17,6 +17,8 @@ public interface CourseRepository extends JpaRepository<Course, Long>, JpaSpecif
 
     Optional<Course> findByIdAndCollegeId(Long id, Long collegeId);
 
+    Optional<Course> findByCollegeIdAndCodeIgnoreCase(Long collegeId, String code);
+
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @QueryHints({@QueryHint(name = "jakarta.persistence.lock.timeout", value = "3000")})
     @Query("SELECT c FROM Course c WHERE c.id = :id AND c.collegeId = :collegeId")

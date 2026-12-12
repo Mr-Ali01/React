@@ -1,0 +1,446 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "MB101",
+      "officialName": "Management & Organizational Behaviour",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB102",
+      "officialName": "Accounting for Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB103",
+      "officialName": "Marketing Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB104",
+      "officialName": "Statistics for Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB105",
+      "officialName": "Economics for Managers",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB106",
+      "officialName": "IT Applications for Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB107",
+      "officialName": "Computer Practical",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB201",
+      "officialName": "Human Resources Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB202",
+      "officialName": "Financial Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB203",
+      "officialName": "Operations Research",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB204",
+      "officialName": "Entrepreneurship Development",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB205",
+      "officialName": "Business Research Methods",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB206",
+      "officialName": "Business Law and Ethics",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB207",
+      "officialName": "Seminar Presentation",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB301",
+      "officialName": "Operations Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB302",
+      "officialName": "E-Global Business",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB303",
+      "officialName": "Total Quality Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-F-I",
+      "officialName": "Investment Analysis & Portfolio Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-F-II",
+      "officialName": "Financial System & Services",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-M-I",
+      "officialName": "Product and Brand Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-M-II",
+      "officialName": "Advertisement and Retail Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-HR-I",
+      "officialName": "Compensation Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-HR-II",
+      "officialName": "Industrial Relations and Labour Laws",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB-304-E-I",
+      "officialName": "Project Management & Business Plan",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-E-II",
+      "officialName": "Innovation & Design Thinking",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-S-I",
+      "officialName": "Data Base Management Systems",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB304-S-II",
+      "officialName": "Business Analytics",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB305",
+      "officialName": "Case Study",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB306",
+      "officialName": "Research Design",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB401",
+      "officialName": "Business Policy and Strategy",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB402",
+      "officialName": "Logistics and Supply Chain Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB403",
+      "officialName": "Business Intelligence",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-F-III",
+      "officialName": "Financial Risk Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-F-IV",
+      "officialName": "International Finance",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-M-III",
+      "officialName": "Buyer Behaviour",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB-404-M-IV",
+      "officialName": "Services and Digital Marketing",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-HR-III",
+      "officialName": "Leadership and Change Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-HR-IV",
+      "officialName": "Performance Management",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-E-III",
+      "officialName": "Technology for Entrepreneurs",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-E-IV",
+      "officialName": "Social Entrepreneurship",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-S-III",
+      "officialName": "Data Visualization",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB404-S-IV",
+      "officialName": "Data Mining for Business",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB405",
+      "officialName": "Dissertation",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    },
+    {
+      "officialCode": "MB406",
+      "officialName": "Viva Voce",
+      "contextKey": "MBA-DAY",
+      "defaultUnitType": "VIVA",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-28"
+      ]
+    }
+  ]
+}

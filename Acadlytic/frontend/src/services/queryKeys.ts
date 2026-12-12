@@ -2,6 +2,15 @@ import type { CollegeListParams, ReviewQueueParams } from '@/types';
 import type { CourseListParams, SubjectListParams } from '@/types/academic';
 import type { AcademicYearListParams } from '@/types/academicYears';
 import type {
+  BatchSectionListParams,
+  CourseBatchListParams,
+  MentorListParams,
+} from '@/types/batchSectionMentor';
+import type {
+  LifecycleRecordsListParams,
+  StudentDirectoryListParams,
+} from '@/types/students';
+import type {
   CentralCourseListParams,
   CentralSubjectListParams,
   UniversityListParams,
@@ -116,6 +125,59 @@ export const queryKeys = {
       [...queryKeys.academicYears.listRoot(collegeId), params] as const,
     detail: (collegeId: number | null | undefined, academicYearId: number) =>
       [...queryKeys.academicYears.tenant(collegeId), 'detail', academicYearId] as const,
+  },
+  batchSectionMentor: {
+    all: ['batchSectionMentor'] as const,
+    tenant: (collegeId: number | null | undefined) =>
+      [...queryKeys.batchSectionMentor.all, 'tenant', collegeId ?? 'anon'] as const,
+    batchSummary: (collegeId: number | null | undefined) =>
+      [...queryKeys.batchSectionMentor.tenant(collegeId), 'batchSummary'] as const,
+    batches: (collegeId: number | null | undefined, params?: CourseBatchListParams) =>
+      [...queryKeys.batchSectionMentor.tenant(collegeId), 'batches', params] as const,
+    batchDetail: (collegeId: number | null | undefined, batchId: number) =>
+      [...queryKeys.batchSectionMentor.tenant(collegeId), 'batch', batchId] as const,
+    sections: (collegeId: number | null | undefined, params?: BatchSectionListParams) =>
+      [...queryKeys.batchSectionMentor.tenant(collegeId), 'sections', params] as const,
+    sectionDetail: (collegeId: number | null | undefined, sectionId: number) =>
+      [...queryKeys.batchSectionMentor.tenant(collegeId), 'section', sectionId] as const,
+    mentors: (collegeId: number | null | undefined, params?: MentorListParams) =>
+      [...queryKeys.batchSectionMentor.tenant(collegeId), 'mentors', params] as const,
+    sectionAllocations: (collegeId: number | null | undefined, sectionId: number) =>
+      [...queryKeys.batchSectionMentor.tenant(collegeId), 'sectionAllocations', sectionId] as const,
+  },
+  students: {
+    all: ['students'] as const,
+    tenant: (collegeId: number | null | undefined) =>
+      [...queryKeys.students.all, 'tenant', collegeId ?? 'anon'] as const,
+    summary: (collegeId: number | null | undefined) =>
+      [...queryKeys.students.tenant(collegeId), 'summary'] as const,
+    list: (collegeId: number | null | undefined, params?: StudentDirectoryListParams) =>
+      [...queryKeys.students.tenant(collegeId), 'list', params] as const,
+    profile: (collegeId: number | null | undefined, studentId: number) =>
+      [...queryKeys.students.tenant(collegeId), 'profile', studentId] as const,
+    allocationPreview: (
+      collegeId: number | null | undefined,
+      batchId: number,
+      semesterNumber: number
+    ) => [...queryKeys.students.tenant(collegeId), 'allocationPreview', batchId, semesterNumber] as const,
+    enrollmentSemesters: (collegeId: number | null | undefined, enrollmentId: number) =>
+      [...queryKeys.students.tenant(collegeId), 'enrollmentSemesters', enrollmentId] as const,
+    importMetadata: (collegeId: number | null | undefined) =>
+      [...queryKeys.students.tenant(collegeId), 'importMetadata'] as const,
+    importJobs: (collegeId: number | null | undefined) =>
+      [...queryKeys.students.tenant(collegeId), 'importJobs'] as const,
+    importJob: (collegeId: number | null | undefined, jobId: number) =>
+      [...queryKeys.students.tenant(collegeId), 'importJob', jobId] as const,
+    promotionPreview: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) => [...queryKeys.students.tenant(collegeId), 'promotionPreview', params] as const,
+    lifecycleSummary: (collegeId: number | null | undefined) =>
+      [...queryKeys.students.tenant(collegeId), 'lifecycleSummary'] as const,
+    lifecycleRecords: (
+      collegeId: number | null | undefined,
+      params?: LifecycleRecordsListParams
+    ) => [...queryKeys.students.tenant(collegeId), 'lifecycleRecords', params] as const,
   },
 };
 

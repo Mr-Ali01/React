@@ -1,0 +1,53 @@
+﻿courseId,courseCode,name,requiredSemesters,extractedSemesters,status,semesters,rows,localCodes,remaining
+1,OU-BSC-MPCS,"Bachelor of Science (Mathematics, Physics, Computer Science)",6,"1,2,3,4,5,6",PARTIAL_EXTRACTED,6,36,0,Partial discipline or semester data only; full curriculum deferred post-MVP.
+2,OU-BSC-BZC,"Bachelor of Science (Botany, Zoology, Chemistry)",6,"1,2,3,4,5,6",PARTIAL_EXTRACTED,6,14,0,Partial discipline or semester data only; full curriculum deferred post-MVP.
+3,OU-BCOM-GEN,Bachelor of Commerce (General),6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,49,0,Full candidate; owner/agent validation required
+4,OU-BCOM-CA,Bachelor of Commerce (Computer Applications),6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,49,0,Full candidate; owner/agent validation required
+5,OU-BCOM-BA,Bachelor of Commerce (Business Analytics),6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,49,0,Full candidate; owner/agent validation required
+6,OU-BCA-REG,Bachelor of Computer Applications,6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,59,0,Full candidate; owner/agent validation required
+7,OU-MCA-REG,Master of Computer Applications,4,"1,2,3,4",COMPLETE_REFERENCE_CANDIDATE,4,53,0,Full candidate; owner/agent validation required
+8,OU-MBA-DAY,Master of Business Administration (Day),4,"1,2,3,4",COMPLETE_REFERENCE_CANDIDATE,4,44,0,Full candidate; owner/agent validation required
+9,OU-LLB-3Y,Bachelor of Laws (3-Year LL.B.),6,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+10,OU-BALLB-5Y,"Bachelor of Arts, Bachelor of Laws (5-Year Integrated)",10,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+11,OU-BCOMLLB-5Y,"Bachelor of Commerce, Bachelor of Laws (5-Year Integrated)",10,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+12,OU-BBALLB-5Y,"Bachelor of Business Administration, Bachelor of Laws (5-Year Integrated)",10,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+13,OU-BA-HEP,"Bachelor of Arts (History, Economics, Political Science)",6,,SOURCE_SUPPLIED_OR_COMPONENT_ONLY,0,0,0,No complete combination; language sources only
+14,OU-BA-EPP,"Bachelor of Arts (Economics, Political Science, Public Administration)",6,"1,2,3,4,5,6",PARTIAL_EXTRACTED,6,7,0,Partial discipline or semester data only; full curriculum deferred post-MVP.
+15,OU-BSC-MPC,"Bachelor of Science (Mathematics, Physics, Chemistry)",6,"1,2,3,4,5,6",PARTIAL_EXTRACTED,6,14,0,Partial discipline or semester data only; full curriculum deferred post-MVP.
+16,OU-BSC-MSCS,"Bachelor of Science (Mathematics, Statistics, Computer Science)",6,"1,2,3,4,5,6",PARTIAL_EXTRACTED,6,52,0,"Maths, Statistics and CS discipline components present; full common-course/combination mapping deferred; subject catalog candidate available."
+17,OU-BSC-BBC,"Bachelor of Science (Biotechnology, Botany, Chemistry)",6,,SOURCE_SUPPLIED_OR_COMPONENT_ONLY,0,0,0,Biotechnology/botany/chemistry not supplied as full combination
+18,OU-BCOM-HONS,Bachelor of Commerce (Honours),6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,49,0,Full candidate; owner/agent validation required
+19,OU-BBA-REG,Bachelor of Business Administration (Regular),6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,74,1,Full candidate; owner/agent validation required
+20,OU-BBA-BA,Bachelor of Business Administration (Business Analytics),6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,62,1,Full candidate; owner/agent validation required
+21,OU-BBA-RET,Bachelor of Business Administration (Retail Operations),6,"1,2,3,4,5,6",COMPLETE_REFERENCE_CANDIDATE,6,26,2,Full candidate; owner/agent validation required
+22,OU-MA-ENG,Master of Arts (English),4,"1,2,3,4",COMPLETE_REFERENCE_CANDIDATE,4,33,4,Full candidate; owner/agent validation required
+23,OU-MA-ECO,Master of Arts (Economics),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+24,OU-MA-HIS,Master of Arts (History),4,"1,2,3,4",COMPLETE_REFERENCE_CANDIDATE,4,25,3,Full candidate; owner/agent validation required
+25,OU-MA-POL,Master of Arts (Political Science),4,,SOURCE_SUPPLIED_OR_COMPONENT_ONLY,0,0,0,I-IV course descriptions; credits/marks table not confirmed
+26,OU-MSC-CS,Master of Science (Computer Science),4,"1,2,3,4",COMPLETE_REFERENCE_CANDIDATE,4,38,0,Full candidate; owner/agent validation required
+27,OU-MSC-DS,Master of Science (Data Science),4,"1,2,3,4",COMPLETE_REFERENCE_CANDIDATE,4,30,0,Full candidate; owner/agent validation required
+28,OU-MSC-MATH,Master of Science (Mathematics),4,,SOURCE_SUPPLIED_OR_COMPONENT_ONLY,0,0,0,PGRRCDE distance sources only; not regular template
+29,OU-MSC-PHY,Master of Science (Physics),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+30,OU-MSC-CHEM,Master of Science (Chemistry),4,1,PARTIAL_EXTRACTED,1,7,0,Partial discipline or semester data only; full curriculum deferred post-MVP.
+31,OU-MCOM-REG,Master of Commerce,4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+32,OU-BE-CSE,Bachelor of Engineering (Computer Science and Engineering),8,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+33,OU-BE-ECE,Bachelor of Engineering (Electronics and Communication Engineering),8,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+34,OU-BE-EEE,Bachelor of Engineering (Electrical and Electronics Engineering),8,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+35,OU-BE-MECH,Bachelor of Engineering (Mechanical Engineering),8,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+36,OU-BE-CIVIL,Bachelor of Engineering (Civil Engineering),8,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+37,OU-BED-REG,Bachelor of Education,4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+38,OU-BPHARM-REG,Bachelor of Pharmacy,8,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+39,OU-BHMCT-REG,Bachelor of Hotel Management and Catering Technology,6,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+40,OU-MSW-REG,Master of Social Work,4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+41,OU-MA-TEL,Master of Arts (Telugu),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+42,OU-MA-PSY,Master of Arts (Psychology),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+43,OU-MSC-BOT,Master of Science (Botany),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+44,OU-MSC-ZOO,Master of Science (Zoology),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+45,OU-MSC-MIC,Master of Science (Microbiology),4,"1,2",PARTIAL_EXTRACTED,2,12,0,Partial discipline or semester data only; full curriculum deferred post-MVP.
+46,OU-MSC-ELE,Master of Science (Electronics),4,"1,2",PARTIAL_EXTRACTED,2,16,0,Partial discipline or semester data only; full curriculum deferred post-MVP.
+47,OU-BE-IT,Bachelor of Engineering (Information Technology),8,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+48,OU-LLM-REG,Master of Laws (LL.M.),4,,SOURCE_SUPPLIED_OR_COMPONENT_ONLY,0,0,0,Multiple specialization branches; generic template selection unresolved
+49,OU-MED-REG,Master of Education (M.Ed.),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+50,OU-BPED-REG,Bachelor of Physical Education (B.P.Ed.),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+51,OU-MPED-REG,Master of Physical Education (M.P.Ed.),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP
+52,OU-MPHARM-REG,Master of Pharmacy (M.Pharm.),4,,DEFER_POST_MVP,0,0,0,Missing complete scheme; deferred post-MVP

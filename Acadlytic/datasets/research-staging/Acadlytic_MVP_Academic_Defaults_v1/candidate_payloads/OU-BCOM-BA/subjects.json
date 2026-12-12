@@ -1,0 +1,496 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "AEC1",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS1",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Financial Accounting-I",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Organization and Management",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Data-driven Decision Making",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "AEC2",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS2",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting-II",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Laws",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Data Analytics Essentials",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "AEC3",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS3",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Advanced Accounting",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Business Statistics-I",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Data Analytics Modeling",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "AEC4",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SLS4",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Corporate Accounting",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Business Statistics-II",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Forecasting & Predictive Analytics",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Cost Accounting",
+      "contextKey": "BCOM-BA-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Business Economics",
+      "contextKey": "BCOM-BA-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "International Financial Reporting-I",
+      "contextKey": "BCOM-BA-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Ethics & Corporate Governance",
+      "contextKey": "BCOM-BA-MJR502-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Advanced Data Visualization",
+      "contextKey": "BCOM-BA-MJR502-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Financial Management",
+      "contextKey": "BCOM-BA-MJR502-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MDC503",
+      "officialName": "Introduction to Accounting",
+      "contextKey": "BCOM-BA-MDC503-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MDC503",
+      "officialName": "Principles of Management",
+      "contextKey": "BCOM-BA-MDC503-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-BA-SEC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-BA-SEC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-BA-SEC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-BA-SEC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-BA-SEC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-BA-SEC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-BA-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-BA-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Management Accounting",
+      "contextKey": "BCOM-BA-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Auditing",
+      "contextKey": "BCOM-BA-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "International Financial Reporting-II",
+      "contextKey": "BCOM-BA-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Advanced Corporate Accounting",
+      "contextKey": "BCOM-BA-MJR602-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Business Applications of Emerging Technologies",
+      "contextKey": "BCOM-BA-MJR602-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Investment Management",
+      "contextKey": "BCOM-BA-MJR602-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Fundamentals of AI Tools",
+      "contextKey": "BCOM-BA-SEC3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Ability Skills (Competitive Mathematics)",
+      "contextKey": "BCOM-BA-SEC3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-BA-SEC4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "E-filing of Tax Returns and Digital Tax Compliance",
+      "contextKey": "BCOM-BA-SEC4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-BA-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-BA-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    },
+    {
+      "officialCode": "RMP603",
+      "officialName": "Research Methodology and Project Report Writing",
+      "contextKey": "BCOM-BA",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-03"
+      ]
+    }
+  ]
+}

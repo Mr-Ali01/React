@@ -1,0 +1,52 @@
+# Acadlytic — MVP Academic Defaults | v1
+
+## Scope and readiness
+Owner limited the current expansion to previously researched data and supplied documents. No additional external syllabus research was performed for this package. This is a **reviewable canonical-shaped candidate package**, not a certified OU regulation dataset and not an executed release. It includes 14 course templates spanning every semester, plus a separate subject-only candidate covering useful partial or component data. All 52 existing course identities remain unchanged. Do not fabricate missing subjects or new courses.
+
+## Contents
+- `candidate_payloads/<OU-source-course-code>/`: exact schema 1.0.0-shaped university, source, subject and curriculum payloads, no executable manifest yet.
+- `subject_only_candidate/`: 106 unique code/context subject candidates from partial courses and discipline components; does not create incomplete curricula or new courses.
+- `academic_rows.csv` / `.json`: 798 extracted source rows (includes alternatives and repeated components across relevant combinations, not 798 unique subjects).
+- `coverage_52_courses.csv`: complete original Course inventory with status, extracted semesters and unresolved cases.
+- `source_inventory.json`: filenames, SHA-256 and reviewed-page information for all 41 supplied PDF entries; a document can be inventoried without having its complete paper structure transcribed. Some documents duplicate content or are outside the existing 52 Course identities.
+- `mapping_review.csv`: source-to-canonical field mapping, exact PDF page, local code and technical assignment-code flags.
+- `partial_subject_mapping.csv`: source-to-subject-only mapping.
+- `semester_validation.csv`: candidate row-derived selected credit/known mark totals; no assertion they reproduce the official printed totals.
+- `local_validation_results.csv`: local checks against the supplied handoff contract. Actual Java validator, MySQL collation, importer dry-run and persistence checks are NOT executed.
+- `prepare_release.py`: builds a dedicated release with exact included-file list and SHA-256 hashes only after owner review. Does not execute or authorize import.
+
+## Approved default-template approach
+- Preserve source-derived names and credits where available. College may customize local adopted data under the existing draft/publication/operational protection rules. Do not claim the editable reference is a single certified academic regulation when sources are mixed.
+- Use course-scoped subject contexts to avoid false global equivalence when the same OU paper slot represents different subjects. Partial discipline subjects have their own component contexts. Shared official slot codes use option-specific context and unique **technical assignment keys** (e.g. `MJR501-A`). These are not new official university paper codes. Some source rows have no official paper code; the candidate proposes `REF-Sx-yy` local identifiers (flagged in mapping_review.csv). Owner must review local identifiers before release; no false assertion of official coding.
+- Combined theory/practical rows remain single THEORY defaults with combined credits/marks, documented in mapping_review.csv; combined project rows are PROJECT. Do not invent separately assessed labs or credit splits. Existing schema cannot represent all examination-component breakdowns, which remain in the raw source notes where available.
+- Passing marks are null because not independently verified for every paper. Missing maximum marks remain null. Zero-credit mandatory Value Education is NON_CREDIT. Independent elective groups are editable defaults; linked theory/lab, cross-semester and specialization rules are not enforced by these templates and must be checked/customized by colleges before operational use.
+- The older source data and new source data may have different credit and marks totals; this is acceptable under the owner-approved reference-default policy. See the actual selected totals in semester_validation.csv, not merely the printed programme totals.
+
+## Specific mapping cautions
+1. **BCA**: R25 Sem I-II (2025-26) and signed III-IV (2026-27) plus 2024-25 Sem V-VI. Semester VI older table is headed proposed; table code/credit defaults retained, with no claim of R25 compliance. Credits 21,21,24,23,26,21. Old V table lists BCA552 DOT NET Lab, detailed p12 repeats BCA551; scheme-table code used. Linked PEC/LEC selections require review.
+2. **MCA**: R26 Sem I-II (2026-27) plus R24 III-IV (2025-26); duplicate-looking content across schemes is intentionally retained as editable defaults. SIP310 is described after Sem II with credits awarded in III; R24 SIP321 used in III, not double counted. Credits 24,24,28,20.
+3. **B.Com. General/CA/Honours**: MDC503 source explicitly says offered to other students; do not automatically allocate these outgoing options to home-course students. Raw rows preserved; excluded from candidate until the college chooses an appropriate incoming MDC. This reduces candidate Sem V by four credits. B.Com. BA retains listed MDC alternatives as reference choices for review; linked V-VI choices require manual oversight. B.Com Honours source row-level credits differ from printed totals. Combined T/P retained without arbitrary splits.
+4. **BBA Regular/BA**: despite filenames saying I-IV, pp4-5 contain V/VI course structure. BA p5 heading incorrectly says V but MJR601/602 and notes indicate VI. Slot alternatives and stream choices require manual matching; MDC must be chosen from appropriate other stream; project/viva combined. BBA Retail apprenticeship has 14 credits per semester V/VI and no marks/code listed; use local reference identifiers after owner review.
+5. **MBA Day**: 2025-26 I/II and 2026-27 III/IV tables appear in one uploaded file. Two specialization options per semester; same-stream selection is not enforced by the current group schema. Semester II seminar evaluated for 50 and converted to grade, excluded from source printed 600 but retained as 50-mark editable default.
+6. **M.Sc. CS**: signed 2025-26 I/II and III/IV examination scheme; CS408 scheme assigns IV while detailed syllabus heading says III. Scheme table is the default. Strongest pilot, no local missing-paper-code IDs.
+7. **M.Sc. DS**: source 2023-24 row-level credits differ from printed totals, including IV (14 vs 24). Do not fabricate omitted ten credits. Semester III Deep Learning Techniques Lab marks not stated in scheme. Paired theory/lab and specialization streams require review. Retain row-level defaults.
+8. **M.A. English/History**: common ECA, seminar and research methodology may lack official paper codes; review `REF-` keys. English Value Education non-credit, mandatory. History uses signed 2025-27 scheme. No assertion that grade/exam rules are fully represented.
+9. **Partial/other sources**: B.Sc combinations lack a full verified common-course/combination allocation; preserve component Subjects without creating incomplete curricula. M.Sc. Chemistry, Microbiology, Electronics are partial. LLM regular covers different specializations rather than one selected generic template. PGRRCDE Mathematics is distance-mode, not automatically a regular M.Sc. template. M.A. Political Science file includes paper descriptions but full scheme not mapped. Other uploaded documents (e.g. bioinformatics, biochemistry, geology) do not establish an existing catalog Course mapping. These are inventoried for post-MVP work, not silently added as new courses. No further PDF collection requested for MVP.
+
+## Source provenance
+Where a direct source PDF URL was identified in the earlier research, it is retained. Otherwise the official UG/PG syllabus listing URL is recorded and identified as a portal reference, not a direct PDF URL. Actual provenance is the supplied PDF filename, hash, and page. No external URLs were revisited in this task; dateAccessed on new source entries is the local preparation date, not a claim of web retrieval. Keep the sidecar mapping and source inventory in the repository alongside (outside) the canonical release directory.
+
+## Controlled importer workflow
+1. Copy this package outside the executable release directories, e.g. `datasets/research-staging/OU-MVP-Defaults-v1/`. Review the mapping flags and actual source payloads. No new database migration, Course directory changes, importer execution or Git operations are authorized by this file.
+2. Agent must inspect the V17 target guard in `GenericAcademicDatasetImporter` and preserve all fail-closed target/history/signature/read-only safeguards. Only explicitly inspected supported schema versions; no `>=` shortcut. Correct only after owner authorizes. Verify using targeted importer tests on isolated DB; do not change applied migrations.
+3. After owner approval of exact payloads, create the M.Sc. CS pilot using Python from this package directory:
+
+```powershell
+py prepare_release.py --course OU-MSC-CS --dataset-id OU-MVP-MSC-CS-PILOT --release-version 1 --certification-ref "<actual-owner-approval-reference>" --reviewed-reference-defaults --out "C:\React\Acadlytic\datasets\canonical-releases\osmania-university\mvp-msc-cs-pilot-v1"
+```
+
+Replace the approval reference with a real owner approval, not the literal placeholder. The manifest certification field represents project owner approval of the editable default dataset; it does not claim independent OU certification. Run the existing Java contract reader/validator and DRY_RUN with the verified target and read-only credentials. Review plan; no EXECUTE without separate signed grant and backup/restore evidence.
+
+4. Remaining reviewed reference templates may be assembled in controlled batches using repeated `--course` arguments. `--include-subject-only` may be used with a batch or alone to produce SUBJECT_CATALOG. `--all-courses` is available only after every candidate is reviewed, not a substitute for approval. Preserve all previously imported Courses. Existing Courses are resolved by source course code, so `courses.json` is intentionally omitted.
+5. Import creates DRAFT / UNVERIFIED curricula. Super Admin review, verification, and publication are separate authorized actions. College adoption/editability follows existing Phase 05 rules. No automatic publication, local adoption, or overwriting existing operational data.
+6. Resume Phase 06 Module 6.7 after sufficient usable data is available. Preserve DBR-06-01–03 and DV-06-01–10. Further research deferred until MVP completion.

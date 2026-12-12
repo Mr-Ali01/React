@@ -1,6 +1,7 @@
 package com.acadlytic.modules.academic.repository;
 
 import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
+import com.acadlytic.modules.academic.entity.AcademicUnitType;
 import com.acadlytic.modules.academic.entity.CentralSubject;
 import jakarta.persistence.LockModeType;
 import org.springframework.data.domain.Page;
@@ -51,6 +52,7 @@ public interface CentralSubjectRepository extends JpaRepository<CentralSubject, 
         SELECT s FROM CentralSubject s
         WHERE (:universityId IS NULL OR s.universityId = :universityId)
           AND (:status IS NULL OR s.status = :status)
+          AND (:unitType IS NULL OR s.defaultUnitType = :unitType)
           AND (:search IS NULL OR LOWER(s.officialName) LIKE LOWER(CONCAT('%', :search, '%'))
                OR LOWER(s.officialCode) LIKE LOWER(CONCAT('%', :search, '%'))
                OR LOWER(s.contextKey) LIKE LOWER(CONCAT('%', :search, '%')))
@@ -58,6 +60,7 @@ public interface CentralSubjectRepository extends JpaRepository<CentralSubject, 
     Page<CentralSubject> search(
             @Param("universityId") Long universityId,
             @Param("status") AcademicRecordStatus status,
+            @Param("unitType") AcademicUnitType unitType,
             @Param("search") String search,
             Pageable pageable);
 }

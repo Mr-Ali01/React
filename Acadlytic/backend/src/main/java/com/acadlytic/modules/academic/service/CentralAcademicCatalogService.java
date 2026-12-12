@@ -29,6 +29,7 @@ import com.acadlytic.modules.academic.dto.UpdateCentralSubjectRequest;
 import com.acadlytic.modules.academic.dto.UpdateUniversityCourseAssociationRequest;
 import com.acadlytic.modules.academic.dto.UniversityCentralCourseResponse;
 import com.acadlytic.modules.academic.entity.AcademicRecordStatus;
+import com.acadlytic.modules.academic.entity.AcademicUnitType;
 import com.acadlytic.modules.academic.entity.CentralCourse;
 import com.acadlytic.modules.academic.entity.CentralCurriculum;
 import com.acadlytic.modules.academic.entity.CentralCurriculumSubject;
@@ -68,11 +69,13 @@ import org.springframework.transaction.annotation.Transactional;
 import java.math.BigDecimal;
 import java.time.Instant;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Objects;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 @Service
@@ -133,14 +136,17 @@ public class CentralAcademicCatalogService {
         var res = centralCourseRepository.search(
                 universityId, status, degreeType, cleanFamily, null, cleanSearch,
                 PageRequest.of(Math.max(0, page), Math.min(100, Math.max(1, size)), Sort.by("name").ascending()));
-        return PageResponse.from(res.map(c -> toCourseResponse(c, false)));
+        List<Long> courseIds = res.getContent().stream().map(CentralCourse::getId).toList();
+        Map<Long, String> mappedUniversities = resolveMappedUniversities(courseIds);
+        return PageResponse.from(res.map(c -> toCourseResponse(c, isCourseCurriculumReady(c.getId()), mappedUniversities.get(c.getId()))));
     }
 
     @Transactional(readOnly = true)
     public CentralCourseResponse getCentralCourse(Long id) {
         CentralCourse cc = centralCourseRepository.findById(id)
                 .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "Central course not found.", HttpStatus.NOT_FOUND));
-        return toCourseResponse(cc, isCourseCurriculumReady(cc.getId()));
+        Map<Long, String> mappedUniversities = resolveMappedUniversities(List.of(cc.getId()));
+        return toCourseResponse(cc, isCourseCurriculumReady(cc.getId()), mappedUniversities.get(cc.getId()));
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED, rollbackFor = Exception.class)
@@ -323,10 +329,10 @@ public class CentralAcademicCatalogService {
 
     @Transactional(readOnly = true)
     public PageResponse<CentralSubjectResponse> listCentralSubjects(
-            Long universityId, AcademicRecordStatus status, String search, int page, int size) {
+            Long universityId, AcademicRecordStatus status, AcademicUnitType unitType, String search, int page, int size) {
         String cleanSearch = (search != null && !search.isBlank()) ? search.trim() : null;
         var res = centralSubjectRepository.search(
-                universityId, status, cleanSearch,
+                universityId, status, unitType, cleanSearch,
                 PageRequest.of(Math.max(0, page), Math.min(100, Math.max(1, size)), Sort.by("officialCode").ascending()));
         return PageResponse.from(res.map(CentralAcademicCatalogService::toSubjectResponse));
     }
@@ -457,9 +463,6 @@ public class CentralAcademicCatalogService {
     public CentralCurriculumDetailResponse updateCentralCurriculum(
             Long curriculumId, UpdateCentralCurriculumRequest req, HttpServletRequest httpRequest) {
         CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
-        if (c.getVerificationStatus() == CentralTemplateVerificationStatus.PLATFORM_DEFAULT && req.universityId() != null) {
-            throw new AppException("VALIDATION_ERROR", "Platform default templates must be global (universityId must be null).", HttpStatus.BAD_REQUEST);
-        }
         if (req.universityId() != null) {
             University univ = universityRepository.findByIdWithLock(req.universityId())
                     .orElseThrow(() -> new AppException("RESOURCE_NOT_FOUND", "University not found.", HttpStatus.NOT_FOUND));
@@ -556,7 +559,8 @@ public class CentralAcademicCatalogService {
         clone.setSyllabusSourceUrl(source.getSyllabusSourceUrl());
         clone.setVerificationStatus(Boolean.TRUE.equals(req.platformDefault())
                 ? CentralTemplateVerificationStatus.PLATFORM_DEFAULT
-                : (targetUnivId == null && source.getVerificationStatus() == CentralTemplateVerificationStatus.PLATFORM_DEFAULT
+                : (source.getVerificationStatus() == CentralTemplateVerificationStatus.PLATFORM_DEFAULT
+                        && Objects.equals(targetUnivId, source.getUniversityId())
                         ? CentralTemplateVerificationStatus.PLATFORM_DEFAULT
                         : CentralTemplateVerificationStatus.UNVERIFIED));
         clone.setStatus(CurriculumStatus.DRAFT);
@@ -884,12 +888,12 @@ public class CentralAcademicCatalogService {
     public CentralCurriculumDetailResponse markAsPlatformDefault(
             Long curriculumId, CurriculumVersionRequest req, HttpServletRequest httpRequest) {
         CentralCurriculum c = lockDraftCurriculum(curriculumId, req.expectedCurriculumVersion());
-        if (c.getUniversityId() != null) {
-            throw new AppException("VALIDATION_ERROR", "Only global templates (without a specific university) can be marked as Platform Default.", HttpStatus.BAD_REQUEST);
-        }
         c.setVerificationStatus(CentralTemplateVerificationStatus.PLATFORM_DEFAULT);
         CentralCurriculum saved = centralCurriculumRepository.saveAndFlush(c);
-        audit(AuditEventType.CENTRAL_CURRICULUM_UPDATED, httpRequest, Map.of("centralCurriculumId", saved.getId(), "verificationStatus", "PLATFORM_DEFAULT"));
+        audit(AuditEventType.CENTRAL_CURRICULUM_UPDATED, httpRequest, Map.of(
+                "centralCurriculumId", saved.getId(),
+                "verificationStatus", "PLATFORM_DEFAULT",
+                "universityId", saved.getUniversityId() != null ? saved.getUniversityId() : "GLOBAL"));
         return assembleDetail(saved);
     }
 
@@ -1193,15 +1197,60 @@ public class CentralAcademicCatalogService {
         auditEventService.record(type, actorId, Role.SUPER_ADMIN, null, null, AuditOutcome.SUCCESS, ip, meta);
     }
 
+    private Map<Long, String> resolveMappedUniversities(Collection<Long> centralCourseIds) {
+        if (centralCourseIds == null || centralCourseIds.isEmpty()) {
+            return Map.of();
+        }
+        List<UniversityCentralCourse> links = universityCentralCourseRepository
+                .findAllByCentralCourseIdInOrderByIdAsc(centralCourseIds);
+        if (links.isEmpty()) {
+            return Map.of();
+        }
+        Set<Long> univIds = links.stream()
+                .map(UniversityCentralCourse::getUniversityId)
+                .collect(Collectors.toSet());
+        Map<Long, String> univNames = universityRepository.findAllById(univIds).stream()
+                .collect(Collectors.toMap(University::getId, University::getName));
+        Map<Long, List<String>> grouped = new HashMap<>();
+        for (UniversityCentralCourse link : links) {
+            if (link.getStatus() != AcademicRecordStatus.ACTIVE) {
+                continue;
+            }
+            String name = univNames.get(link.getUniversityId());
+            if (name != null && !name.isBlank()) {
+                grouped.computeIfAbsent(link.getCentralCourseId(), k -> new ArrayList<>()).add(name);
+            }
+        }
+        Map<Long, String> result = new HashMap<>();
+        grouped.forEach((courseId, names) -> {
+            List<String> distinct = names.stream().distinct().toList();
+            if (!distinct.isEmpty()) {
+                result.put(courseId, String.join(", ", distinct));
+            }
+        });
+        return result;
+    }
+
     public static CentralCourseResponse toCourseResponse(CentralCourse c, boolean curriculumReady) {
-        return toCourseResponse(c, curriculumReady, false);
+        return toCourseResponse(c, curriculumReady, false, null);
+    }
+
+    public static CentralCourseResponse toCourseResponse(CentralCourse c, boolean curriculumReady, String mappedUniversityName) {
+        boolean mapped = mappedUniversityName != null && !mappedUniversityName.isBlank();
+        return toCourseResponse(c, curriculumReady, false, mapped ? mappedUniversityName : null);
     }
 
     public static CentralCourseResponse toCourseResponse(CentralCourse c, boolean curriculumReady, boolean adopted) {
+        return toCourseResponse(c, curriculumReady, adopted, null);
+    }
+
+    public static CentralCourseResponse toCourseResponse(
+            CentralCourse c, boolean curriculumReady, boolean adopted, String mappedUniversityName) {
+        boolean mapped = mappedUniversityName != null && !mappedUniversityName.isBlank();
         return new CentralCourseResponse(
                 c.getId(), c.getUniversityId(), c.getCode(), c.getName(), c.getDegreeType(),
                 c.getCourseFamily(), c.getVariantName(), c.getOfferingScope(), c.getDurationSemesters(),
-                c.getStatus(), curriculumReady, adopted, c.getVersion());
+                c.getStatus(), curriculumReady, adopted, c.getVersion(), mapped, mapped ? mappedUniversityName : null);
     }
 
     public static CentralSubjectResponse toSubjectResponse(CentralSubject s) {

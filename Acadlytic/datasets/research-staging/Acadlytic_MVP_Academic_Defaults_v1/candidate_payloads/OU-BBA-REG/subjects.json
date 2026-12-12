@@ -1,0 +1,746 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "MJR101",
+      "officialName": "Principles & Practices of Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Basics of Business Economics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Fundamentals of Marketing",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-I",
+      "officialName": "English - I",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-I-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-I-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-I",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-I-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Statistics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Organizational Behaviour",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-II",
+      "officialName": "English - II",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-II-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-II-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-II",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-II-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Fundamentals of Human Resource Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Operations Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Business Law and Ethics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-III",
+      "officialName": "English - III",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-III-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-III-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-III",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-III-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Fundamentals of Financial Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Operations Research",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Business Intelligence",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "AEC-IV",
+      "officialName": "English - IV",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Telugu",
+      "contextKey": "BBA-REG-SLS-IV-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Hindi",
+      "contextKey": "BBA-REG-SLS-IV-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SLS-IV",
+      "officialName": "Urdu",
+      "contextKey": "BBA-REG-SLS-IV-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(M)",
+      "officialName": "Product Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(M)",
+      "officialName": "Brand Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(F)",
+      "officialName": "Security Analysis and Portfolio Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(F)",
+      "officialName": "Financial Markets and Services",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(HR)",
+      "officialName": "Organizational Development",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(HR)",
+      "officialName": "Performance Appraisal Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(BA)",
+      "officialName": "Introduction to Business Analytics",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(BA)",
+      "officialName": "Data Analytics for Business Decisions",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR501(CS)",
+      "officialName": "Management Information Systems",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR502(CS)",
+      "officialName": "Enterprise Systems",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MDC501",
+      "officialName": "Banking and Digital Services",
+      "contextKey": "BBA-REG-MDC501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MDC501",
+      "officialName": "Digital Marketing",
+      "contextKey": "BBA-REG-MDC501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MDC501",
+      "officialName": "Fundamental of Advertising",
+      "contextKey": "BBA-REG-MDC501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Basics of Python Programming",
+      "contextKey": "BBA-REG-SEC-1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Excel for Business Decision Making",
+      "contextKey": "BBA-REG-SEC-1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BBA-REG-SEC-1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Business Communication Skills",
+      "contextKey": "BBA-REG-SEC-1-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Introduction to Insurance",
+      "contextKey": "BBA-REG-SEC-2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Fundamentals of AI",
+      "contextKey": "BBA-REG-SEC-2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Ability Skills – Competitive Mathematics",
+      "contextKey": "BBA-REG-SEC-2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Indian Knowledge System for Business Management",
+      "contextKey": "BBA-REG-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "ESG (Environmental, Social & Governance)",
+      "contextKey": "BBA-REG-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-REG-VAC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-REG-VAC1-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(M)",
+      "officialName": "Retail Marketing",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(M)",
+      "officialName": "Services Marketing",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(F)",
+      "officialName": "International Finance",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(F)",
+      "officialName": "Financial Risk Analysis",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(HR)",
+      "officialName": "Talent Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(HR)",
+      "officialName": "Compensation Management",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(BA)",
+      "officialName": "Predictive Modeling",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(BA)",
+      "officialName": "AI for Business Modeling",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR601(CS)",
+      "officialName": "E-commerce Platforms",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "MJR602(CS)",
+      "officialName": "Enterprise IT Governance",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Basics of Python Programming",
+      "contextKey": "BBA-REG-SEC-3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Excel for Business Decision Making",
+      "contextKey": "BBA-REG-SEC-3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BBA-REG-SEC-3-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Business Communication Skills",
+      "contextKey": "BBA-REG-SEC-3-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Spreadsheet Modeling",
+      "contextKey": "BBA-REG-SEC-4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Data Story Telling",
+      "contextKey": "BBA-REG-SEC-4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "SEC-4",
+      "officialName": "Introduction to Insurance",
+      "contextKey": "BBA-REG-SEC-4-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Indian Knowledge System for Business Management",
+      "contextKey": "BBA-REG-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "ESG (Environmental, Social & Governance)",
+      "contextKey": "BBA-REG-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-REG-VAC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-REG-VAC2-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    },
+    {
+      "officialCode": "REF-S6-22",
+      "officialName": "Final Year Project / Dissertation and Viva-Voce",
+      "contextKey": "BBA-REG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-10"
+      ]
+    }
+  ]
+}

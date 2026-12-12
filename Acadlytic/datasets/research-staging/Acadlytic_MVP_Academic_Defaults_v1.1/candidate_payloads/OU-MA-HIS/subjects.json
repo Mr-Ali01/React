@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "HIST-101",
+      "officialName": "Historiography and Historical Method",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-102",
+      "officialName": "Ancient Civilizations",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-103",
+      "officialName": "Political History of India: From earliest times to 1206 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-104",
+      "officialName": "History and Culture of Telangana: From earliest times to 1724 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-105",
+      "officialName": "World History: 1453-1871 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-201",
+      "officialName": "Political History of India: 1206-1858 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-202",
+      "officialName": "National Movement in India: 1858-1947 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-203",
+      "officialName": "History of Contemporary India: 1948-2014 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-204",
+      "officialName": "History and Culture of Telangana: 1724-2014 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-205",
+      "officialName": "History of Modern World: 1871-1964 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "REF-S2-06",
+      "officialName": "ECA",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-301",
+      "officialName": "Social, Economic and Cultural History of India: From earliest times to 1526 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-302",
+      "officialName": "History of Dalit Movements in India: 19th & 20th Centuries CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-303",
+      "officialName": "Indian Knowledge Systems",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-304",
+      "officialName": "Archives & Museums",
+      "contextKey": "MA-HIS-HIST-304-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-304",
+      "officialName": "Skill Based Training (SBT) – Field Trip",
+      "contextKey": "MA-HIS-HIST-304-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-305",
+      "officialName": "Tourism and Culture in India",
+      "contextKey": "MA-HIS-HIST-305-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-305",
+      "officialName": "SWAYAM Course",
+      "contextKey": "MA-HIS-HIST-305-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "REF-S3-08",
+      "officialName": "Seminar",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-401",
+      "officialName": "Social, Economic and Cultural History of India: From 1526 to 1947 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-402",
+      "officialName": "Tribal and Peasant Movements in India: 19th & 20th Centuries CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-403",
+      "officialName": "Constitutional History of India: 1773-1950 CE",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-404",
+      "officialName": "Environmental History of India",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "HIST-405",
+      "officialName": "Project / Internship",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    },
+    {
+      "officialCode": "REF-S4-06",
+      "officialName": "Research Methodology",
+      "contextKey": "MA-HIS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-17"
+      ]
+    }
+  ]
+}

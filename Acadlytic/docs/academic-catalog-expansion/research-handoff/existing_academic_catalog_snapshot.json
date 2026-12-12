@@ -1,0 +1,145 @@
+{
+  "exportedAt": "2026-12-11",
+  "mysqlVersion": "8.4.0",
+  "database": "acadlytic",
+  "flywayVersion": "V17",
+  "tableCounts": {
+    "universities": 1,
+    "central_courses": 52,
+    "university_central_courses": 52,
+    "central_subjects": 0,
+    "central_curricula": 0,
+    "central_semesters": 0,
+    "central_elective_groups": 0,
+    "central_curriculum_subjects": 0,
+    "central_subject_requests": 0,
+    "courses": 1,
+    "curricula": 1,
+    "semesters": 1,
+    "elective_groups": 0,
+    "curriculum_subjects": 0
+  },
+  "universities": [
+    {
+      "id": 1,
+      "code": "OU",
+      "name": "Osmania University",
+      "short_name": "OU",
+      "location": "Hyderabad, Telangana, India",
+      "university_type": "STATE",
+      "status": "ACTIVE",
+      "version": 0,
+      "created_at": "2026-12-09 07:47:37",
+      "updated_at": "2026-12-09 07:47:37"
+    }
+  ],
+  "centralCoursesBreakdown": {
+    "byDegreeType": [
+      {
+        "degree_type": "PG",
+        "cnt": 23
+      },
+      {
+        "degree_type": "UG",
+        "cnt": 29
+      }
+    ],
+    "byCourseFamily": [
+      {
+        "course_family": "B.A.",
+        "cnt": 2
+      },
+      {
+        "course_family": "B.COM.",
+        "cnt": 4
+      },
+      {
+        "course_family": "B.E.",
+        "cnt": 6
+      },
+      {
+        "course_family": "B.ED.",
+        "cnt": 1
+      },
+      {
+        "course_family": "B.P.ED.",
+        "cnt": 1
+      },
+      {
+        "course_family": "B.PHARM.",
+        "cnt": 1
+      },
+      {
+        "course_family": "B.SC.",
+        "cnt": 5
+      },
+      {
+        "course_family": "BBA",
+        "cnt": 3
+      },
+      {
+        "course_family": "BCA",
+        "cnt": 1
+      },
+      {
+        "course_family": "BHMCT",
+        "cnt": 1
+      },
+      {
+        "course_family": "LL.B.",
+        "cnt": 4
+      },
+      {
+        "course_family": "LL.M.",
+        "cnt": 1
+      },
+      {
+        "course_family": "M.A.",
+        "cnt": 6
+      },
+      {
+        "course_family": "M.COM.",
+        "cnt": 1
+      },
+      {
+        "course_family": "M.ED.",
+        "cnt": 1
+      },
+      {
+        "course_family": "M.P.ED.",
+        "cnt": 1
+      },
+      {
+        "course_family": "M.PHARM.",
+        "cnt": 1
+      },
+      {
+        "course_family": "M.SC.",
+        "cnt": 9
+      },
+      {
+        "course_family": "MBA",
+        "cnt": 1
+      },
+      {
+        "course_family": "MCA",
+        "cnt": 1
+      },
+      {
+        "course_family": "MSW",
+        "cnt": 1
+      }
+    ],
+    "byOfferingScope": [
+      {
+        "offering_scope": "AFFILIATED_COLLEGE",
+        "cnt": 52
+      }
+    ]
+  },
+  "centralSubjects": [],
+  "centralCurricula": [],
+  "centralSemesters": [],
+  "centralElectiveGroups": [],
+  "centralCurriculumSubjects": []
+}

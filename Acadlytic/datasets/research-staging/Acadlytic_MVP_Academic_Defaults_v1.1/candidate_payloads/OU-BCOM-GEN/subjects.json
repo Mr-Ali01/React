@@ -1,0 +1,476 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "AEC1",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS1",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Financial Accounting-I",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Organization and Management",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Business Economics",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC2",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS2",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting-II",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Laws",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Banking and Financial Services",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC3",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS3",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Advanced Accounting",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Business Statistics-I",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Auditing",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "AEC4",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SLS4",
+      "officialName": "Second Language",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Corporate Accounting",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Business Statistics-II",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Income Tax",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Cost Accounting",
+      "contextKey": "BCOM-GEN-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Financial Planning & Performance",
+      "contextKey": "BCOM-GEN-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "International Financial Reporting-I",
+      "contextKey": "BCOM-GEN-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Ethics & Corporate Governance",
+      "contextKey": "BCOM-GEN-MJR502-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Advanced Corporate Accounting",
+      "contextKey": "BCOM-GEN-MJR502-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Financial Management",
+      "contextKey": "BCOM-GEN-MJR502-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-GEN-SEC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-GEN-SEC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-GEN-SEC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-GEN-SEC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-GEN-SEC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-GEN-SEC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-GEN-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-GEN-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Management Accounting",
+      "contextKey": "BCOM-GEN-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Financial Control",
+      "contextKey": "BCOM-GEN-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "International Financial Reporting-II",
+      "contextKey": "BCOM-GEN-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Theory and Practice of GST",
+      "contextKey": "BCOM-GEN-MJR602-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "International Auditing",
+      "contextKey": "BCOM-GEN-MJR602-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Financial Decision Making",
+      "contextKey": "BCOM-GEN-MJR602-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Fundamentals of AI Tools",
+      "contextKey": "BCOM-GEN-SEC3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Ability Skills (Competitive Mathematics)",
+      "contextKey": "BCOM-GEN-SEC3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-GEN-SEC4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "E-filing of Tax Returns and Digital Tax Compliance",
+      "contextKey": "BCOM-GEN-SEC4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-GEN-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-GEN-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    },
+    {
+      "officialCode": "RMP603",
+      "officialName": "Research Methodology and Project Report Writing",
+      "contextKey": "BCOM-GEN",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCOM-GEN-2026"
+      ]
+    }
+  ]
+}

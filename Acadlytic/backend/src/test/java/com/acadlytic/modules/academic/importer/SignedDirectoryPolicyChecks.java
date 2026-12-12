@@ -60,7 +60,32 @@ final class SignedDirectoryPolicyChecks {
         check(!policy.matchesDryRun(b,target,dry(b,target,changed)),"changed plan denied");
         check(!policy.matchesBundle(read(root.resolve("other"),directoryFixture("SIGNED_OTHER"))),"different release denied");
         check(!policy.matchesBundle(read(root.resolve("synthetic"),release(full("SYN"),"DIRECTORY_ONLY",full("SYN").courses(),List.of(),List.of()))),"synthetic release denied");
-        check(!policy.matchesBundle(read(root.resolve("full"),withManifest(full("SIGNED_OFFLINE"),"CANONICAL_READY",false))),"curriculum-bearing release denied");
+        check(!policy.matchesBundle(read(root.resolve("full"),withManifest(full("SIGNED_OFFLINE"),"CANONICAL_READY",false))),"FULL release denied");
+        var subjBundle = read(root.resolve("subj"), withManifest(release(full("SIGNED_SUBJ"), "SUBJECT_CATALOG", List.of(), full("SIGNED_SUBJ").subjects(), List.of()), "CANONICAL_READY", false));
+        var subjPlan = List.of(new OperationDetail("University", "SIGNED_SUBJ", OperationType.SKIP_IDENTICAL, "SKIP_IDENTICAL"), new OperationDetail("CentralSubject", "SIGNED_SUBJ/SUB1::CS", OperationType.CREATE, "CREATE"));
+        var subjDry = dry(subjBundle, target, subjPlan);
+        sign(trust, grant("subj-ok", subjBundle, target, backup, subjDry, Instant.now().plusSeconds(600)), key.getPrivate());
+        var subjPolicy = SignedDirectoryExecutionPolicy.load(trust, "subj-ok");
+        subjPolicy.reserveAttempt(subjBundle, target, subjDry);
+        check(subjPolicy.permitsPlan(subjBundle, target, subjPolicy.authorization(), subjPlan), "SUBJECT_CATALOG authorized exact plan passes");
+        var badSubjPlan = List.of(new OperationDetail("University", "SIGNED_SUBJ", OperationType.SKIP_IDENTICAL, "SKIP_IDENTICAL"), new OperationDetail("CentralCourse", "SIGNED_SUBJ/CS101", OperationType.CREATE, "CREATE"), subjPlan.get(1));
+        check(!subjPolicy.permitsPlan(subjBundle, target, subjPolicy.authorization(), badSubjPlan), "SUBJECT_CATALOG rejects CentralCourse CREATE");
+
+        var curBundle = read(root.resolve("cur"), withManifest(release(full("SIGNED_CUR"), "CURRICULUM_FULL", List.of(), full("SIGNED_CUR").subjects(), full("SIGNED_CUR").curricula()), "CANONICAL_READY", false));
+        var curPlan = List.of(
+                new OperationDetail("University", "SIGNED_CUR", OperationType.SKIP_IDENTICAL, "SKIP_IDENTICAL"),
+                new OperationDetail("CentralSubject", "SIGNED_CUR/SUB1::CS", OperationType.CREATE, "CREATE"),
+                new OperationDetail("CentralCurriculum", "SIGNED_CUR/CS101/v1", OperationType.CREATE, "CREATE"),
+                new OperationDetail("CentralSemester", "SIGNED_CUR/CS101/v1/semester/1", OperationType.CREATE, "CREATE"),
+                new OperationDetail("CentralElectiveGroup", "SIGNED_CUR/CS101/v1/semester/2/group/EG1", OperationType.CREATE, "CREATE"),
+                new OperationDetail("CentralCurriculumSubject", "SIGNED_CUR/CS101/v1/semester/1/subject/SUB1::CS", OperationType.CREATE, "CREATE"));
+        var curDry = dry(curBundle, target, curPlan);
+        sign(trust, grant("cur-ok", curBundle, target, backup, curDry, Instant.now().plusSeconds(600)), key.getPrivate());
+        var curPolicy = SignedDirectoryExecutionPolicy.load(trust, "cur-ok");
+        curPolicy.reserveAttempt(curBundle, target, curDry);
+        check(curPolicy.permitsPlan(curBundle, target, curPolicy.authorization(), curPlan), "CURRICULUM_FULL authorized exact plan passes");
+        var badCurPlan = List.of(new OperationDetail("University", "SIGNED_CUR", OperationType.SKIP_IDENTICAL, "SKIP_IDENTICAL"), new OperationDetail("CentralCourse", "SIGNED_CUR/CS101", OperationType.CREATE, "CREATE"));
+        check(!curPolicy.permitsPlan(curBundle, target, curPolicy.authorization(), badCurPlan), "CURRICULUM_FULL rejects CentralCourse CREATE");
         rejects(()->SignedDirectoryExecutionPolicy.load(trust,"../approved"),"authorization path traversal denied");
         rejects(()->SignedDirectoryExecutionPolicy.load(trust,"unknown"),"missing authorization denied");
         sign(trust,grant("expired",b,target,backup,good,Instant.now().minusSeconds(1)),key.getPrivate());

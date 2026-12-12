@@ -140,6 +140,7 @@ export interface CentralSubjectResponse {
 export interface CentralSubjectListParams {
   universityId?: number;
   status?: AcademicRecordStatus;
+  unitType?: AcademicUnitType;
   search?: string;
   page?: number;
   size?: number;

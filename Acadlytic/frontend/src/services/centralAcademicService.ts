@@ -233,6 +233,7 @@ export const centralAcademicService = {
     };
     if (params.universityId) cleanParams.universityId = params.universityId;
     if (params.status) cleanParams.status = params.status;
+    if (params.unitType) cleanParams.unitType = params.unitType;
     if (params.search?.trim()) cleanParams.search = params.search.trim();
 
     const response = await apiClient.get<ApiResponse<PageResponse<CentralSubjectResponse>>>(

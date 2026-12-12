@@ -46,6 +46,15 @@ import { CollegeAccountProfilePage } from '@/pages/college/CollegeAccountProfile
 import { CollegeAdministratorsPage } from '@/pages/college/CollegeAdministratorsPage';
 import { CoursesManagementPage } from '@/pages/academic/CoursesManagementPage';
 import { AcademicYearsPage } from '@/pages/academic/AcademicYearsPage';
+import { BatchManagementPage } from '@/pages/academic/BatchManagementPage';
+import { SectionManagementPage } from '@/pages/academic/SectionManagementPage';
+import { MentorsDirectoryPage } from '@/pages/academic/MentorsDirectoryPage';
+import { StudentDirectoryPage } from '@/pages/students/StudentDirectoryPage';
+import { StudentProfilePage } from '@/pages/students/StudentProfilePage';
+import { StudentRegistrationPage } from '@/pages/students/StudentRegistrationPage';
+import { BulkStudentImportPage } from '@/pages/students/BulkStudentImportPage';
+import { SemesterPromotionPage } from '@/pages/students/SemesterPromotionPage';
+import { StudentLifecyclePage } from '@/pages/students/StudentLifecyclePage';
 import { CourseDetailPage } from '@/pages/academic/CourseDetailPage';
 import { CurriculumBuilderPage } from '@/pages/academic/CurriculumBuilderPage';
 import { SubjectsCatalogPage } from '@/pages/academic/SubjectsCatalogPage';
@@ -318,6 +327,42 @@ export const router = createBrowserRouter([
                       {
                         path: 'academic/academic-years',
                         element: <AcademicYearsPage />,
+                      },
+                      {
+                        path: 'academic/batches',
+                        element: <BatchManagementPage />,
+                      },
+                      {
+                        path: 'academic/sections',
+                        element: <SectionManagementPage />,
+                      },
+                      {
+                        path: 'academic/mentors',
+                        element: <MentorsDirectoryPage />,
+                      },
+                      {
+                        path: 'students',
+                        element: <StudentDirectoryPage />,
+                      },
+                      {
+                        path: 'students/register',
+                        element: <StudentRegistrationPage />,
+                      },
+                      {
+                        path: 'students/import',
+                        element: <BulkStudentImportPage />,
+                      },
+                      {
+                        path: 'students/promotion',
+                        element: <SemesterPromotionPage />,
+                      },
+                      {
+                        path: 'students/lifecycle',
+                        element: <StudentLifecyclePage />,
+                      },
+                      {
+                        path: 'students/:studentId',
+                        element: <StudentProfilePage />,
                       },
                       {
                         path: 'academic/courses',

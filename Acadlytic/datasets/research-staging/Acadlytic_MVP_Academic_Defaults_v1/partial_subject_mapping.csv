@@ -1,0 +1,155 @@
+﻿courseCode,semester,officialCode,contextKey,sourceId,pdfPage,notes
+OU-MSC-ELE,1,E101T,MSC-ELE,UPLOAD-30,1,
+OU-MSC-ELE,1,E102T,MSC-ELE,UPLOAD-30,1,
+OU-MSC-ELE,1,E103T,MSC-ELE,UPLOAD-30,1,
+OU-MSC-ELE,1,E104T,MSC-ELE,UPLOAD-30,1,
+OU-MSC-ELE,1,P-101,MSC-ELE-PRACTICAL,UPLOAD-30,1,
+OU-MSC-ELE,1,P-102,MSC-ELE-PRACTICAL,UPLOAD-30,1,
+OU-MSC-ELE,1,P-103,MSC-ELE-PRACTICAL,UPLOAD-30,1,
+OU-MSC-ELE,1,P-104,MSC-ELE-PRACTICAL,UPLOAD-30,1,
+OU-MSC-ELE,2,E201T,MSC-ELE,UPLOAD-30,14,
+OU-MSC-ELE,2,E202T,MSC-ELE,UPLOAD-30,14,
+OU-MSC-ELE,2,E203T,MSC-ELE,UPLOAD-30,14,
+OU-MSC-ELE,2,E204T,MSC-ELE,UPLOAD-30,14,
+OU-MSC-ELE,2,P-201,MSC-ELE-PRACTICAL,UPLOAD-30,14,
+OU-MSC-ELE,2,P-202,MSC-ELE-PRACTICAL,UPLOAD-30,14,
+OU-MSC-ELE,2,P-203,MSC-ELE-PRACTICAL,UPLOAD-30,14,
+OU-MSC-ELE,2,P-204,MSC-ELE-PRACTICAL,UPLOAD-30,14,
+OU-BSC-MPCS,1,DSC-1,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,1,DSC-1LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,2,DSC-2,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,2,DSC-2LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,3,DSC-3,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,3,DSC-3LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,4,DSC-4,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,4,DSC-4LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,5,DSC-5,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,5,DSC-5LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,3,SEC-1,BSC-CS-SEC-1-A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,3,SEC-1,BSC-CS-SEC-1-B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,4,SEC-2,BSC-CS-SEC-2-A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,4,SEC-2,BSC-CS-SEC-2-B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,SEC-3,BSC-CS-SEC-3-A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,SEC-3,BSC-CS-SEC-3-B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,SEC-3,BSC-CS-SEC-3-C,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,MDC,BSC-CS,UPLOAD-07,2,CS component; MDC applicability requires college selection
+OU-BSC-MPCS,6,DSE-1,BSC-CS-DSE-1-A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,6,DSE-1,BSC-CS-DSE-1-B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,6,DSE-1,BSC-CS-DSE-1-C,UPLOAD-07,2,CS component
+OU-BSC-MPCS,6,DSE-1LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,CS component; follows selected theory
+OU-BSC-MSCS,1,DSC-1,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,1,DSC-1LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,2,DSC-2,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,2,DSC-2LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,3,DSC-3,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,3,DSC-3LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,4,DSC-4,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,4,DSC-4LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,5,DSC-5,BSC-CS,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,5,DSC-5LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,3,SEC-1,BSC-CS-SEC-1-A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,3,SEC-1,BSC-CS-SEC-1-B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,4,SEC-2,BSC-CS-SEC-2-A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,4,SEC-2,BSC-CS-SEC-2-B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,SEC-3,BSC-CS-SEC-3-A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,SEC-3,BSC-CS-SEC-3-B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,SEC-3,BSC-CS-SEC-3-C,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,MDC,BSC-CS,UPLOAD-07,2,CS component; MDC applicability requires college selection
+OU-BSC-MSCS,6,DSE-1,BSC-CS-DSE-1-A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,6,DSE-1,BSC-CS-DSE-1-B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,6,DSE-1,BSC-CS-DSE-1-C,UPLOAD-07,2,CS component
+OU-BSC-MSCS,6,DSE-1LAB,BSC-CS-PRACTICAL,UPLOAD-07,2,CS component; follows selected theory
+OU-BSC-MSCS,1,BS-101-T,BSC-STAT,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,1,BS-101-P,BSC-STAT-PRACTICAL,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,2,BS-202-T,BSC-STAT,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,2,BS-202-P,BSC-STAT-PRACTICAL,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,3,BS-303-T,BSC-STAT,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,3,BS-303-P,BSC-STAT-PRACTICAL,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,4,BS-404-T,BSC-STAT,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,4,BS-404-P,BSC-STAT-PRACTICAL,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,5,BS-505-T,BSC-STAT,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,5,BS-505-P,BSC-STAT-PRACTICAL,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,6,BS-606-T,BSC-STAT,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,6,BS-606-P,BSC-STAT-PRACTICAL,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,3,BS-303-SE,BSC-STAT,UPLOAD-01,1,Statistics component; optional continuation
+OU-BSC-MSCS,4,BS-404-SE,BSC-STAT,UPLOAD-01,1,Statistics component; optional continuation
+OU-BSC-MSCS,5,BS-505-GE,BSC-STAT,UPLOAD-01,1,Offered to other than Statistics students
+OU-BSC-MSCS,6,BS-606-O,BSC-STAT,UPLOAD-01,1,Optional Statistics component
+OU-BSC-BZC,1,DSC-I,BSC-ZOO,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,1,DSC-I,BSC-ZOO-PRACTICAL,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,2,DSC-II,BSC-ZOO,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,2,DSC-II,BSC-ZOO-PRACTICAL,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,3,DSC-III,BSC-ZOO,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,3,DSC-III,BSC-ZOO-PRACTICAL,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,4,DSC-IV,BSC-ZOO,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,4,DSC-IV,BSC-ZOO-PRACTICAL,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,5,DSC-V,BSC-ZOO,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,5,DSC-V,BSC-ZOO-PRACTICAL,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,6,DSE-I,BSC-ZOO-DSE-I-A,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,6,DSE-I,BSC-ZOO-DSE-I-B,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,6,DSE-I,BSC-ZOO-DSE-I-C,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,6,DSE-I,BSC-ZOO-DSE-I-D,UPLOAD-12,2,Zoology component
+OU-BA-EPP,1,DSC103,BA-PUBADM,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,2,DSC203,BA-PUBADM,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,3,DSC303,BA-PUBADM,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,4,DSC403,BA-PUBADM,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,5,DSE503,BA-PUBADM-DSE503-A,UPLOAD-08,3,Public Administration component only
+OU-BA-EPP,5,DSE503,BA-PUBADM-DSE503-B,UPLOAD-08,3,Public Administration component only
+OU-BSC-MPCS,1,DSC1,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,2,DSC2,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,3,DSC3,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,4,DSC4,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,5,DSC5,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,5,MDC,BSC-MATH-MDC-A,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPCS,5,MDC,BSC-MATH-MDC-B,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPCS,6,DSE,BSC-MATH-DSE-A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,DSE,BSC-MATH-DSE-B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,DSE,BSC-MATH-DSE-C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,SEC-IV,BSC-MATH-SEC-IV-A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,SEC-IV,BSC-MATH-SEC-IV-B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,SEC-IV,BSC-MATH-SEC-IV-C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,1,DSC1,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,2,DSC2,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,3,DSC3,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,4,DSC4,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,5,DSC5,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,5,MDC,BSC-MATH-MDC-A,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPC,5,MDC,BSC-MATH-MDC-B,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPC,6,DSE,BSC-MATH-DSE-A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,DSE,BSC-MATH-DSE-B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,DSE,BSC-MATH-DSE-C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,SEC-IV,BSC-MATH-SEC-IV-A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,SEC-IV,BSC-MATH-SEC-IV-B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,SEC-IV,BSC-MATH-SEC-IV-C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,1,DSC1,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,2,DSC2,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,3,DSC3,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,4,DSC4,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,5,DSC5,BSC-MATH,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,5,MDC,BSC-MATH-MDC-A,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MSCS,5,MDC,BSC-MATH-MDC-B,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MSCS,6,DSE,BSC-MATH-DSE-A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,DSE,BSC-MATH-DSE-B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,DSE,BSC-MATH-DSE-C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,SEC-IV,BSC-MATH-SEC-IV-A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,SEC-IV,BSC-MATH-SEC-IV-B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,SEC-IV,BSC-MATH-SEC-IV-C,UPLOAD-13,2,Mathematics component only
+OU-MSC-MIC,1,MB101,MSC-MIC,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,1,MB102,MSC-MIC,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,1,MB103,MSC-MIC,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,1,MB104,MSC-MIC,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,2,MB201,MSC-MIC,UPLOAD-21,6,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,2,MB202,MSC-MIC,UPLOAD-21,6,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,2,MB203,MSC-MIC,UPLOAD-21,7,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,2,MB204,MSC-MIC,UPLOAD-21,7,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,1,MB151,MSC-MIC-PRACTICAL,UPLOAD-21,11,
+OU-MSC-MIC,1,MB152,MSC-MIC-PRACTICAL,UPLOAD-21,11,
+OU-MSC-MIC,1,MB153,MSC-MIC-PRACTICAL,UPLOAD-21,11,
+OU-MSC-MIC,1,MB154,MSC-MIC-PRACTICAL,UPLOAD-21,11,
+OU-MSC-CHEM,1,CH101T,MSC-CHEM,UPLOAD-18,12,Credits and marks from page 7; detailed paper title on cited page
+OU-MSC-CHEM,1,CH102T,MSC-CHEM,UPLOAD-18,13,Credits and marks from page 7; detailed paper title on cited page
+OU-MSC-CHEM,1,CH103T,MSC-CHEM,UPLOAD-18,15,Credits and marks from page 7; detailed paper title on cited page
+OU-MSC-CHEM,1,CH151P,MSC-CHEM-PRACTICAL,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"
+OU-MSC-CHEM,1,CH152P,MSC-CHEM-PRACTICAL,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"
+OU-MSC-CHEM,1,CH153P,MSC-CHEM-PRACTICAL,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"
+OU-MSC-CHEM,1,CH154P,MSC-CHEM-PRACTICAL,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"

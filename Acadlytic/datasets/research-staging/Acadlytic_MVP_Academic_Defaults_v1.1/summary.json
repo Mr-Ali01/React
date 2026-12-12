@@ -1,0 +1,42 @@
+{
+  "completeSemesterCandidates": 14,
+  "completeCourses": [
+    "OU-BBA-BA",
+    "OU-BBA-REG",
+    "OU-BBA-RET",
+    "OU-BCA-REG",
+    "OU-BCOM-BA",
+    "OU-BCOM-CA",
+    "OU-BCOM-GEN",
+    "OU-BCOM-HONS",
+    "OU-MA-ENG",
+    "OU-MA-HIS",
+    "OU-MBA-DAY",
+    "OU-MCA-REG",
+    "OU-MSC-CS",
+    "OU-MSC-DS"
+  ],
+  "sourceFiles": 41,
+  "extractedRows": 798,
+  "fullTemplateAssignments": 634,
+  "subjectOnlyCandidates": 106,
+  "partialCourses": [
+    "OU-BSC-MPCS",
+    "OU-BSC-BZC",
+    "OU-BA-EPP",
+    "OU-BSC-MPC",
+    "OU-BSC-MSCS",
+    "OU-MSC-CHEM",
+    "OU-MSC-MIC",
+    "OU-MSC-ELE"
+  ],
+  "postMVPNoCompleteCandidate": 38,
+  "localValidationPassed": 15,
+  "importerValidation": "NOT_RUN",
+  "databaseWrites": 0,
+  "assemblyTest": "PASS (temporary local all-candidate merge and payload hashes; no approval or database writes)",
+  "allCandidateSubjectCount": 740,
+  "semesterCount": 72,
+  "packageVersion": "v1.1",
+  "bdAce01Corrections": 4
+}

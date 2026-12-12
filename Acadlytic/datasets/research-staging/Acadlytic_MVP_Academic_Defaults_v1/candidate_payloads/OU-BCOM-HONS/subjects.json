@@ -1,0 +1,476 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "AEC1",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR101",
+      "officialName": "Financial Accounting-I",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Business Organization and Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR103",
+      "officialName": "Business Economics",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR104",
+      "officialName": "Financial Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "AEC2",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Financial Accounting-II",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Business Laws",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR203",
+      "officialName": "Banking and Financial Services",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR204",
+      "officialName": "Investment Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "AEC3",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Advanced Accounting",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Business Statistics-I",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR303",
+      "officialName": "Auditing",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR304",
+      "officialName": "Marketing Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "AEC4",
+      "officialName": "English (First Language)",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Corporate Accounting",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Business Statistics-II",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR403",
+      "officialName": "Income Tax",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR404",
+      "officialName": "Human Resource Management",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Cost Accounting",
+      "contextKey": "BCOM-HONS-MJR501-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "Financial Planning & Performance",
+      "contextKey": "BCOM-HONS-MJR501-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR501",
+      "officialName": "International Financial Reporting-I",
+      "contextKey": "BCOM-HONS-MJR501-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Foreign Trade",
+      "contextKey": "BCOM-HONS-MJR502-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Business Ethics & Corporate Governance",
+      "contextKey": "BCOM-HONS-MJR502-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR502",
+      "officialName": "Investment Instruments",
+      "contextKey": "BCOM-HONS-MJR502-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-HONS-SEC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-HONS-SEC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC1",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-HONS-SEC1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Professional Development Skills",
+      "contextKey": "BCOM-HONS-SEC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Communication Skills",
+      "contextKey": "BCOM-HONS-SEC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC2",
+      "officialName": "Entrepreneurship & Startups",
+      "contextKey": "BCOM-HONS-SEC2-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-HONS-VAC1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "VAC1",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-HONS-VAC1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Management Accounting",
+      "contextKey": "BCOM-HONS-MJR601-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "Financial Control",
+      "contextKey": "BCOM-HONS-MJR601-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR601",
+      "officialName": "International Financial Reporting-II",
+      "contextKey": "BCOM-HONS-MJR601-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Theory and Practice of GST",
+      "contextKey": "BCOM-HONS-MJR602-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Project & Relationship Management",
+      "contextKey": "BCOM-HONS-MJR602-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "MJR602",
+      "officialName": "Accounting Standards",
+      "contextKey": "BCOM-HONS-MJR602-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-HONS-SEC3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC3",
+      "officialName": "E-filing of Tax Returns and Digital Tax Compliance",
+      "contextKey": "BCOM-HONS-SEC3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "Computerized Accounting",
+      "contextKey": "BCOM-HONS-SEC4-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "SEC4",
+      "officialName": "E-filing of Tax Returns",
+      "contextKey": "BCOM-HONS-SEC4-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Cyber Security & Laws",
+      "contextKey": "BCOM-HONS-VAC2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "VAC2",
+      "officialName": "Environmental Science",
+      "contextKey": "BCOM-HONS-VAC2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    },
+    {
+      "officialCode": "RMP603",
+      "officialName": "Research Methodology and Project Report Writing",
+      "contextKey": "BCOM-HONS",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-02"
+      ]
+    }
+  ]
+}

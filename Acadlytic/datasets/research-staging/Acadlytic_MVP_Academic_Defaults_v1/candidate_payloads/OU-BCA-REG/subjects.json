@@ -1,0 +1,596 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "CC101",
+      "officialName": "Mathematical Foundations of Computer Science",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC102",
+      "officialName": "Computer Architecture",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC101",
+      "officialName": "Programming in C",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC102",
+      "officialName": "Web Technologies",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "AEC101",
+      "officialName": "Effective Communication",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC102P",
+      "officialName": "Computer Architecture Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC101P",
+      "officialName": "Programming in C Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC102P",
+      "officialName": "Web Technologies Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC103",
+      "officialName": "Probability and Statistics",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC104",
+      "officialName": "Data Structures",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC105",
+      "officialName": "Operating Systems",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC103",
+      "officialName": "Object Oriented Programming using Java",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "VAC101",
+      "officialName": "Indian Constitution",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC104P",
+      "officialName": "Data Structures Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "CC105P",
+      "officialName": "Operating Systems Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "SEC103P",
+      "officialName": "Object Oriented Programming using Java Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-I-II"
+      ]
+    },
+    {
+      "officialCode": "PCC301",
+      "officialName": "Database Systems",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC302",
+      "officialName": "Software Engineering",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC303",
+      "officialName": "Applied Mathematics",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC304",
+      "officialName": "Python Programming",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "HSC305",
+      "officialName": "Environmental Science",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC301",
+      "officialName": "Database Systems Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC302",
+      "officialName": "Software Engineering Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC304",
+      "officialName": "Python Programming Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC306",
+      "officialName": "Basics of Data Analytics using Spreadsheet",
+      "contextKey": "BCA-REG-PEC306-306",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC306",
+      "officialName": "Basics of Data Analytics using Spreadsheet Lab",
+      "contextKey": "BCA-REG-LEC306-306",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC307",
+      "officialName": "Feature Engineering",
+      "contextKey": "BCA-REG-PEC307-307",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC307",
+      "officialName": "Feature Engineering Lab",
+      "contextKey": "BCA-REG-LEC307-307",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC308",
+      "officialName": "Web Programming",
+      "contextKey": "BCA-REG-PEC308-308",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC308",
+      "officialName": "Web Programming Lab",
+      "contextKey": "BCA-REG-LEC308-308",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC401",
+      "officialName": "Cloud Computing",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC402",
+      "officialName": "Computer Networks",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC403",
+      "officialName": "Design and Analysis of Algorithm",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC404",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PCC405",
+      "officialName": "Introduction to Machine Learning",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC402",
+      "officialName": "Computer Networks Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC404",
+      "officialName": "Artificial Intelligence Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LCC405",
+      "officialName": "Introduction to Machine Learning Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC406",
+      "officialName": "Data Visualization",
+      "contextKey": "BCA-REG-PEC406-406",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC406",
+      "officialName": "Data Visualization Lab",
+      "contextKey": "BCA-REG-LEC406-406",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "PEC407",
+      "officialName": "Advanced Web Programming",
+      "contextKey": "BCA-REG-PEC407-407",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "LEC407",
+      "officialName": "Advanced Web Programming Lab",
+      "contextKey": "BCA-REG-LEC407-407",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "BCA-R25-III-IV"
+      ]
+    },
+    {
+      "officialCode": "BCA501",
+      "officialName": "Programming using ASP.NET",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA502",
+      "officialName": "Unix Programming",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA503",
+      "officialName": "Object Oriented Systems Development",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA504",
+      "officialName": "Software Quality Testing",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA510",
+      "officialName": "Mobile Application Development",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA511",
+      "officialName": "Internet Protocols",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA512",
+      "officialName": "Data Mining",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA550",
+      "officialName": "OOSD Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA551",
+      "officialName": "Unix Programming Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA552",
+      "officialName": "DOT NET Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA601",
+      "officialName": "Information Security",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA602",
+      "officialName": "Advanced JAVA Programming",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA603",
+      "officialName": "Big Data Analytics",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA604",
+      "officialName": "IoT and Its Applications",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA605",
+      "officialName": "Machine Learning",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA651",
+      "officialName": "Advanced Java Programming Lab",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    },
+    {
+      "officialCode": "BCA652",
+      "officialName": "Project Work",
+      "contextKey": "BCA-REG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-32"
+      ]
+    }
+  ]
+}

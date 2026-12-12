@@ -195,12 +195,13 @@ public class SuperAdminCentralCatalogController {
     public ApiResponse<PageResponse<CentralSubjectResponse>> listCentralSubjects(
             @RequestParam(required = false) Long universityId,
             @RequestParam(required = false) AcademicRecordStatus status,
+            @RequestParam(required = false) AcademicUnitType unitType,
             @RequestParam(required = false) String search,
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "20") int size) {
         return ApiResponse.success(
                 "Central subjects retrieved successfully.",
-                centralCatalogService.listCentralSubjects(universityId, status, search, page, size));
+                centralCatalogService.listCentralSubjects(universityId, status, unitType, search, page, size));
     }
 
     @PostMapping("/central-catalog/subjects")

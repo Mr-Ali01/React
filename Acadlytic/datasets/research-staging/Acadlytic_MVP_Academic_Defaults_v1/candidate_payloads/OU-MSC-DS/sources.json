@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "sources": [
+    {
+      "sourceId": "OU-PROFILE",
+      "publishingAuthority": "Osmania University",
+      "title": "Osmania University — University Profile",
+      "url": "https://www.osmania.ac.in/universityprofile.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UGC-AISHE",
+      "publishingAuthority": "University Grants Commission",
+      "title": "UGC list of universities (AISHE)",
+      "url": "https://www.ugc.gov.in/pdfnews/5597699_List-of-UniversitiesAISHE.pdf#page=19",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "TG-CHANCELLOR",
+      "publishingAuthority": "Government of Telangana",
+      "title": "Universities for which the Governor is Chancellor",
+      "url": "https://governor.telangana.gov.in/aschancellor.do",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UPLOAD-20",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "M.Sc Data Science23,24 syllabus.pdf.pdf",
+      "url": "https://www.osmania.ac.in/oldsite/Syllabua2023-2024/M.Sc%20Data%20Science23%2C24%20syllabus.pdf",
+      "academicYear": "2023-24",
+      "dateAccessed": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "MJR101",
+      "officialName": "Principles & Practices of Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR102",
+      "officialName": "Introduction to Retail Operations",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MNR103",
+      "officialName": "In Store Cashiering and Merchandising Operations-I",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC104",
+      "officialName": "Financial Accounting",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC-I",
+      "officialName": "English-I",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR201",
+      "officialName": "Organizational Behaviour in Retail Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR202",
+      "officialName": "Retail Business Environment",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MNR203",
+      "officialName": "In Store Cashiering & Merchandising Operations-II",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC204",
+      "officialName": "Business Statistics",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC-II",
+      "officialName": "English-II",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR301",
+      "officialName": "Omni Channel Retailing",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR302",
+      "officialName": "Retail Sales Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MNR303",
+      "officialName": "Managerial Economics",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC304",
+      "officialName": "Operations Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC-III",
+      "officialName": "English-III",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR401",
+      "officialName": "Customer Relationship & Service Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MJR402",
+      "officialName": "Retail Team Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "MNR403",
+      "officialName": "Sales and Distribution of FMCG & FMCD",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "DSC404",
+      "officialName": "Human Resource Management",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "AEC-IV",
+      "officialName": "English-IV",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "SEC-I",
+      "officialName": "Business Communication",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "VAC-I",
+      "officialName": "Environmental Science",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "REF-S5-03",
+      "officialName": "Apprenticeship",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "SEC-II",
+      "officialName": "Fundamentals of AI Tools",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "VAC",
+      "officialName": "Cyber Security & Cyber Laws",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    },
+    {
+      "officialCode": "REF-S6-03",
+      "officialName": "Apprenticeship",
+      "contextKey": "BBA-RET",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-04"
+      ]
+    }
+  ]
+}

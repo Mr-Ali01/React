@@ -84,10 +84,28 @@ public final class SignedDirectoryExecutionPolicy implements ImportExecutionPoli
             return grant.backupSha256().equals(HexFormat.of().formatHex(md.digest()));
         } catch (Exception ex) { return false; }
     }
+    private static final Set<String> ALLOWED_RELEASE_TYPES = Set.of(
+            "UNIVERSITY_ONLY", "DIRECTORY_ONLY", "SUBJECT_CATALOG", "CURRICULUM_FULL");
+    private static final Set<String> CURRICULUM_ENTITIES = Set.of(
+            "CentralSubject", "CentralCurriculum", "CentralSemester",
+            "CentralElectiveGroup", "CentralCurriculumSubject");
+
     public boolean matchesBundle(DatasetBundle b) {
-        return !b.manifest().synthetic() && "CANONICAL_READY".equals(b.manifest().status())
-                && Set.of("UNIVERSITY_ONLY", "DIRECTORY_ONLY").contains(b.manifest().releaseType()) && b.subjects().isEmpty() && b.curricula().isEmpty()
-                && grant.datasetId().equals(b.manifest().datasetId()) && Objects.equals(grant.releaseVersion(), b.manifest().releaseVersion())
+        String rt = b.manifest().releaseType();
+        if (b.manifest().synthetic() || !"CANONICAL_READY".equals(b.manifest().status())
+                || rt == null || !ALLOWED_RELEASE_TYPES.contains(rt)) {
+            return false;
+        }
+        boolean shapeOk = switch (rt) {
+            case "UNIVERSITY_ONLY" -> b.courses().isEmpty() && b.subjects().isEmpty() && b.curricula().isEmpty();
+            case "DIRECTORY_ONLY" -> !b.courses().isEmpty() && b.subjects().isEmpty() && b.curricula().isEmpty();
+            case "SUBJECT_CATALOG" -> !b.subjects().isEmpty() && b.curricula().isEmpty();
+            case "CURRICULUM_FULL" -> !b.curricula().isEmpty();
+            default -> false;
+        };
+        return shapeOk
+                && grant.datasetId().equals(b.manifest().datasetId())
+                && Objects.equals(grant.releaseVersion(), b.manifest().releaseVersion())
                 && grant.datasetFingerprint().equals(b.datasetFingerprint());
     }
     public boolean matchesDryRun(DatasetBundle b, VerifiedDbTarget target, ImportReport report) {
@@ -108,8 +126,33 @@ public final class SignedDirectoryExecutionPolicy implements ImportExecutionPoli
         return reserved && reservedBundle == bundle && auth == authorization && matchesBundle(bundle) && permitsSharedTarget(target) && backupMatches();
     }
     @Override public boolean permitsPlan(DatasetBundle bundle, VerifiedDbTarget target, TrustedExecutionAuthorization auth, List<OperationDetail> plan) {
-        return permits(bundle, target, auth) && plan.stream().allMatch(o -> Set.of("University", "CentralCourse").contains(o.entity()) && o.operation() != OperationType.REJECT_CONFLICT)
-                && grant.dryRunPlanSha256().equals(planFingerprint(plan));
+        if (!permits(bundle, target, auth) || !grant.dryRunPlanSha256().equals(planFingerprint(plan))) {
+            return false;
+        }
+        String rt = bundle.manifest().releaseType();
+        return plan.stream().allMatch(o -> permitsOperation(rt, o));
+    }
+
+    private static boolean permitsOperation(String releaseType, OperationDetail o) {
+        if (o.operation() == OperationType.REJECT_CONFLICT) {
+            return false;
+        }
+        boolean createOrSkip = o.operation() == OperationType.CREATE || o.operation() == OperationType.SKIP_IDENTICAL;
+        boolean skipOnly = o.operation() == OperationType.SKIP_IDENTICAL;
+        return switch (releaseType) {
+            case "UNIVERSITY_ONLY" -> "University".equals(o.entity()) && createOrSkip;
+            case "DIRECTORY_ONLY" -> Set.of("University", "CentralCourse").contains(o.entity()) && createOrSkip;
+            case "SUBJECT_CATALOG" -> switch (o.entity()) {
+                case "University", "CentralCourse" -> skipOnly;
+                case "CentralSubject" -> createOrSkip;
+                default -> false;
+            };
+            case "CURRICULUM_FULL" -> switch (o.entity()) {
+                case "University", "CentralCourse" -> skipOnly;
+                default -> CURRICULUM_ENTITIES.contains(o.entity()) && createOrSkip;
+            };
+            default -> false;
+        };
     }
     private Path attemptPath() { return root.resolve("receipts").resolve(grant.authorizationRef() + ".attempt.json"); }
     public synchronized void reserveAttempt(DatasetBundle b, VerifiedDbTarget target, ImportReport dry) throws Exception {

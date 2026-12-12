@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "OU-MSC-CS-REFERENCE-CURRICULUM",
+  "releaseVersion": 1,
+  "academicCertificationRef": "ACADLYTIC-OU-MVP-REFERENCE-20261212-V1.1",
+  "universityCode": "OU",
+  "releaseType": "CURRICULUM_FULL",
+  "status": "CANONICAL_READY",
+  "synthetic": false,
+  "includedFiles": [
+    "curricula/OU-MSC-CS/v1.json",
+    "sources.json",
+    "subjects.json",
+    "university.json"
+  ],
+  "checksums": {
+    "curricula/OU-MSC-CS/v1.json": "b88436ae38f882af005f4bd1537afa7a41fbd3552dba2da042d845a94e1e8cd0",
+    "sources.json": "cb3241b5c6b766d15686f14d8f856f37002375c969b189fd4613408f204ef52b",
+    "subjects.json": "0ccf12e146439178dbd3b2829b86dcec7b628b8f526438b408b905d36326f4a0",
+    "university.json": "bf2a938ef0d8c422aa96426ab39e777940097444c791c8f87b1d36acd9ffb4bd"
+  }
+}

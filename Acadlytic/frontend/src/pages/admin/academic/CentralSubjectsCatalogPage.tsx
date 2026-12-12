@@ -87,6 +87,7 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
   } = useCentralSubjects({
     universityId,
     status: statusFilter || undefined,
+    unitType: unitTypeFilter || undefined,
     search: search.trim() || undefined,
     page,
     size: pageSize,
@@ -110,11 +111,7 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
   const updateSubject = useUpdateCentralSubject();
   const updateSubjectStatus = useUpdateCentralSubjectStatus();
 
-  const filteredRows = useMemo(() => {
-    const content = subjectsPage?.content ?? [];
-    if (!unitTypeFilter) return content;
-    return content.filter((s) => s.defaultUnitType === unitTypeFilter);
-  }, [subjectsPage?.content, unitTypeFilter]);
+  const rows = subjectsPage?.content ?? [];
 
   const handleUniversityChange = (raw: string) => {
     const next = raw ? Number(raw) : undefined;
@@ -283,7 +280,10 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
                 <button
                   key={tab.label}
                   type="button"
-                  onClick={() => setUnitTypeFilter(tab.key)}
+                  onClick={() => {
+                    setUnitTypeFilter(tab.key);
+                    setPage(0);
+                  }}
                   className={clsx(
                     'pb-3 text-sm font-medium border-b-2 transition-colors',
                     isActive
@@ -361,7 +361,7 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
                 onRetry={() => refetch()}
               />
             </div>
-          ) : filteredRows.length === 0 ? (
+          ) : rows.length === 0 ? (
             <div className="p-8">
               <EmptyState
                 title="No central subjects found"
@@ -401,7 +401,7 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-line">
-                    {filteredRows.map((s, idx) => (
+                    {rows.map((s, idx) => (
                       <tr key={s.id} className="hover:bg-subtle/40 transition-colors">
                         <td className="px-4 py-3 text-xs text-content-secondary">
                           {page * pageSize + idx + 1}
@@ -462,7 +462,7 @@ export const CentralSubjectsCatalogPage: React.FC = () => {
 
               <div className="flex flex-col gap-3 border-t border-line px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
                 <div className="text-xs text-content-secondary">
-                  Showing {filteredRows.length} of {subjectsPage?.totalElements ?? 0} central
+                  Showing {rows.length} of {subjectsPage?.totalElements ?? 0} central
                   subjects
                 </div>
                 <div className="flex items-center gap-2">

@@ -1,0 +1,336 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "ENG101",
+      "officialName": "The English Language: History, Structure and Description-I",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG102",
+      "officialName": "English Poetry",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG103",
+      "officialName": "English Drama",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG104",
+      "officialName": "American Literature-I",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG105",
+      "officialName": "Modern Indian Literatures in Translation",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S1-06",
+      "officialName": "Value Education",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG201",
+      "officialName": "The English Language: History, Structure and Description-II",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG202",
+      "officialName": "English Prose",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG203",
+      "officialName": "English Fiction",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG204",
+      "officialName": "American Literature-II",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG205",
+      "officialName": "Women’s Writing & Gender Studies",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S2-06",
+      "officialName": "Extended Curricular Activities",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG301",
+      "officialName": "English Language Teaching: History, Approaches and Methods",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG302",
+      "officialName": "Indian Writing in English-I",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG303",
+      "officialName": "Literary Criticism and Theory",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "Academic and Professional Writing",
+      "contextKey": "MA-ENG-ENG304-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "Ancient Indian Literatures in Translation",
+      "contextKey": "MA-ENG-ENG304-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "SWAYAM Courses",
+      "contextKey": "MA-ENG-ENG304-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG304",
+      "officialName": "Modern European Literatures in Translation",
+      "contextKey": "MA-ENG-ENG304-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "Cultural Studies",
+      "contextKey": "MA-ENG-ENG305-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "Literature and Environment",
+      "contextKey": "MA-ENG-ENG305-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "South Asian Literatures",
+      "contextKey": "MA-ENG-ENG305-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG305",
+      "officialName": "Introduction to Discourse Analysis",
+      "contextKey": "MA-ENG-ENG305-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S3-12",
+      "officialName": "Seminar",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "SEMINAR",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG401",
+      "officialName": "Major Developments in Language Acquisition & Language Learning",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG402",
+      "officialName": "Indian Writing in English-II",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG403",
+      "officialName": "Postcolonial Literatures",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "Literature and Film",
+      "contextKey": "MA-ENG-ENG404-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "Literature and Marginalization",
+      "contextKey": "MA-ENG-ENG404-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "English Language Teaching: Curriculum Development, Teaching and Evaluation",
+      "contextKey": "MA-ENG-ENG404-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG404",
+      "officialName": "Australian Literature",
+      "contextKey": "MA-ENG-ENG404-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "ENG405",
+      "officialName": "Project Work",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    },
+    {
+      "officialCode": "REF-S4-09",
+      "officialName": "Research Methodology",
+      "contextKey": "MA-ENG",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-26"
+      ]
+    }
+  ]
+}

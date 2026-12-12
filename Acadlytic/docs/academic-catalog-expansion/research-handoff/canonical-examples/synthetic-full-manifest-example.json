@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "OU-CURRICULUM-BATCH-EXAMPLE",
+  "releaseVersion": 1,
+  "academicCertificationRef": "EXTERNAL-APPROVAL-REF-REQUIRED",
+  "universityCode": "OU",
+  "releaseType": "CURRICULUM_FULL",
+  "status": "CANONICAL_READY",
+  "synthetic": false,
+  "includedFiles": [
+    "university.json",
+    "sources.json",
+    "subjects.json",
+    "curricula/OU-BCA-REG/v1.json"
+  ],
+  "checksums": {
+    "university.json": "<64-hex-sha256>",
+    "sources.json": "<64-hex-sha256>",
+    "subjects.json": "<64-hex-sha256>",
+    "curricula/OU-BCA-REG/v1.json": "<64-hex-sha256>"
+  }
+}

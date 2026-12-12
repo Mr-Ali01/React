@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "sources": [
+    {
+      "sourceId": "OU-PROFILE",
+      "publishingAuthority": "Osmania University",
+      "title": "Osmania University — University Profile",
+      "url": "https://www.osmania.ac.in/universityprofile.php",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UGC-AISHE",
+      "publishingAuthority": "University Grants Commission",
+      "title": "UGC list of universities (AISHE)",
+      "url": "https://www.ugc.gov.in/pdfnews/5597699_List-of-UniversitiesAISHE.pdf#page=19",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "TG-CHANCELLOR",
+      "publishingAuthority": "Government of Telangana",
+      "title": "Universities for which the Governor is Chancellor",
+      "url": "https://governor.telangana.gov.in/aschancellor.do",
+      "academicYear": null,
+      "dateAccessed": "2026-12-09"
+    },
+    {
+      "sourceId": "UPLOAD-02",
+      "publishingAuthority": "Osmania University (uploaded source)",
+      "title": "3.B.Com (Hons) I, II, III, IV, V & VI Sem-26-27 (1) (1).pdf",
+      "url": "https://www.osmania.ac.in/syllabus2026-27/ug/B.com%20all%20steatms%20syllabus/3.B.Com%20%28Hons%29%20I%2C%20II%2C%20III%2C%20IV%2C%20V%20%26%20VI%20Sem-26-27%20%281%29%20%281%29.pdf",
+      "academicYear": "2026-27",
+      "dateAccessed": "2026-12-12"
+    }
+  ]
+}

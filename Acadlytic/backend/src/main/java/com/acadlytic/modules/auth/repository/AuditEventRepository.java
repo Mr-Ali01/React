@@ -13,4 +13,7 @@ public interface AuditEventRepository extends JpaRepository<AuditEvent, Long> {
     List<AuditEvent> findByActorUserIdOrderByCreatedAtDesc(Long actorUserId);
 
     List<AuditEvent> findByCollegeId(Long collegeId);
+
+    List<AuditEvent> findByCollegeIdAndEventTypeOrderByCreatedAtDescIdDesc(
+            Long collegeId, AuditEventType eventType);
 }

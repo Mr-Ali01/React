@@ -500,7 +500,11 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
               />
               <StatusBadge
                 variant={
-                  curriculum.verificationStatus === 'VERIFIED_OFFICIAL' ? 'success' : 'warning'
+                  curriculum.verificationStatus === 'VERIFIED_OFFICIAL'
+                    ? 'success'
+                    : curriculum.verificationStatus === 'PLATFORM_DEFAULT'
+                      ? 'info'
+                      : 'warning'
                 }
                 label={VERIFICATION_STATUS_LABELS[curriculum.verificationStatus]}
               />
@@ -526,14 +530,16 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
                   <CheckCircle2 className="mr-1.5 h-4 w-4 text-primary" />
                   Mark Platform Default
                 </Button>
-                <Button
-                  variant="outline"
-                  disabled={isMutating}
-                  onClick={() => setConfirmAction('verify')}
-                >
-                  <ShieldCheck className="mr-1.5 h-4 w-4 text-emerald-600" />
-                  Verify Official
-                </Button>
+                {curriculum.universityId != null && (
+                  <Button
+                    variant="outline"
+                    disabled={isMutating}
+                    onClick={() => setConfirmAction('verify')}
+                  >
+                    <ShieldCheck className="mr-1.5 h-4 w-4 text-emerald-600" />
+                    Verify Official
+                  </Button>
+                )}
               </>
             )}
             {isDraft && curriculum.verificationStatus !== 'UNVERIFIED' && (
@@ -818,9 +824,27 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
                                 {item.effectiveCode} — {item.officialSubjectName}
                               </div>
                               {item.isMandatoryOfficial && (
-                                <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-700 dark:text-emerald-300">
+                                <span
+                                  title={
+                                    curriculum.verificationStatus === 'VERIFIED_OFFICIAL'
+                                      ? 'Protected official requirement'
+                                      : 'Protected core requirement in reference template (not yet officially verified)'
+                                  }
+                                  className={clsx(
+                                    'inline-flex items-center gap-1 text-[10px] font-semibold',
+                                    curriculum.verificationStatus === 'VERIFIED_OFFICIAL'
+                                      ? 'text-emerald-700 dark:text-emerald-300'
+                                      : curriculum.verificationStatus === 'PLATFORM_DEFAULT'
+                                        ? 'text-sky-700 dark:text-sky-300'
+                                        : 'text-amber-700 dark:text-amber-300'
+                                  )}
+                                >
                                   <Lock className="h-2.5 w-2.5" />
-                                  Mandatory Official
+                                  {curriculum.verificationStatus === 'VERIFIED_OFFICIAL'
+                                    ? 'Mandatory Official'
+                                    : curriculum.verificationStatus === 'PLATFORM_DEFAULT'
+                                      ? 'Mandatory Reference'
+                                      : 'Mandatory Core (Unverified Draft)'}
                                 </span>
                               )}
                             </td>
@@ -1179,7 +1203,9 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
               onChange={(e) => setAssignMandatory(e.target.checked)}
               className="rounded border-line"
             />
-            Mandatory Official Requirement (protected from college removal or downgrade)
+            {curriculum.verificationStatus === 'VERIFIED_OFFICIAL'
+              ? 'Mandatory Official Requirement (protected from college removal or downgrade)'
+              : 'Mandatory Reference Requirement (protected from college removal or downgrade upon adoption)'}
           </label>
           <div className="flex justify-end gap-2 pt-2 border-t border-line">
             <Button type="button" variant="outline" onClick={() => setAssigningSubject(null)}>
@@ -1235,9 +1261,9 @@ export const CentralCurriculumBuilderPage: React.FC = () => {
         }
         message={
           confirmAction === 'verify'
-            ? 'Marks this draft template as VERIFIED_OFFICIAL so it can be published.'
+            ? 'Marks this draft template as VERIFIED_OFFICIAL against an applicable official university academic scheme so it can be published.'
             : confirmAction === 'markDefault'
-              ? 'Marks this draft template as PLATFORM_DEFAULT so it can be published for global college selection.'
+              ? 'Marks this draft template as PLATFORM_DEFAULT (an Acadlytic-provided reference template, not official university certification) so it can be published for eligible college selection.'
               : confirmAction === 'publish'
                 ? 'Server-side publication validates all semesters, assignments, and elective feasibility. Published templates become immutable.'
                 : 'Archiving makes this template read-only historical reference.'

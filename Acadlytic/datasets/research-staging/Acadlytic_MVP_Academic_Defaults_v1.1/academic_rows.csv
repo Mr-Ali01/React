@@ -1,0 +1,799 @@
+﻿courseCode,semester,sourceCode,subjectName,unitType,credits,maxMarks,internalMarks,externalMarks,electiveGroup,option,sourceId,pdfPage,notes
+OU-BCA-REG,1,CC101,Mathematical Foundations of Computer Science,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,1,CC102,Computer Architecture,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC101,Programming in C,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC102,Web Technologies,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,1,AEC101,Effective Communication,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC103,Probability and Statistics,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC104,Data Structures,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC105,Operating Systems,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,SEC103,Object Oriented Programming using Java,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,VAC101,Indian Constitution,THEORY,3,100,30,70,,,BCA-R25-I-II,5,
+OU-BCA-REG,1,CC102P,Computer Architecture Lab,LAB,2,75,25,50,,,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC101P,Programming in C Lab,LAB,2,75,25,50,,,BCA-R25-I-II,5,
+OU-BCA-REG,1,SEC102P,Web Technologies Lab,LAB,2,75,25,50,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC104P,Data Structures Lab,LAB,2,75,25,50,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,CC105P,Operating Systems Lab,LAB,2,75,25,50,,,BCA-R25-I-II,5,
+OU-BCA-REG,2,SEC103P,Object Oriented Programming using Java Lab,LAB,2,75,25,50,,,BCA-R25-I-II,5,
+OU-BCA-REG,3,PCC301,Database Systems,THEORY,3,100,30,70,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PCC302,Software Engineering,THEORY,3,100,30,70,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PCC303,Applied Mathematics,THEORY,3,100,30,70,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PCC304,Python Programming,THEORY,3,100,30,70,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,HSC305,Environmental Science,THEORY,3,100,30,70,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,LCC301,Database Systems Lab,LAB,2,75,25,50,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,LCC302,Software Engineering Lab,LAB,1,75,25,50,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,LCC304,Python Programming Lab,LAB,2,75,25,50,,,BCA-R25-III-IV,4,
+OU-BCA-REG,3,PEC306,Basics of Data Analytics using Spreadsheet,THEORY,3,100,30,70,PEC,306,BCA-R25-III-IV,4,Pair with LEC306; verify linked selection rule
+OU-BCA-REG,3,LEC306,Basics of Data Analytics using Spreadsheet Lab,LAB,1,75,25,50,LEC,306,BCA-R25-III-IV,4,Pair with PEC306; verify linked selection rule
+OU-BCA-REG,3,PEC307,Feature Engineering,THEORY,3,100,30,70,PEC,307,BCA-R25-III-IV,4,Pair with LEC307; verify linked selection rule
+OU-BCA-REG,3,LEC307,Feature Engineering Lab,LAB,1,75,25,50,LEC,307,BCA-R25-III-IV,4,Pair with PEC307; verify linked selection rule
+OU-BCA-REG,3,PEC308,Web Programming,THEORY,3,100,30,70,PEC,308,BCA-R25-III-IV,4,Pair with LEC308; verify linked selection rule
+OU-BCA-REG,3,LEC308,Web Programming Lab,LAB,1,75,25,50,LEC,308,BCA-R25-III-IV,4,Pair with PEC308; verify linked selection rule
+OU-BCA-REG,4,PCC401,Cloud Computing,THEORY,3,100,30,70,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC402,Computer Networks,THEORY,3,100,30,70,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC403,Design and Analysis of Algorithm,THEORY,3,100,30,70,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC404,Artificial Intelligence,THEORY,3,100,30,70,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PCC405,Introduction to Machine Learning,THEORY,3,100,30,70,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,LCC402,Computer Networks Lab,LAB,1,75,25,50,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,LCC404,Artificial Intelligence Lab,LAB,1,75,25,50,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,LCC405,Introduction to Machine Learning Lab,LAB,2,75,25,50,,,BCA-R25-III-IV,5,
+OU-BCA-REG,4,PEC406,Data Visualization,THEORY,3,100,30,70,PEC,406,BCA-R25-III-IV,5,Pair with LEC406; verify linked selection rule
+OU-BCA-REG,4,LEC406,Data Visualization Lab,LAB,1,75,25,50,LEC,406,BCA-R25-III-IV,5,Pair with PEC406; verify linked selection rule
+OU-BCA-REG,4,PEC407,Advanced Web Programming,THEORY,3,100,30,70,PEC,407,BCA-R25-III-IV,5,Pair with LEC407; verify linked selection rule
+OU-BCA-REG,4,LEC407,Advanced Web Programming Lab,LAB,1,75,25,50,LEC,407,BCA-R25-III-IV,5,Pair with PEC407; verify linked selection rule
+OU-MSC-CS,1,CS101T,Advanced Java Programming,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS102T,Operating Systems,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS103T,Discrete Mathematics,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS104T,Software Engineering,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,1,CS105L,Advanced Java Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,1,CS106L,Operating Systems Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,1,CS107L,Software Engineering Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,1,CS108L,Python Programming Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS201T,Design & Analysis of Algorithms,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS202T,DevOps Methodologies,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS203T,Data Science with Python,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS204T,Statistics for Machine Learning,THEORY,4,100,30,70,,,MSC-CS-2025-I-II,4,
+OU-MSC-CS,2,CS205L,Design & Analysis of Algorithms Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS206L,DevOps Methodologies Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS207L,Data Science with Python Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,2,CS208L,R Programming Lab,LAB,2,50,,50,,,MSC-CS-2025-I-II,4,Internal marks shown as dash
+OU-MSC-CS,3,CS301,Machine Learning & Model Deployment,THEORY,4,100,30,70,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS302,Full Stack Web Development (MERN Stack),THEORY,4,100,30,70,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS303A,Cryptography and Network Security,THEORY,4,100,30,70,CS303,A,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS303B,Quantum Computing,THEORY,4,100,30,70,CS303,B,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS304A,Swayam Course,THEORY,2,50,15,35,CS304,A,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS304B,Blockchain and Smart Contracts,THEORY,2,50,15,35,CS304,B,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS304C,Cloud Computing,THEORY,2,50,15,35,CS304,C,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,3,CS305L,Machine Learning & Model Deployment Lab,LAB,2,50,,50,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS306L,Full Stack Development Lab,LAB,2,50,,50,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS307L,Indian Knowledge system in computing,LAB,2,50,,50,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS308L,VAC: Git and Open – Source Development,LAB,2,50,,50,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,3,CS309,Extended Curricular Activities,THEORY,2,50,,50,,,MSC-CS-2025-III-IV,1,Detailed syllabus p28 confirms theory and external 50; not non-credit
+OU-MSC-CS,4,CS401,Artificial Intelligence & Deep Learning,THEORY,4,100,30,70,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,4,CS402,Distributed Systems,THEORY,4,100,30,70,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,4,CS403A,Natural Language Processing (NLP),THEORY,4,100,30,70,CS403,A,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,4,CS403B,Ethical Hacking,THEORY,4,100,30,70,CS403,B,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,4,CS403C,Data Engineering Using ML Ops,THEORY,4,100,30,70,CS403,C,MSC-CS-2025-III-IV,1,Option code confirmed in detailed syllabus
+OU-MSC-CS,4,CS404,"SBT: Entrepreneurship, IPR & Startup Readiness",THEORY,2,50,15,35,,,MSC-CS-2025-III-IV,1,
+OU-MSC-CS,4,CS405L,Artificial Intelligence & Deep Learning Lab,LAB,2,50,,,,,MSC-CS-2025-III-IV,1,Examination scheme p1 shows total 50; component split blank
+OU-MSC-CS,4,CS406L,Distributed Systems Lab,LAB,2,50,,,,,MSC-CS-2025-III-IV,1,Examination scheme p1 shows total 50; component split blank
+OU-MSC-CS,4,CS407P,Major Project / Internship (Industry or Research),PROJECT,4,100,30,70,,,MSC-CS-2025-III-IV,1,Combined project/internship option; PROJECT proposed for canonical mapping
+OU-MSC-CS,4,CS408,Research Methodologies,THEORY,2,50,15,35,,,MSC-CS-2025-III-IV,1,"Scheme p1 assigns IV; detailed p46 header says III (conflict), 15 internal + 35 external on p46; confirm before certification"
+OU-BCOM-GEN,1,AEC1,English (First Language),THEORY,4,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,1,SLS1,Second Language,THEORY,4,100,20,80,,,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,1,MJR101,Financial Accounting-I,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,1,MJR102,Business Organization and Management,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,1,MJR103,Business Economics,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,AEC2,English (First Language),THEORY,4,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,SLS2,Second Language,THEORY,4,100,20,80,,,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,2,MJR201,Financial Accounting-II,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,MJR202,Business Laws,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,2,MJR203,Banking and Financial Services,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,AEC3,English (First Language),THEORY,4,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,SLS3,Second Language,THEORY,4,100,20,80,,,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,3,MJR301,Advanced Accounting,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,MJR302,Business Statistics-I,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,3,MJR303,Auditing,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,AEC4,English (First Language),THEORY,4,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,SLS4,Second Language,THEORY,4,100,20,80,,,BCOM-GEN-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-GEN,4,MJR401,Corporate Accounting,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,MJR402,Business Statistics-II,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,4,MJR403,Income Tax,THEORY,5,100,20,80,,,BCOM-GEN-2026,2,
+OU-BCOM-GEN,5,MJR501,Cost Accounting,THEORY,5,100,20,80,MJR501,a,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR501,Financial Planning & Performance,THEORY,5,100,20,80,MJR501,b,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR501,International Financial Reporting-I,THEORY,5,100,20,80,MJR501,c,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR502,Business Ethics & Corporate Governance,THEORY,5,100,20,80,MJR502,a,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR502,Advanced Corporate Accounting,THEORY,5,100,20,80,MJR502,b,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MJR502,Financial Management,THEORY,5,100,20,80,MJR502,c,BCOM-GEN-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MDC503,Introduction to Accounting,THEORY,4,100,20,80,MDC503,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,MDC503,Principles of Management,THEORY,4,100,20,80,MDC503,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC1,Communication Skills,THEORY,2,50,10,40,SEC1,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC1,Professional Development Skills,THEORY,2,50,10,40,SEC1,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC1,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC1,c,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC2,Professional Development Skills,THEORY,2,50,10,40,SEC2,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC2,Communication Skills,THEORY,2,50,10,40,SEC2,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,SEC2,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC2,c,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,5,VAC1,Environmental Science,THEORY,2,50,10,40,VAC1,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,5,VAC1,Cyber Security & Laws,THEORY,2,50,10,40,VAC1,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,6,MJR601,Management Accounting,THEORY,5,100,20,80,MJR601,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR601,Financial Control,THEORY,5,100,20,80,MJR601,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR601,International Financial Reporting-II,THEORY,5,100,20,80,MJR601,c,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR602,Theory and Practice of GST,REVIEW_COMBINED,5,100,,,MJR602,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR602,International Auditing,REVIEW_COMBINED,5,100,,,MJR602,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,MJR602,Financial Decision Making,REVIEW_COMBINED,5,100,,,MJR602,c,BCOM-GEN-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC3,Fundamentals of AI Tools,THEORY,2,50,10,40,SEC3,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC3,Ability Skills (Competitive Mathematics),THEORY,2,50,10,40,SEC3,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC4,Computerized Accounting,THEORY,2,50,10,40,SEC4,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,SEC4,E-filing of Tax Returns and Digital Tax Compliance,THEORY,2,50,10,40,SEC4,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-GEN,6,VAC2,Cyber Security & Laws,THEORY,2,50,10,40,VAC2,a,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,6,VAC2,Environmental Science,THEORY,2,50,10,40,VAC2,b,BCOM-GEN-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-GEN,6,RMP603,Research Methodology and Project Report Writing,COMBINED_RESEARCH_PROJECT,4,100,,,,,BCOM-GEN-2026,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-BCOM-CA,1,AEC1,English (First Language),THEORY,4,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,1,SLS1,Second Language,THEORY,4,100,20,80,,,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,1,MJR101,Financial Accounting-I,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,1,MJR102,Business Organization and Management,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,1,MJR103,Fundamentals of Information Technology,COMBINED_THEORY_PRACTICAL,5,100,15,85,,,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,2,AEC2,English (First Language),THEORY,4,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,2,SLS2,Second Language,THEORY,4,100,20,80,,,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,2,MJR201,Financial Accounting-II,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,2,MJR202,Business Laws,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,2,MJR203,Programming with C & C++,COMBINED_THEORY_PRACTICAL,5,100,15,85,,,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,3,AEC3,English (First Language),THEORY,4,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,3,SLS3,Second Language,THEORY,4,100,20,80,,,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,3,MJR301,Advanced Accounting,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,3,MJR302,Business Statistics-I,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,3,MJR303,Relational Database Management System,COMBINED_THEORY_PRACTICAL,5,100,15,85,,,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,4,AEC4,English (First Language),THEORY,4,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,4,SLS4,Second Language,THEORY,4,100,20,80,,,BCOM-CA-2026,2,Language choice/options not enumerated in scheme table
+OU-BCOM-CA,4,MJR401,Income Tax,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,4,MJR402,Business Statistics-II,THEORY,5,100,20,80,,,BCOM-CA-2026,2,
+OU-BCOM-CA,4,MJR403,Web Technologies,COMBINED_THEORY_PRACTICAL,5,100,15,85,,,BCOM-CA-2026,2,50T+35P+15I; no independent practical credit/code in scheme table
+OU-BCOM-CA,5,MJR501,Cost Accounting,THEORY,5,100,20,80,MJR501,a,BCOM-CA-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR501,Business Economics,THEORY,5,100,20,80,MJR501,b,BCOM-CA-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR501,Management Information Systems,THEORY,5,100,20,80,MJR501,c,BCOM-CA-2026,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR502,Business Ethics & Corporate Governance,REVIEW_COMBINED,5,100,,,MJR502,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR502,Auditing,REVIEW_COMBINED,5,100,,,MJR502,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MJR502,Mobile Applications,REVIEW_COMBINED,5,100,,,MJR502,c,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MDC503,Introduction to Accounting,THEORY,4,100,20,80,MDC503,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,MDC503,Principles of Management,THEORY,4,100,20,80,MDC503,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC1,Communication Skills,THEORY,2,50,10,40,SEC1,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC1,Professional Development Skills,THEORY,2,50,10,40,SEC1,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC1,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC1,c,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC2,Professional Development Skills,THEORY,2,50,10,40,SEC2,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC2,Communication Skills,THEORY,2,50,10,40,SEC2,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,SEC2,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC2,c,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,5,VAC1,Environmental Science,THEORY,2,50,10,40,VAC1,a,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,5,VAC1,Cyber Security & Laws,THEORY,2,50,10,40,VAC1,b,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,6,MJR601,Management Accounting,THEORY,5,100,20,80,MJR601,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR601,Ecommerce,THEORY,5,100,20,80,MJR601,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR601,Multimedia Systems,THEORY,5,100,20,80,MJR601,c,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR602,Theory and Practice of GST,REVIEW_COMBINED,5,100,,,MJR602,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR602,International Auditing,REVIEW_COMBINED,5,100,,,MJR602,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,MJR602,Data Analytics,REVIEW_COMBINED,5,100,,,MJR602,c,BCOM-CA-2026,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC3,Fundamentals of AI Tools,THEORY,2,50,10,40,SEC3,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC3,Ability Skills (Competitive Mathematics),THEORY,2,50,10,40,SEC3,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC4,Computerized Accounting,THEORY,2,50,10,40,SEC4,a,BCOM-CA-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,SEC4,E-filing of Tax Returns and Digital Tax Compliance,THEORY,2,50,10,40,SEC4,b,BCOM-CA-2026,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-CA,6,VAC2,Cyber Security & Laws,THEORY,2,50,10,40,VAC2,a,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,6,VAC2,Environmental Science,THEORY,2,50,10,40,VAC2,b,BCOM-CA-2026,3,Official slot code shared by alternatives. 
+OU-BCOM-CA,6,RMP603,Research Methodology and Project Report Writing,COMBINED_RESEARCH_PROJECT,4,100,,,,,BCOM-CA-2026,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-BCA-REG,5,BCA501,Programming using ASP.NET,THEORY,4,100,30,70,,,UPLOAD-32,2,
+OU-BCA-REG,5,BCA502,Unix Programming,THEORY,4,100,30,70,,,UPLOAD-32,2,
+OU-BCA-REG,5,BCA503,Object Oriented Systems Development,THEORY,4,100,30,70,,,UPLOAD-32,2,
+OU-BCA-REG,5,BCA504,Software Quality Testing,THEORY,4,100,30,70,,,UPLOAD-32,2,
+OU-BCA-REG,5,BCA510,Mobile Application Development,THEORY,4,100,30,70,PEC-V,,UPLOAD-32,2,
+OU-BCA-REG,5,BCA511,Internet Protocols,THEORY,4,100,30,70,PEC-V,,UPLOAD-32,2,
+OU-BCA-REG,5,BCA512,Data Mining,THEORY,4,100,30,70,PEC-V,,UPLOAD-32,2,
+OU-BCA-REG,5,BCA550,OOSD Lab,LAB,2,75,25,50,,,UPLOAD-32,2,Scheme table used; detail page 12 repeats BCA551 for DOT NET Lab
+OU-BCA-REG,5,BCA551,Unix Programming Lab,LAB,2,75,25,50,,,UPLOAD-32,2,Scheme table used; detail page 12 repeats BCA551 for DOT NET Lab
+OU-BCA-REG,5,BCA552,DOT NET Lab,LAB,2,75,25,50,,,UPLOAD-32,2,Scheme table used; detail page 12 repeats BCA551 for DOT NET Lab
+OU-BCA-REG,6,BCA601,Information Security,THEORY,4,100,30,70,,,UPLOAD-32,13,
+OU-BCA-REG,6,BCA602,Advanced JAVA Programming,THEORY,4,100,30,70,,,UPLOAD-32,13,
+OU-BCA-REG,6,BCA603,Big Data Analytics,THEORY,4,100,30,70,PEC-VI,,UPLOAD-32,13,
+OU-BCA-REG,6,BCA604,IoT and Its Applications,THEORY,4,100,30,70,PEC-VI,,UPLOAD-32,13,
+OU-BCA-REG,6,BCA605,Machine Learning,THEORY,4,100,30,70,PEC-VI,,UPLOAD-32,13,
+OU-BCA-REG,6,BCA651,Advanced Java Programming Lab,LAB,2,75,25,50,,,UPLOAD-32,13,
+OU-BCA-REG,6,BCA652,Project Work,PROJECT,7,150,50,100,,,UPLOAD-32,13,Proposed scheme table
+OU-BCOM-HONS,1,AEC1,English (First Language),THEORY,4,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,1,MJR101,Financial Accounting-I,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,1,MJR102,Business Organization and Management,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,1,MJR103,Business Economics,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,2,AEC2,English (First Language),THEORY,4,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR201,Financial Accounting-II,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR202,Business Laws,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR203,Banking and Financial Services,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,3,AEC3,English (First Language),THEORY,4,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR301,Advanced Accounting,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR302,Business Statistics-I,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR303,Auditing,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,4,AEC4,English (First Language),THEORY,4,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR401,Corporate Accounting,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR402,Business Statistics-II,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR403,Income Tax,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,5,MJR501,Cost Accounting,THEORY,5,100,20,80,MJR501,a,UPLOAD-02,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR501,Financial Planning & Performance,THEORY,5,100,20,80,MJR501,b,UPLOAD-02,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR501,International Financial Reporting-I,THEORY,5,100,20,80,MJR501,c,UPLOAD-02,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR502,Foreign Trade,THEORY,5,100,20,80,MJR502,a,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR502,Business Ethics & Corporate Governance,THEORY,5,100,20,80,MJR502,b,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MJR502,Investment Instruments,THEORY,5,100,20,80,MJR502,c,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MDC503,Introduction to Accounting,THEORY,4,100,20,80,MDC503,a,UPLOAD-02,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,MDC503,Principles of Management,THEORY,4,100,20,80,MDC503,b,UPLOAD-02,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC1,Communication Skills,THEORY,2,50,10,40,SEC1,a,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC1,Professional Development Skills,THEORY,2,50,10,40,SEC1,b,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC1,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC1,c,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC2,Professional Development Skills,THEORY,2,50,10,40,SEC2,a,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC2,Communication Skills,THEORY,2,50,10,40,SEC2,b,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,SEC2,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC2,c,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,5,VAC1,Environmental Science,THEORY,2,50,10,40,VAC1,a,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,5,VAC1,Cyber Security & Laws,THEORY,2,50,10,40,VAC1,b,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,6,MJR601,Management Accounting,THEORY,5,100,20,80,MJR601,a,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR601,Financial Control,THEORY,5,100,20,80,MJR601,b,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR601,International Financial Reporting-II,THEORY,5,100,20,80,MJR601,c,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR602,Theory and Practice of GST,THEORY,5,100,20,80,MJR602,a,UPLOAD-02,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR602,Project & Relationship Management,THEORY,5,100,20,80,MJR602,b,UPLOAD-02,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,MJR602,Accounting Standards,THEORY,5,100,20,80,MJR602,c,UPLOAD-02,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC3,Computerized Accounting,THEORY,2,50,10,40,SEC3,a,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC3,E-filing of Tax Returns and Digital Tax Compliance,THEORY,2,50,10,40,SEC3,b,UPLOAD-02,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC4,Computerized Accounting,THEORY,2,50,10,40,SEC4,a,UPLOAD-02,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,SEC4,E-filing of Tax Returns,THEORY,2,50,10,40,SEC4,b,UPLOAD-02,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-HONS,6,VAC2,Cyber Security & Laws,THEORY,2,50,10,40,VAC2,a,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,6,VAC2,Environmental Science,THEORY,2,50,10,40,VAC2,b,UPLOAD-02,3,Official slot code shared by alternatives. 
+OU-BCOM-HONS,6,RMP603,Research Methodology and Project Report Writing,COMBINED_RESEARCH_PROJECT,4,100,,,,,UPLOAD-02,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-BCOM-HONS,1,MJR104,Financial Management,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,2,MJR204,Investment Management,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,3,MJR304,Marketing Management,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-HONS,4,MJR404,Human Resource Management,THEORY,5,100,20,80,,,UPLOAD-02,2,
+OU-BCOM-BA,1,AEC1,English (First Language),THEORY,4,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,1,SLS1,Second Language,THEORY,4,100,20,80,,,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,1,MJR101,Financial Accounting-I,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,1,MJR102,Business Organization and Management,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,1,MJR103,Data-driven Decision Making,COMBINED_THEORY_PRACTICAL,5,100,15,,,,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,2,AEC2,English (First Language),THEORY,4,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,2,SLS2,Second Language,THEORY,4,100,20,80,,,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,2,MJR201,Financial Accounting-II,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,2,MJR202,Business Laws,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,2,MJR203,Data Analytics Essentials,COMBINED_THEORY_PRACTICAL,5,100,15,,,,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,3,AEC3,English (First Language),THEORY,4,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,3,SLS3,Second Language,THEORY,4,100,20,80,,,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,3,MJR301,Advanced Accounting,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,3,MJR302,Business Statistics-I,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,3,MJR303,Data Analytics Modeling,COMBINED_THEORY_PRACTICAL,5,100,15,,,,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,4,AEC4,English (First Language),THEORY,4,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,4,SLS4,Second Language,THEORY,4,100,20,80,,,UPLOAD-03,2,Language choice/options not enumerated in scheme table
+OU-BCOM-BA,4,MJR401,Corporate Accounting,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,4,MJR402,Business Statistics-II,THEORY,5,100,20,80,,,UPLOAD-03,2,
+OU-BCOM-BA,4,MJR403,Forecasting & Predictive Analytics,COMBINED_THEORY_PRACTICAL,5,100,15,,,,UPLOAD-03,2,50T+35P+15I; combined credits
+OU-BCOM-BA,5,MJR501,Cost Accounting,THEORY,5,100,20,80,MJR501,a,UPLOAD-03,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR501,Business Economics,THEORY,5,100,20,80,MJR501,b,UPLOAD-03,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR501,International Financial Reporting-I,THEORY,5,100,20,80,MJR501,c,UPLOAD-03,2,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR502,Business Ethics & Corporate Governance,REVIEW_COMBINED,5,100,,,MJR502,a,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR502,Advanced Data Visualization,REVIEW_COMBINED,5,100,,,MJR502,b,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MJR502,Financial Management,REVIEW_COMBINED,5,100,,,MJR502,c,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MDC503,Introduction to Accounting,THEORY,4,100,20,80,MDC503,a,UPLOAD-03,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,MDC503,Principles of Management,THEORY,4,100,20,80,MDC503,b,UPLOAD-03,3,Official slot code shared by alternatives. Offered to other students; do not assume listed options are own programme options. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC1,Communication Skills,THEORY,2,50,10,40,SEC1,a,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC1,Professional Development Skills,THEORY,2,50,10,40,SEC1,b,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC1,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC1,c,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC2,Professional Development Skills,THEORY,2,50,10,40,SEC2,a,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC2,Communication Skills,THEORY,2,50,10,40,SEC2,b,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,SEC2,Entrepreneurship & Startups,THEORY,2,50,10,40,SEC2,c,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,5,VAC1,Environmental Science,THEORY,2,50,10,40,VAC1,a,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,5,VAC1,Cyber Security & Laws,THEORY,2,50,10,40,VAC1,b,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,6,MJR601,Management Accounting,THEORY,5,100,20,80,MJR601,a,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR601,Auditing,THEORY,5,100,20,80,MJR601,b,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR601,International Financial Reporting-II,THEORY,5,100,20,80,MJR601,c,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR602,Advanced Corporate Accounting,REVIEW_COMBINED,5,100,,,MJR602,a,UPLOAD-03,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR602,Business Applications of Emerging Technologies,REVIEW_COMBINED,5,100,,,MJR602,b,UPLOAD-03,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,MJR602,Investment Management,REVIEW_COMBINED,5,100,,,MJR602,c,UPLOAD-03,3,Official slot code shared by alternatives. Mixed assessment scheme; exact option-specific split requires detailed paper verification. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC3,Fundamentals of AI Tools,THEORY,2,50,10,40,SEC3,a,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC3,Ability Skills (Competitive Mathematics),THEORY,2,50,10,40,SEC3,b,UPLOAD-03,3,Official slot code shared by alternatives. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC4,Computerized Accounting,THEORY,2,50,10,40,SEC4,a,UPLOAD-03,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,SEC4,E-filing of Tax Returns and Digital Tax Compliance,THEORY,2,50,10,40,SEC4,b,UPLOAD-03,3,Official slot code shared by alternatives. Department specified. Cross-semester a/b/c rule in source p3; scope needs confirmation. 
+OU-BCOM-BA,6,VAC2,Cyber Security & Laws,THEORY,2,50,10,40,VAC2,a,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,6,VAC2,Environmental Science,THEORY,2,50,10,40,VAC2,b,UPLOAD-03,3,Official slot code shared by alternatives. 
+OU-BCOM-BA,6,RMP603,Research Methodology and Project Report Writing,COMBINED_RESEARCH_PROJECT,4,100,,,,,UPLOAD-03,3,"40U+10I+25PR+15IS+10VV; combined 4 credits, no separate credit split"
+OU-BBA-RET,1,MJR101,Principles & Practices of Management,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,1,MJR102,Introduction to Retail Operations,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,1,MNR103,In Store Cashiering and Merchandising Operations-I,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,1,DSC104,Financial Accounting,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,1,AEC-I,English-I,THEORY,4,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,2,MJR201,Organizational Behaviour in Retail Management,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,2,MJR202,Retail Business Environment,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,2,MNR203,In Store Cashiering & Merchandising Operations-II,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,2,DSC204,Business Statistics,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,2,AEC-II,English-II,THEORY,4,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,3,MJR301,Omni Channel Retailing,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,3,MJR302,Retail Sales Management,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,3,MNR303,Managerial Economics,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,3,DSC304,Operations Management,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,3,AEC-III,English-III,THEORY,4,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,4,MJR401,Customer Relationship & Service Management,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,4,MJR402,Retail Team Management,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,4,MNR403,Sales and Distribution of FMCG & FMCD,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,4,DSC404,Human Resource Management,THEORY,5,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,4,AEC-IV,English-IV,THEORY,4,100,20,80,,,UPLOAD-04,3,
+OU-BBA-RET,5,SEC-I,Business Communication,THEORY,2,50,10,40,,,UPLOAD-04,3,
+OU-BBA-RET,5,VAC-I,Environmental Science,THEORY,2,50,10,40,,,UPLOAD-04,3,
+OU-BBA-RET,5,,Apprenticeship,INTERNSHIP,14,,,,,,UPLOAD-04,3,No paper code or marks in table; proposed local reference identifier only
+OU-BBA-RET,6,SEC-II,Fundamentals of AI Tools,THEORY,2,50,10,40,,,UPLOAD-04,3,
+OU-BBA-RET,6,VAC,Cyber Security & Cyber Laws,THEORY,2,50,10,40,,,UPLOAD-04,3,
+OU-BBA-RET,6,,Apprenticeship,INTERNSHIP,14,,,,,,UPLOAD-04,3,No paper code or marks in table; proposed local reference identifier only
+OU-MCA-REG,1,PCC101,Mathematical Foundations of Computer Science,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,1,PCC102,Data Structures using C,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,1,PCC103,Object Oriented Programming Using Python,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,1,PCC104,Operating Systems,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,1,PCC105,Artificial Intelligence,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,1,MGC106,Managerial Economics and Accountancy,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,1,LCC102,Data Structures using C Lab,LAB,2,75,25,50,,,UPLOAD-31,8,
+OU-MCA-REG,1,LCC103,Python Programming Lab,LAB,2,75,25,50,,,UPLOAD-31,8,
+OU-MCA-REG,1,HSC110,Soft Skills Lab,LAB,2,75,25,50,,,UPLOAD-31,8,
+OU-MCA-REG,2,PCC201,Applied Mathematics,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,2,PCC202,Database Systems,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,2,PCC203,Design and Analysis of Algorithms,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,2,PCC204,Machine Learning,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,2,PCC205,Fundamentals of Data Engineering,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,2,PCC206,Computer Networks,THEORY,3,100,30,70,,,UPLOAD-31,8,
+OU-MCA-REG,2,LCC202,Database Systems Lab,LAB,2,75,25,50,,,UPLOAD-31,8,
+OU-MCA-REG,2,LCC203,Design and Analysis of Algorithms Lab,LAB,2,75,25,50,,,UPLOAD-31,8,
+OU-MCA-REG,2,LCC204,Machine Learning Lab,LAB,2,75,25,50,,,UPLOAD-31,8,
+OU-MCA-REG,3,PCC301,Software Engineering,THEORY,4,100,30,70,,,UPLOAD-29,5,
+OU-MCA-REG,3,PCC302,Computer Networks,THEORY,4,100,30,70,,,UPLOAD-29,5,
+OU-MCA-REG,3,PCC303,Artificial Intelligence,THEORY,4,100,30,70,,,UPLOAD-29,5,
+OU-MCA-REG,3,PCC304,Full Stack Development,THEORY,4,100,30,70,,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC311,Digital Forensics,THEORY,3,100,30,70,PEC-I,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC312,Distributed Systems,THEORY,3,100,30,70,PEC-I,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC313,Internet of Things,THEORY,3,100,30,70,PEC-I,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC314,Image Processing,THEORY,3,100,30,70,PEC-I,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC315,Dev Ops Methodology,THEORY,3,100,30,70,PEC-I,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC321,Network Security,THEORY,3,100,30,70,PEC-II,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC322,Optimization Techniques,THEORY,3,100,30,70,PEC-II,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC323,Deep Learning,THEORY,3,100,30,70,PEC-II,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC324,Information Retrieval System,THEORY,3,100,30,70,PEC-II,,UPLOAD-29,5,
+OU-MCA-REG,3,PEC325,Data Visualization,THEORY,3,100,30,70,PEC-II,,UPLOAD-29,5,
+OU-MCA-REG,3,LCC351,Computer Networks Laboratory,LAB,1.5,75,25,50,,,UPLOAD-29,5,
+OU-MCA-REG,3,LCC352,Software Engineering Laboratory,LAB,1.5,75,25,50,,,UPLOAD-29,5,
+OU-MCA-REG,3,LCC353,Full Stack Development Laboratory,LAB,1.5,75,25,50,,,UPLOAD-29,5,
+OU-MCA-REG,3,SIP321,Summer Internship,INTERNSHIP,1.5,50,50,0,,,UPLOAD-29,5,"R26 SIP310 is noted after sem II, credits awarded in III; R24 SIP321 used as the reference, not double counted"
+OU-MCA-REG,4,PEC411,IoT Security,THEORY,3,100,30,70,PEC-III,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC412,Generative AI,THEORY,3,100,30,70,PEC-III,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC413,Cloud Computing,THEORY,3,100,30,70,PEC-III,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC414,Natural Language Processing,THEORY,3,100,30,70,PEC-III,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC415,Block Chain Technologies,THEORY,3,100,30,70,PEC-III,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC421,Software Quality and Testing,THEORY,3,100,30,70,PEC-IV,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC422,Big Data Analytics,THEORY,3,100,30,70,PEC-IV,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC423,Database Security,THEORY,3,100,30,70,PEC-IV,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC424,UI/UX,THEORY,3,100,30,70,PEC-IV,,UPLOAD-29,6,
+OU-MCA-REG,4,PEC425,Augmented Reality and Virtual Reality,THEORY,3,100,30,70,PEC-IV,,UPLOAD-29,6,
+OU-MCA-REG,4,OE431,Professional Ethics,THEORY,2,100,30,70,OE,,UPLOAD-29,6,
+OU-MCA-REG,4,OE432,Constitution of India,THEORY,2,100,30,70,OE,,UPLOAD-29,6,
+OU-MCA-REG,4,OE433,Disaster Management,THEORY,2,100,30,70,OE,,UPLOAD-29,6,
+OU-MCA-REG,4,OE434,Organization Behaviour,THEORY,2,100,30,70,OE,,UPLOAD-29,6,
+OU-MCA-REG,4,OE435,Intellectual Property and Cyber Law,THEORY,2,100,30,70,OE,,UPLOAD-29,6,
+OU-MCA-REG,4,OE436,Environmental Science,THEORY,2,100,30,70,OE,,UPLOAD-29,6,
+OU-MCA-REG,4,PROJ401,Project Work,PROJECT,12,150,50,100,,,UPLOAD-29,6,
+OU-MSC-DS,1,MDS-101,Mathematical Foundations for Data Science,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-102,Design and Analysis of Algorithms,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-103,Software Engineering,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-104,Principles of Data Science,THEORY,4,100,,,MDS-104,A,UPLOAD-20,1,Theory/lab paired options
+OU-MSC-DS,1,MDS-104,Java Programming,THEORY,4,100,,,MDS-104,B,UPLOAD-20,1,Theory/lab paired options
+OU-MSC-DS,1,MDS-105,Design and Analysis of Algorithms Lab,LAB,2,50,,,,,UPLOAD-20,1,
+OU-MSC-DS,1,MDS-106,Principles of Data Science Lab,LAB,2,50,,,MDS-106,A,UPLOAD-20,1,Pair with MDS-104
+OU-MSC-DS,1,MDS-106,Java Programming Lab,LAB,2,50,,,MDS-106,B,UPLOAD-20,1,Pair with MDS-104
+OU-MSC-DS,2,MDS-201,Statistical Inference,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-202,Data Visualization Techniques,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-203,Cloud Computing,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-204,Artificial Intelligence,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-205,Advanced Machine Learning Techniques,THEORY,4,100,,,,,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-206,Statistical Inference & Data Visualisation Lab,LAB,2,50,,,,,UPLOAD-20,1,
+OU-MSC-DS,2,MDS-207,Advanced Machine Learning Lab,LAB,2,50,,,,,UPLOAD-20,1,
+OU-MSC-DS,3,MDS-301,Deep Learning Techniques,THEORY,4,100,,,,,UPLOAD-20,2,
+OU-MSC-DS,3,MDS-302,Machine Learning Operations,THEORY,4,100,,,,,UPLOAD-20,2,
+OU-MSC-DS,3,MDS-303,Data Mining,THEORY,4,100,,,MDS-303,A,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-303,Text Data Analytics,THEORY,4,100,,,MDS-303,B,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-303,Enterprise Architecture,THEORY,4,100,,,MDS-303,C,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-303,Business Intelligence,THEORY,4,100,,,MDS-303,D,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,Data Stream Mining,THEORY,4,100,,,MDS-304,A,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,Sentimental Analysis,THEORY,4,100,,,MDS-304,B,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,Scalable Architecture,THEORY,4,100,,,MDS-304,C,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-304,Computer Vision,THEORY,4,100,,,MDS-304,D,UPLOAD-20,2,Linked E-I/E-II streams
+OU-MSC-DS,3,MDS-305,Deep Learning Techniques Lab,LAB,2,,,,,,UPLOAD-20,2,Marks absent in summary
+OU-MSC-DS,3,MDS-306,Capstone Project-I,PROJECT,2,50,,,,,UPLOAD-20,2,
+OU-MSC-DS,3,MDS-307,Seminar,SEMINAR,2,50,,,,,UPLOAD-20,2,
+OU-MSC-DS,4,MDS-401,Research Methodology,THEORY,2,100,,,,,UPLOAD-20,2,
+OU-MSC-DS,4,MDS-402,Capstone Project-II,PROJECT,12,100,,,,,UPLOAD-20,2,"Row-level credits total 14, printed total 24 inconsistent; row-level defaults retained"
+OU-MBA-DAY,1,MB101,Management & Organizational Behaviour,THEORY,5,100,40,60,,,UPLOAD-28,13,
+OU-MBA-DAY,1,MB102,Accounting for Management,THEORY,5,100,40,60,,,UPLOAD-28,13,
+OU-MBA-DAY,1,MB103,Marketing Management,THEORY,5,100,40,60,,,UPLOAD-28,13,
+OU-MBA-DAY,1,MB104,Statistics for Management,THEORY,5,100,40,60,,,UPLOAD-28,13,
+OU-MBA-DAY,1,MB105,Economics for Managers,THEORY,5,100,40,60,,,UPLOAD-28,13,
+OU-MBA-DAY,1,MB106,IT Applications for Management,COMBINED_THEORY_PRACTICAL,4,80,40,40,,,UPLOAD-28,13,
+OU-MBA-DAY,1,MB107,Computer Practical,LAB,1,20,,,,,UPLOAD-28,13,
+OU-MBA-DAY,2,MB201,Human Resources Management,THEORY,5,100,40,60,,,UPLOAD-28,14,
+OU-MBA-DAY,2,MB202,Financial Management,THEORY,5,100,40,60,,,UPLOAD-28,14,
+OU-MBA-DAY,2,MB203,Operations Research,THEORY,5,100,40,60,,,UPLOAD-28,14,
+OU-MBA-DAY,2,MB204,Entrepreneurship Development,THEORY,5,100,40,60,,,UPLOAD-28,14,
+OU-MBA-DAY,2,MB205,Business Research Methods,THEORY,5,100,40,60,,,UPLOAD-28,14,
+OU-MBA-DAY,2,MB206,Business Law and Ethics,THEORY,5,100,40,60,,,UPLOAD-28,14,
+OU-MBA-DAY,2,MB207,Seminar Presentation,SEMINAR,2,50,,,,,UPLOAD-28,14,50 marks converted to grade; not included in printed 600 marks
+OU-MBA-DAY,3,MB301,Operations Management,THEORY,5,100,40,60,,,UPLOAD-28,44,
+OU-MBA-DAY,3,MB302,E-Global Business,THEORY,5,100,40,60,,,UPLOAD-28,44,
+OU-MBA-DAY,3,MB303,Total Quality Management,THEORY,5,100,40,60,,,UPLOAD-28,44,
+OU-MBA-DAY,3,MB304-F-I,Investment Analysis & Portfolio Management,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-F-II,Financial System & Services,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-M-I,Product and Brand Management,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-M-II,Advertisement and Retail Management,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-HR-I,Compensation Management,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-HR-II,Industrial Relations and Labour Laws,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB-304-E-I,Project Management & Business Plan,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-E-II,Innovation & Design Thinking,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-S-I,Data Base Management Systems,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB304-S-II,Business Analytics,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,44,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,3,MB305,Case Study,PRACTICAL,2,50,,,,,UPLOAD-28,44,
+OU-MBA-DAY,3,MB306,Research Design,PROJECT,2,50,,,,,UPLOAD-28,44,
+OU-MBA-DAY,4,MB401,Business Policy and Strategy,THEORY,5,100,40,60,,,UPLOAD-28,77,
+OU-MBA-DAY,4,MB402,Logistics and Supply Chain Management,THEORY,5,100,40,60,,,UPLOAD-28,77,
+OU-MBA-DAY,4,MB403,Business Intelligence,THEORY,5,100,40,60,,,UPLOAD-28,77,
+OU-MBA-DAY,4,MB404-F-III,Financial Risk Management,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-F-IV,International Finance,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-M-III,Buyer Behaviour,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB-404-M-IV,Services and Digital Marketing,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-HR-III,Leadership and Change Management,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-HR-IV,Performance Management,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-E-III,Technology for Entrepreneurs,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-E-IV,Social Entrepreneurship,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-S-III,Data Visualization,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB404-S-IV,Data Mining for Business,THEORY,5,100,,,SPECIALIZATION,,UPLOAD-28,77,Choose two from same specialization; default group cannot enforce pair/stream
+OU-MBA-DAY,4,MB405,Dissertation,PROJECT,2,50,,,,,UPLOAD-28,77,
+OU-MBA-DAY,4,MB406,Viva Voce,VIVA,2,50,,,,,UPLOAD-28,77,
+OU-MA-ENG,1,ENG101,"The English Language: History, Structure and Description-I",THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,1,ENG102,English Poetry,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,1,ENG103,English Drama,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,1,ENG104,American Literature-I,THEORY,4,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,1,ENG105,Modern Indian Literatures in Translation,THEORY,4,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,1,,Value Education,THEORY,0,,,,,,UPLOAD-26,1,"Mandatory non-credit, no code in table"
+OU-MA-ENG,2,ENG201,"The English Language: History, Structure and Description-II",THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,2,ENG202,English Prose,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,2,ENG203,English Fiction,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,2,ENG204,American Literature-II,THEORY,4,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,2,ENG205,Women’s Writing & Gender Studies,THEORY,4,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,2,,Extended Curricular Activities,THEORY,2,50,,,,,UPLOAD-26,1,No code in scheme; marks from p2
+OU-MA-ENG,3,ENG301,"English Language Teaching: History, Approaches and Methods",THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,3,ENG302,Indian Writing in English-I,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,3,ENG303,Literary Criticism and Theory,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,Academic and Professional Writing,THEORY,4,100,,,ENG304,A,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,Ancient Indian Literatures in Translation,THEORY,4,100,,,ENG304,B,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,SWAYAM Courses,THEORY,4,100,,,ENG304,C,UPLOAD-26,1,
+OU-MA-ENG,3,ENG304,Modern European Literatures in Translation,THEORY,4,100,,,ENG304,D,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,Cultural Studies,THEORY,4,100,,,ENG305,A,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,Literature and Environment,THEORY,4,100,,,ENG305,B,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,South Asian Literatures,THEORY,4,100,,,ENG305,C,UPLOAD-26,1,
+OU-MA-ENG,3,ENG305,Introduction to Discourse Analysis,THEORY,4,100,,,ENG305,D,UPLOAD-26,1,
+OU-MA-ENG,3,,Seminar,SEMINAR,1,50,,,,,UPLOAD-26,1,No code in scheme; marks p2
+OU-MA-ENG,4,ENG401,Major Developments in Language Acquisition & Language Learning,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,4,ENG402,Indian Writing in English-II,THEORY,5,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,4,ENG403,Postcolonial Literatures,THEORY,4,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,Literature and Film,THEORY,4,100,,,ENG404,A,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,Literature and Marginalization,THEORY,4,100,,,ENG404,B,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,"English Language Teaching: Curriculum Development, Teaching and Evaluation",THEORY,4,100,,,ENG404,C,UPLOAD-26,1,
+OU-MA-ENG,4,ENG404,Australian Literature,THEORY,4,100,,,ENG404,D,UPLOAD-26,1,
+OU-MA-ENG,4,ENG405,Project Work,PROJECT,4,100,,,,,UPLOAD-26,1,
+OU-MA-ENG,4,,Research Methodology,THEORY,2,50,,,,,UPLOAD-26,1,No code in scheme; marks p2
+OU-MA-HIS,1,HIST-101,Historiography and Historical Method,THEORY,5,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-102,Ancient Civilizations,THEORY,5,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-103,Political History of India: From earliest times to 1206 CE,THEORY,5,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-104,History and Culture of Telangana: From earliest times to 1724 CE,THEORY,4,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,1,HIST-105,World History: 1453-1871 CE,THEORY,4,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-201,Political History of India: 1206-1858 CE,THEORY,5,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-202,National Movement in India: 1858-1947 CE,THEORY,5,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-203,History of Contemporary India: 1948-2014 CE,THEORY,5,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-204,History and Culture of Telangana: 1724-2014 CE,THEORY,4,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,2,HIST-205,History of Modern World: 1871-1964 CE,THEORY,4,100,,,,,UPLOAD-17,2,
+OU-MA-HIS,2,,ECA,THEORY,2,50,,,,,UPLOAD-17,2,No paper code in scheme
+OU-MA-HIS,3,HIST-301,"Social, Economic and Cultural History of India: From earliest times to 1526 CE",THEORY,5,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-302,History of Dalit Movements in India: 19th & 20th Centuries CE,THEORY,5,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-303,Indian Knowledge Systems,THEORY,5,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-304,Archives & Museums,THEORY,4,100,,,HIST-304,A,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-304,Skill Based Training (SBT) – Field Trip,THEORY,4,100,,,HIST-304,B,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-305,Tourism and Culture in India,THEORY,4,100,,,HIST-305,A,UPLOAD-17,3,
+OU-MA-HIS,3,HIST-305,SWAYAM Course,THEORY,4,100,,,HIST-305,B,UPLOAD-17,3,
+OU-MA-HIS,3,,Seminar,SEMINAR,1,50,,,,,UPLOAD-17,3,No paper code in scheme
+OU-MA-HIS,4,HIST-401,"Social, Economic and Cultural History of India: From 1526 to 1947 CE",THEORY,5,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-402,Tribal and Peasant Movements in India: 19th & 20th Centuries CE,THEORY,5,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-403,Constitutional History of India: 1773-1950 CE,THEORY,4,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-404,Environmental History of India,THEORY,4,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,4,HIST-405,Project / Internship,PROJECT,4,100,,,,,UPLOAD-17,3,
+OU-MA-HIS,4,,Research Methodology,THEORY,2,50,,,,,UPLOAD-17,3,No code in scheme
+OU-BBA-REG,1,MJR101,Principles & Practices of Management,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,1,MJR102,Basics of Business Economics,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,1,MJR103,Fundamentals of Marketing,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,1,AEC-I,English - I,THEORY,4,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,1,SLS-I,Telugu,THEORY,4,100,,,SLS-I,A,UPLOAD-10,3,
+OU-BBA-REG,1,SLS-I,Hindi,THEORY,4,100,,,SLS-I,B,UPLOAD-10,3,
+OU-BBA-REG,1,SLS-I,Urdu,THEORY,4,100,,,SLS-I,C,UPLOAD-10,3,
+OU-BBA-REG,2,MJR201,Financial Accounting,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,2,MJR202,Business Statistics,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,2,MJR203,Organizational Behaviour,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,2,AEC-II,English - II,THEORY,4,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,2,SLS-II,Telugu,THEORY,4,100,,,SLS-II,A,UPLOAD-10,3,
+OU-BBA-REG,2,SLS-II,Hindi,THEORY,4,100,,,SLS-II,B,UPLOAD-10,3,
+OU-BBA-REG,2,SLS-II,Urdu,THEORY,4,100,,,SLS-II,C,UPLOAD-10,3,
+OU-BBA-REG,3,MJR301,Fundamentals of Human Resource Management,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,3,MJR302,Operations Management,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,3,MJR303,Business Law and Ethics,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,3,AEC-III,English - III,THEORY,4,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,3,SLS-III,Telugu,THEORY,4,100,,,SLS-III,A,UPLOAD-10,3,
+OU-BBA-REG,3,SLS-III,Hindi,THEORY,4,100,,,SLS-III,B,UPLOAD-10,3,
+OU-BBA-REG,3,SLS-III,Urdu,THEORY,4,100,,,SLS-III,C,UPLOAD-10,3,
+OU-BBA-REG,4,MJR401,Fundamentals of Financial Management,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,4,MJR402,Operations Research,THEORY,5,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,4,MJR403,Business Intelligence,COMBINED_THEORY_PRACTICAL,5,100,,,,,UPLOAD-10,3,"Includes Power BI Lab Practical; 50U+30P+20I, no separate code"
+OU-BBA-REG,4,AEC-IV,English - IV,THEORY,4,100,,,,,UPLOAD-10,3,
+OU-BBA-REG,4,SLS-IV,Telugu,THEORY,4,100,,,SLS-IV,A,UPLOAD-10,3,
+OU-BBA-REG,4,SLS-IV,Hindi,THEORY,4,100,,,SLS-IV,B,UPLOAD-10,3,
+OU-BBA-REG,4,SLS-IV,Urdu,THEORY,4,100,,,SLS-IV,C,UPLOAD-10,3,
+OU-MSC-ELE,1,E101T,Mathematical Physics and Circuit Analysis,THEORY,4,100,30,70,,,UPLOAD-30,1,
+OU-MSC-ELE,1,E102T,EM Theory and Transmission Lines,THEORY,4,100,30,70,,,UPLOAD-30,1,
+OU-MSC-ELE,1,E103T,Digital System Design,THEORY,4,100,30,70,,,UPLOAD-30,1,
+OU-MSC-ELE,1,E104T,"C-Programming, Data Structures and Computational Language (Matlab)",THEORY,4,100,30,70,,,UPLOAD-30,1,
+OU-MSC-ELE,1,P-101,Circuit Analysis Lab,LAB,2,50,,,,,UPLOAD-30,1,
+OU-MSC-ELE,1,P-102,Communication Lab,LAB,2,50,,,,,UPLOAD-30,1,
+OU-MSC-ELE,1,P-103,Digital Lab,LAB,2,50,,,,,UPLOAD-30,1,
+OU-MSC-ELE,1,P-104,Computer Lab,LAB,2,50,,,,,UPLOAD-30,1,
+OU-MSC-ELE,2,E201T,Microwave Systems and Antennas,THEORY,4,100,30,70,,,UPLOAD-30,14,
+OU-MSC-ELE,2,E202T,Feedback Control Systems,THEORY,4,100,30,70,,,UPLOAD-30,14,
+OU-MSC-ELE,2,E203T,Microprocessors and Interfacing,THEORY,4,100,30,70,,,UPLOAD-30,14,
+OU-MSC-ELE,2,E204T,Digital Signal Processing and Processors,THEORY,4,100,30,70,,,UPLOAD-30,14,
+OU-MSC-ELE,2,P-201,Microwave Lab,LAB,2,50,,,,,UPLOAD-30,14,
+OU-MSC-ELE,2,P-202,Control System Lab,LAB,2,50,,,,,UPLOAD-30,14,
+OU-MSC-ELE,2,P-203,Microprocessor Lab,LAB,2,50,,,,,UPLOAD-30,14,
+OU-MSC-ELE,2,P-204,DSP-Lab,LAB,2,50,,,,,UPLOAD-30,14,
+OU-BBA-BA,1,MJR101,Principles & Practices of Management,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,1,MJR102,Business Mathematics for Business Analytics,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,1,MNR103,Excel for Business Analytics,COMBINED_THEORY_PRACTICAL,5,100,,,,,UPLOAD-11,3,Practical component: Excel
+OU-BBA-BA,1,AEC-I,English - I,THEORY,4,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,1,SLS-I,Telugu,THEORY,4,100,,,SLS-I,A,UPLOAD-11,3,
+OU-BBA-BA,1,SLS-I,Hindi,THEORY,4,100,,,SLS-I,B,UPLOAD-11,3,
+OU-BBA-BA,1,SLS-I,Urdu,THEORY,4,100,,,SLS-I,C,UPLOAD-11,3,
+OU-BBA-BA,2,MJR201,Financial Accounting,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,2,MJR202,Business Statistics,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,2,MNR203,Python Fundamentals for Business Analytics,COMBINED_THEORY_PRACTICAL,5,100,,,,,UPLOAD-11,3,Practical component: Python
+OU-BBA-BA,2,AEC-II,English - II,THEORY,4,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,2,SLS-II,Telugu,THEORY,4,100,,,SLS-II,A,UPLOAD-11,3,
+OU-BBA-BA,2,SLS-II,Hindi,THEORY,4,100,,,SLS-II,B,UPLOAD-11,3,
+OU-BBA-BA,2,SLS-II,Urdu,THEORY,4,100,,,SLS-II,C,UPLOAD-11,3,
+OU-BBA-BA,3,MJR301,Fundamentals of Human Resource Management,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,3,MJR302,Operations Management,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,3,MNR303,Descriptive Business Analytics,COMBINED_THEORY_PRACTICAL,5,100,,,,,UPLOAD-11,3,Practical component: Data Analysis and Visualization
+OU-BBA-BA,3,AEC-III,English - III,THEORY,4,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,3,SLS-III,Telugu,THEORY,4,100,,,SLS-III,A,UPLOAD-11,3,
+OU-BBA-BA,3,SLS-III,Hindi,THEORY,4,100,,,SLS-III,B,UPLOAD-11,3,
+OU-BBA-BA,3,SLS-III,Urdu,THEORY,4,100,,,SLS-III,C,UPLOAD-11,3,
+OU-BBA-BA,4,MJR401,Fundamentals of Financial Management,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,4,MJR402,Operations Research,THEORY,5,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,4,MNR403,Predictive Business Analytics,COMBINED_THEORY_PRACTICAL,5,100,,,,,UPLOAD-11,3,Practical component: Power BI
+OU-BBA-BA,4,AEC-IV,English - IV,THEORY,4,100,,,,,UPLOAD-11,3,
+OU-BBA-BA,4,SLS-IV,Telugu,THEORY,4,100,,,SLS-IV,A,UPLOAD-11,3,
+OU-BBA-BA,4,SLS-IV,Hindi,THEORY,4,100,,,SLS-IV,B,UPLOAD-11,3,
+OU-BBA-BA,4,SLS-IV,Urdu,THEORY,4,100,,,SLS-IV,C,UPLOAD-11,3,
+OU-BBA-REG,5,MJR501(M),Product Management,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(M),Brand Management,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(F),Security Analysis and Portfolio Management,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(F),Financial Markets and Services,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(HR),Organizational Development,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(HR),Performance Appraisal Management,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(BA),Introduction to Business Analytics,COMBINED_THEORY_PRACTICAL,5,100,,,SPECIALIZATION-1,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(BA),Data Analytics for Business Decisions,COMBINED_THEORY_PRACTICAL,5,100,,,SPECIALIZATION-2,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR501(CS),Management Information Systems,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MJR502(CS),Enterprise Systems,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,4,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,5,MDC501,Banking and Digital Services,THEORY,4,100,,,MDC501,A,UPLOAD-10,4,MDC from other stream/department; listed options require college selection
+OU-BBA-REG,5,MDC501,Digital Marketing,THEORY,4,100,,,MDC501,B,UPLOAD-10,4,MDC from other stream/department; listed options require college selection
+OU-BBA-REG,5,MDC501,Fundamental of Advertising,THEORY,4,100,,,MDC501,C,UPLOAD-10,4,MDC from other stream/department; listed options require college selection
+OU-BBA-REG,5,SEC-1,Basics of Python Programming,THEORY,2,50,,,SEC-1,A,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-1,Excel for Business Decision Making,THEORY,2,50,,,SEC-1,B,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-1,Entrepreneurship & Startups,THEORY,2,50,,,SEC-1,C,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-1,Business Communication Skills,THEORY,2,50,,,SEC-1,D,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-2,Introduction to Insurance,THEORY,2,50,,,SEC-2,A,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-2,Fundamentals of AI,THEORY,2,50,,,SEC-2,B,UPLOAD-10,4,
+OU-BBA-REG,5,SEC-2,Ability Skills – Competitive Mathematics,THEORY,2,50,,,SEC-2,C,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,Indian Knowledge System for Business Management,THEORY,2,50,,,VAC1,A,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,"ESG (Environmental, Social & Governance)",THEORY,2,50,,,VAC1,B,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,Cyber Security & Cyber Laws,THEORY,2,50,,,VAC1,C,UPLOAD-10,4,
+OU-BBA-REG,5,VAC1,Environmental Science,THEORY,2,50,,,VAC1,D,UPLOAD-10,4,
+OU-BBA-REG,6,MJR601(M),Retail Marketing,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(M),Services Marketing,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(F),International Finance,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(F),Financial Risk Analysis,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(HR),Talent Management,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(HR),Compensation Management,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(BA),Predictive Modeling,COMBINED_THEORY_PRACTICAL,5,100,,,SPECIALIZATION-1,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(BA),AI for Business Modeling,COMBINED_THEORY_PRACTICAL,5,100,,,SPECIALIZATION-2,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR601(CS),E-commerce Platforms,THEORY,5,100,,,SPECIALIZATION-1,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,MJR602(CS),Enterprise IT Governance,THEORY,5,100,,,SPECIALIZATION-2,,UPLOAD-10,5,Two papers from same stream; same stream across semesters; manual matching in MVP
+OU-BBA-REG,6,SEC-3,Basics of Python Programming,THEORY,2,50,,,SEC-3,A,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-3,Excel for Business Decision Making,THEORY,2,50,,,SEC-3,B,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-3,Entrepreneurship & Startups,THEORY,2,50,,,SEC-3,C,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-3,Business Communication Skills,THEORY,2,50,,,SEC-3,D,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-4,Spreadsheet Modeling,THEORY,2,50,,,SEC-4,A,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-4,Data Story Telling,THEORY,2,50,,,SEC-4,B,UPLOAD-10,5,
+OU-BBA-REG,6,SEC-4,Introduction to Insurance,THEORY,2,50,,,SEC-4,C,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,Indian Knowledge System for Business Management,THEORY,2,50,,,VAC2,A,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,"ESG (Environmental, Social & Governance)",THEORY,2,50,,,VAC2,B,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,Cyber Security & Cyber Laws,THEORY,2,50,,,VAC2,C,UPLOAD-10,5,
+OU-BBA-REG,6,VAC2,Environmental Science,THEORY,2,50,,,VAC2,D,UPLOAD-10,5,
+OU-BBA-REG,6,,Final Year Project / Dissertation and Viva-Voce,PROJECT,4,100,,,,,UPLOAD-10,5,Combined 4 credits and 50+50 marks; no paper code in table
+OU-BBA-BA,5,MJR501,Financial Analytics - 1,COMBINED_THEORY_PRACTICAL,5,100,,,MJR501,A,UPLOAD-11,4,Same analytics stream across V/VI
+OU-BBA-BA,5,MJR501,Marketing Analytics - 1,COMBINED_THEORY_PRACTICAL,5,100,,,MJR501,B,UPLOAD-11,4,Same analytics stream across V/VI
+OU-BBA-BA,5,MJR501,HR Analytics - 1,COMBINED_THEORY_PRACTICAL,5,100,,,MJR501,C,UPLOAD-11,4,Same analytics stream across V/VI
+OU-BBA-BA,5,MJR502,Business Research Methods,THEORY,5,100,,,,,UPLOAD-11,4,
+OU-BBA-BA,5,MDC1,Banking and Digital Services,THEORY,4,100,,,MDC1,A,UPLOAD-11,4,MDC from other stream/department; listed options require college selection
+OU-BBA-BA,5,MDC1,Digital Marketing,THEORY,4,100,,,MDC1,B,UPLOAD-11,4,MDC from other stream/department; listed options require college selection
+OU-BBA-BA,5,MDC1,Fundamental of Advertising,THEORY,4,100,,,MDC1,C,UPLOAD-11,4,MDC from other stream/department; listed options require college selection
+OU-BBA-BA,5,SEC-1,Basics of Python Programming,THEORY,2,50,,,SEC-1,A,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-1,Excel for Business Decision Making,THEORY,2,50,,,SEC-1,B,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-1,Entrepreneurship & Startups,THEORY,2,50,,,SEC-1,C,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-1,Business Communication Skills,THEORY,2,50,,,SEC-1,D,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-2,Introduction to Insurance,THEORY,2,50,,,SEC-2,A,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-2,Fundamentals of AI,THEORY,2,50,,,SEC-2,B,UPLOAD-11,4,
+OU-BBA-BA,5,SEC-2,Ability Skills – Competitive Mathematics,THEORY,2,50,,,SEC-2,C,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,Indian Knowledge System for Business Management,THEORY,2,50,,,VAC1,A,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,"ESG (Environmental, Social & Governance)",THEORY,2,50,,,VAC1,B,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,Cyber Security & Cyber Laws,THEORY,2,50,,,VAC1,C,UPLOAD-11,4,
+OU-BBA-BA,5,VAC1,Environmental Science,THEORY,2,50,,,VAC1,D,UPLOAD-11,4,
+OU-BBA-BA,6,MJR601,Financial Analytics - 2,COMBINED_THEORY_PRACTICAL,5,100,,,MJR601,A,UPLOAD-11,5,Same analytics stream across V/VI; Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,MJR601,Marketing Analytics - 2,COMBINED_THEORY_PRACTICAL,5,100,,,MJR601,B,UPLOAD-11,5,Same analytics stream across V/VI; Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,MJR601,HR Analytics - 2,COMBINED_THEORY_PRACTICAL,5,100,,,MJR601,C,UPLOAD-11,5,Same analytics stream across V/VI; Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,MJR602,Business Intelligence and Data Visualization,COMBINED_THEORY_PRACTICAL,5,100,,,,,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,Basics of Python Programming,THEORY,2,50,,,SEC-3,A,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,Excel for Business Decision Making,THEORY,2,50,,,SEC-3,B,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,Entrepreneurship & Startups,THEORY,2,50,,,SEC-3,C,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-3,Business Communication Skills,THEORY,2,50,,,SEC-3,D,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-4,Spreadsheet Modeling,THEORY,2,50,,,SEC-4,A,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-4,Data Story Telling,THEORY,2,50,,,SEC-4,B,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,SEC-4,Introduction to Insurance,THEORY,2,50,,,SEC-4,C,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,Indian Knowledge System for Business Management,THEORY,2,50,,,VAC2,A,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,"ESG (Environmental, Social & Governance)",THEORY,2,50,,,VAC2,B,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,Cyber Security & Cyber Laws,THEORY,2,50,,,VAC2,C,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,VAC2,Environmental Science,THEORY,2,50,,,VAC2,D,UPLOAD-11,5,Page heading says V but MJR601/602 and notes identify VI.
+OU-BBA-BA,6,,Internship / Project Report and Viva-Voce,PROJECT,4,100,,,,,UPLOAD-11,5,Combined 4 credits and 50+50 marks; no paper code in table; Page heading says V but MJR601/602 and notes identify VI.
+OU-BSC-MPCS,1,DSC-1,Programming in C,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,1,DSC-1 Lab,Programming in C Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,2,DSC-2,Data Structures using C,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,2,DSC-2 Lab,Data Structures using C Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,3,DSC-3,Database Management Systems,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,3,DSC-3 Lab,Database Management Systems Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,4,DSC-4,Programming in JAVA,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,4,DSC-4 Lab,Programming in JAVA Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,5,DSC-5,Python Programming,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,5,DSC-5 Lab,Python Programming Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MPCS,3,SEC-1,Digital Documentation and Analysis,THEORY,2,50,,,SEC-1,A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,3,SEC-1,POWER BI,THEORY,2,50,,,SEC-1,B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,4,SEC-2,Artificial Intelligence,THEORY,2,50,,,SEC-2,A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,4,SEC-2,Software Engineering,THEORY,2,50,,,SEC-2,B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,SEC-3,Cyber Security,THEORY,2,50,,,SEC-3,A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,SEC-3,Block Chain Technology,THEORY,2,50,,,SEC-3,B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,SEC-3,LibreOffice Lab,THEORY,2,50,,,SEC-3,C,UPLOAD-07,2,CS component
+OU-BSC-MPCS,5,MDC,Emerging Trends in Computer Science,THEORY,4,100,,,,,UPLOAD-07,2,CS component; MDC applicability requires college selection
+OU-BSC-MPCS,6,DSE-1,Web Technologies,THEORY,4,100,,,DSE-1,A,UPLOAD-07,2,CS component
+OU-BSC-MPCS,6,DSE-1,Computer Networks,THEORY,4,100,,,DSE-1,B,UPLOAD-07,2,CS component
+OU-BSC-MPCS,6,DSE-1,Data Science with Python,THEORY,4,100,,,DSE-1,C,UPLOAD-07,2,CS component
+OU-BSC-MPCS,6,DSE-1 Lab,DSE-1 Lab,LAB,1,50,,,,,UPLOAD-07,2,CS component; follows selected theory
+OU-BSC-MSCS,1,DSC-1,Programming in C,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,1,DSC-1 Lab,Programming in C Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,2,DSC-2,Data Structures using C,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,2,DSC-2 Lab,Data Structures using C Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,3,DSC-3,Database Management Systems,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,3,DSC-3 Lab,Database Management Systems Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,4,DSC-4,Programming in JAVA,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,4,DSC-4 Lab,Programming in JAVA Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,5,DSC-5,Python Programming,THEORY,4,100,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,5,DSC-5 Lab,Python Programming Lab,LAB,1,50,,,,,UPLOAD-07,2,B.Sc. Computer Science component only
+OU-BSC-MSCS,3,SEC-1,Digital Documentation and Analysis,THEORY,2,50,,,SEC-1,A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,3,SEC-1,POWER BI,THEORY,2,50,,,SEC-1,B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,4,SEC-2,Artificial Intelligence,THEORY,2,50,,,SEC-2,A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,4,SEC-2,Software Engineering,THEORY,2,50,,,SEC-2,B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,SEC-3,Cyber Security,THEORY,2,50,,,SEC-3,A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,SEC-3,Block Chain Technology,THEORY,2,50,,,SEC-3,B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,SEC-3,LibreOffice Lab,THEORY,2,50,,,SEC-3,C,UPLOAD-07,2,CS component
+OU-BSC-MSCS,5,MDC,Emerging Trends in Computer Science,THEORY,4,100,,,,,UPLOAD-07,2,CS component; MDC applicability requires college selection
+OU-BSC-MSCS,6,DSE-1,Web Technologies,THEORY,4,100,,,DSE-1,A,UPLOAD-07,2,CS component
+OU-BSC-MSCS,6,DSE-1,Computer Networks,THEORY,4,100,,,DSE-1,B,UPLOAD-07,2,CS component
+OU-BSC-MSCS,6,DSE-1,Data Science with Python,THEORY,4,100,,,DSE-1,C,UPLOAD-07,2,CS component
+OU-BSC-MSCS,6,DSE-1 Lab,DSE-1 Lab,LAB,1,50,,,,,UPLOAD-07,2,CS component; follows selected theory
+OU-BSC-MSCS,1,BS-101-T,Descriptive Statistics and Probability,THEORY,4,100,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,1,BS-101-P,Basic Statistical Analysis Lab using Excel & R,LAB,1,25,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,2,BS-202-T,Probability Distributions,THEORY,4,100,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,2,BS-202-P,Probability Distributions Lab using Excel & R,LAB,1,25,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,3,BS-303-T,Statistical Inference,THEORY,4,100,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,3,BS-303-P,Statistical Inference Lab using Excel & R,LAB,1,25,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,4,BS-404-T,"Analysis of Correlation, Regression and Basic Experimental Designs",THEORY,4,100,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,4,BS-404-P,"Analysis of Correlation, Regression and Basic Experimental Designs Lab",LAB,1,25,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,5,BS-505-T,Sampling Theory & Operation Research,THEORY,4,100,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,5,BS-505-P,Sampling Theory & Operation Research Lab,LAB,1,25,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,6,BS-606-T,Industrial Statistics,THEORY,4,100,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,6,BS-606-P,Industrial Statistics Practical,LAB,1,25,,,,,UPLOAD-01,1,Statistics component only
+OU-BSC-MSCS,3,BS-303-SE,Subject specified SEC-2,THEORY,2,50,,,,,UPLOAD-01,1,Statistics component; optional continuation
+OU-BSC-MSCS,4,BS-404-SE,Subject specified SEC-4,THEORY,2,50,,,,,UPLOAD-01,1,Statistics component; optional continuation
+OU-BSC-MSCS,5,BS-505-GE,Statistical Analysis,THEORY,4,100,,,,,UPLOAD-01,1,Offered to other than Statistics students
+OU-BSC-MSCS,6,BS-606-O,Data Analysis Project,PROJECT,4,100,,,,,UPLOAD-01,1,Optional Statistics component
+OU-BSC-BZC,1,DSC-I,Animal Diversity – Invertebrates & Vertebrates,THEORY,4,100,,,,,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,1,DSC-I,Animal Diversity – Invertebrates & Vertebrates Practical,PRACTICAL,1,50,,,,,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,2,DSC-II,Comparative Anatomy of Vertebrates and Developmental Biology,THEORY,4,100,,,,,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,2,DSC-II,Comparative Anatomy of Vertebrates and Developmental Biology Practical,PRACTICAL,1,50,,,,,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,3,DSC-III,Animal Physiology and Animal Behaviour,THEORY,4,100,,,,,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,3,DSC-III,Animal Physiology and Animal Behaviour Practical,PRACTICAL,1,50,,,,,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,4,DSC-IV,Cell and Molecular Biology & Genetics,THEORY,4,100,,,,,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,4,DSC-IV,Cell and Molecular Biology & Genetics Practical,PRACTICAL,1,50,,,,,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,5,DSC-V,Immunology and Animal Biotechnology,THEORY,4,100,,,,,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,5,DSC-V,Immunology and Animal Biotechnology Practical,PRACTICAL,1,50,,,,,UPLOAD-12,2,Zoology component; same source code as theory
+OU-BSC-BZC,6,DSE-I,Physiological Chemistry and Endocrinology,THEORY,4,100,,,DSE-I,A,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,6,DSE-I,Laboratory Animals Maintenance and Applications,THEORY,4,100,,,DSE-I,B,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,6,DSE-I,Fisheries and Limnology,THEORY,4,100,,,DSE-I,C,UPLOAD-12,2,Zoology component
+OU-BSC-BZC,6,DSE-I,"Ecology, Zoogeography and Evolution",THEORY,4,100,,,DSE-I,D,UPLOAD-12,2,Zoology component
+OU-BA-EPP,1,DSC103,Basics of Public Administration,THEORY,5,100,,,,,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,2,DSC203,Development Dynamics and Emerging Trends,THEORY,5,100,,,,,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,3,DSC303,Union Administration,THEORY,5,100,,,,,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,4,DSC403,State Administration,THEORY,5,100,,,,,UPLOAD-08,2,Public Administration component only
+OU-BA-EPP,5,DSE503,Human Resource Management,THEORY,5,100,,,DSE503,A,UPLOAD-08,3,Public Administration component only
+OU-BA-EPP,5,DSE503,Rural Governance,THEORY,5,100,,,DSE503,B,UPLOAD-08,3,Public Administration component only
+OU-BA-EPP,6,,e-Governance,THEORY,4,100,,,,,UPLOAD-08,3,Optional Public Administration component; source mixed theory/project presentation
+OU-BSC-MPCS,1,DSC 1,Differential Equations,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,2,DSC 2,Real Analysis,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,3,DSC 3,Differential & Vector Calculus,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,4,DSC 4,Algebra,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,5,DSC 5,Linear Algebra,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,5,MDC,Mathematics of Finance & Insurance,THEORY,4,100,,,MDC,A,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPCS,5,MDC,Basic Mathematics,THEORY,4,100,,,MDC,B,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPCS,6,DSE,Numerical Analysis,THEORY,5,100,,,DSE,A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,DSE,Integral Transforms,THEORY,5,100,,,DSE,B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,DSE,Analytical Solid Geometry,THEORY,5,100,,,DSE,C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,SEC-IV,Number Theory,THEORY,2,50,,,SEC-IV,A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,SEC-IV,Verbal Reasoning,THEORY,2,50,,,SEC-IV,B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,SEC-IV,Quantitative Aptitude,THEORY,2,50,,,SEC-IV,C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPCS,6,,Project/Internship,PROJECT,4,100,,,,,UPLOAD-13,2,Mathematics component only; no code in source
+OU-BSC-MPC,1,DSC 1,Differential Equations,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,2,DSC 2,Real Analysis,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,3,DSC 3,Differential & Vector Calculus,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,4,DSC 4,Algebra,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,5,DSC 5,Linear Algebra,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,5,MDC,Mathematics of Finance & Insurance,THEORY,4,100,,,MDC,A,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPC,5,MDC,Basic Mathematics,THEORY,4,100,,,MDC,B,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MPC,6,DSE,Numerical Analysis,THEORY,5,100,,,DSE,A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,DSE,Integral Transforms,THEORY,5,100,,,DSE,B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,DSE,Analytical Solid Geometry,THEORY,5,100,,,DSE,C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,SEC-IV,Number Theory,THEORY,2,50,,,SEC-IV,A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,SEC-IV,Verbal Reasoning,THEORY,2,50,,,SEC-IV,B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,SEC-IV,Quantitative Aptitude,THEORY,2,50,,,SEC-IV,C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MPC,6,,Project/Internship,PROJECT,4,100,,,,,UPLOAD-13,2,Mathematics component only; no code in source
+OU-BSC-MSCS,1,DSC 1,Differential Equations,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,2,DSC 2,Real Analysis,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,3,DSC 3,Differential & Vector Calculus,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,4,DSC 4,Algebra,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,5,DSC 5,Linear Algebra,THEORY,5,100,,,,,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,5,MDC,Mathematics of Finance & Insurance,THEORY,4,100,,,MDC,A,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MSCS,5,MDC,Basic Mathematics,THEORY,4,100,,,MDC,B,UPLOAD-13,2,Mathematics component only; applicability requires college choice
+OU-BSC-MSCS,6,DSE,Numerical Analysis,THEORY,5,100,,,DSE,A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,DSE,Integral Transforms,THEORY,5,100,,,DSE,B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,DSE,Analytical Solid Geometry,THEORY,5,100,,,DSE,C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,SEC-IV,Number Theory,THEORY,2,50,,,SEC-IV,A,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,SEC-IV,Verbal Reasoning,THEORY,2,50,,,SEC-IV,B,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,SEC-IV,Quantitative Aptitude,THEORY,2,50,,,SEC-IV,C,UPLOAD-13,2,Mathematics component only
+OU-BSC-MSCS,6,,Project/Internship,PROJECT,4,100,,,,,UPLOAD-13,2,Mathematics component only; no code in source
+OU-MSC-MIC,1,MB101,General Microbiology & Microbial Physiology,THEORY,4,100,,,,,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,1,MB102,Virology,THEORY,4,100,,,,,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,1,MB103,Molecular Biology and Microbial Genetics,THEORY,4,100,,,,,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,1,MB104,Microbial Biochemistry,THEORY,4,100,,,,,UPLOAD-21,11,Scheme p11
+OU-MSC-MIC,2,MB201,Artificial Intelligence and Computational Microbiology,THEORY,,,,,,,UPLOAD-21,6,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,2,MB202,Immunology,THEORY,,,,,,,UPLOAD-21,6,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,2,MB203,Industrial Microbiology,THEORY,,,,,,,UPLOAD-21,7,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,2,MB204,Pharmaceutical Microbiology,THEORY,,,,,,,UPLOAD-21,7,"Sem I scheme p11; Sem II course outcomes only, credits/marks not transcribed"
+OU-MSC-MIC,1,MB151,General Microbiology & Microbial Physiology Practical,LAB,2,50,,,,,UPLOAD-21,11,
+OU-MSC-MIC,1,MB152,Virology Practical,LAB,2,50,,,,,UPLOAD-21,11,
+OU-MSC-MIC,1,MB153,Molecular Biology and Microbial Genetics Practical,LAB,2,50,,,,,UPLOAD-21,11,
+OU-MSC-MIC,1,MB154,Microbial Biochemistry Practical,LAB,2,50,,,,,UPLOAD-21,11,
+OU-MSC-CHEM,1,CH101T,Inorganic Chemistry,THEORY,4,100,,,,,UPLOAD-18,12,Credits and marks from page 7; detailed paper title on cited page
+OU-MSC-CHEM,1,CH102T,Organic Chemistry,THEORY,4,100,,,,,UPLOAD-18,13,Credits and marks from page 7; detailed paper title on cited page
+OU-MSC-CHEM,1,CH103T,Physical Chemistry,THEORY,4,100,,,,,UPLOAD-18,15,Credits and marks from page 7; detailed paper title on cited page
+OU-MSC-CHEM,1,CH151P,IC Lab,LAB,2,50,,,,,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"
+OU-MSC-CHEM,1,CH152P,OC Lab,LAB,2,50,,,,,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"
+OU-MSC-CHEM,1,CH153P,PC Lab,LAB,2,50,,,,,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"
+OU-MSC-CHEM,1,CH154P,GC Lab,LAB,2,50,,,,,UPLOAD-18,7,"Source abbreviation retained; semester II table repeats semester I codes, not inferred"

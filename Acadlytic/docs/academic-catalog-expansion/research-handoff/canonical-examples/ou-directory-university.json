@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "v14Fields": {
+    "code": "OU",
+    "name": "Osmania University",
+    "shortName": "OU",
+    "location": "Hyderabad, Telangana, India",
+    "universityType": "STATE",
+    "status": "ACTIVE",
+    "sourceRefs": [
+      "OU-PROFILE",
+      "UGC-AISHE",
+      "TG-CHANCELLOR"
+    ]
+  }
+}

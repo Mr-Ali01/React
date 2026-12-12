@@ -1,0 +1,423 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "courseCode": "OU-BBA-RET",
+  "versionNumber": 1,
+  "versionLabel": "MVP-REFERENCE-1",
+  "schemeLabel": "AEDP CBCS reference",
+  "academicYearRef": "2026-27",
+  "durationSemesters": 6,
+  "syllabusSourceTitle": "AEDP BBA Retail Operations 2026-27 (I-VI sem).pdf",
+  "syllabusSourceUrl": "https://www.osmania.ac.in/syllabus-ug.php",
+  "sourceRefs": [
+    "UPLOAD-04"
+  ],
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "name": "Semester 1",
+      "electiveGroups": [],
+      "assignments": [
+        {
+          "officialSubjectCode": "MJR101",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR101",
+          "officialSubjectName": "Principles & Practices of Management",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 1
+        },
+        {
+          "officialSubjectCode": "MJR102",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR102",
+          "officialSubjectName": "Introduction to Retail Operations",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 2
+        },
+        {
+          "officialSubjectCode": "MNR103",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MNR103",
+          "officialSubjectName": "In Store Cashiering and Merchandising Operations-I",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 3
+        },
+        {
+          "officialSubjectCode": "DSC104",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "DSC104",
+          "officialSubjectName": "Financial Accounting",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 4
+        },
+        {
+          "officialSubjectCode": "AEC-I",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "AEC-I",
+          "officialSubjectName": "English-I",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 4,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 5
+        }
+      ]
+    },
+    {
+      "semesterNumber": 2,
+      "name": "Semester 2",
+      "electiveGroups": [],
+      "assignments": [
+        {
+          "officialSubjectCode": "MJR201",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR201",
+          "officialSubjectName": "Organizational Behaviour in Retail Management",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 1
+        },
+        {
+          "officialSubjectCode": "MJR202",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR202",
+          "officialSubjectName": "Retail Business Environment",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 2
+        },
+        {
+          "officialSubjectCode": "MNR203",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MNR203",
+          "officialSubjectName": "In Store Cashiering & Merchandising Operations-II",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 3
+        },
+        {
+          "officialSubjectCode": "DSC204",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "DSC204",
+          "officialSubjectName": "Business Statistics",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 4
+        },
+        {
+          "officialSubjectCode": "AEC-II",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "AEC-II",
+          "officialSubjectName": "English-II",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 4,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 5
+        }
+      ]
+    },
+    {
+      "semesterNumber": 3,
+      "name": "Semester 3",
+      "electiveGroups": [],
+      "assignments": [
+        {
+          "officialSubjectCode": "MJR301",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR301",
+          "officialSubjectName": "Omni Channel Retailing",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 1
+        },
+        {
+          "officialSubjectCode": "MJR302",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR302",
+          "officialSubjectName": "Retail Sales Management",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 2
+        },
+        {
+          "officialSubjectCode": "MNR303",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MNR303",
+          "officialSubjectName": "Managerial Economics",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 3
+        },
+        {
+          "officialSubjectCode": "DSC304",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "DSC304",
+          "officialSubjectName": "Operations Management",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 4
+        },
+        {
+          "officialSubjectCode": "AEC-III",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "AEC-III",
+          "officialSubjectName": "English-III",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 4,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 5
+        }
+      ]
+    },
+    {
+      "semesterNumber": 4,
+      "name": "Semester 4",
+      "electiveGroups": [],
+      "assignments": [
+        {
+          "officialSubjectCode": "MJR401",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR401",
+          "officialSubjectName": "Customer Relationship & Service Management",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 1
+        },
+        {
+          "officialSubjectCode": "MJR402",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MJR402",
+          "officialSubjectName": "Retail Team Management",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 2
+        },
+        {
+          "officialSubjectCode": "MNR403",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "MNR403",
+          "officialSubjectName": "Sales and Distribution of FMCG & FMCD",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 3
+        },
+        {
+          "officialSubjectCode": "DSC404",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "DSC404",
+          "officialSubjectName": "Human Resource Management",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 5,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 4
+        },
+        {
+          "officialSubjectCode": "AEC-IV",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "AEC-IV",
+          "officialSubjectName": "English-IV",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 4,
+          "maxMarks": 100,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 5
+        }
+      ]
+    },
+    {
+      "semesterNumber": 5,
+      "name": "Semester 5",
+      "electiveGroups": [],
+      "assignments": [
+        {
+          "officialSubjectCode": "SEC-I",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "SEC-I",
+          "officialSubjectName": "Business Communication",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 2,
+          "maxMarks": 50,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 1
+        },
+        {
+          "officialSubjectCode": "VAC-I",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "VAC-I",
+          "officialSubjectName": "Environmental Science",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 2,
+          "maxMarks": 50,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 2
+        },
+        {
+          "officialSubjectCode": "REF-S5-03",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "REF-S5-03",
+          "officialSubjectName": "Apprenticeship",
+          "unitType": "PRACTICAL",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 14,
+          "maxMarks": null,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 3
+        }
+      ]
+    },
+    {
+      "semesterNumber": 6,
+      "name": "Semester 6",
+      "electiveGroups": [],
+      "assignments": [
+        {
+          "officialSubjectCode": "SEC-II",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "SEC-II",
+          "officialSubjectName": "Fundamentals of AI Tools",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 2,
+          "maxMarks": 50,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 1
+        },
+        {
+          "officialSubjectCode": "VAC",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "VAC",
+          "officialSubjectName": "Cyber Security & Cyber Laws",
+          "unitType": "THEORY",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 2,
+          "maxMarks": 50,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 2
+        },
+        {
+          "officialSubjectCode": "REF-S6-03",
+          "contextKey": "BBA-RET",
+          "officialAssignmentCode": "REF-S6-03",
+          "officialSubjectName": "Apprenticeship",
+          "unitType": "PRACTICAL",
+          "requirementType": "CORE",
+          "isMandatoryOfficial": true,
+          "credits": 14,
+          "maxMarks": null,
+          "passingMarks": null,
+          "electiveGroupCode": null,
+          "displayOrder": 3
+        }
+      ]
+    }
+  ]
+}

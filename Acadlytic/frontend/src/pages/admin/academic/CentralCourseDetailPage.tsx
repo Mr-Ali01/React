@@ -317,11 +317,23 @@ export const CentralCourseDetailPage: React.FC = () => {
                 </div>
                 <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-content-secondary">
                   <span>
-                    University:{' '}
+                    {course.universityId != null ? 'University:' : 'Catalog Scope:'}{' '}
                     <strong className="text-content-primary">
-                      {university ? university.name : `University #${course.universityId}`}
+                      {course.universityId != null
+                        ? (university ? university.name : `University #${course.universityId}`)
+                        : 'Global'}
                     </strong>
                   </span>
+                  {course.universityId == null && (
+                    <span>
+                      Associated Universities:{' '}
+                      <strong className="text-content-primary">
+                        {course.universityMapped && course.mappedUniversityName
+                          ? course.mappedUniversityName
+                          : 'None'}
+                      </strong>
+                    </span>
+                  )}
                   <span>
                     Family: <strong className="text-content-primary">{course.courseFamily}</strong>
                   </span>
@@ -375,8 +387,16 @@ export const CentralCourseDetailPage: React.FC = () => {
                 <dt className="text-content-secondary">Template Readiness</dt>
                 <dd>
                   <StatusBadge
-                    variant={course.curriculumReady ? 'success' : 'neutral'}
-                    label={course.curriculumReady ? 'Ready for Adoption' : 'Not Ready'}
+                    variant={course.curriculumReady ? 'success' : draftCount > 0 ? 'warning' : 'neutral'}
+                    label={
+                      course.curriculumReady
+                        ? 'Ready for Adoption'
+                        : draftCount > 0
+                          ? 'Draft Pending'
+                          : versionList.length === 0
+                            ? 'No Curriculum'
+                            : 'Not Ready'
+                    }
                   />
                 </dd>
               </div>
@@ -435,7 +455,14 @@ export const CentralCourseDetailPage: React.FC = () => {
                       <td className="px-4 py-3">
                         <div className="font-semibold text-content-primary">{cur.versionLabel}</div>
                         <div className="text-xs text-content-secondary">
-                          Scheme: {cur.schemeLabel}
+                          Scope:{' '}
+                          <span className="font-medium text-content-primary">
+                            {cur.universityId != null
+                              ? (universities.find((u) => u.id === cur.universityId)?.name ??
+                                `University #${cur.universityId}`)
+                              : 'Global'}
+                          </span>{' '}
+                          · Scheme: {cur.schemeLabel}
                           {cur.academicYearRef ? ` · AY ${cur.academicYearRef}` : ''} ·{' '}
                           {cur.durationSemesters} Semesters
                         </div>
@@ -443,10 +470,11 @@ export const CentralCourseDetailPage: React.FC = () => {
                       <td className="px-4 py-3">
                         <StatusBadge
                           variant={
-                            cur.verificationStatus === 'VERIFIED_OFFICIAL' ||
-                            cur.verificationStatus === 'PLATFORM_DEFAULT'
+                            cur.verificationStatus === 'VERIFIED_OFFICIAL'
                               ? 'success'
-                              : 'warning'
+                              : cur.verificationStatus === 'PLATFORM_DEFAULT'
+                                ? 'info'
+                                : 'warning'
                           }
                           label={VERIFICATION_STATUS_LABELS[cur.verificationStatus]}
                         />
@@ -498,16 +526,18 @@ export const CentralCourseDetailPage: React.FC = () => {
                           {cur.status === 'DRAFT' &&
                             cur.verificationStatus === 'UNVERIFIED' && (
                               <>
-                                <Button
-                                  size="sm"
-                                  variant="outline"
-                                  onClick={() =>
-                                    setLifecycleAction({ type: 'verify', curriculum: cur })
-                                  }
-                                >
-                                  <ShieldCheck className="mr-1 h-3.5 w-3.5 text-emerald-600" />
-                                  Verify
-                                </Button>
+                                {cur.universityId != null && (
+                                  <Button
+                                    size="sm"
+                                    variant="outline"
+                                    onClick={() =>
+                                      setLifecycleAction({ type: 'verify', curriculum: cur })
+                                    }
+                                  >
+                                    <ShieldCheck className="mr-1 h-3.5 w-3.5 text-emerald-600" />
+                                    Verify
+                                  </Button>
+                                )}
                                 <Button
                                   size="sm"
                                   variant="outline"
@@ -615,7 +645,7 @@ export const CentralCourseDetailPage: React.FC = () => {
           lifecycleAction?.type === 'verify'
             ? 'Verification confirms this draft aligns with official university syllabus specifications.'
             : lifecycleAction?.type === 'platformDefault'
-              ? 'Marking as Platform Default makes this template eligible for global fallback adoption when published.'
+              ? 'Marking as Platform Default classifies this template as an Acadlytic-provided reference template (not official university certification), eligible for publication and college adoption.'
               : lifecycleAction?.type === 'publish'
                 ? 'Publishing makes this template immutable and eligible for college adoption if all semesters and elective feasibility rules are complete.'
                 : lifecycleAction?.type === 'deleteDraft'

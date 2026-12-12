@@ -1,0 +1,1066 @@
+{
+  "schemaVersion": "1.0.0",
+  "universityCode": "OU",
+  "subjects": [
+    {
+      "officialCode": "E101T",
+      "officialName": "Mathematical Physics and Circuit Analysis",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E102T",
+      "officialName": "EM Theory and Transmission Lines",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E103T",
+      "officialName": "Digital System Design",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E104T",
+      "officialName": "C-Programming, Data Structures and Computational Language (Matlab)",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-101",
+      "officialName": "Circuit Analysis Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-102",
+      "officialName": "Communication Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-103",
+      "officialName": "Digital Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-104",
+      "officialName": "Computer Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E201T",
+      "officialName": "Microwave Systems and Antennas",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E202T",
+      "officialName": "Feedback Control Systems",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E203T",
+      "officialName": "Microprocessors and Interfacing",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "E204T",
+      "officialName": "Digital Signal Processing and Processors",
+      "contextKey": "MSC-ELE",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-201",
+      "officialName": "Microwave Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-202",
+      "officialName": "Control System Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-203",
+      "officialName": "Microprocessor Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "P-204",
+      "officialName": "DSP-Lab",
+      "contextKey": "MSC-ELE-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-30"
+      ]
+    },
+    {
+      "officialCode": "DSC-1",
+      "officialName": "Programming in C",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-1LAB",
+      "officialName": "Programming in C Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-2",
+      "officialName": "Data Structures using C",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-2LAB",
+      "officialName": "Data Structures using C Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-3",
+      "officialName": "Database Management Systems",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-3LAB",
+      "officialName": "Database Management Systems Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-4",
+      "officialName": "Programming in JAVA",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-4LAB",
+      "officialName": "Programming in JAVA Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-5",
+      "officialName": "Python Programming",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSC-5LAB",
+      "officialName": "Python Programming Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "Digital Documentation and Analysis",
+      "contextKey": "BSC-CS-SEC-1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-1",
+      "officialName": "POWER BI",
+      "contextKey": "BSC-CS-SEC-1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Artificial Intelligence",
+      "contextKey": "BSC-CS-SEC-2-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-2",
+      "officialName": "Software Engineering",
+      "contextKey": "BSC-CS-SEC-2-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Cyber Security",
+      "contextKey": "BSC-CS-SEC-3-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "Block Chain Technology",
+      "contextKey": "BSC-CS-SEC-3-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "SEC-3",
+      "officialName": "LibreOffice Lab",
+      "contextKey": "BSC-CS-SEC-3-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "MDC",
+      "officialName": "Emerging Trends in Computer Science",
+      "contextKey": "BSC-CS",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-1",
+      "officialName": "Web Technologies",
+      "contextKey": "BSC-CS-DSE-1-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-1",
+      "officialName": "Computer Networks",
+      "contextKey": "BSC-CS-DSE-1-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-1",
+      "officialName": "Data Science with Python",
+      "contextKey": "BSC-CS-DSE-1-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "DSE-1LAB",
+      "officialName": "DSE-1 Lab",
+      "contextKey": "BSC-CS-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-07"
+      ]
+    },
+    {
+      "officialCode": "BS-101-T",
+      "officialName": "Descriptive Statistics and Probability",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-101-P",
+      "officialName": "Basic Statistical Analysis Lab using Excel & R",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-202-T",
+      "officialName": "Probability Distributions",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-202-P",
+      "officialName": "Probability Distributions Lab using Excel & R",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-303-T",
+      "officialName": "Statistical Inference",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-303-P",
+      "officialName": "Statistical Inference Lab using Excel & R",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-404-T",
+      "officialName": "Analysis of Correlation, Regression and Basic Experimental Designs",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-404-P",
+      "officialName": "Analysis of Correlation, Regression and Basic Experimental Designs Lab",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-505-T",
+      "officialName": "Sampling Theory & Operation Research",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-505-P",
+      "officialName": "Sampling Theory & Operation Research Lab",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-606-T",
+      "officialName": "Industrial Statistics",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-606-P",
+      "officialName": "Industrial Statistics Practical",
+      "contextKey": "BSC-STAT-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-303-SE",
+      "officialName": "Subject specified SEC-2",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-404-SE",
+      "officialName": "Subject specified SEC-4",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-505-GE",
+      "officialName": "Statistical Analysis",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "BS-606-O",
+      "officialName": "Data Analysis Project",
+      "contextKey": "BSC-STAT",
+      "defaultUnitType": "PROJECT",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-01"
+      ]
+    },
+    {
+      "officialCode": "DSC-I",
+      "officialName": "Animal Diversity – Invertebrates & Vertebrates",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-I",
+      "officialName": "Animal Diversity – Invertebrates & Vertebrates Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-II",
+      "officialName": "Comparative Anatomy of Vertebrates and Developmental Biology",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-II",
+      "officialName": "Comparative Anatomy of Vertebrates and Developmental Biology Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-III",
+      "officialName": "Animal Physiology and Animal Behaviour",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-III",
+      "officialName": "Animal Physiology and Animal Behaviour Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-IV",
+      "officialName": "Cell and Molecular Biology & Genetics",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-IV",
+      "officialName": "Cell and Molecular Biology & Genetics Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-V",
+      "officialName": "Immunology and Animal Biotechnology",
+      "contextKey": "BSC-ZOO",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC-V",
+      "officialName": "Immunology and Animal Biotechnology Practical",
+      "contextKey": "BSC-ZOO-PRACTICAL",
+      "defaultUnitType": "PRACTICAL",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Physiological Chemistry and Endocrinology",
+      "contextKey": "BSC-ZOO-DSE-I-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Laboratory Animals Maintenance and Applications",
+      "contextKey": "BSC-ZOO-DSE-I-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Fisheries and Limnology",
+      "contextKey": "BSC-ZOO-DSE-I-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSE-I",
+      "officialName": "Ecology, Zoogeography and Evolution",
+      "contextKey": "BSC-ZOO-DSE-I-D",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-12"
+      ]
+    },
+    {
+      "officialCode": "DSC103",
+      "officialName": "Basics of Public Administration",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC203",
+      "officialName": "Development Dynamics and Emerging Trends",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC303",
+      "officialName": "Union Administration",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC403",
+      "officialName": "State Administration",
+      "contextKey": "BA-PUBADM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSE503",
+      "officialName": "Human Resource Management",
+      "contextKey": "BA-PUBADM-DSE503-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSE503",
+      "officialName": "Rural Governance",
+      "contextKey": "BA-PUBADM-DSE503-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-08"
+      ]
+    },
+    {
+      "officialCode": "DSC1",
+      "officialName": "Differential Equations",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC2",
+      "officialName": "Real Analysis",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC3",
+      "officialName": "Differential & Vector Calculus",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC4",
+      "officialName": "Algebra",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSC5",
+      "officialName": "Linear Algebra",
+      "contextKey": "BSC-MATH",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "MDC",
+      "officialName": "Mathematics of Finance & Insurance",
+      "contextKey": "BSC-MATH-MDC-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "MDC",
+      "officialName": "Basic Mathematics",
+      "contextKey": "BSC-MATH-MDC-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSE",
+      "officialName": "Numerical Analysis",
+      "contextKey": "BSC-MATH-DSE-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSE",
+      "officialName": "Integral Transforms",
+      "contextKey": "BSC-MATH-DSE-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "DSE",
+      "officialName": "Analytical Solid Geometry",
+      "contextKey": "BSC-MATH-DSE-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "SEC-IV",
+      "officialName": "Number Theory",
+      "contextKey": "BSC-MATH-SEC-IV-A",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "SEC-IV",
+      "officialName": "Verbal Reasoning",
+      "contextKey": "BSC-MATH-SEC-IV-B",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "SEC-IV",
+      "officialName": "Quantitative Aptitude",
+      "contextKey": "BSC-MATH-SEC-IV-C",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-13"
+      ]
+    },
+    {
+      "officialCode": "MB101",
+      "officialName": "General Microbiology & Microbial Physiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB102",
+      "officialName": "Virology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB103",
+      "officialName": "Molecular Biology and Microbial Genetics",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB104",
+      "officialName": "Microbial Biochemistry",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB201",
+      "officialName": "Artificial Intelligence and Computational Microbiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB202",
+      "officialName": "Immunology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB203",
+      "officialName": "Industrial Microbiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB204",
+      "officialName": "Pharmaceutical Microbiology",
+      "contextKey": "MSC-MIC",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB151",
+      "officialName": "General Microbiology & Microbial Physiology Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB152",
+      "officialName": "Virology Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB153",
+      "officialName": "Molecular Biology and Microbial Genetics Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "MB154",
+      "officialName": "Microbial Biochemistry Practical",
+      "contextKey": "MSC-MIC-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-21"
+      ]
+    },
+    {
+      "officialCode": "CH101T",
+      "officialName": "Inorganic Chemistry",
+      "contextKey": "MSC-CHEM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH102T",
+      "officialName": "Organic Chemistry",
+      "contextKey": "MSC-CHEM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH103T",
+      "officialName": "Physical Chemistry",
+      "contextKey": "MSC-CHEM",
+      "defaultUnitType": "THEORY",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH151P",
+      "officialName": "IC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH152P",
+      "officialName": "OC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH153P",
+      "officialName": "PC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    },
+    {
+      "officialCode": "CH154P",
+      "officialName": "GC Lab",
+      "contextKey": "MSC-CHEM-PRACTICAL",
+      "defaultUnitType": "LAB",
+      "status": "ACTIVE",
+      "sourceRefs": [
+        "UPLOAD-18"
+      ]
+    }
+  ]
+}
