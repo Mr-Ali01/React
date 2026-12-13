@@ -479,7 +479,7 @@ describe('Module 5.6B — Group B College Academic Management UI', () => {
               subjectId: 400,
               electiveGroupId: null,
               assignmentCode: 'CS101',
-              snapshotSubjectCode: 'CS101',
+              snapshotSubjectCode: 'OU-CS101',
               snapshotSubjectName: 'Programming in C',
               effectiveCode: 'CS101',
               unitType: 'THEORY',

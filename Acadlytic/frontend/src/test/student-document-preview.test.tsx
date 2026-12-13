@@ -55,7 +55,7 @@ describe('Student document preview', () => {
     });
     const { unmount } = render(<StudentDocumentPreviewModal document={sample} onClose={() => {}} />);
     expect(screen.getByRole('status')).toHaveTextContent(/loading document/i);
-    expect(await screen.findByLabelText('PDF page 1 of 2')).toBeVisible();
+    await waitFor(() => expect(screen.getByLabelText('PDF page 1 of 2')).not.toHaveClass('hidden'));
     expect(fetchDocument).toHaveBeenCalledWith(3, 7, expect.any(AbortSignal));
     expect(screen.getByRole('link', { name: 'Download' })).toHaveAttribute('href', '/download/3/7');
     expect(draw).toHaveBeenCalledWith(expect.objectContaining({ annotationMode: 0 }));

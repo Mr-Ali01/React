@@ -600,6 +600,136 @@ class BulkStudentImportIntegrationTest extends AbstractMySqlIntegrationTest {
         assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2);
     }
 
+    @Test
+    void legacyDraftReservationSurvivesRollbackAndFinalizesOnce() throws Exception {
+        Fixture f = createFixture("CTV-DRAFT", 10);
+        authenticate(f.owner);
+        var draft = legacyDraftWithRollOne(f, "CTV-LEGACY-SAVE");
+        assertThat(register(f, f.section.getId(), "CTV-OTHER", null).enrollment().sectionRollNumber()).isEqualTo(2);
+        var cleared = submitDraftFixture(f, draft, RegistrationMode.SAVE_DRAFT, "CTV-LEGACY-SAVE", List.of());
+        assertThat(cleared.enrollment().id()).isEqualTo(draft.enrollment().id());
+        assertThat(cleared.enrollment().sectionRollNumber()).isNull();
+
+        var legacy = legacyDraftWithRollOne(f, "CTV-LEGACY-FINAL");
+        assertThatThrownBy(() -> submitDraftFixture(
+                f, legacy, RegistrationMode.REGISTER_AND_ENROLL, "CTV-LEGACY-FINAL", List.of(Long.MAX_VALUE)))
+                .isInstanceOfSatisfying(AppException.class,
+                        failure -> assertThat(failure.getErrorCode()).isEqualTo("NO_ELECTIVES_IN_SEMESTER"));
+        var rolledBack = enrollmentRepository.findById(legacy.enrollment().id()).orElseThrow();
+        assertThat(rolledBack.getLifecycleStatus()).isEqualTo(StudentLifecycleStatus.DRAFT);
+        assertThat(rolledBack.getVersion()).isEqualTo(legacy.placementVersion());
+        assertThat(rolledBack.getSectionRollNumber()).isEqualTo(1);
+        assertThat(studentRepository.findById(legacy.student().id()).orElseThrow().getStudentCode()).isNull();
+
+        var results = race(f, () -> submitDraftFixture(f, legacy, RegistrationMode.REGISTER_AND_ENROLL, "CTV-LEGACY-FINAL", List.of()),
+                () -> submitDraftFixture(f, legacy, RegistrationMode.REGISTER_AND_ENROLL, "CTV-LEGACY-FINAL", List.of()));
+        assertThat(results).filteredOn(AppException.class::isInstance).hasSize(1);
+        assertThat(results).filteredOn(StudentRegistrationResponse.class::isInstance).singleElement().satisfies(value -> {
+            var finalized = (StudentRegistrationResponse) value;
+            assertThat(finalized.student().id()).isEqualTo(legacy.student().id());
+            assertThat(finalized.student().studentCode()).endsWith("-0002");
+            assertThat(finalized.enrollment().id()).isEqualTo(legacy.enrollment().id());
+            assertThat(finalized.enrollment().sectionRollNumber()).isEqualTo(1);
+            assertThat(finalized.enrollment().lifecycleStatus()).isEqualTo(StudentLifecycleStatus.ACTIVE);
+        });
+        assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2);
+    }
+
+    private record LegacyDraft(StudentRegistrationResponse draft, Long placementVersion) {
+        com.acadlytic.modules.students.dto.StudentEnrollmentSummaryResponse enrollment() { return draft.enrollment(); }
+        com.acadlytic.modules.students.dto.StudentProfileResponse student() { return draft.student(); }
+    }
+
+    private LegacyDraft legacyDraftWithRollOne(Fixture f, String ticket) {
+        var draft = submitDraftFixture(f, null, RegistrationMode.SAVE_DRAFT, ticket, List.of());
+        var oldPlacement = enrollmentRepository.findById(draft.enrollment().id()).orElseThrow();
+        oldPlacement.setSectionRollNumber(1);
+        var saved = enrollmentRepository.saveAndFlush(oldPlacement);
+        return new LegacyDraft(draft, saved.getVersion());
+    }
+
+    private StudentRegistrationResponse submitDraftFixture(Fixture f, LegacyDraft draft,
+            RegistrationMode mode, String ticket, List<Long> electives) {
+        return admissionService.submitRegistration(new StudentRegistrationRequest(
+                mode, null, draft == null ? null : draft.enrollment().id(),
+                draft == null ? null : draft.student().version(), draft == null ? null : draft.placementVersion(),
+                "Legacy Draft Fixture", LocalDate.of(2005, 1, 1), StudentGender.FEMALE, "draft@example.com",
+                "9876500001", "Guardian", "9876500011", "Test Address", null, f.course.getId(),
+                f.batch.getId(), f.section.getId(), ticket, null, LocalDate.of(2026, 7, 1), 1, electives),
+                new MockHttpServletRequest());
+    }
+
+    @Test
+    void historicalStagedRowsRevalidateCapacityPlacementHallTicketAndPayload() {
+        Fixture f = createFixture("CTV-HISTORY", 15);
+        authenticate(f.owner);
+        var oldJob = previewRolls(f, "CTV-DUP,", "CTV-CAP,9", "CTV-UNSAFE,", "CTV-AUTO,");
+        var placementJob = previewRolls(f, "CTV-PLACEMENT,");
+        assertThat(oldJob.validRows()).isEqualTo(4);
+        assertThat(placementJob.validRows()).isOne();
+        var incomplete = importRowRepository.findById(oldJob.rows().get(2).id()).orElseThrow();
+        incomplete.setRawPayloadJson("{}");
+        importRowRepository.saveAndFlush(incomplete);
+        register(f, f.section.getId(), "CTV-DUP", null);
+        f.section.setCapacity(5);
+        sectionRepository.saveAndFlush(f.section);
+        var finished = confirmRolls(oldJob);
+        assertThat(finished.validRows()).isEqualTo(4);
+        assertThat(finished.rows()).extracting(row -> row.errorCode()).containsExactly(
+                "HALL_TICKET_ALREADY_EXISTS", "INVALID_SECTION_ROLL_NUMBER", "COURSE_OR_BATCH_MISSING", null);
+        var unusable = finished.rows().get(2);
+        assertThat(unusable.errorMessage()).contains("Upload the source file again and create a fresh preview");
+        assertThat(unusable.createdStudentId()).isNull();
+        assertThat(unusable.createdEnrollmentId()).isNull();
+        assertThat(unusable.validationStatus()).isEqualTo(ImportRowValidationStatus.VALID);
+        assertThat(importRowRepository.findById(incomplete.getId()).orElseThrow().getRawPayloadJson()).isEqualTo("{}");
+        assertThat(finished.succeededRows()).isOne();
+        assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2);
+        var currentSection = sectionRepository.findById(f.section.getId()).orElseThrow();
+        currentSection.setStatus(BatchSectionStatus.INACTIVE);
+        sectionRepository.saveAndFlush(currentSection);
+        var changed = confirmRolls(placementJob);
+        assertThat(changed.validRows()).isOne();
+        assertThat(changed.rows().getFirst().errorCode()).isEqualTo("SECTION_NOT_ACTIVE");
+        assertThat(studentRepository.countByCollegeId(f.college.getId())).isEqualTo(2);
+    }
+
+    @Test
+    void interruptedMixedRollImportResumesExplicitRowsFirstAndKeepsWorksheetOrder() {
+        Fixture f = createFixture("CTV-RESUME", 10);
+        authenticate(f.owner);
+        var preview = previewRolls(f, "CTV-AUTO-ROW,", "CTV-COMMITTED,1", "CTV-EXPLICIT,3", "CTV-CONFLICT,2");
+        assertThat(preview.validRows()).isEqualTo(4);
+        var mode = RegistrationMode.REGISTER_AND_ENROLL;
+        var request = new MockHttpServletRequest();
+        Long collegeId = f.college.getId();
+        importRowExecutor.claimJobForExecution(collegeId, preview.id(), mode, preview.version(), false, request);
+        Long committed = preview.rows().get(1).id();
+        assertThat(importRowExecutor.executeSingleRow(collegeId, preview.id(), committed, mode, request)).isTrue();
+        Long existingEnrollment = importRowRepository.findById(committed).orElseThrow().getCreatedEnrollmentId();
+        assertThat(register(f, f.section.getId(), "CTV-INTERVENING", null).enrollment().sectionRollNumber()).isEqualTo(2);
+
+        var interrupted = importService.getJob(preview.id());
+        var resumed = importService.resumeImport(preview.id(),
+                new ConfirmStudentImportRequest(mode, interrupted.version()), request);
+        assertThat(resumed.rows()).extracting(row -> row.importRowNumber()).containsExactly(2, 3, 4, 5);
+        assertThat(resumed.rows()).extracting(row -> row.executionStatus()).containsExactly(
+                ImportRowExecutionStatus.SUCCEEDED, ImportRowExecutionStatus.SUCCEEDED,
+                ImportRowExecutionStatus.SUCCEEDED, ImportRowExecutionStatus.FAILED);
+        assertThat(resumed.rows().get(1).createdEnrollmentId()).isEqualTo(existingEnrollment);
+        assertThat(resumed.rows().subList(0, 3)).extracting(row ->
+                enrollmentRepository.findById(row.createdEnrollmentId()).orElseThrow().getSectionRollNumber())
+                .containsExactly(4, 1, 3);
+        assertThat(resumed.rows().get(3).errorCode()).isEqualTo("SECTION_ROLL_NUMBER_TAKEN");
+        assertThat(resumed.rows().get(3).createdStudentId()).isNull();
+        assertThat(resumed.rows().get(3).createdEnrollmentId()).isNull();
+        assertThat(importRowExecutor.executeSingleRow(collegeId, preview.id(), committed, mode, request)).isFalse();
+        assertThatThrownBy(() -> importService.resumeImport(preview.id(),
+                new ConfirmStudentImportRequest(mode, resumed.version()), request)).isInstanceOf(AppException.class);
+        assertThat(studentRepository.countByCollegeId(collegeId)).isEqualTo(4);
+        assertThat(occupied(f)).containsExactlyInAnyOrder(1, 2, 3, 4);
+    }
+
     private List<Object> race(Fixture f, Callable<?> first, Callable<?> second) throws Exception {
         var ready = new CountDownLatch(2);
         var start = new CountDownLatch(1);
@@ -680,7 +810,7 @@ class BulkStudentImportIntegrationTest extends AbstractMySqlIntegrationTest {
             boolean emptyMapping = "{}".equals(malformed);
             mockMvc.perform(multipart(endpoint).file(mappingCsv(canonical + row))
                             .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue()).param("columnMapping", malformed))
-                    .andExpect(emptyMapping ? status().isOk() : status().isBadRequest())
+                    .andExpect(emptyMapping ? status().isCreated() : status().isBadRequest())
                     .andExpect(emptyMapping ? jsonPath("$.validRows").value(1)
                             : jsonPath("$.errorCode").value("IMPORT_COLUMN_MAPPING_INVALID"));
         }
@@ -701,15 +831,15 @@ class BulkStudentImportIntegrationTest extends AbstractMySqlIntegrationTest {
         }
         mockMvc.perform(multipart(endpoint).file(mappingCsv(canonical + row))
                         .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue()))
-                .andExpect(status().isOk()).andExpect(jsonPath("$.rows[0].hallTicketNumber").value("00026M"));
+                .andExpect(status().isCreated()).andExpect(jsonPath("$.rows[0].hallTicketNumber").value("00026M"));
         mockMvc.perform(multipart(endpoint).file(mappingCsv(custom + row))
                         .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue())
                         .param("columnMapping", "{\"fullName\":\"Candidate Name\"}"))
-                .andExpect(status().isOk()).andExpect(jsonPath("$.validRows").value(1));
+                .andExpect(status().isCreated()).andExpect(jsonPath("$.validRows").value(1));
         for (String invalidDate : List.of("12/12/2026", "12-12-2026", "2026-02-30")) {
             mockMvc.perform(multipart(endpoint).file(mappingCsv(canonical + row.replace("2026-12-12", invalidDate)))
                             .cookie(session, xsrf).header("X-XSRF-TOKEN", xsrf.getValue()))
-                    .andExpect(status().isOk()).andExpect(jsonPath("$.rows[0].errorCode").value("INVALID_DATE_FORMAT"))
+                    .andExpect(status().isCreated()).andExpect(jsonPath("$.rows[0].errorCode").value("INVALID_DATE_FORMAT"))
                     .andExpect(jsonPath("$.validRows").value(0));
         }
         assertThat(studentRepository.countByCollegeId(f.college.getId())).isZero();

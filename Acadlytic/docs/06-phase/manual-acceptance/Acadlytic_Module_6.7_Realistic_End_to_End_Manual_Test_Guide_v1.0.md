@@ -668,6 +668,15 @@ At the read-only baseline, MSC26-M67 Section A owns 1 and 2 and Section B owns 3
 
 ### E02 — CSV custom mapping and XLSX preview
 
+**Task 06 consolidated acceptance overlay.** Keep the original fixture instructions below as historical evidence. Use these checks against the current College state during the consolidated round.
+
+1. Browse for `M67-Mixed.csv` and check its name, type and size. Remove it and browse for the same file again. Replace it by dropping `M67-Mixed.xlsx`. Each selection is local until **Validate & Preview** is selected. Drop two files, an empty CSV, an unsupported file, and a CSV larger than 5 MiB separately. Expect an actionable rejection and no eligible candidate to confirm.
+2. Preview the original CSV with mapping blank and expect **Missing required columns: Full Name \***. Set the Full Name mapping to `Candidate Name` and preview again. Mapping two fields to `Candidate Name` and `candidate-name *` must reject the duplicate source. An absent source header or duplicate canonical column must also be rejected, with the file and entries retained. The authenticated API regression covers malformed JSON, duplicate JSON keys and non-string mapping values.
+3. For a synthetic copy only, replace one ISO date with `12/12/2026` or `2026-02-30`. Review the row's date error. Restore `2026-12-12` and validate again. Native XLSX date cells remain supported. Keep Hall Tickets as text, including leading zeros.
+4. After a successful preview, replace or remove the file, or change an effective mapping. The current preview and its Import action must disappear. Repeat by replacing the file while validation is pending. An older result may appear later in Import History as a staged job. It must stay separate from the current candidate.
+5. Open **Import History → Inspect** and verify the historical job label and ID. Job 4 records 0 valid and 15 invalid. Job 5 records 7 valid and 8 invalid. Use those jobs as evidence only. For a fresh candidate, confirm only after reviewing its own job ID and the current row results. Export the result/error report and check success, failure and skipped outcomes. Reinspect interrupted jobs before Resume. Verify finalized jobs offer no repeat confirmation, then use a fresh preview of the same file to check duplicate protection.
+6. Check the existing explicit Section Roll No. values against live capacity. In a controlled copy, leave a valid sectioned row's roll blank and keep another valid explicit roll. Preview reserves neither value. During approved execution, explicit rows run first and automatic rolls use the lowest free number. An optional sectionless row keeps a blank roll. The original CSV expectation of 8 valid / 7 invalid assumes Section B can accept roll 24. With the observed capacity of 20 and the rest of the isolated baseline held constant, the original CSV preview is 7 valid / 8 invalid. Preserve the historical counts for jobs 4 and 5.
+
 - **Page and navigation** Students > Bulk Import > Upload Spreadsheet & Validate.
 - **Route** `/college/students/import`
 - **Objective** CSV custom mapping and XLSX preview.

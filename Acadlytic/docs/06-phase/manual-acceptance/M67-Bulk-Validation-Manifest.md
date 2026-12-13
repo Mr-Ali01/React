@@ -32,3 +32,9 @@ Run E02 after D05 and before the F02 Hall Ticket correction. Count the header as
 ## Task 04 expectations
 
 Fixtures retain their existing bytes, including the CSV custom name header and numeric XLSX Hall Ticket cell. Blank rolls with a Section use the lowest available roll. Valid explicit rows take priority over automatic rows, and preview reserves no rolls. Refresh the preview before new execution. Historical staged counts remain evidence for those jobs and can differ from a new preview against current ownership.
+
+## Task 06 expectations
+
+The original custom CSV requires `Full Name *` to map to `Candidate Name`. The XLSX and corrected CSV use canonical headers. Clear that mapping before previewing them. Date text must use `YYYY-MM-DD`. An unrecognized source, a duplicate normalized source, or multiple columns resolving to one field rejects the preview request before row staging.
+
+The isolated original manifest fixture reproduced XLSX 7 valid / 8 invalid and CSV 8 valid / 7 invalid with capacity 30. At observed Section B capacity 20, CSV line 16 asks for explicit roll 24 and fails with `INVALID_SECTION_ROLL_NUMBER`. The equivalent XLSX row still fails its numeric Hall Ticket check. The actual result of a new preview also depends on current persisted capacity, Hall Tickets, and roll ownership. Jobs 4 and 5 retain their separately recorded results.

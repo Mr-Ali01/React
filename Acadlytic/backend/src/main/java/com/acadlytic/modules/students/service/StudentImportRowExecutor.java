@@ -316,7 +316,9 @@ public class StudentImportRowExecutor {
         String courseCode = trimToNull(fields.get("courseCode"));
         String batchCode = trimToNull(fields.get("batchCode"));
         if (courseCode == null || batchCode == null) {
-            throw new AppException("COURSE_OR_BATCH_MISSING", "Course Code and Batch Code are required.", HttpStatus.BAD_REQUEST);
+            throw new AppException("COURSE_OR_BATCH_MISSING",
+                    "Course Code or Batch Code is missing from this staged import row. Upload the source file again and create a fresh preview before importing.",
+                    HttpStatus.BAD_REQUEST);
         }
 
         Course course = courseRepository.findByCollegeIdAndCodeIgnoreCase(collegeId, courseCode)
