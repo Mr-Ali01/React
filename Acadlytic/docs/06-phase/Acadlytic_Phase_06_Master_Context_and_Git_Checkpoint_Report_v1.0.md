@@ -36,8 +36,9 @@ The index was empty at intake. The immediate parent checkpoint for the reviewed 
 
 Excluded from the checkpoint are the existing untracked sibling `resultPoint` files, build/dependency outputs, archives, database dumps, credentials, environment files and scratch artifacts. Previously committed unrelated work remains in Git history.
 
-- **Previous HEAD:** `c7fa8ad`.
-- **Resulting HEAD and final working tree:** recorded after the single checkpoint commit.
+- **Previous HEAD:** `c7fa8ad5baddde445dfcc021766f625e0f98a39d`.
+- **Resulting HEAD:** `8783cd41b5980918e8cb01bf39576bd5008d5078`, `Close Phase 06 student and enrollment management`. The 17 committed paths matched the reviewed allowlist. The staged whitespace check passed.
+- **Final working tree:** No staged changes. The two pre-existing sibling `resultPoint` files remain untracked. This post-commit report entry is the only remaining Acadlytic working-tree change. It records the resulting hash without amending or creating a second commit.
 - **Push:** none performed.
 
 **Phase 07 handoff** Result Import (Excel & CSV Parsing & Ingestion), NOT_STARTED pending owner-authorized scope and module breakdown.
