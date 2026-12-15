@@ -53,6 +53,7 @@ export class CurriculumRefreshError extends Error {
     this.committedVersion = committedVersion;
     this.causeError = causeError;
   }
+  
 }
 
 export const isCurriculumRefreshError = (err: unknown): err is CurriculumRefreshError =>

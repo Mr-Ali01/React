@@ -70,6 +70,7 @@ export const CollegeReviewDetailPage: React.FC = () => {
     message: string;
     collegeName: string;
   } | null>(null);
+  console.log("just a test");
 
   const handleBackToQueue = () => {
     navigate('/admin/colleges/reviews');
