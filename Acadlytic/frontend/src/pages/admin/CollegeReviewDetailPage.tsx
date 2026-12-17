@@ -71,6 +71,7 @@ export const CollegeReviewDetailPage: React.FC = () => {
     collegeName: string;
   } | null>(null);
   console.log("just a test");
+  console.log("just a test");
 
   const handleBackToQueue = () => {
     navigate('/admin/colleges/reviews');
