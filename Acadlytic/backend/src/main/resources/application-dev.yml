@@ -49,6 +49,21 @@ app:
       secure: false
       same-site: Lax
       path: /
+  results:
+    references:
+      enabled: ${APP_RESULTS_REFERENCES_ENABLED:true}
+    policies:
+      enabled: ${APP_RESULTS_POLICIES_ENABLED:true}
+    governance:
+      enabled: ${APP_RESULTS_GOVERNANCE_ENABLED:true}
+    staging:
+      enabled: ${APP_RESULTS_STAGING_ENABLED:true}
+      retention-cleanup:
+        enabled: false
+    import:
+      enabled: ${APP_RESULTS_IMPORT_ENABLED:true}
+    manual:
+      enabled: ${APP_RESULTS_MANUAL_ENABLED:true}
 
 logging:
   level:

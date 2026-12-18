@@ -331,7 +331,45 @@ export const COLLEGE_ADMIN_APPROVED_NAV_GROUPS: NavGroup[] = [
     id: 'examination-management',
     label: 'Examination Management',
     items: [
-      { id: 'ca-result-import', label: 'Result Import', icon: FileSpreadsheet, available: false },
+      {
+        id: 'ca-results',
+        label: 'Result Management',
+        icon: FileSpreadsheet,
+        available: true,
+        children: [
+          { id: 'ca-results-overview', label: 'Overview', to: '/college/results', end: true, available: true },
+          { id: 'ca-results-setup', label: 'Result System Setup', to: '/college/results/setup', end: true, available: true },
+          {
+            id: 'ca-results-policies',
+            label: 'Policy Library',
+            to: '/college/results/policies',
+            available: true,
+            isActivePath: (pathname) => pathname.startsWith('/college/results/policies'),
+          },
+          { id: 'ca-results-assignments', label: 'Policy Assignments', to: '/college/results/assignments', end: true, available: true },
+          { id: 'ca-results-contexts', label: 'Examination Contexts', to: '/college/results/contexts', end: true, available: true },
+          {
+            id: 'ca-results-imports',
+            label: 'Bulk Result Import',
+            to: '/college/results/imports',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/imports') ||
+              pathname.startsWith('/college/results/mapping-profiles'),
+          },
+          { id: 'ca-results-manual', label: 'Manual Result Entry', to: '/college/results/manual-entry', end: true, available: true },
+          {
+            id: 'ca-results-drafts',
+            label: 'Drafts & Staged Results',
+            to: '/college/results/drafts',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/drafts') ||
+              pathname.startsWith('/college/results/candidates'),
+          },
+          { id: 'ca-results-audit', label: 'Governance Audit', to: '/college/results/audit', end: true, available: true },
+        ],
+      },
       { id: 'ca-result-validation', label: 'Result Validation', icon: ListChecks, available: false },
       { id: 'ca-result-processing', label: 'Result Processing', icon: ClipboardCheck, available: false },
       { id: 'ca-academic-records', label: 'Academic Records', icon: FileText, available: false },

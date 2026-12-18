@@ -179,5 +179,82 @@ export const queryKeys = {
       params?: LifecycleRecordsListParams
     ) => [...queryKeys.students.tenant(collegeId), 'lifecycleRecords', params] as const,
   },
+  results: {
+    all: ['results'] as const,
+    tenant: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.all, 'tenant', collegeId ?? 'anon'] as const,
+    setupReadiness: (collegeId: number | null | undefined, draftId?: number) =>
+      [...queryKeys.results.tenant(collegeId), 'setupReadiness', draftId ?? null] as const,
+    authorities: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'authorities'] as const,
+    regulations: (collegeId: number | null | undefined, authorityId?: number) =>
+      [...queryKeys.results.tenant(collegeId), 'regulations', authorityId ?? null] as const,
+    authorityScopes: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'authorityScopes'] as const,
+    externalIdentifiers: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'externalIdentifiers'] as const,
+    subjectEquivalences: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'subjectEquivalences'] as const,
+    examContexts: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'examContexts'] as const,
+    releases: (collegeId: number | null | undefined, examContextId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'releases', examContextId] as const,
+    policies: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'policies'] as const,
+    policyVersions: (collegeId: number | null | undefined, policyId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'policyVersions', policyId] as const,
+    policyDraft: (collegeId: number | null | undefined, draftId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'policyDraft', draftId] as const,
+    courseAssignments: (collegeId: number | null | undefined, page: number, size: number) =>
+      [...queryKeys.results.tenant(collegeId), 'courseAssignments', page, size] as const,
+    policyComparison: (
+      collegeId: number | null | undefined,
+      beforeVersionId: number,
+      afterVersionId: number
+    ) => [...queryKeys.results.tenant(collegeId), 'policyComparison', beforeVersionId, afterVersionId] as const,
+    auditEvents: (collegeId: number | null | undefined, page: number, size: number) =>
+      [...queryKeys.results.tenant(collegeId), 'auditEvents', page, size] as const,
+    candidates: (
+      collegeId: number | null | undefined,
+      params?: { state?: string; sourceId?: number; page?: number; size?: number }
+    ) => [...queryKeys.results.tenant(collegeId), 'candidates', params] as const,
+    candidateDetail: (collegeId: number | null | undefined, candidateId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'candidateDetail', candidateId] as const,
+    candidateIssues: (collegeId: number | null | undefined, candidateId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'candidateIssues', candidateId] as const,
+    candidateReceipts: (collegeId: number | null | undefined, candidateId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'candidateReceipts', candidateId] as const,
+    importJobs: (
+      collegeId: number | null | undefined,
+      params?: { status?: string; page?: number; size?: number }
+    ) => [...queryKeys.results.tenant(collegeId), 'importJobs', params] as const,
+    importJobDetail: (collegeId: number | null | undefined, jobId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'importJobDetail', jobId] as const,
+    mappingProfiles: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'mappingProfiles'] as const,
+    mappingProfileDetail: (collegeId: number | null | undefined, profileId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'mappingProfileDetail', profileId] as const,
+    manualStudents: (
+      collegeId: number | null | undefined,
+      params?: { search?: string; examContextId?: number; page?: number; size?: number }
+    ) => [...queryKeys.results.tenant(collegeId), 'manualStudents', params] as const,
+    manualFieldPlan: (
+      collegeId: number | null | undefined,
+      enrollmentId: number,
+      examContextId: number,
+      publicationReleaseId: number
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'manualFieldPlan',
+        enrollmentId,
+        examContextId,
+        publicationReleaseId,
+      ] as const,
+    manualDrafts: (collegeId: number | null | undefined, page: number, size: number) =>
+      [...queryKeys.results.tenant(collegeId), 'manualDrafts', page, size] as const,
+    manualDraftDetail: (collegeId: number | null | undefined, draftId: number) =>
+      [...queryKeys.results.tenant(collegeId), 'manualDraftDetail', draftId] as const,
+  },
 };
 

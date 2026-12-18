@@ -1,0 +1,87 @@
+-- Module 7.5. Bulk Result Import persistence.
+-- Import jobs, reusable mapping profiles and profile versions.
+-- Reuses V21 result_source, result_candidate, result_candidate_revision, result_observation,
+-- result_issue, result_confirmation_receipt and result_evidence_hold without duplicating them.
+
+CREATE TABLE result_mapping_profile (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    college_id BIGINT NOT NULL,
+    code VARCHAR(64) NOT NULL,
+    normalized_name VARCHAR(200) NOT NULL,
+    name VARCHAR(200) NOT NULL,
+    layout_kind VARCHAR(16) NOT NULL,
+    file_format VARCHAR(16) NOT NULL,
+    course_id BIGINT NULL,
+    authority_scope_id BIGINT NULL,
+    status VARCHAR(16) NOT NULL DEFAULT 'ACTIVE',
+    current_version INT NOT NULL DEFAULT 1,
+    created_by_user_id BIGINT NOT NULL,
+    created_at DATETIME(6) NOT NULL,
+    updated_at DATETIME(6) NOT NULL,
+    version BIGINT NOT NULL DEFAULT 0,
+    UNIQUE (id, college_id),
+    UNIQUE (college_id, code),
+    UNIQUE (college_id, normalized_name),
+    INDEX idx_rmp_tenant_status (college_id, status, updated_at, id),
+    FOREIGN KEY (college_id) REFERENCES colleges (id),
+    FOREIGN KEY (course_id, college_id) REFERENCES courses (id, college_id),
+    FOREIGN KEY (authority_scope_id, college_id) REFERENCES result_authority_scope (id, college_id),
+    FOREIGN KEY (created_by_user_id) REFERENCES users (id),
+    CHECK (layout_kind IN ('LONG', 'WIDE')),
+    CHECK (file_format IN ('XLSX', 'CSV')),
+    CHECK (status IN ('ACTIVE', 'ARCHIVED')),
+    CHECK (current_version > 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_bin;
+
+CREATE TABLE result_mapping_profile_version (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    college_id BIGINT NOT NULL,
+    profile_id BIGINT NOT NULL,
+    version_number INT NOT NULL,
+    header_signature CHAR(64) NOT NULL,
+    mapping_digest CHAR(64) NOT NULL,
+    config_json JSON NOT NULL,
+    created_by_user_id BIGINT NOT NULL,
+    created_at DATETIME(6) NOT NULL,
+    UNIQUE (id, college_id),
+    UNIQUE (college_id, profile_id, version_number),
+    INDEX idx_rmpv_profile (college_id, profile_id, version_number DESC),
+    FOREIGN KEY (college_id) REFERENCES colleges (id),
+    FOREIGN KEY (profile_id, college_id) REFERENCES result_mapping_profile (id, college_id),
+    FOREIGN KEY (created_by_user_id) REFERENCES users (id),
+    CHECK (version_number > 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_bin;
+
+CREATE TABLE result_import_job (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    college_id BIGINT NOT NULL,
+    source_id BIGINT NOT NULL,
+    previous_job_id BIGINT NULL,
+    file_format VARCHAR(16) NOT NULL,
+    job_status VARCHAR(24) NOT NULL DEFAULT 'UPLOADED',
+    job_revision INT NOT NULL DEFAULT 1,
+    mapping_profile_version_id BIGINT NULL,
+    one_time_mapping_digest CHAR(64) NULL,
+    layout_kind VARCHAR(16) NULL,
+    inspection_json JSON NOT NULL,
+    mapping_json JSON NULL,
+    preview_summary_json JSON NULL,
+    candidate_ids_json JSON NULL,
+    created_by_user_id BIGINT NOT NULL,
+    created_at DATETIME(6) NOT NULL,
+    updated_at DATETIME(6) NOT NULL,
+    version BIGINT NOT NULL DEFAULT 0,
+    UNIQUE (id, college_id),
+    INDEX idx_rij_tenant_status (college_id, job_status, updated_at, id),
+    INDEX idx_rij_source (college_id, source_id),
+    FOREIGN KEY (college_id) REFERENCES colleges (id),
+    FOREIGN KEY (source_id, college_id) REFERENCES result_source (id, college_id),
+    FOREIGN KEY (previous_job_id, college_id) REFERENCES result_import_job (id, college_id),
+    FOREIGN KEY (mapping_profile_version_id, college_id)
+        REFERENCES result_mapping_profile_version (id, college_id),
+    FOREIGN KEY (created_by_user_id) REFERENCES users (id),
+    CHECK (file_format IN ('XLSX', 'CSV')),
+    CHECK (job_status IN ('UPLOADED', 'PREVIEWED', 'PARTIALLY_CONFIRMED', 'CONFIRMED', 'DISCARDED', 'FAILED')),
+    CHECK (layout_kind IS NULL OR layout_kind IN ('LONG', 'WIDE')),
+    CHECK (job_revision > 0)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_bin;

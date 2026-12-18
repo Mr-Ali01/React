@@ -58,6 +58,17 @@ import { StudentLifecyclePage } from '@/pages/students/StudentLifecyclePage';
 import { CourseDetailPage } from '@/pages/academic/CourseDetailPage';
 import { CurriculumBuilderPage } from '@/pages/academic/CurriculumBuilderPage';
 import { SubjectsCatalogPage } from '@/pages/academic/SubjectsCatalogPage';
+import { ResultsOverviewPage } from '@/pages/college/results/ResultsOverviewPage';
+import { ResultSystemSetupPage } from '@/pages/college/results/ResultSystemSetupPage';
+import { PolicyLibraryPage } from '@/pages/college/results/PolicyLibraryPage';
+import { PolicyAssignmentsPage } from '@/pages/college/results/PolicyAssignmentsPage';
+import { ExaminationContextsPage } from '@/pages/college/results/ExaminationContextsPage';
+import { BulkResultImportPage } from '@/pages/college/results/BulkResultImportPage';
+import { MappingProfilesPage } from '@/pages/college/results/MappingProfilesPage';
+import { ManualResultEntryPage } from '@/pages/college/results/ManualResultEntryPage';
+import { DraftsAndStagedPage } from '@/pages/college/results/DraftsAndStagedPage';
+import { CandidateDetailPage } from '@/pages/college/results/CandidateDetailPage';
+import { GovernanceAuditPage } from '@/pages/college/results/GovernanceAuditPage';
 
 export const router = createBrowserRouter([
   {
@@ -379,6 +390,54 @@ export const router = createBrowserRouter([
                       {
                         path: 'academic/subjects',
                         element: <SubjectsCatalogPage />,
+                      },
+                      {
+                        path: 'results',
+                        element: <ResultsOverviewPage />,
+                      },
+                      {
+                        path: 'results/setup',
+                        element: <ResultSystemSetupPage />,
+                      },
+                      {
+                        path: 'results/policies',
+                        element: <PolicyLibraryPage />,
+                      },
+                      {
+                        path: 'results/policies/:policyId',
+                        element: <PolicyLibraryPage />,
+                      },
+                      {
+                        path: 'results/assignments',
+                        element: <PolicyAssignmentsPage />,
+                      },
+                      {
+                        path: 'results/contexts',
+                        element: <ExaminationContextsPage />,
+                      },
+                      {
+                        path: 'results/imports',
+                        element: <BulkResultImportPage />,
+                      },
+                      {
+                        path: 'results/mapping-profiles',
+                        element: <MappingProfilesPage />,
+                      },
+                      {
+                        path: 'results/manual-entry',
+                        element: <ManualResultEntryPage />,
+                      },
+                      {
+                        path: 'results/drafts',
+                        element: <DraftsAndStagedPage />,
+                      },
+                      {
+                        path: 'results/candidates/:candidateId',
+                        element: <CandidateDetailPage />,
+                      },
+                      {
+                        path: 'results/audit',
+                        element: <GovernanceAuditPage />,
                       },
                     ],
                   },
