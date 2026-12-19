@@ -10,6 +10,8 @@ import { SemesterResultsDirectoryPage } from '../SemesterResultsDirectoryPage';
 import { AttemptHistoryPage } from '../AttemptHistoryPage';
 import { COLLEGE_ADMIN_APPROVED_NAV_GROUPS } from '@/config/navigation';
 import { resultRecordsService } from '@/services/resultRecordsService';
+import { resultProcessingService } from '@/services/resultProcessingService';
+import { useConfirmProcessing, useReviewDiscrepancy } from '@/hooks/useResultProcessing';
 import { useAuthStore } from '@/stores/authStore';
 import { ApiError } from '@/services/api';
 
@@ -19,6 +21,13 @@ vi.mock('@/services/resultRecordsService', () => ({
     getStudentDetail: vi.fn(),
     listSemesters: vi.fn(),
     getAttemptHistory: vi.fn(),
+  },
+}));
+
+vi.mock('@/services/resultProcessingService', () => ({
+  resultProcessingService: {
+    confirmProcessing: vi.fn(),
+    reviewDiscrepancy: vi.fn(),
   },
 }));
 
@@ -463,5 +472,125 @@ describe('Module 9.7-B3 — Result Records & Examination Attempt History', () =>
       '/college/results/records/semesters'
     );
     await waitFor(() => expect(screen.getByText('Access Denied')).toBeInTheDocument());
+  });
+
+  it('14. REV-97C-02 / OBS-98-04: Rendered Result Records refresh automatically after normal processing and discrepancy resolution', async () => {
+    const user = userEvent.setup();
+    const baseDetail = (cgpa: string) => ({
+      enrollmentId: 101,
+      studentId: 1,
+      studentCode: 'STU-001',
+      fullName: 'Student A',
+      hallTicketNumber: '0026BCA001',
+      courseId: 20,
+      courseCode: 'BCA',
+      courseName: 'BCA',
+      batchId: 40,
+      batchCode: '2024-2027',
+      curriculumId: 25,
+      curriculumVersionLabel: 'v2',
+      semesters: [
+        {
+          semesterId: 30,
+          semesterNumber: 3,
+          semesterName: 'Semester 3',
+          finalityState: 'FINAL',
+          discrepancyState: 'NONE',
+          coverageCompleteness: 'COMPLETE',
+          policyVersionId: 1,
+          policyName: 'BCA Regulation 2024',
+          processingMode: 'CALCULATE_FROM_DATA',
+        },
+      ],
+      selectedSemester: {
+        semesterId: 30,
+        semesterNumber: 3,
+        semesterName: 'Semester 3',
+        finalityState: 'FINAL',
+        discrepancyState: 'NONE',
+        coverageCompleteness: 'COMPLETE',
+        policyVersionId: 1,
+        policyName: 'BCA Regulation 2024',
+        processingMode: 'CALCULATE_FROM_DATA',
+        subjects: [],
+        semesterMetrics: [{ metricCode: 'SGPA', finalityState: 'FINAL', effectiveValue: { text: '9.00' } }],
+        cumulativeMetrics: [{ metricCode: 'CGPA', finalityState: 'FINAL', effectiveValue: { text: cgpa } }],
+        revisionLineage: {
+          revisionId: 1,
+          revisionNumber: 1,
+          publicationReleaseCode: 'REL1',
+          coverageKind: 'FULL',
+          createdAt: '2026-12-19T10:00:00Z',
+        },
+      },
+    });
+
+    (resultRecordsService.getStudentDetail as ReturnType<typeof vi.fn>)
+      .mockResolvedValueOnce(baseDetail('8.50'))
+      .mockResolvedValueOnce(baseDetail('9.67'))
+      .mockResolvedValueOnce(baseDetail('9.80'));
+    (resultProcessingService.confirmProcessing as ReturnType<typeof vi.fn>).mockResolvedValueOnce({
+      request: { id: 1, status: 'COMPLETED' },
+      outcomes: [],
+    });
+    (resultProcessingService.reviewDiscrepancy as ReturnType<typeof vi.fn>).mockResolvedValueOnce({
+      review: { id: 1 },
+      discrepancyState: 'RESOLVED',
+      updatedEffectiveContributions: 1,
+    });
+
+    const TriggerBar: React.FC = () => {
+      const confirmMut = useConfirmProcessing();
+      const reviewMut = useReviewDiscrepancy();
+      return (
+        <div>
+          <button
+            type="button"
+            onClick={() =>
+              confirmMut.mutate({
+                idempotencyKey: 'k1',
+                previewDigest: 'p1',
+                dependencyDigest: 'd1',
+                partitions: [],
+              })
+            }
+          >
+            TriggerConfirm
+          </button>
+          <button
+            type="button"
+            onClick={() =>
+              reviewMut.mutate({
+                revisionId: 1,
+                expectedAttemptVersion: 1,
+                scopeKind: 'SUBJECT',
+                subjectOutcomeId: 1,
+                decision: 'APPROVED_CALCULATED',
+                reason: 'Verified',
+              })
+            }
+          >
+            TriggerReview
+          </button>
+        </div>
+      );
+    };
+
+    renderWithRoute(
+      '/college/results/records/students/101',
+      <>
+        <TriggerBar />
+        <StudentResultDetailPage />
+      </>,
+      '/college/results/records/students/:enrollmentId'
+    );
+
+    await waitFor(() => expect(screen.getByText('8.50')).toBeInTheDocument());
+
+    await user.click(screen.getByRole('button', { name: 'TriggerConfirm' }));
+    await waitFor(() => expect(screen.getByText('9.67')).toBeInTheDocument());
+
+    await user.click(screen.getByRole('button', { name: 'TriggerReview' }));
+    await waitFor(() => expect(screen.getByText('9.80')).toBeInTheDocument());
   });
 });

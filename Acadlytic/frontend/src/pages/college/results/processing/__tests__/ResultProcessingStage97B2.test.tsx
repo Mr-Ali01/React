@@ -548,7 +548,7 @@ describe('Module 9.7-B2 — Processing History, Receipts & Discrepancy Managemen
     ).not.toBeInTheDocument();
     uInProg.unmount();
 
-    // Mixed REVIEW_REQUIRED + BLOCKING subjects in one revision: only REVIEW_REQUIRED subject appears in Subject Outcome selector
+    // REV-97C-01: Mixed REVIEW_REQUIRED + BLOCKING subjects in one revision -> backend returns reviewable=false (cannot override)
     (resultProcessingService.getDiscrepancyDetail as ReturnType<typeof vi.fn>).mockResolvedValueOnce({
       revisionId: 95,
       revisionNumber: 1,
@@ -570,7 +570,8 @@ describe('Module 9.7-B2 — Processing History, Receipts & Discrepancy Managemen
       finalityState: 'PROVISIONAL',
       discrepancyState: 'REVIEW_REQUIRED',
       effectiveRevision: true,
-      reviewable: true,
+      reviewable: false,
+      nonReviewableReason: 'Revision contains subject outcomes with BLOCKING discrepancy disposition.',
       subjects: [
         {
           subjectOutcomeId: 701,
@@ -609,6 +610,9 @@ describe('Module 9.7-B2 — Processing History, Receipts & Discrepancy Managemen
     );
     await waitFor(() => expect(screen.getByText('CS301 · THEORY (CORE)')).toBeInTheDocument());
     expect(screen.getByText('CS302 · THEORY (CORE)')).toBeInTheDocument();
-    expect(screen.queryByLabelText('Subject Outcome')).not.toBeInTheDocument();
+    expect(
+      screen.getByText('Revision contains subject outcomes with BLOCKING discrepancy disposition.')
+    ).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Review & Confirm' })).not.toBeInTheDocument();
   });
 });

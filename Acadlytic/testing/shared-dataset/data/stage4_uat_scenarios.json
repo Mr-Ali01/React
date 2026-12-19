@@ -1,0 +1,40 @@
+{
+  "stage": "STAGE_4_UAT_PREPARATION",
+  "datasetVersion": "4.0.0",
+  "schemaBaseline": "V24",
+  "ownerAcceptanceStatus": "NOT_EXECUTED",
+  "preservesStage1To3": true,
+  "weightedCumulativeExample": {
+    "semester1": { "credits": 4, "gradePoints": 10, "weightedContribution": 40 },
+    "semester2": { "credits": 2, "gradePoints": 9, "weightedContribution": 18 },
+    "numerator": 58,
+    "denominator": 6,
+    "unroundedCgpa": "9.6666666667",
+    "expectedRoundedCgpa": "9.67",
+    "roundingMode": "HALF_UP",
+    "outputScale": 2
+  },
+  "scenarios": [
+    { "id": "UAT-07-01", "phase": "Phase 07", "title": "Result system setup, authority, regulation, scope & sealed policy creation", "status": "NOT_EXECUTED" },
+    { "id": "UAT-07-02", "phase": "Phase 07", "title": "Course policy assignment & historical pinning", "status": "NOT_EXECUTED" },
+    { "id": "UAT-07-03", "phase": "Phase 07", "title": "Examination context & FULL/PARTIAL/AMENDED publication release creation", "status": "NOT_EXECUTED" },
+    { "id": "UAT-07-04", "phase": "Phase 07", "title": "Bulk CSV/XLSX import, long/wide mapping, preview & confirmation (long_results.csv / long_results.xlsx)", "status": "NOT_EXECUTED" },
+    { "id": "UAT-07-05", "phase": "Phase 07", "title": "Individual manual result entry with leading-zero Hall Ticket (0026BCA001)", "status": "NOT_EXECUTED" },
+    { "id": "UAT-07-06", "phase": "Phase 07", "title": "Candidate detail, staging history & immutable confirmation receipt inspection", "status": "NOT_EXECUTED" },
+    { "id": "UAT-08-01", "phase": "Phase 08", "title": "Confirmed partition discovery & Validation Dashboard / Issue Queue inspection", "status": "NOT_EXECUTED" },
+    { "id": "UAT-08-02", "phase": "Phase 08", "title": "Blocking vs acknowledgment-required findings (stage4_invalid_conflicting.csv)", "status": "NOT_EXECUTED" },
+    { "id": "UAT-08-03", "phase": "Phase 08", "title": "Individual correction & Bulk correction preview/confirmation", "status": "NOT_EXECUTED" },
+    { "id": "UAT-08-04", "phase": "Phase 08", "title": "Corrected-file reimport reconciliation (corrected_reimport_v2.xlsx)", "status": "NOT_EXECUTED" },
+    { "id": "UAT-08-05", "phase": "Phase 08", "title": "Warning acknowledgment, revocation & revalidation to READY_FOR_PROCESSING", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-01", "phase": "Phase 09", "title": "Result Processing Dashboard & Queue filtering/selection", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-02", "phase": "Phase 09", "title": "Server-generated Processing Preview & explicit confirmation", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-03", "phase": "Phase 09", "title": "Processing Receipts & authorized retry of failed partitions", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-04", "phase": "Phase 09", "title": "IMPORT_OFFICIAL processing (no fabricated calculated metrics or CGPA)", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-05", "phase": "Phase 09", "title": "CALCULATE_FROM_DATA weighted cumulative CGPA (4cr*10 + 2cr*9 = 9.67)", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-06", "phase": "Phase 09", "title": "IMPORT_AND_VERIFY discrepancy review & atomic Result Records refresh", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-07", "phase": "Phase 09", "title": "Student Result Directory/Detail, Semester Results & Examination Attempt History", "status": "NOT_EXECUTED" },
+    { "id": "UAT-09-08", "phase": "Phase 09", "title": "Owner-only Historical Recalculation Intents, Impact Preview, Confirmation & History", "status": "NOT_EXECUTED" },
+    { "id": "UAT-AUTH-01", "phase": "Authorization", "title": "COLLEGE_OWNER vs COLLEGE_ADMIN (recalculation restriction) & SUPER_ADMIN 403 exclusion", "status": "NOT_EXECUTED" },
+    { "id": "UAT-NEG-01", "phase": "Negative", "title": "Cross-tenant isolation, mandatory blocker prevention, stale preview rejection, duplicate confirmation & read-only Result Records", "status": "NOT_EXECUTED" }
+  ]
+}

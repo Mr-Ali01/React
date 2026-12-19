@@ -1,0 +1,18 @@
+{
+  "datasetName": "acadlytic-shared-testing-dataset",
+  "datasetVersion": "3.0.0",
+  "stage": "STAGE_3_PROCESSING",
+  "schemaBaseline": "V24",
+  "stage1And2Preserved": true,
+  "stage3ScenarioCount": 28,
+  "stage3ScenarioGroups": [
+    "IMPORT_OFFICIAL",
+    "CALCULATE_FROM_DATA",
+    "IMPORT_AND_VERIFY",
+    "ATTEMPT_SELECTION",
+    "AGGREGATION",
+    "GOVERNANCE_CONCURRENCY",
+    "HISTORICAL_RECALCULATION"
+  ],
+  "authoritativeCalculationsIncluded": true
+}

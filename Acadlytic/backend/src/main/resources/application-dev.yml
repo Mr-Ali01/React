@@ -29,7 +29,7 @@ spring:
     baseline-on-migrate: true
     baseline-version: 0
     locations: classpath:db/migration
-    target: ${FLYWAY_TARGET:23}
+    target: ${FLYWAY_TARGET:24}
 
   mail:
     host: ${SPRING_MAIL_HOST:localhost}
@@ -69,6 +69,10 @@ app:
       enabled: ${APP_RESULTS_IMPORT_ENABLED:true}
     manual:
       enabled: ${APP_RESULTS_MANUAL_ENABLED:true}
+    processing:
+      enabled: ${APP_RESULTS_PROCESSING_ENABLED:true}
+    records:
+      enabled: ${APP_RESULTS_RECORDS_ENABLED:true}
 
 logging:
   level:

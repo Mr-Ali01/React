@@ -301,6 +301,14 @@ class ResultStage97AReadApiIntegrationTest {
     @Test
     @Order(1)
     void allReadApiExtensions_be97_01_to_08_securityAndIntegrity() throws Exception {
+        // OBS-98-06 / REV-97C-04: Capture representative persisted rows & pointers before all BE-97-01..08 reads
+        var attemptsBefore = jdbc.queryForList("SELECT id, effective_revision_id, version FROM result_exam_attempt WHERE college_id=? ORDER BY id", collegeA);
+        var contribsBefore = jdbc.queryForList("SELECT id, active_attempt_id, active_revision_id, active_subject_outcome_id, version FROM result_effective_contribution WHERE college_id=? ORDER BY id", collegeA);
+        var semPtrsBefore = jdbc.queryForList("SELECT id, semester_aggregate_id, version FROM result_effective_semester_aggregate WHERE college_id=? ORDER BY id", collegeA);
+        var cumPtrsBefore = jdbc.queryForList("SELECT id, cumulative_aggregate_id, version FROM result_effective_cumulative_aggregate WHERE college_id=? ORDER BY id", collegeA);
+        var revsBefore = jdbc.queryForList("SELECT id, revision_number, finality_state, discrepancy_state FROM result_authoritative_revision WHERE college_id=? ORDER BY id", collegeA);
+        var recalcRunsBefore = jdbc.queryForList("SELECT * FROM result_recalculation_run WHERE college_id=? ORDER BY id", collegeA);
+
         // BE-97-01: Filtered eligible partitions (search by leading-zero Hall Ticket '009702')
         auth(adminA, collegeA, "a97a_" + suffix + "@t.local", Role.COLLEGE_ADMIN);
         Page<ReadinessQueueRowView> filtered = procController.eligiblePartitions(
@@ -356,6 +364,14 @@ class ResultStage97AReadApiIntegrationTest {
         assertThat(runDetail.revisions()).hasSize(1);
         assertThat(runDetail.revisions().getFirst().subjectDeltas().getFirst().beforeGrade()).isEqualTo("A");
         assertThat(runDetail.revisions().getFirst().subjectDeltas().getFirst().afterGrade()).isEqualTo("O");
+
+        // OBS-98-06 / REV-97C-04: Assert zero mutations across all persisted rows & pointers after BE-97-01..08 reads
+        assertThat(jdbc.queryForList("SELECT id, effective_revision_id, version FROM result_exam_attempt WHERE college_id=? ORDER BY id", collegeA)).isEqualTo(attemptsBefore);
+        assertThat(jdbc.queryForList("SELECT id, active_attempt_id, active_revision_id, active_subject_outcome_id, version FROM result_effective_contribution WHERE college_id=? ORDER BY id", collegeA)).isEqualTo(contribsBefore);
+        assertThat(jdbc.queryForList("SELECT id, semester_aggregate_id, version FROM result_effective_semester_aggregate WHERE college_id=? ORDER BY id", collegeA)).isEqualTo(semPtrsBefore);
+        assertThat(jdbc.queryForList("SELECT id, cumulative_aggregate_id, version FROM result_effective_cumulative_aggregate WHERE college_id=? ORDER BY id", collegeA)).isEqualTo(cumPtrsBefore);
+        assertThat(jdbc.queryForList("SELECT id, revision_number, finality_state, discrepancy_state FROM result_authoritative_revision WHERE college_id=? ORDER BY id", collegeA)).isEqualTo(revsBefore);
+        assertThat(jdbc.queryForList("SELECT * FROM result_recalculation_run WHERE college_id=? ORDER BY id", collegeA)).isEqualTo(recalcRunsBefore);
 
         // Security: SUPER_ADMIN denied (403) on MockMvc; College B cross-tenant denied (404)
         AcadlyticUserPrincipal adminP = new AcadlyticUserPrincipal(adminA, "a97a_" + suffix + "@t.local", Role.COLLEGE_ADMIN, collegeA);

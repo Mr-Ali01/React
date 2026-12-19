@@ -1,0 +1,25 @@
+{
+  "datasetVersion": "4.0.0",
+  "schemaBaseline": "V24",
+  "preservesStage1And2And3": true,
+  "stage1Manifest": "manifest.json",
+  "stage2Manifest": "stage2_manifest.json",
+  "stage3Manifest": "stage3_manifest.json",
+  "stage4UatScenariosFile": "data/stage4_uat_scenarios.json",
+  "stage4ScenarioCount": 21,
+  "stage4AdditionalFixtures": [
+    "files/stage4_invalid_conflicting.csv"
+  ],
+  "reusedFixtures": [
+    "files/long_results.csv",
+    "files/long_results.xlsx",
+    "files/wide_results.xlsx",
+    "files/grouped_headers_results.xlsx",
+    "files/mixed_context_partial_release.xlsx",
+    "files/corrected_reimport_v2.xlsx",
+    "data/colleges_and_academics.json",
+    "data/students_and_allocations.json",
+    "data/result_configurations.json",
+    "data/manual_entry_fixtures.json"
+  ]
+}

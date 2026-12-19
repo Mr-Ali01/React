@@ -339,6 +339,12 @@ public class ResultAggregateCalculationService {
                     throw failClosed("INCOMPATIBLE_HISTORICAL_POLICY_SCALES",
                             "Incompatible policyVersionId=" + r.policyVersionId() + " mixed with " + firstPolicyId);
                 }
+            } else if (allowCrossPolicyInCumulative
+                    && compatiblePolicyVersionIds != null
+                    && !compatiblePolicyVersionIds.isEmpty()
+                    && !compatiblePolicyVersionIds.contains(r.policyVersionId())) {
+                throw failClosed("INCOMPATIBLE_HISTORICAL_POLICY_SCALES",
+                        "Incompatible historical policyVersionId=" + r.policyVersionId() + " outside compatible scope.");
             }
         }
     }

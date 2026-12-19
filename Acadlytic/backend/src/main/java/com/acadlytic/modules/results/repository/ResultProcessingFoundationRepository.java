@@ -1344,6 +1344,33 @@ public class ResultProcessingFoundationRepository {
                 Long.class);
     }
 
+    public record CumulativeAggregateSourceInfo(
+            long policyVersionId,
+            long sourceRevisionId,
+            CoverageCompleteness coverageCompleteness
+    ) {}
+
+    public Optional<CumulativeAggregateSourceInfo> findEffectiveCumulativeSourceInfo(
+            long collegeId, long enrollmentId, long curriculumId, long upToSemesterId) {
+        List<CumulativeAggregateSourceInfo> rows = jdbc.query(
+                "SELECT ca.policy_version_id, ca.source_revision_id, ca.coverage_completeness " +
+                        "FROM result_effective_cumulative_aggregate eca " +
+                        "JOIN result_cumulative_aggregate ca ON ca.id = eca.cumulative_aggregate_id AND ca.college_id = eca.college_id " +
+                        "WHERE eca.college_id=:college AND eca.enrollment_id=:enr AND eca.curriculum_id=:curr " +
+                        "AND eca.up_to_semester_id=:sem " +
+                        "ORDER BY ca.snapshot_seq DESC, ca.id DESC LIMIT 1",
+                new MapSqlParameterSource()
+                        .addValue("college", collegeId)
+                        .addValue("enr", enrollmentId)
+                        .addValue("curr", curriculumId)
+                        .addValue("sem", upToSemesterId),
+                (rs, rowNum) -> new CumulativeAggregateSourceInfo(
+                        rs.getLong("policy_version_id"),
+                        rs.getLong("source_revision_id"),
+                        CoverageCompleteness.valueOf(rs.getString("coverage_completeness"))));
+        return rows.stream().findFirst();
+    }
+
     public List<SubjectOutcomeView> listSubjectOutcomesByRevision(long collegeId, long revisionId) {
         return jdbc.query(
                 "SELECT * FROM result_subject_outcome WHERE college_id=:college AND revision_id=:rev ORDER BY id",

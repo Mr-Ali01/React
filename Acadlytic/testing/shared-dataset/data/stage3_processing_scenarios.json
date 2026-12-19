@@ -1,0 +1,203 @@
+{
+  "stage": "STAGE_3_PROCESSING",
+  "datasetVersion": "3.0.0",
+  "schemaBaseline": "V24",
+  "authoritativeCalculationsIncluded": true,
+  "preservesStage1AndStage2": true,
+  "scenarios": [
+    {
+      "scenarioId": "DS-P01",
+      "group": "IMPORT_OFFICIAL",
+      "title": "IMPORT_OFFICIAL end-to-end staging, validation, processing and Result Records with leading-zero Hall Ticket",
+      "hallTicketNumber": "0026BCA001",
+      "processingMode": "IMPORT_OFFICIAL",
+      "expectedMarks": "84.0000000000",
+      "expectedCalculatedMarks": null,
+      "expectedOutcome": "PASS",
+      "expectedFinality": "FINAL"
+    },
+    {
+      "scenarioId": "DS-P02",
+      "group": "IMPORT_OFFICIAL",
+      "title": "IMPORT_OFFICIAL preserves official SGPA without fabricating calculated values",
+      "processingMode": "IMPORT_OFFICIAL",
+      "expectedOfficialSgpa": "8.7500000000",
+      "expectedCalculatedSgpa": null
+    },
+    {
+      "scenarioId": "DS-P03",
+      "group": "IMPORT_OFFICIAL",
+      "title": "IMPORT_OFFICIAL PARTIAL release preserves PROVISIONAL finality",
+      "processingMode": "IMPORT_OFFICIAL",
+      "coverageKind": "PARTIAL",
+      "expectedFinality": "PROVISIONAL"
+    },
+    {
+      "scenarioId": "DS-P04",
+      "group": "IMPORT_OFFICIAL",
+      "title": "IMPORT_OFFICIAL missing required official metric fails validation before processing",
+      "processingMode": "IMPORT_OFFICIAL",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-P05",
+      "group": "CALCULATE_FROM_DATA",
+      "title": "ADDITIVE_COMPONENTS and MARKS_PERCENTAGE with policy-defined HALF_UP rounding",
+      "processingMode": "CALCULATE_FROM_DATA",
+      "expectedMarks": "82.0000000000",
+      "expectedGrade": "O",
+      "expectedGradePoints": "10.0000000000"
+    },
+    {
+      "scenarioId": "DS-P06",
+      "group": "CALCULATE_FROM_DATA",
+      "title": "WEIGHTED_COMPONENTS and WEIGHTED_MARKS with non-terminating division",
+      "processingMode": "CALCULATE_FROM_DATA",
+      "expectedOutcome": "PASS"
+    },
+    {
+      "scenarioId": "DS-P07",
+      "group": "CALCULATE_FROM_DATA",
+      "title": "WEIGHTED_GRADE_POINTS, LINEAR_OFFSET and CONDITIONAL_RANGES families",
+      "processingMode": "CALCULATE_FROM_DATA",
+      "expectedOutcome": "PASS"
+    },
+    {
+      "scenarioId": "DS-P08",
+      "group": "CALCULATE_FROM_DATA",
+      "title": "Inclusive and exclusive grade-band boundary evaluation",
+      "processingMode": "CALCULATE_FROM_DATA",
+      "expectedOutcome": "PASS"
+    },
+    {
+      "scenarioId": "DS-P09",
+      "group": "CALCULATE_FROM_DATA",
+      "title": "Mandatory component failure yields FAIL subject outcome and 0 earned credits while preserving assigned/eligible credits",
+      "processingMode": "CALCULATE_FROM_DATA",
+      "expectedOutcome": "FAIL",
+      "expectedEarnedCredits": "0.0000000000"
+    },
+    {
+      "scenarioId": "DS-P10",
+      "group": "CALCULATE_FROM_DATA",
+      "title": "Explicit zero vs blank vs AB/WH/INCOMPLETE/PENDING/NA and non-credit subject",
+      "processingMode": "CALCULATE_FROM_DATA",
+      "expectedOutcome": "PRESERVED_DISTINCT"
+    },
+    {
+      "scenarioId": "DS-P11",
+      "group": "IMPORT_AND_VERIFY",
+      "title": "IMPORT_AND_VERIFY within tolerance yields ACCEPTABLE and finalized effective contribution",
+      "processingMode": "IMPORT_AND_VERIFY",
+      "expectedDiscrepancyState": "ACCEPTABLE"
+    },
+    {
+      "scenarioId": "DS-P12",
+      "group": "IMPORT_AND_VERIFY",
+      "title": "IMPORT_AND_VERIFY exceeding tolerance yields REVIEW_REQUIRED and excludes from effective aggregates until reviewed",
+      "processingMode": "IMPORT_AND_VERIFY",
+      "expectedDiscrepancyState": "REVIEW_REQUIRED"
+    },
+    {
+      "scenarioId": "DS-P13",
+      "group": "IMPORT_AND_VERIFY",
+      "title": "Policy-permitted discrepancy review (APPROVED_CALCULATED) atomically refreshes effective contribution and SGPA",
+      "processingMode": "IMPORT_AND_VERIFY",
+      "expectedDiscrepancyState": "RESOLVED"
+    },
+    {
+      "scenarioId": "DS-P14",
+      "group": "IMPORT_AND_VERIFY",
+      "title": "Mandatory BLOCKING subject or mixed REVIEW_REQUIRED+BLOCKING revision rejects override",
+      "processingMode": "IMPORT_AND_VERIFY",
+      "expectedReviewable": false
+    },
+    {
+      "scenarioId": "DS-P15",
+      "group": "ATTEMPT_SELECTION",
+      "title": "BEST_ELIGIBLE retains higher eligible attempt across Regular and Supplementary sittings",
+      "selectionRule": "BEST_ELIGIBLE",
+      "expectedEffectiveOutcome": "BEST_ELIGIBLE_RETAINED"
+    },
+    {
+      "scenarioId": "DS-P16",
+      "group": "ATTEMPT_SELECTION",
+      "title": "LATEST_ELIGIBLE selects latest eligible sitting with PASS preference",
+      "selectionRule": "LATEST_ELIGIBLE",
+      "expectedEffectiveOutcome": "LATEST_ELIGIBLE_SELECTED"
+    },
+    {
+      "scenarioId": "DS-P17",
+      "group": "ATTEMPT_SELECTION",
+      "title": "ORIGINAL_ELIGIBLE preserves original eligible sitting",
+      "selectionRule": "ORIGINAL_ELIGIBLE",
+      "expectedEffectiveOutcome": "ORIGINAL_ELIGIBLE_PRESERVED"
+    },
+    {
+      "scenarioId": "DS-P18",
+      "group": "ATTEMPT_SELECTION",
+      "title": "Subject-wise mixed effective attempts, directional equivalence, and DV-08-11 canonical uniqueness",
+      "expectedCanonicalContributionsPerSubject": 1
+    },
+    {
+      "scenarioId": "DS-P19",
+      "group": "AGGREGATION",
+      "title": "Weighted CGPA across Semester 1 (4cr x 10) and Semester 2 (2cr x 9) equals 9.6666666667 (not 9.50 unweighted average)",
+      "expectedCgpa": "9.6666666667"
+    },
+    {
+      "scenarioId": "DS-P20",
+      "group": "AGGREGATION",
+      "title": "Senior-entry semester gap preserves missing semester boundary without fabrication",
+      "expectedOutcome": "NO_FABRICATED_SEMESTER"
+    },
+    {
+      "scenarioId": "DS-P21",
+      "group": "AGGREGATION",
+      "title": "EXT-07-02 contradictory SPPU conversion rule remains fail-closed",
+      "expectedOutcome": "BLOCKED_CONTRADICTORY_EVIDENCE"
+    },
+    {
+      "scenarioId": "DS-P22",
+      "group": "AGGREGATION",
+      "title": "Unconfigured cumulative metrics are omitted rather than fabricated",
+      "expectedCumulativeMetricsCount": 0
+    },
+    {
+      "scenarioId": "DS-P23",
+      "group": "GOVERNANCE_CONCURRENCY",
+      "title": "Processing request idempotency replay and 409 payload conflict rejection",
+      "expectedOutcome": "IDEMPOTENT_AND_CONFLICT_SAFE"
+    },
+    {
+      "scenarioId": "DS-P24",
+      "group": "GOVERNANCE_CONCURRENCY",
+      "title": "Concurrent 2-thread CountDownLatch expired-lease reclaim allows exactly 1 winner and fences stale executor",
+      "expectedReclaimWinners": 1
+    },
+    {
+      "scenarioId": "DS-P25",
+      "group": "GOVERNANCE_CONCURRENCY",
+      "title": "Partial REQUIRES_NEW group failure and failed-scope retry without duplicating PROCESSED partitions",
+      "expectedOutcome": "PARTIAL_THEN_COMPLETED"
+    },
+    {
+      "scenarioId": "DS-P26",
+      "group": "HISTORICAL_RECALCULATION",
+      "title": "Owner-only AUTHORIZED_POLICY_AMENDMENT recalculates R1->R2 with exact subject, SGPA and CGPA deltas",
+      "expectedOutcome": "CONFIRMED"
+    },
+    {
+      "scenarioId": "DS-P27",
+      "group": "HISTORICAL_RECALCULATION",
+      "title": "Subsequent R2->R3 HISTORICAL_POLICY recalculation preserves earlier run R1->R2 evidence and FAILED run has zero revisions",
+      "expectedOutcome": "IMMUTABLE_LINEAGE"
+    },
+    {
+      "scenarioId": "DS-P28",
+      "group": "HISTORICAL_RECALCULATION",
+      "title": "COLLEGE_ADMIN and SUPER_ADMIN denied recalculation preview/confirm (403) while Admin retains read-only history",
+      "expectedPreviewStatus": 403
+    }
+  ]
+}

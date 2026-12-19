@@ -496,6 +496,9 @@ public class ResultProcessingOrchestratorService {
             aggCalcService.calculateAndPersistSemesterAggregates(
                     attempt.enrollmentId(), attempt.curriculumId(), attempt.semesterId(), semNum,
                     rev.id(), policyConfig, rule, Map.of(), covComp);
+            persistCumulativeAndDownstreamAggregates(
+                    collegeId, attempt.enrollmentId(), attempt.curriculumId(), attempt.semesterId(), semNum,
+                    rev.policyVersionId(), rev.id(), policyConfig, rule, Map.of(), covComp);
             updatedContrib = 1;
         }
 
@@ -705,6 +708,9 @@ public class ResultProcessingOrchestratorService {
                 aggCalcService.calculateAndPersistSemesterAggregates(
                         cand.enrollmentId(), cand.curriculumId(), cand.semesterId(), semNum,
                         revisionId, handoff.policyConfig(), procRule, officialAggs, covComp);
+                persistCumulativeAndDownstreamAggregates(
+                        collegeId, cand.enrollmentId(), cand.curriculumId(), cand.semesterId(), semNum,
+                        cand.policyVersionId(), revisionId, handoff.policyConfig(), procRule, officialAggs, covComp);
             }
 
             procRepo.updateEffectiveRevisionPointer(collegeId, attemptId, revisionId, attempt.version());
@@ -755,6 +761,76 @@ public class ResultProcessingOrchestratorService {
         } catch (NoSuchAlgorithmException e) {
             throw new IllegalStateException(e);
         }
+    }
+
+    private void persistCumulativeAndDownstreamAggregates(
+            long collegeId,
+            long enrollmentId,
+            long curriculumId,
+            long semesterId,
+            int semesterNumber,
+            long policyVersionId,
+            long revisionId,
+            Configuration policyConfig,
+            PolicyProcessingRuleView procRule,
+            Map<MetricCode, BigDecimal> officialAggs,
+            CoverageCompleteness covComp) {
+        Map<MetricCode, BigDecimal> officialCum = extractOfficialCumulativeMetrics(officialAggs);
+        boolean shouldComputeCurrent = (policyConfig.mode() == Mode.IMPORT_OFFICIAL)
+                ? !officialCum.isEmpty()
+                : hasCumulativeMetricConfig(policyConfig);
+        if (shouldComputeCurrent) {
+            aggCalcService.calculateAndPersistCumulativeAggregates(
+                    enrollmentId, curriculumId, semesterId, semesterNumber,
+                    policyVersionId, revisionId, policyConfig, procRule,
+                    officialCum, covComp, Set.of(policyVersionId));
+        }
+
+        // OBS-98-02: Recalculate affected downstream cumulative semesters when an earlier-semester contribution changes
+        List<Long> downstreamSemIds = procRepo.listDownstreamSemesterIdsWithEffectiveAggregates(
+                collegeId, enrollmentId, curriculumId, semesterNumber + 1);
+        for (Long downSemId : downstreamSemIds) {
+            var downInfo = procRepo.findEffectiveCumulativeSourceInfo(
+                    collegeId, enrollmentId, curriculumId, downSemId).orElse(null);
+            if (downInfo == null) {
+                continue;
+            }
+            Configuration downCfg = policyRepo.configuration(collegeId, downInfo.policyVersionId());
+            if (downCfg.mode() == Mode.IMPORT_OFFICIAL) {
+                continue;
+            }
+            int downSemNum = procRepo.findSemesterNumber(collegeId, downSemId);
+            PolicyProcessingRuleView downRule = procRepo.findPolicyProcessingRule(collegeId, downInfo.policyVersionId()).orElse(null);
+            aggCalcService.calculateAndPersistCumulativeAggregates(
+                    enrollmentId, curriculumId, downSemId, downSemNum,
+                    downInfo.policyVersionId(), downInfo.sourceRevisionId(), downCfg, downRule,
+                    Map.of(), downInfo.coverageCompleteness(), Set.of(downInfo.policyVersionId()));
+        }
+    }
+
+    private static Map<MetricCode, BigDecimal> extractOfficialCumulativeMetrics(Map<MetricCode, BigDecimal> officialAggs) {
+        if (officialAggs == null || officialAggs.isEmpty()) {
+            return Map.of();
+        }
+        Map<MetricCode, BigDecimal> cum = new LinkedHashMap<>();
+        for (Map.Entry<MetricCode, BigDecimal> entry : officialAggs.entrySet()) {
+            if (entry.getKey() == MetricCode.SGPA) {
+                continue;
+            }
+            if (Set.of(MetricCode.CGPA, MetricCode.WAM, MetricCode.GPA, MetricCode.PERCENTAGE).contains(entry.getKey())) {
+                cum.put(entry.getKey(), entry.getValue());
+            }
+        }
+        return cum;
+    }
+
+    private static boolean hasCumulativeMetricConfig(Configuration policyConfig) {
+        Set<MetricCode> cumCodes = Set.of(MetricCode.CGPA, MetricCode.WAM, MetricCode.GPA);
+        boolean hasRule = policyConfig.rules().stream().anyMatch(r -> cumCodes.contains(r.output()));
+        if (hasRule) {
+            return true;
+        }
+        return policyConfig.metrics().stream().anyMatch(m -> cumCodes.contains(m.code()) && m.derivedIntent());
     }
 
     private String toJson(Object value) {
