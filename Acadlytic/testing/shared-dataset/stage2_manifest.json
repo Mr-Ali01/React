@@ -1,0 +1,10 @@
+{
+  "datasetName": "acadlytic-shared-testing-dataset",
+  "datasetVersion": "2.0.0",
+  "stage": "STAGE_2_VALIDATION",
+  "schemaBaseline": "V23",
+  "stage1ManifestPreserved": true,
+  "stage2ScenarioCount": 18,
+  "stage2ScenarioGroupCount": 6,
+  "authoritativeCalculationsIncluded": false
+}

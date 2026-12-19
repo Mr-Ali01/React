@@ -1,0 +1,148 @@
+{
+  "authorities": [
+    {
+      "authorityCode": "AUTH-AFF-STATE",
+      "name": "State Reference University",
+      "kind": "AFFILIATED"
+    },
+    {
+      "authorityCode": "AUTH-AUT-INST",
+      "name": "Vindhya Autonomous Academic Council",
+      "kind": "AUTONOMOUS"
+    },
+    {
+      "authorityCode": "AUTH-IND-BOARD",
+      "name": "Kaveri Independent Academic Board",
+      "kind": "INDEPENDENT"
+    }
+  ],
+  "regulations": [
+    {
+      "regulationCode": "REG-AFF-R24",
+      "authorityCode": "AUTH-AFF-STATE",
+      "revision": 1
+    },
+    {
+      "regulationCode": "REG-AUT-R24",
+      "authorityCode": "AUTH-AUT-INST",
+      "revision": 1
+    },
+    {
+      "regulationCode": "REG-IND-R24",
+      "authorityCode": "AUTH-IND-BOARD",
+      "revision": 1
+    }
+  ],
+  "policies": [
+    {
+      "policyCode": "POL-OFFICIAL-10PT",
+      "mode": "IMPORT_OFFICIAL",
+      "metrics": [
+        "SGPA",
+        "CGPA",
+        "PERCENTAGE",
+        "GRADE"
+      ],
+      "intermediatePrecision": 4,
+      "outputPrecision": 2,
+      "bindingScope": "GLOBAL_DEFAULT"
+    },
+    {
+      "policyCode": "POL-CALC-CBCS",
+      "mode": "CALCULATE_FROM_DATA",
+      "metrics": [
+        "SGPA",
+        "CGPA",
+        "GRADE"
+      ],
+      "components": [
+        {
+          "code": "INT",
+          "maxMarks": "30"
+        },
+        {
+          "code": "EXT",
+          "maxMarks": "70"
+        }
+      ],
+      "intermediatePrecision": 4,
+      "outputPrecision": 2,
+      "bindingScope": "CUSTOM_COURSE"
+    },
+    {
+      "policyCode": "POL-VERIFY-WAM",
+      "mode": "IMPORT_AND_VERIFY",
+      "metrics": [
+        "WAM",
+        "PERCENTAGE",
+        "GRADE"
+      ],
+      "intermediatePrecision": 4,
+      "outputPrecision": 2,
+      "bindingScope": "HISTORICAL"
+    }
+  ],
+  "examContexts": [
+    {
+      "sessionCode": "NOV-2025-REG",
+      "kind": "REGULAR",
+      "examDate": "2025-11-15"
+    },
+    {
+      "sessionCode": "JAN-2026-SUP",
+      "kind": "SUPPLEMENTARY",
+      "examDate": "2026-01-20"
+    },
+    {
+      "sessionCode": "FEB-2026-BKL",
+      "kind": "BACKLOG",
+      "examDate": "2026-02-10"
+    },
+    {
+      "sessionCode": "MAR-2026-IMP",
+      "kind": "IMPROVEMENT",
+      "examDate": "2026-03-05"
+    }
+  ],
+  "publicationReleases": [
+    {
+      "releaseCode": "REL-NOV25-FULL",
+      "sessionCode": "NOV-2025-REG",
+      "coverageKind": "FULL",
+      "publishedOn": "2025-12-20"
+    },
+    {
+      "releaseCode": "REL-NOV25-PART1",
+      "sessionCode": "NOV-2025-REG",
+      "coverageKind": "PARTIAL",
+      "publishedOn": "2025-12-10"
+    },
+    {
+      "releaseCode": "REL-NOV25-AMEND",
+      "sessionCode": "NOV-2025-REG",
+      "coverageKind": "FULL",
+      "previousReleaseCode": "REL-NOV25-PART1",
+      "publishedOn": "2025-12-28"
+    }
+  ],
+  "mappingProfiles": [
+    {
+      "profileCode": "MP-LONG-STD",
+      "version": 1,
+      "layoutKind": "LONG",
+      "fileFormat": "CSV"
+    },
+    {
+      "profileCode": "MP-LONG-STD",
+      "version": 2,
+      "layoutKind": "LONG",
+      "fileFormat": "XLSX"
+    },
+    {
+      "profileCode": "MP-WIDE-GROUPED",
+      "version": 1,
+      "layoutKind": "WIDE",
+      "fileFormat": "XLSX"
+    }
+  ]
+}

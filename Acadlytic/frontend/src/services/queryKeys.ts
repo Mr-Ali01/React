@@ -255,6 +255,42 @@ export const queryKeys = {
       [...queryKeys.results.tenant(collegeId), 'manualDrafts', page, size] as const,
     manualDraftDetail: (collegeId: number | null | undefined, draftId: number) =>
       [...queryKeys.results.tenant(collegeId), 'manualDraftDetail', draftId] as const,
+    validationSummary: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'validationSummary'] as const,
+    validationReadinessQueue: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) => [...queryKeys.results.tenant(collegeId), 'validationReadinessQueue', params] as const,
+    validationOutbox: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) => [...queryKeys.results.tenant(collegeId), 'validationOutbox', params] as const,
+    validationIssues: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) => [...queryKeys.results.tenant(collegeId), 'validationIssues', params] as const,
+    partitionReadiness: (
+      collegeId: number | null | undefined,
+      candidateId: number,
+      partitionKey: string
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'partitionReadiness',
+        candidateId,
+        partitionKey,
+      ] as const,
+    partitionValidationHistory: (
+      collegeId: number | null | undefined,
+      candidateId: number,
+      partitionKey: string
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'partitionValidationHistory',
+        candidateId,
+        partitionKey,
+      ] as const,
   },
 };
 

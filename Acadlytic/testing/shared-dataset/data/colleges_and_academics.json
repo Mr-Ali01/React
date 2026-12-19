@@ -1,0 +1,294 @@
+{
+  "colleges": [
+    {
+      "collegeKey": "COL-AFF-01",
+      "code": "SYN-AFF-01",
+      "name": "Deccan Affiliated Arts & Science College",
+      "model": "AFFILIATED"
+    },
+    {
+      "collegeKey": "COL-AUT-01",
+      "code": "SYN-AUT-01",
+      "name": "Vindhya Autonomous Institute of Technology",
+      "model": "AUTONOMOUS"
+    },
+    {
+      "collegeKey": "COL-IND-01",
+      "code": "SYN-IND-01",
+      "name": "Kaveri Independent Polytechnic & Management",
+      "model": "INDEPENDENT"
+    }
+  ],
+  "academicYears": [
+    {
+      "yearKey": "AY-2023-24",
+      "code": "2023-2024",
+      "startDate": "2023-07-01",
+      "endDate": "2024-06-30"
+    },
+    {
+      "yearKey": "AY-2024-25",
+      "code": "2024-2025",
+      "startDate": "2024-07-01",
+      "endDate": "2025-06-30"
+    },
+    {
+      "yearKey": "AY-2025-26",
+      "code": "2025-2026",
+      "startDate": "2025-07-01",
+      "endDate": "2026-06-30"
+    }
+  ],
+  "courses": [
+    {
+      "courseKey": "CRS-BCA",
+      "collegeKey": "COL-AFF-01",
+      "code": "BCA",
+      "name": "Bachelor of Computer Applications",
+      "degreeType": "UG",
+      "durationSemesters": 6
+    },
+    {
+      "courseKey": "CRS-BCOM",
+      "collegeKey": "COL-AFF-01",
+      "code": "BCOM",
+      "name": "Bachelor of Commerce",
+      "degreeType": "UG",
+      "durationSemesters": 6
+    },
+    {
+      "courseKey": "CRS-BTECH-CS",
+      "collegeKey": "COL-AUT-01",
+      "code": "BTECH-CS",
+      "name": "B.Tech Computer Science",
+      "degreeType": "UG",
+      "durationSemesters": 8
+    },
+    {
+      "courseKey": "CRS-MSC-DS",
+      "collegeKey": "COL-AUT-01",
+      "code": "MSC-DS",
+      "name": "M.Sc Data Science",
+      "degreeType": "PG",
+      "durationSemesters": 4
+    },
+    {
+      "courseKey": "CRS-BBA",
+      "collegeKey": "COL-IND-01",
+      "code": "BBA",
+      "name": "Bachelor of Business Administration",
+      "degreeType": "UG",
+      "durationSemesters": 6
+    },
+    {
+      "courseKey": "CRS-PGDM",
+      "collegeKey": "COL-IND-01",
+      "code": "PGDM",
+      "name": "Post Graduate Diploma in Management",
+      "degreeType": "PG",
+      "durationSemesters": 4
+    }
+  ],
+  "batches": [
+    {
+      "batchKey": "BAT-BCA-2024",
+      "courseKey": "CRS-BCA",
+      "yearKey": "AY-2024-25",
+      "code": "BCA-2024",
+      "sectionCode": "A"
+    },
+    {
+      "batchKey": "BAT-BCOM-2024",
+      "courseKey": "CRS-BCOM",
+      "yearKey": "AY-2024-25",
+      "code": "BCOM-2024",
+      "sectionCode": "A"
+    },
+    {
+      "batchKey": "BAT-BTECH-CS-2024",
+      "courseKey": "CRS-BTECH-CS",
+      "yearKey": "AY-2024-25",
+      "code": "BTECH-CS-2024",
+      "sectionCode": "A"
+    },
+    {
+      "batchKey": "BAT-MSC-DS-2024",
+      "courseKey": "CRS-MSC-DS",
+      "yearKey": "AY-2024-25",
+      "code": "MSC-DS-2024",
+      "sectionCode": "A"
+    },
+    {
+      "batchKey": "BAT-BBA-2024",
+      "courseKey": "CRS-BBA",
+      "yearKey": "AY-2024-25",
+      "code": "BBA-2024",
+      "sectionCode": "A"
+    },
+    {
+      "batchKey": "BAT-PGDM-2024",
+      "courseKey": "CRS-PGDM",
+      "yearKey": "AY-2024-25",
+      "code": "PGDM-2024",
+      "sectionCode": "A"
+    }
+  ],
+  "subjects": [
+    {
+      "subjectCode": "CS101",
+      "name": "Programming Fundamentals",
+      "unitType": "THEORY",
+      "requirementType": "CORE",
+      "credits": "4"
+    },
+    {
+      "subjectCode": "CS102L",
+      "name": "Programming Lab",
+      "unitType": "LAB",
+      "requirementType": "CORE",
+      "credits": "2"
+    },
+    {
+      "subjectCode": "CS103P",
+      "name": "Applied Computing Practical",
+      "unitType": "PRACTICAL",
+      "requirementType": "CORE",
+      "credits": "2"
+    },
+    {
+      "subjectCode": "CS104E",
+      "name": "Discrete Mathematics Elective",
+      "unitType": "THEORY",
+      "requirementType": "ELECTIVE",
+      "credits": "3"
+    },
+    {
+      "subjectCode": "CS105E",
+      "name": "Cloud Basics Elective",
+      "unitType": "THEORY",
+      "requirementType": "ELECTIVE",
+      "credits": "3"
+    },
+    {
+      "subjectCode": "CS106S",
+      "name": "Technical Seminar",
+      "unitType": "SEMINAR",
+      "requirementType": "CORE",
+      "credits": "1"
+    },
+    {
+      "subjectCode": "CS107PR",
+      "name": "Mini Project",
+      "unitType": "PROJECT",
+      "requirementType": "CORE",
+      "credits": "4"
+    },
+    {
+      "subjectCode": "ENV100",
+      "name": "Environmental Studies",
+      "unitType": "THEORY",
+      "requirementType": "NON_CREDIT",
+      "credits": "0"
+    },
+    {
+      "subjectCode": "CM101",
+      "name": "Financial Accounting",
+      "unitType": "THEORY",
+      "requirementType": "CORE",
+      "credits": "4"
+    },
+    {
+      "subjectCode": "MG101",
+      "name": "Organizational Behavior",
+      "unitType": "THEORY",
+      "requirementType": "CORE",
+      "credits": "4"
+    }
+  ],
+  "curricula": [
+    {
+      "curriculumKey": "CUR-BCA-V1",
+      "courseKey": "CRS-BCA",
+      "versionNumber": 1,
+      "status": "PUBLISHED",
+      "subjectCodes": [
+        "CS101",
+        "CS102L",
+        "CS103P",
+        "CS104E",
+        "CS105E",
+        "CS106S",
+        "CS107PR",
+        "ENV100"
+      ]
+    },
+    {
+      "curriculumKey": "CUR-BCOM-V1",
+      "courseKey": "CRS-BCOM",
+      "versionNumber": 1,
+      "status": "PUBLISHED",
+      "subjectCodes": [
+        "CM101",
+        "MG101",
+        "CS106S",
+        "ENV100"
+      ]
+    },
+    {
+      "curriculumKey": "CUR-BTECH-CS-V1",
+      "courseKey": "CRS-BTECH-CS",
+      "versionNumber": 1,
+      "status": "PUBLISHED",
+      "subjectCodes": [
+        "CS101",
+        "CS102L",
+        "CS103P",
+        "CS104E",
+        "CS105E",
+        "CS106S",
+        "CS107PR",
+        "ENV100"
+      ]
+    },
+    {
+      "curriculumKey": "CUR-MSC-DS-V1",
+      "courseKey": "CRS-MSC-DS",
+      "versionNumber": 1,
+      "status": "PUBLISHED",
+      "subjectCodes": [
+        "CS101",
+        "CS102L",
+        "CS103P",
+        "CS104E",
+        "CS105E",
+        "CS106S",
+        "CS107PR",
+        "ENV100"
+      ]
+    },
+    {
+      "curriculumKey": "CUR-BBA-V1",
+      "courseKey": "CRS-BBA",
+      "versionNumber": 1,
+      "status": "PUBLISHED",
+      "subjectCodes": [
+        "CM101",
+        "MG101",
+        "CS106S",
+        "ENV100"
+      ]
+    },
+    {
+      "curriculumKey": "CUR-PGDM-V1",
+      "courseKey": "CRS-PGDM",
+      "versionNumber": 1,
+      "status": "PUBLISHED",
+      "subjectCodes": [
+        "CM101",
+        "MG101",
+        "CS106S",
+        "ENV100"
+      ]
+    }
+  ]
+}

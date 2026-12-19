@@ -59,6 +59,15 @@ Packages Stages 1–3 into end-to-end human-executable browser journeys:
 
 ---
 
+## 3.1 Execution Status Snapshot (as of 2026-12-19)
+- **Stage 1 (Foundation):** `COMPLETE` (`Acadlytic_Shared_Testing_Dataset_Stage_1_Foundation_Report_v1.0.md`).
+- **Stage 2 (Validation & Correction):** `COMPLETE (WITH BOUNDARIES)` — `DS-F01`–`08` and `DS-V01`–`18` covered via `7` direct dataset-artifact scenarios and `11` equivalent integration scenarios (`SharedDatasetStage2AndPhase08ClosureIntegrationTest`, `OBS-88-01`).
+- **Stage 3 (Result Processing & Authoritative Calculation):** `DEFERRED TO PHASE 09`.
+- **Stage 4 (Backlogs, Academic Passport & Analytics):** `PLANNED` (after Phase 09 / Phases 10–12).
+
+---
+
 ## 4. Revision History
 - **`v1.0` (2026-12-18):** Initial Shared Testing Dataset Roadmap.
 - **`v1.1` (2026-12-18, Consolidated Refinement):** Applied `DOC-02` (deterministic canonical fingerprints independent of generated DB IDs and variable XLSX metadata) and `DOC-03` (grace, moderation, attempt-selection, and promotion outcomes tested only where separately approved and implemented).
+- **`v1.2` (2026-12-19, Phase 08 Closure):** Recorded Stage 1 and Stage 2 completion within documented `OBS-88-01` boundaries (`7` direct + `11` equivalent scenarios) and deferred Stage 3 to Phase 09.

@@ -1,0 +1,35 @@
+{
+  "datasetName": "acadlytic-shared-testing-dataset",
+  "datasetVersion": "1.0.0",
+  "stage": "STAGE_1_FOUNDATION",
+  "schemaBaseline": "V22",
+  "universityIndependent": true,
+  "authoritativeCalculationsIncluded": false,
+  "counts": {
+    "colleges": 3,
+    "academicYears": 3,
+    "courses": 6,
+    "batches": 6,
+    "subjects": 10,
+    "curricula": 6,
+    "students": 60,
+    "policies": 3,
+    "scenarios": 8
+  },
+  "canonicalFingerprints": {
+    "colleges_and_academics": "0926981d231fd45cbe52c02bd6a5fb90639146333ae8bb851ef3175f4d924479",
+    "students_and_allocations": "409ce999d3327e4d6a820ba409c6823a8511d81e6af256ca123a098338b196ae",
+    "result_configurations": "dfc20b236fc775bfbcd1ffb7c5942e8c08a06cf4916de39a467fab7ea69d6f80",
+    "manual_entry_fixtures": "234b573ebc301f853e29ff8e15d4871c592f49600d286fd88d9ef5bc98f8ce51",
+    "expected_staging_outcomes": "579aaf9a66a549a0c9f1f712aa62642a58d0e9ca0b752988198a4a1323f4db29",
+    "scenario_matrix": "0af979b238beca8bb6763ebbbbc40f5c8c6ff11c7b4f754b79fcf86f7b5bfbfd"
+  },
+  "artifactChecksumsSha256": {
+    "files/corrected_reimport_v2.xlsx": "f6d8e4855b0f8da2516ef31275df5f9ac3e6467e99937f8c06c33661f7e31d34",
+    "files/grouped_headers_results.xlsx": "9fca9a11c9b882c3eea302b4baae9ea7b9cca228c8ec7d98c2a7eca91b90df76",
+    "files/long_results.csv": "f12651315ae750aef836bd98a27998f837af3947f40381491f46e9e10b321ef5",
+    "files/long_results.xlsx": "12cd9e3e94fe7cf2b9f54b525cffa377417c7af632e61c26d82ae1c1025daa29",
+    "files/mixed_context_partial_release.xlsx": "f1aceca0b46202f016b4cb49bd1c7e2177b92a2bcc0f59520e2bfa9ad0bef473",
+    "files/wide_results.xlsx": "73adfeed34290edc447ccfcb35bb10f4d36a76edff639a2299b58acbb62e757c"
+  }
+}

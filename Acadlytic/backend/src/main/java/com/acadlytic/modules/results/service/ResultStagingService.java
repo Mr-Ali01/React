@@ -10,6 +10,8 @@ import com.acadlytic.modules.results.dto.ResultGovernanceDtos.Resolution;
 import com.acadlytic.modules.results.dto.ResultPolicyDtos.DecimalText;
 import com.acadlytic.modules.results.dto.ResultPolicyDtos.Page;
 import com.acadlytic.modules.results.dto.ResultStagingDtos.*;
+import com.acadlytic.modules.results.dto.ResultValidationDtos.ValidationEnqueueCommand;
+import com.acadlytic.modules.results.dto.ResultValidationDtos.ValidationTriggerKind;
 import com.acadlytic.modules.results.repository.ResultStagingRepository;
 import com.acadlytic.modules.results.repository.ResultStagingRepository.*;
 import com.acadlytic.security.SecurityContextService;
@@ -40,6 +42,28 @@ public class ResultStagingService {
     private final DocumentStorageService storage;
     private final AcademicTenantSupport tenant;
     private final SecurityContextService security;
+    private final ResultValidationOutboxService outboxService;
+    private final ResultReadinessService readinessService;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    public ResultStagingService(
+            ResultStagingRepository repository,
+            PolicyAssignmentService policyAssignmentService,
+            ResultRetentionService retentionService,
+            DocumentStorageService storage,
+            AcademicTenantSupport tenant,
+            SecurityContextService security,
+            ResultValidationOutboxService outboxService,
+            ResultReadinessService readinessService) {
+        this.repository = repository;
+        this.policyAssignmentService = policyAssignmentService;
+        this.retentionService = retentionService;
+        this.storage = storage;
+        this.tenant = tenant;
+        this.security = security;
+        this.outboxService = outboxService;
+        this.readinessService = readinessService;
+    }
 
     public ResultStagingService(
             ResultStagingRepository repository,
@@ -48,12 +72,7 @@ public class ResultStagingService {
             DocumentStorageService storage,
             AcademicTenantSupport tenant,
             SecurityContextService security) {
-        this.repository = repository;
-        this.policyAssignmentService = policyAssignmentService;
-        this.retentionService = retentionService;
-        this.storage = storage;
-        this.tenant = tenant;
-        this.security = security;
+        this(repository, policyAssignmentService, retentionService, storage, tenant, security, null, null);
     }
 
     @Transactional(isolation = Isolation.READ_COMMITTED)
@@ -496,6 +515,21 @@ public class ResultStagingService {
             }
             throw new AppException("RESULT_ALREADY_CONFIRMED",
                     "Candidate partition was already confirmed.", HttpStatus.CONFLICT);
+        }
+
+        if (outboxService != null && outboxService.isOutboxSchemaPresent()) {
+            for (PartitionOutcome po : outcomes) {
+                if (po.outcome() == ReceiptOutcome.CONFIRMED) {
+                    outboxService.enqueue(collegeId, new ValidationEnqueueCommand(
+                            candidateId, revision.revisionNumber(), 0, po.partitionKey(),
+                            ValidationTriggerKind.STAGING_CONFIRMED, revision.dependencyDigest(),
+                            "stage-conf:" + candidateId + ":" + revision.revisionNumber() + ":" + po.partitionKey(),
+                            actorId));
+                    if (readinessService != null) {
+                        readinessService.invalidateDependentPeers(collegeId, candidateId, po.partitionKey(), actorId);
+                    }
+                }
+            }
         }
 
         tenant.recordAudit(AuditEventType.RESULT_CANDIDATE_CONFIRMED, collegeId, http,

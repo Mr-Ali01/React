@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "scenarioId": "DS-F07",
+      "studentKey": "STU-001",
+      "hallTicketNumber": "0026BCA001",
+      "sessionCode": "NOV-2025-REG",
+      "releaseCode": "REL-NOV25-FULL",
+      "observations": [
+        {
+          "subjectCode": "CS101",
+          "rawValue": "85.50",
+          "valueState": "PRESENT"
+        },
+        {
+          "subjectCode": "CS102L",
+          "rawValue": "0",
+          "valueState": "ZERO"
+        },
+        {
+          "subjectCode": "CS103P",
+          "rawValue": "",
+          "valueState": "BLANK"
+        },
+        {
+          "subjectCode": "CS104E",
+          "rawValue": "AB",
+          "valueState": "ABSENT"
+        },
+        {
+          "subjectCode": "CS106S",
+          "rawValue": "WH",
+          "valueState": "WITHHELD"
+        },
+        {
+          "subjectCode": "ENV100",
+          "rawValue": "NA",
+          "valueState": "NOT_APPLICABLE"
+        }
+      ]
+    },
+    {
+      "scenarioId": "DS-F08",
+      "studentKey": "STU-059",
+      "hallTicketNumber": "0026BTECHCS059",
+      "sessionCode": "NOV-2025-REG",
+      "releaseCode": "REL-NOV25-FULL",
+      "note": "Senior-entry without historical placement evidence; confirmation must block.",
+      "observations": [
+        {
+          "subjectCode": "CS101",
+          "rawValue": "72.00",
+          "valueState": "PRESENT"
+        }
+      ]
+    }
+  ]
+}

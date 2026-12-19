@@ -69,6 +69,12 @@ import { ManualResultEntryPage } from '@/pages/college/results/ManualResultEntry
 import { DraftsAndStagedPage } from '@/pages/college/results/DraftsAndStagedPage';
 import { CandidateDetailPage } from '@/pages/college/results/CandidateDetailPage';
 import { GovernanceAuditPage } from '@/pages/college/results/GovernanceAuditPage';
+import { ValidationDashboardPage } from '@/pages/college/results/validation/ValidationDashboardPage';
+import { ValidationQueuePage } from '@/pages/college/results/validation/ValidationQueuePage';
+import { CandidateValidationDetailPage } from '@/pages/college/results/validation/CandidateValidationDetailPage';
+import { BulkCorrectionPage } from '@/pages/college/results/validation/BulkCorrectionPage';
+import { ReimportReconciliationPage } from '@/pages/college/results/validation/ReimportReconciliationPage';
+import { ProcessingReadinessQueuePage } from '@/pages/college/results/validation/ProcessingReadinessQueuePage';
 
 export const router = createBrowserRouter([
   {
@@ -434,6 +440,30 @@ export const router = createBrowserRouter([
                       {
                         path: 'results/candidates/:candidateId',
                         element: <CandidateDetailPage />,
+                      },
+                      {
+                        path: 'results/validation',
+                        element: <ValidationDashboardPage />,
+                      },
+                      {
+                        path: 'results/validation/queue',
+                        element: <ValidationQueuePage />,
+                      },
+                      {
+                        path: 'results/validation/candidates/:candidateId/partitions/:partitionKey',
+                        element: <CandidateValidationDetailPage />,
+                      },
+                      {
+                        path: 'results/validation/bulk',
+                        element: <BulkCorrectionPage />,
+                      },
+                      {
+                        path: 'results/validation/reimports',
+                        element: <ReimportReconciliationPage />,
+                      },
+                      {
+                        path: 'results/validation/readiness',
+                        element: <ProcessingReadinessQueuePage />,
                       },
                       {
                         path: 'results/audit',

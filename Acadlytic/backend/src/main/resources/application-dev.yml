@@ -29,6 +29,7 @@ spring:
     baseline-on-migrate: true
     baseline-version: 0
     locations: classpath:db/migration
+    target: ${FLYWAY_TARGET:23}
 
   mail:
     host: ${SPRING_MAIL_HOST:localhost}
@@ -59,6 +60,10 @@ app:
     staging:
       enabled: ${APP_RESULTS_STAGING_ENABLED:true}
       retention-cleanup:
+        enabled: false
+    validation:
+      enabled: ${APP_RESULTS_VALIDATION_ENABLED:true}
+      auto-worker:
         enabled: false
     import:
       enabled: ${APP_RESULTS_IMPORT_ENABLED:true}

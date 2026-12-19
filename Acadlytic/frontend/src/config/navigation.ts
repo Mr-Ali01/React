@@ -370,7 +370,15 @@ export const COLLEGE_ADMIN_APPROVED_NAV_GROUPS: NavGroup[] = [
           { id: 'ca-results-audit', label: 'Governance Audit', to: '/college/results/audit', end: true, available: true },
         ],
       },
-      { id: 'ca-result-validation', label: 'Result Validation', icon: ListChecks, available: false },
+      {
+        id: 'ca-result-validation',
+        label: 'Validation & Correction',
+        to: '/college/results/validation',
+        icon: ListChecks,
+        available: true,
+        isActivePath: (pathname) =>
+          pathname.startsWith('/college/results/validation'),
+      },
       { id: 'ca-result-processing', label: 'Result Processing', icon: ClipboardCheck, available: false },
       { id: 'ca-academic-records', label: 'Academic Records', icon: FileText, available: false },
       { id: 'ca-backlogs', label: 'Backlog Management', icon: BookOpen, available: false },

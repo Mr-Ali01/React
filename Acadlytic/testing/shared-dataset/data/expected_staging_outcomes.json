@@ -1,0 +1,71 @@
+{
+  "scenarios": [
+    {
+      "scenarioId": "DS-F01",
+      "artifact": "files/long_results.csv",
+      "expectedCandidateState": "CONFIRMED",
+      "eligiblePartitions": 3,
+      "blockedPartitions": 0
+    },
+    {
+      "scenarioId": "DS-F02",
+      "artifact": "files/long_results.xlsx",
+      "expectedCandidateState": "CONFIRMED",
+      "eligiblePartitions": 3,
+      "blockedPartitions": 0
+    },
+    {
+      "scenarioId": "DS-F03",
+      "artifact": "files/wide_results.xlsx",
+      "expectedCandidateState": "CONFIRMED",
+      "eligiblePartitions": 2,
+      "blockedPartitions": 0
+    },
+    {
+      "scenarioId": "DS-F04",
+      "artifact": "files/grouped_headers_results.xlsx",
+      "expectedCandidateState": "PREVIEWED",
+      "eligiblePartitions": 2,
+      "blockedPartitions": 0
+    },
+    {
+      "scenarioId": "DS-F05",
+      "artifact": "files/mixed_context_partial_release.xlsx",
+      "expectedCandidateState": "PARTIALLY_CONFIRMED",
+      "eligiblePartitions": 2,
+      "blockedPartitions": 0
+    },
+    {
+      "scenarioId": "DS-F06",
+      "artifact": "files/corrected_reimport_v2.xlsx",
+      "expectedCandidateState": "PREVIEWED",
+      "comparisonDispositions": [
+        "UNCHANGED",
+        "CHANGED",
+        "ADDED",
+        "OMITTED"
+      ]
+    },
+    {
+      "scenarioId": "DS-F07",
+      "artifact": "data/manual_entry_fixtures.json",
+      "expectedCandidateState": "PREVIEWED",
+      "distinctValueStates": [
+        "PRESENT",
+        "ZERO",
+        "BLANK",
+        "ABSENT",
+        "WITHHELD",
+        "NOT_APPLICABLE"
+      ]
+    },
+    {
+      "scenarioId": "DS-F08",
+      "artifact": "data/manual_entry_fixtures.json",
+      "expectedCandidateState": "PREVIEWED",
+      "eligiblePartitions": 0,
+      "blockedPartitions": 1,
+      "blockingReason": "MISSING_HISTORICAL_PLACEMENT"
+    }
+  ]
+}

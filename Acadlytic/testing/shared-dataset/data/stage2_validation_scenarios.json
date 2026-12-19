@@ -1,0 +1,153 @@
+{
+  "stage": "STAGE_2_VALIDATION",
+  "datasetVersion": "2.0.0",
+  "schemaBaseline": "V23",
+  "authoritativeCalculationsIncluded": false,
+  "preservesStage1": true,
+  "scenarios": [
+    {
+      "scenarioId": "DS-V01",
+      "group": "DS-V01-03",
+      "title": "Marks exceeding authoritative maximum",
+      "expectedIssueCodes": ["VAL_MARKS_EXCEED_MAX"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V02",
+      "group": "DS-V01-03",
+      "title": "Missing required assessment component in FULL release",
+      "expectedIssueCodes": ["COMP_MISSING_REQUIRED_COMPONENT"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V03",
+      "group": "DS-V01-03",
+      "title": "Unsupported decimal precision beyond policy scale",
+      "expectedIssueCodes": ["VAL_DECIMAL_SCALE_EXCEEDED"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V04",
+      "group": "DS-V04-06",
+      "title": "Unknown or unallocated Subject observation",
+      "expectedIssueCodes": ["VAL_SUBJECT_NOT_ALLOCATED"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V05",
+      "group": "DS-V04-06",
+      "title": "Unselected elective applicability enforcement",
+      "expectedIssueCodes": ["VAL_UNSELECTED_ELECTIVE"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V06",
+      "group": "DS-V04-06",
+      "title": "Invalid grade code and earned credits exceeding assigned",
+      "expectedIssueCodes": ["VAL_INVALID_GRADE_CODE", "VAL_CREDIT_EARNED_EXCEEDS_ASSIGNED"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V07",
+      "group": "DS-V07-09",
+      "title": "Conflicting observations across confirmed sources",
+      "expectedIssueCodes": ["CONF_CROSS_SOURCE_CONFLICT"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V08",
+      "group": "DS-V07-09",
+      "title": "Partial publication coverage omits unpublished subjects without false blocker; non-credit omission is ACK_REQUIRED",
+      "expectedIssueCodes": ["COMP_MISSING_NON_CREDIT_SUBJECT"],
+      "expectedSeverity": "WARNING",
+      "expectedReadiness": "NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V09",
+      "group": "DS-V07-09",
+      "title": "Historical placement & exceptional statuses (0, blank, AB, WH, NA) preserved distinctly",
+      "expectedIssueCodes": [],
+      "expectedSeverity": "NONE",
+      "expectedReadiness": "READY_FOR_PROCESSING"
+    },
+    {
+      "scenarioId": "DS-V10",
+      "group": "DS-V10-12",
+      "title": "Individual REPLACE correction preserves immutable V21 raw observation and transitions to READY_FOR_PROCESSING",
+      "expectedIssueCodes": [],
+      "expectedSeverity": "NONE",
+      "expectedReadiness": "READY_FOR_PROCESSING"
+    },
+    {
+      "scenarioId": "DS-V11",
+      "group": "DS-V10-12",
+      "title": "Limited bulk correction preserves dependency-group atomicity and partial success",
+      "expectedIssueCodes": [],
+      "expectedSeverity": "NONE",
+      "expectedReadiness": "PARTIAL_APPLIED_AND_BLOCKED"
+    },
+    {
+      "scenarioId": "DS-V12",
+      "group": "DS-V10-12",
+      "title": "Corrected-file reimport preserves OMITTED observations and blocks EXCLUDED conflicts (409)",
+      "expectedIssueCodes": ["RESULT_REIMPORT_EXCLUDED_CONFLICT"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "CONFLICT_BLOCKED"
+    },
+    {
+      "scenarioId": "DS-V13",
+      "group": "DS-V13-15",
+      "title": "Dependency drift and dependent-peer invalidation immediately project STALE",
+      "expectedIssueCodes": [],
+      "expectedSeverity": "NONE",
+      "expectedReadiness": "STALE"
+    },
+    {
+      "scenarioId": "DS-V14",
+      "group": "DS-V13-15",
+      "title": "Cross-tenant isolation (404) and SUPER_ADMIN exclusion (403)",
+      "expectedIssueCodes": ["RESULT_STAGING_NOT_FOUND", "ACCESS_DENIED"],
+      "expectedSeverity": "SECURITY",
+      "expectedReadiness": "ISOLATED"
+    },
+    {
+      "scenarioId": "DS-V15",
+      "group": "DS-V13-15",
+      "title": "Independent mixed-context partial readiness (PART-A READY while PART-B NOT_READY)",
+      "expectedIssueCodes": [],
+      "expectedSeverity": "NONE",
+      "expectedReadiness": "MIXED_READY_AND_NOT_READY"
+    },
+    {
+      "scenarioId": "DS-V16",
+      "group": "DS-V16-18",
+      "title": "Stale generation worker rollback and optimistic-version 409 rejection",
+      "expectedIssueCodes": ["VALIDATION_STALE_GENERATION", "RESULT_VALIDATION_STALE"],
+      "expectedSeverity": "CONCURRENCY",
+      "expectedReadiness": "STALE"
+    },
+    {
+      "scenarioId": "DS-V17",
+      "group": "DS-V16-18",
+      "title": "Policy-defined ACK_REQUIRED warning ack/revoke and non-bypassable BLOCKING rejection",
+      "expectedIssueCodes": ["RESULT_BLOCKING_NOT_ACKNOWLEDGEABLE"],
+      "expectedSeverity": "BLOCKING",
+      "expectedReadiness": "READY_AFTER_ACK_STALE_AFTER_REVOKE"
+    },
+    {
+      "scenarioId": "DS-V18",
+      "group": "DS-V16-18",
+      "title": "Phase 09 transactional verifyAndLockForProcessing handoff (Propagation.MANDATORY, zero Phase 09 writes)",
+      "expectedIssueCodes": [],
+      "expectedSeverity": "NONE",
+      "expectedReadiness": "READY_FOR_PROCESSING"
+    }
+  ]
+}
