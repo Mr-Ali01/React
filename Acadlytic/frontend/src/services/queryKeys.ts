@@ -291,6 +291,100 @@ export const queryKeys = {
         candidateId,
         partitionKey,
       ] as const,
+    processingDashboard: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'processingDashboard'] as const,
+    processingEligiblePartitions: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'processingEligiblePartitions',
+        params,
+      ] as const,
+    processingRequests: (
+      collegeId: number | null | undefined,
+      page: number,
+      size: number
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'processingRequests',
+        page,
+        size,
+      ] as const,
+    processingRequestDetail: (
+      collegeId: number | null | undefined,
+      requestId: number
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'processingRequestDetail',
+        requestId,
+      ] as const,
+    discrepancyQueue: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'discrepancyQueue',
+        params,
+      ] as const,
+    discrepancyDetail: (
+      collegeId: number | null | undefined,
+      revisionId: number
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'discrepancyDetail',
+        revisionId,
+      ] as const,
+    recordsStudents: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) =>
+      [...queryKeys.results.tenant(collegeId), 'recordsStudents', params] as const,
+    recordsStudentDetail: (
+      collegeId: number | null | undefined,
+      enrollmentId: number,
+      semesterId?: number
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'recordsStudentDetail',
+        enrollmentId,
+        semesterId ?? 'latest',
+      ] as const,
+    recordsSemesters: (
+      collegeId: number | null | undefined,
+      params: Record<string, unknown>
+    ) =>
+      [...queryKeys.results.tenant(collegeId), 'recordsSemesters', params] as const,
+    recordsAttemptHistory: (
+      collegeId: number | null | undefined,
+      enrollmentId: number,
+      semesterId?: number
+    ) =>
+      [
+        ...queryKeys.results.tenant(collegeId),
+        'recordsAttemptHistory',
+        enrollmentId,
+        semesterId ?? 'all',
+      ] as const,
+    recalculationIntents: (collegeId: number | null | undefined) =>
+      [...queryKeys.results.tenant(collegeId), 'recalculationIntents'] as const,
+    recalculationRuns: (
+      collegeId: number | null | undefined,
+      page: number,
+      size: number
+    ) =>
+      [...queryKeys.results.tenant(collegeId), 'recalculationRuns', page, size] as const,
+    recalculationRunDetail: (
+      collegeId: number | null | undefined,
+      runId: number
+    ) =>
+      [...queryKeys.results.tenant(collegeId), 'recalculationRunDetail', runId] as const,
   },
 };
 

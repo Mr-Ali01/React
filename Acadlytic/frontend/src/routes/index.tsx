@@ -75,6 +75,20 @@ import { CandidateValidationDetailPage } from '@/pages/college/results/validatio
 import { BulkCorrectionPage } from '@/pages/college/results/validation/BulkCorrectionPage';
 import { ReimportReconciliationPage } from '@/pages/college/results/validation/ReimportReconciliationPage';
 import { ProcessingReadinessQueuePage } from '@/pages/college/results/validation/ProcessingReadinessQueuePage';
+import { ProcessingDashboardPage } from '@/pages/college/results/processing/ProcessingDashboardPage';
+import { ProcessingQueuePage } from '@/pages/college/results/processing/ProcessingQueuePage';
+import { ProcessingHistoryPage } from '@/pages/college/results/processing/ProcessingHistoryPage';
+import { ProcessingReceiptDetailPage } from '@/pages/college/results/processing/ProcessingReceiptDetailPage';
+import { DiscrepancyManagementPage } from '@/pages/college/results/processing/DiscrepancyManagementPage';
+import { DiscrepancyDetailPage } from '@/pages/college/results/processing/DiscrepancyDetailPage';
+import { StudentResultsDirectoryPage } from '@/pages/college/results/records/StudentResultsDirectoryPage';
+import { StudentResultDetailPage } from '@/pages/college/results/records/StudentResultDetailPage';
+import { SemesterResultsDirectoryPage } from '@/pages/college/results/records/SemesterResultsDirectoryPage';
+import { AttemptHistoryPage } from '@/pages/college/results/records/AttemptHistoryPage';
+import { RecalculationIntentsPage } from '@/pages/college/results/recalculation/RecalculationIntentsPage';
+import { RecalculationImpactPreviewPage } from '@/pages/college/results/recalculation/RecalculationImpactPreviewPage';
+import { RecalculationHistoryPage } from '@/pages/college/results/recalculation/RecalculationHistoryPage';
+import { RecalculationDetailPage } from '@/pages/college/results/recalculation/RecalculationDetailPage';
 
 export const router = createBrowserRouter([
   {
@@ -466,6 +480,58 @@ export const router = createBrowserRouter([
                         element: <ProcessingReadinessQueuePage />,
                       },
                       {
+                        path: 'results/processing',
+                        element: <ProcessingDashboardPage />,
+                      },
+                      {
+                        path: 'results/processing/queue',
+                        element: <ProcessingQueuePage />,
+                      },
+                      {
+                        path: 'results/processing/history',
+                        element: <ProcessingHistoryPage />,
+                      },
+                      {
+                        path: 'results/processing/history/:requestId',
+                        element: <ProcessingReceiptDetailPage />,
+                      },
+                      {
+                        path: 'results/processing/discrepancies',
+                        element: <DiscrepancyManagementPage />,
+                      },
+                      {
+                        path: 'results/processing/discrepancies/:revisionId',
+                        element: <DiscrepancyDetailPage />,
+                      },
+                      {
+                        path: 'results/records/students',
+                        element: <StudentResultsDirectoryPage />,
+                      },
+                      {
+                        path: 'results/records/students/:enrollmentId',
+                        element: <StudentResultDetailPage />,
+                      },
+                      {
+                        path: 'results/records/students/:enrollmentId/attempts',
+                        element: <AttemptHistoryPage />,
+                      },
+                      {
+                        path: 'results/records/semesters',
+                        element: <SemesterResultsDirectoryPage />,
+                      },
+                      {
+                        path: 'results/recalculation/intents',
+                        element: <RecalculationIntentsPage />,
+                      },
+                      {
+                        path: 'results/recalculation/history',
+                        element: <RecalculationHistoryPage />,
+                      },
+                      {
+                        path: 'results/recalculation/history/:runId',
+                        element: <RecalculationDetailPage />,
+                      },
+                      {
                         path: 'results/audit',
                         element: <GovernanceAuditPage />,
                       },
@@ -487,6 +553,10 @@ export const router = createBrowserRouter([
                       {
                         path: 'administrators',
                         element: <CollegeAdministratorsPage />,
+                      },
+                      {
+                        path: 'results/recalculation/preview',
+                        element: <RecalculationImpactPreviewPage />,
                       },
                     ],
                   },

@@ -379,8 +379,94 @@ export const COLLEGE_ADMIN_APPROVED_NAV_GROUPS: NavGroup[] = [
         isActivePath: (pathname) =>
           pathname.startsWith('/college/results/validation'),
       },
-      { id: 'ca-result-processing', label: 'Result Processing', icon: ClipboardCheck, available: false },
-      { id: 'ca-academic-records', label: 'Academic Records', icon: FileText, available: false },
+      {
+        id: 'ca-result-processing',
+        label: 'Result Processing',
+        icon: ClipboardCheck,
+        available: true,
+        children: [
+          {
+            id: 'ca-result-processing-dashboard',
+            label: 'Dashboard',
+            to: '/college/results/processing',
+            end: true,
+            available: true,
+          },
+          {
+            id: 'ca-result-processing-queue',
+            label: 'Queue',
+            to: '/college/results/processing/queue',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/processing/queue'),
+          },
+          {
+            id: 'ca-result-processing-history',
+            label: 'History',
+            to: '/college/results/processing/history',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/processing/history'),
+          },
+          {
+            id: 'ca-result-processing-discrepancies',
+            label: 'Discrepancy Management',
+            to: '/college/results/processing/discrepancies',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/processing/discrepancies'),
+          },
+        ],
+      },
+      {
+        id: 'ca-result-records',
+        label: 'Result Records',
+        icon: FileText,
+        available: true,
+        children: [
+          {
+            id: 'ca-result-records-students',
+            label: 'Student Results',
+            to: '/college/results/records/students',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/records/students'),
+          },
+          {
+            id: 'ca-result-records-semesters',
+            label: 'Semester Results',
+            to: '/college/results/records/semesters',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/records/semesters'),
+          },
+        ],
+      },
+      {
+        id: 'ca-historical-recalculation',
+        label: 'Historical Recalculation',
+        icon: History,
+        available: true,
+        children: [
+          {
+            id: 'ca-recalculation-intents',
+            label: 'Recalculation Intents',
+            to: '/college/results/recalculation/intents',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/recalculation/intents') ||
+              pathname.startsWith('/college/results/recalculation/preview'),
+          },
+          {
+            id: 'ca-recalculation-history',
+            label: 'Recalculation History',
+            to: '/college/results/recalculation/history',
+            available: true,
+            isActivePath: (pathname) =>
+              pathname.startsWith('/college/results/recalculation/history'),
+          },
+        ],
+      },
       { id: 'ca-backlogs', label: 'Backlog Management', icon: BookOpen, available: false },
     ],
   },

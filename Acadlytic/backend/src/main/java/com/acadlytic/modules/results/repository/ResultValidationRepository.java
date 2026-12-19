@@ -870,6 +870,119 @@ public class ResultValidationRepository {
         return new Page<>(rows, page, size, total);
     }
 
+    public Page<ReadinessQueueRowView> listReadinessQueueFiltered(
+            long collegeId,
+            ReadinessState stateFilter,
+            Long academicYearId,
+            Long courseId,
+            Long batchId,
+            Long semesterId,
+            Long examContextId,
+            Long publicationReleaseId,
+            String search,
+            int page,
+            int size) {
+        StringBuilder where = new StringBuilder(" WHERE 1=1 ");
+        MapSqlParameterSource p = new MapSqlParameterSource()
+                .addValue("c", collegeId)
+                .addValue("lim", size)
+                .addValue("off", page * size);
+        if (stateFilter != null) {
+            where.append(" AND rpr.readiness_state = :st ");
+            p.addValue("st", stateFilter.name());
+        }
+        if (academicYearId != null) {
+            where.append(" AND rc.academic_year_id = :ayId ");
+            p.addValue("ayId", academicYearId);
+        }
+        if (courseId != null) {
+            where.append(" AND rc.course_id = :courseId ");
+            p.addValue("courseId", courseId);
+        }
+        if (batchId != null) {
+            where.append(" AND rc.batch_id = :batchId ");
+            p.addValue("batchId", batchId);
+        }
+        if (semesterId != null) {
+            where.append(" AND rc.semester_id = :semId ");
+            p.addValue("semId", semesterId);
+        }
+        if (examContextId != null) {
+            where.append(" AND rc.exam_context_id = :examId ");
+            p.addValue("examId", examContextId);
+        }
+        if (publicationReleaseId != null) {
+            where.append(" AND rc.publication_release_id = :relId ");
+            p.addValue("relId", publicationReleaseId);
+        }
+        if (search != null && !search.isBlank()) {
+            where.append(" AND (cp.partition_key LIKE :q OR COALESCE(st.full_name, '') LIKE :q " +
+                    "OR COALESCE(st.student_code, '') LIKE :q OR COALESCE(se.hall_ticket_number, '') LIKE :q " +
+                    "OR COALESCE(rs.original_filename, rs.origin_reference, '') LIKE :q) ");
+            p.addValue("q", "%" + search.trim() + "%");
+        }
+        String fromClause =
+                "FROM (" +
+                        "  SELECT DISTINCT rcr.college_id, rcr.candidate_id, rcr.partition_key " +
+                        "  FROM result_confirmation_receipt rcr " +
+                        "  WHERE rcr.college_id = :c AND rcr.outcome = 'CONFIRMED'" +
+                        ") cp " +
+                        "JOIN result_candidate rc ON rc.id = cp.candidate_id AND rc.college_id = cp.college_id " +
+                        "JOIN result_source rs ON rs.id = rc.source_id AND rs.college_id = rc.college_id " +
+                        "LEFT JOIN student_enrollments se ON se.id = rc.enrollment_id AND se.college_id = rc.college_id " +
+                        "LEFT JOIN students st ON st.id = rc.student_id AND st.college_id = rc.college_id " +
+                        "LEFT JOIN result_exam_context rec ON rec.id = rc.exam_context_id AND rec.college_id = rc.college_id " +
+                        "LEFT JOIN result_publication_release rel ON rel.id = rc.publication_release_id AND rel.college_id = rc.college_id " +
+                        "LEFT JOIN result_policy_version rpv ON rpv.id = rc.policy_version_id AND rpv.college_id = rc.college_id " +
+                        "LEFT JOIN result_policy rp ON rp.id = rpv.policy_id AND rp.college_id = rpv.college_id " +
+                        "LEFT JOIN result_partition_readiness rpr ON rpr.college_id = cp.college_id " +
+                        "  AND rpr.candidate_id = cp.candidate_id AND rpr.partition_key = cp.partition_key " +
+                        "LEFT JOIN result_validation_run rvr ON rvr.id = rpr.validation_run_id AND rvr.college_id = rpr.college_id ";
+
+        Long totalObj = jdbc.queryForObject("SELECT COUNT(*) " + fromClause + where, p, Long.class);
+        long total = totalObj == null ? 0L : totalObj;
+        if (total == 0) {
+            return new Page<>(List.of(), page, size, 0L);
+        }
+
+        List<ReadinessQueueRowView> rows = jdbc.query(
+                "SELECT cp.candidate_id, cp.partition_key, rc.source_kind, " +
+                        "COALESCE(rs.original_filename, rs.origin_reference) AS source_ref, " +
+                        "st.full_name, st.student_code, rec.session_code, rel.release_code, rp.name AS policy_name, " +
+                        "COALESCE(rc.confirmed_revision, rc.current_revision) AS confirmed_rev, " +
+                        "(SELECT COALESCE(MAX(corr.correction_revision), 0) FROM result_correction_revision corr " +
+                        "  WHERE corr.college_id = cp.college_id AND corr.candidate_id = cp.candidate_id AND corr.partition_key = cp.partition_key) AS corr_rev, " +
+                        "rpr.readiness_state, rvr.blocking_count, rvr.ack_required_warning_count, " +
+                        "rpr.validation_run_id, rpr.validation_digest, rpr.dependency_digest, rpr.updated_at " +
+                        fromClause + where +
+                        "ORDER BY COALESCE(rpr.updated_at, rc.created_at) DESC, cp.candidate_id DESC, cp.partition_key ASC " +
+                        "LIMIT :lim OFFSET :off",
+                p,
+                (rs, i) -> {
+                    String rState = rs.getString("readiness_state");
+                    return new ReadinessQueueRowView(
+                            rs.getLong("candidate_id"),
+                            rs.getString("partition_key"),
+                            rs.getString("source_kind"),
+                            rs.getString("source_ref"),
+                            rs.getString("full_name"),
+                            rs.getString("student_code"),
+                            rs.getString("session_code"),
+                            rs.getString("release_code"),
+                            rs.getString("policy_name"),
+                            rs.getInt("confirmed_rev"),
+                            rs.getInt("corr_rev"),
+                            rState == null ? null : ReadinessState.valueOf(rState),
+                            rs.getObject("blocking_count", Integer.class),
+                            rs.getObject("ack_required_warning_count", Integer.class),
+                            rs.getObject("validation_run_id", Long.class),
+                            rs.getString("validation_digest"),
+                            rs.getString("dependency_digest"),
+                            instant(rs, "updated_at"));
+                });
+        return new Page<>(rows, page, size, total);
+    }
+
     public Page<ValidationOutboxView> listOutbox(
             long collegeId, ValidationOutboxStatus statusFilter, Long candidateIdFilter,
             String partitionKeyFilter, int page, int size) {
